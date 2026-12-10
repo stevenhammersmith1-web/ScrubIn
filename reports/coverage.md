@@ -1,6 +1,6 @@
 # General-surgery blueprint coverage
 
-Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
+Generated 2026-12-10 · 28 questions · 111 in-scope blueprint topics
 
 **Targets enforced:** no (report only until Phase 6)
 
@@ -8,32 +8,32 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 
 | Category | History Taking and Performing Physical Examination | Using Diagnostic and Laboratory Studies | Formulating the Most Likely Diagnosis | Health Maintenance, Patient Education, and Preventive Measures | Clinical Intervention | Pharmaceutical Therapeutics | Applying Foundational Scientific Concepts | No task (Prof. Practice) | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Cardiovascular System | · | · | · | · | · | · | · | · | 0 |
-| Dermatologic System | · | · | · | · | · | · | · | · | 0 |
-| Endocrine System | · | · | · | · | · | · | · | · | 0 |
-| Gastrointestinal System/Nutrition | · | 1 | · | · | 1 | · | · | · | 2 |
+| Cardiovascular System | 1 | 1 | · | 1 | 1 | 1 | · | · | 5 |
+| Dermatologic System | · | · | 1 | · | 2 | 1 | · | · | 4 |
+| Endocrine System | · | · | · | · | · | 2 | · | · | 2 |
+| Gastrointestinal System/Nutrition | · | 2 | · | 2 | 1 | · | · | · | 5 |
 | Genitourinary System | · | · | · | · | · | · | · | · | 0 |
-| Hematologic System | · | · | · | · | · | · | · | · | 0 |
-| Infectious Diseases | · | · | · | · | · | · | · | · | 0 |
+| Hematologic System | 1 | · | · | · | · | 1 | · | · | 2 |
+| Infectious Diseases | · | · | · | · | 1 | · | · | · | 1 |
 | Musculoskeletal System | · | · | · | · | · | · | · | · | 0 |
 | Neurologic System | · | · | · | · | · | · | · | · | 0 |
 | Pulmonary System | · | · | · | · | · | · | · | · | 0 |
-| Renal System | · | · | · | · | · | · | · | · | 0 |
+| Renal System | · | · | 2 | · | 2 | 1 | 1 | · | 6 |
 | Reproductive System | · | · | · | · | · | · | · | · | 0 |
-| Professional Practice | · | · | · | · | · | · | · | 1 | 1 |
+| Professional Practice | · | · | · | · | · | · | · | 3 | 3 |
 
 ## Mix
 
-- Pediatric: **33.3%** (target 12–15%)
-- Surgical: **100%** (target ≥ 60%)
-- Answer key: A 0% · B 33.3% · C 33.3% · D 33.3% · E 0% (target 16–24% each)
-- Task mix: History Taking and Performing Physical Examination 0% (target 17%) · Using Diagnostic and Laboratory Studies 50% (target 10.6%) · Formulating the Most Likely Diagnosis 0% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 0% (target 11.7%) · Clinical Intervention 50% (target 17%) · Pharmaceutical Therapeutics 0% (target 16%) · Applying Foundational Scientific Concepts 0% (target 8.5%)
+- Pediatric: **14.3%** (target 12–15%)
+- Surgical: **64.3%** (target ≥ 60%)
+- Answer key: A 17.9% · B 21.4% · C 21.4% · D 21.4% · E 17.9% (target 16–24% each)
+- Task mix: History Taking and Performing Physical Examination 8% (target 17%) · Using Diagnostic and Laboratory Studies 12% (target 10.6%) · Formulating the Most Likely Diagnosis 12% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 12% (target 11.7%) · Clinical Intervention 28% (target 17%) · Pharmaceutical Therapeutics 24% (target 16%) · Applying Foundational Scientific Concepts 4% (target 8.5%)
 
 ## In-scope topics under 4 questions (111 of 111)
 
 **Cardiovascular System**
 
-- ⚠️ Coronary artery disease › Acute coronary syndrome — 0 (`cv-acute-coronary-syndrome`, PDF p. 2)
+- Coronary artery disease › Acute coronary syndrome — 2 (`cv-acute-coronary-syndrome`, PDF p. 2)
 - ⚠️ Shock › Cardiogenic — 0 (`cv-shock-cardiogenic`, PDF p. 2)
 - ⚠️ Shock › Distributive — 0 (`cv-shock-distributive`, PDF p. 2)
 - ⚠️ Shock › Hypovolemic — 0 (`cv-shock-hypovolemic`, PDF p. 2)
@@ -41,7 +41,7 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 - ⚠️ Traumatic, infectious, and inflammatory heart conditions › Cardiac tamponade — 0 (`cv-cardiac-tamponade`, PDF p. 2)
 - ⚠️ Vascular disease › Aortic aneurysm/dissection — 0 (`cv-aortic-aneurysm-dissection`, PDF p. 2)
 - ⚠️ Vascular disease › Arterial embolism/thrombosis — 0 (`cv-arterial-embolism-thrombosis`, PDF p. 2)
-- ⚠️ Vascular disease › Deep venous thrombosis — 0 (`cv-deep-venous-thrombosis`, PDF p. 2)
+- Vascular disease › Deep venous thrombosis — 3 (`cv-deep-venous-thrombosis`, PDF p. 2)
 - ⚠️ Vascular disease › Peripheral artery disease — 0 (`cv-peripheral-artery-disease`, PDF p. 2)
 - ⚠️ Vascular disease › Phlebitis/thrombophlebitis — 0 (`cv-phlebitis-thrombophlebitis`, PDF p. 2)
 - ⚠️ Vascular disease › Varicose veins — 0 (`cv-varicose-veins`, PDF p. 2)
@@ -49,9 +49,9 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 
 **Dermatologic System**
 
-- ⚠️ Infectious diseases › Bacterial — 0 (`derm-infectious-bacterial`, PDF p. 3)
+- Infectious diseases › Bacterial — 3 (`derm-infectious-bacterial`, PDF p. 3)
 - ⚠️ Skin integrity › Burns — 0 (`derm-burns`, PDF p. 3)
-- ⚠️ Skin integrity › Lacerations — 0 (`derm-lacerations`, PDF p. 3)
+- Skin integrity › Lacerations — 1 (`derm-lacerations`, PDF p. 3)
 - ⚠️ Skin integrity › Pressure injury — 0 (`derm-pressure-injury`, PDF p. 3)
 - ⚠️ Other dermatologic disorders › Hidradenitis suppurativa — 0 (`derm-hidradenitis-suppurativa`, PDF p. 3)
 - ⚠️ Other dermatologic disorders › Lipomas/epidermal inclusion cysts — 0 (`derm-lipomas-epidermal-inclusion-cysts`, PDF p. 3)
@@ -61,9 +61,9 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 
 - ⚠️ Adrenal disorders › Cushing syndrome — 0 (`endo-cushing-syndrome`, PDF p. 4)
 - ⚠️ Adrenal disorders › Pheochromocytoma — 0 (`endo-pheochromocytoma`, PDF p. 4)
-- ⚠️ Adrenal disorders › Primary adrenal insufficiency — 0 (`endo-primary-adrenal-insufficiency`, PDF p. 4)
+- Adrenal disorders › Primary adrenal insufficiency — 1 (`endo-primary-adrenal-insufficiency`, PDF p. 4)
 - ⚠️ Diabetes mellitus › Type 1 — 0 (`endo-diabetes-mellitus-type-1`, PDF p. 4)
-- ⚠️ Diabetes mellitus › Type 2 — 0 (`endo-diabetes-mellitus-type-2`, PDF p. 4)
+- Diabetes mellitus › Type 2 — 1 (`endo-diabetes-mellitus-type-2`, PDF p. 4)
 - ⚠️ Neoplasms › Multiple endocrine neoplasia — 0 (`endo-multiple-endocrine-neoplasia`, PDF p. 4)
 - ⚠️ Neoplasms › Primary endocrine malignancy — 0 (`endo-primary-endocrine-malignancy`, PDF p. 4)
 - ⚠️ Parathyroid disorders › Hyperparathyroidism — 0 (`endo-hyperparathyroidism`, PDF p. 4)
@@ -77,7 +77,7 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 - ⚠️ Biliary disorders › Acute cholecystitis — 0 (`gi-acute-cholecystitis`, PDF p. 7)
 - ⚠️ Biliary disorders › Chronic cholecystitis — 0 (`gi-chronic-cholecystitis`, PDF p. 7)
 - ⚠️ Biliary disorders › Cholangitis — 0 (`gi-cholangitis`, PDF p. 7)
-- ⚠️ Biliary disorders › Cholelithiasis — 0 (`gi-cholelithiasis`, PDF p. 7)
+- Biliary disorders › Cholelithiasis — 1 (`gi-cholelithiasis`, PDF p. 7)
 - ⚠️ Colorectal disorders › Abscess/fistula — 0 (`gi-abscess-fistula`, PDF p. 7)
 - ⚠️ Colorectal disorders › Anal fissure — 0 (`gi-anal-fissure`, PDF p. 7)
 - ⚠️ Colorectal disorders › Diverticular disease — 0 (`gi-diverticular-disease`, PDF p. 7)
@@ -100,7 +100,7 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 - ⚠️ Gastrointestinal bleeding — 0 (`gi-gastrointestinal-bleeding`, PDF p. 7)
 - ⚠️ Hepatic disorders › Cirrhosis — 0 (`gi-cirrhosis`, PDF p. 7)
 - ⚠️ Hepatic disorders › Portal hypertension — 0 (`gi-portal-hypertension`, PDF p. 7)
-- ⚠️ Hernias — 0 (`gi-hernias`, PDF p. 7)
+- Hernias — 2 (`gi-hernias`, PDF p. 7)
 - ⚠️ Neoplasms › Benign — 0 (`gi-neoplasms-benign`, PDF p. 7)
 - ⚠️ Neoplasms › Malignant — 0 (`gi-neoplasms-malignant`, PDF p. 7)
 - ⚠️ Nutrition › Refeeding syndrome — 0 (`gi-refeeding-syndrome`, PDF p. 7)
@@ -123,8 +123,8 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 
 **Hematologic System**
 
-- ⚠️ Coagulation disorders › Clotting factor disorders — 0 (`heme-clotting-factor-disorders`, PDF p. 9)
-- ⚠️ Coagulation disorders › Thrombocytopenias — 0 (`heme-thrombocytopenias`, PDF p. 9)
+- Coagulation disorders › Clotting factor disorders — 1 (`heme-clotting-factor-disorders`, PDF p. 9)
+- Coagulation disorders › Thrombocytopenias — 1 (`heme-thrombocytopenias`, PDF p. 9)
 - ⚠️ Cytopenias › Anemia — 0 (`heme-anemia`, PDF p. 9)
 - ⚠️ Transfusion reaction — 0 (`heme-transfusion-reaction`, PDF p. 9)
 
@@ -133,7 +133,7 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 - ⚠️ Bacterial diseases › Clostridioides difficile infection — 0 (`id-clostridioides-difficile-infection`, PDF p. 10)
 - ⚠️ Bacterial diseases › Methicillin-resistant Staphylococcus aureus infections — 0 (`id-methicillin-resistant-staphylococcus-aureus-infections`, PDF p. 10)
 - ⚠️ Bacterial diseases › Tetanus — 0 (`id-tetanus`, PDF p. 10)
-- ⚠️ Sepsis/systemic inflammatory response syndrome — 0 (`id-sepsis-systemic-inflammatory-response-syndrome`, PDF p. 10)
+- Sepsis/systemic inflammatory response syndrome — 1 (`id-sepsis-systemic-inflammatory-response-syndrome`, PDF p. 10)
 
 **Musculoskeletal System**
 
@@ -155,12 +155,12 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 
 **Renal System**
 
-- ⚠️ Acid-base disorders — 0 (`renal-acid-base`, PDF p. 15)
+- Acid-base disorders — 1 (`renal-acid-base`, PDF p. 15)
 - ⚠️ Acute kidney injury and acute renal failure › Intrinsic — 0 (`renal-acute-kidney-intrinsic`, PDF p. 15)
-- ⚠️ Acute kidney injury and acute renal failure › Prerenal — 0 (`renal-acute-kidney-prerenal`, PDF p. 15)
+- Acute kidney injury and acute renal failure › Prerenal — 1 (`renal-acute-kidney-prerenal`, PDF p. 15)
 - ⚠️ Acute kidney injury and acute renal failure › Postrenal — 0 (`renal-acute-kidney-postrenal`, PDF p. 15)
-- ⚠️ Electrolyte disorders — 0 (`renal-electrolyte`, PDF p. 15)
-- ⚠️ Fluid imbalances — 0 (`renal-fluid-imbalances`, PDF p. 15)
+- Electrolyte disorders — 3 (`renal-electrolyte`, PDF p. 15)
+- Fluid imbalances — 1 (`renal-fluid-imbalances`, PDF p. 15)
 - ⚠️ Rhabdomyolysis — 0 (`renal-rhabdomyolysis`, PDF p. 15)
 
 **Reproductive System**
@@ -176,27 +176,19 @@ Generated 2026-12-10 · 3 questions · 111 in-scope blueprint topics
 
 **Professional Practice**
 
-- Legal/medical ethics — 1 (`prof-legal-medical-ethics`, PDF p. 20)
+- Legal/medical ethics — 2 (`prof-legal-medical-ethics`, PDF p. 20)
 - ⚠️ Patient care and communication (individual patients) — 0 (`prof-patient-care-communication`, PDF p. 20)
 - ⚠️ PA role in professional practice — 0 (`prof-pa-role`, PDF p. 20)
-- ⚠️ Risk management — 0 (`prof-risk-management`, PDF p. 21)
+- Risk management — 1 (`prof-risk-management`, PDF p. 21)
 
 ## Failed targets
 
-- bank has 3 questions; target ≥ 500
-- task "History Taking and Performing Physical Examination" has no questions
-- task "Using Diagnostic and Laboratory Studies": 50% of items; target 10.6% ± 3
-- task "Formulating the Most Likely Diagnosis" has no questions
-- task "Health Maintenance, Patient Education, and Preventive Measures" has no questions
-- task "Clinical Intervention": 50% of items; target 17% ± 3
-- task "Pharmaceutical Therapeutics" has no questions
-- task "Applying Foundational Scientific Concepts" has no questions
-- pediatric 33.3%; target 12–15%
-- answer A is 0% of keys; target 16–24%
-- answer B is 33.3% of keys; target 16–24%
-- answer C is 33.3% of keys; target 16–24%
-- answer D is 33.3% of keys; target 16–24%
-- answer E is 0% of keys; target 16–24%
-- 111 of 111 in-scope topics have < 4 questions (109 have none)
+- bank has 28 questions; target ≥ 500
+- task "History Taking and Performing Physical Examination": 8% of items; target 17% ± 3
+- task "Formulating the Most Likely Diagnosis": 12% of items; target 19.1% ± 3
+- task "Clinical Intervention": 28% of items; target 17% ± 3
+- task "Pharmaceutical Therapeutics": 24% of items; target 16% ± 3
+- task "Applying Foundational Scientific Concepts": 4% of items; target 8.5% ± 3
+- 111 of 111 in-scope topics have < 4 questions (93 have none)
 
 _The final exam's task mix (± 2%) is checked by the exam generator tests (Phase 7)._

@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "w1-preop-001",
+    "stem": "A 71-year-old man is evaluated before elective laparoscopic right hemicolectomy for cecal adenocarcinoma. He had a myocardial infarction treated with a drug-eluting stent 4 years ago and has had no chest pain since. He has type 2 diabetes treated with metformin. He walks 2 miles daily and climbs two flights of stairs without symptoms. Blood pressure is 132/78 mm Hg and pulse is 68/min. Cardiac and lung examinations are normal. ECG shows Q waves in leads II, III and aVF without acute changes. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pharmacologic nuclear stress test"
+      },
+      {
+        "key": "B",
+        "text": "Coronary angiography"
+      },
+      {
+        "key": "C",
+        "text": "Proceed with surgery as planned"
+      },
+      {
+        "key": "D",
+        "text": "Transthoracic echocardiography"
+      },
+      {
+        "key": "E",
+        "text": "Postpone surgery for 6 months"
+      }
+    ],
+    "answer": "C",
+    "explanation": "He has elevated cardiac risk by history, but he can perform more than 4 METs of activity without symptoms. Current guidelines recommend proceeding without further cardiac testing in that case, because testing would not change management.",
+    "distractorRationale": {
+      "A": "Stress testing is not indicated when functional capacity is good (at least 4 METs); the result would not change management.",
+      "B": "Angiography is reserved for patients who would need it regardless of surgery, such as those with acute coronary syndrome.",
+      "D": "Echocardiography is not needed without heart failure symptoms, a murmur or a change in clinical status.",
+      "E": "His stent is 4 years old and he is stable; delaying cancer surgery offers no cardiac benefit."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-acute-coronary-syndrome",
+    "taskCategoryId": "clin-int",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "preop",
+      "cardiac-risk"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "preoperative cardiac risk assessment noncardiac surgery",
+      "guidelineRefs": [
+        "ACC/AHA 2024 guideline for perioperative cardiovascular management for noncardiac surgery"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-preop-002",
+    "stem": "A 64-year-old woman is scheduled for elective open ventral hernia repair in 2 weeks. She takes warfarin indefinitely for an unprovoked deep venous thrombosis that occurred 2 years ago. She has had no other thrombotic events and has no atrial fibrillation or mechanical heart valve. Her INR is 2.4. Which of the following is the most appropriate perioperative anticoagulation plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stop warfarin 5 days before surgery without heparin bridging"
+      },
+      {
+        "key": "B",
+        "text": "Continue warfarin through the perioperative period"
+      },
+      {
+        "key": "C",
+        "text": "Stop warfarin 5 days before surgery and bridge with enoxaparin"
+      },
+      {
+        "key": "D",
+        "text": "Stop warfarin the morning of surgery"
+      },
+      {
+        "key": "E",
+        "text": "Stop warfarin and place an inferior vena cava filter"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Her VTE was more than 12 months ago, so her thrombotic risk is low. Warfarin is stopped about 5 days before surgery to let the INR normalize, and bridging is not needed because it raises bleeding risk without preventing clots in low-risk patients.",
+    "distractorRationale": {
+      "B": "Open hernia repair carries meaningful bleeding risk; operating at a therapeutic INR is not appropriate.",
+      "C": "Bridging is reserved for high thrombotic risk (e.g., VTE within 3 months); in low-risk patients it increases bleeding without reducing clots.",
+      "D": "Warfarin's effect lasts days; stopping it the morning of surgery leaves the INR elevated.",
+      "E": "IVC filters are for patients with acute VTE who cannot be anticoagulated, not routine perioperative interruption."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-deep-venous-thrombosis",
+    "taskCategoryId": "pharm",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "preop",
+      "anticoagulation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "perioperative management of patients receiving anticoagulants",
+      "guidelineRefs": [
+        "ACCP perioperative management of antithrombotic therapy 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-preop-003",
+    "stem": "A 57-year-old man with type 2 diabetes is seen 6 days before elective laparoscopic cholecystectomy. He takes metformin and empagliflozin. His hemoglobin A1c is 7.1%. He has no kidney disease. Which of the following is the most appropriate instruction about empagliflozin?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Take it as usual, including the morning of surgery"
+      },
+      {
+        "key": "B",
+        "text": "Stop it the night before surgery"
+      },
+      {
+        "key": "C",
+        "text": "Stop it 2 weeks before surgery and start insulin"
+      },
+      {
+        "key": "D",
+        "text": "Hold it only if fasting glucose is below 100 mg/dL"
+      },
+      {
+        "key": "E",
+        "text": "Stop it at least 3 days before surgery"
+      }
+    ],
+    "answer": "E",
+    "explanation": "SGLT2 inhibitors can cause euglycemic diabetic ketoacidosis during fasting and surgical stress. Empagliflozin, canagliflozin and dapagliflozin are stopped at least 3 days before scheduled surgery (ertugliflozin at least 4 days).",
+    "distractorRationale": {
+      "A": "Continuing an SGLT2 inhibitor into surgery raises the risk of euglycemic diabetic ketoacidosis.",
+      "B": "One day is not long enough for the drug's effect to wear off.",
+      "C": "Such early withdrawal is unnecessary and adds a new drug with hypoglycemia risk.",
+      "D": "Ketoacidosis from SGLT2 inhibitors occurs with normal or near-normal glucose, so glucose cannot guide the decision."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-diabetes-mellitus-type-2",
+    "taskCategoryId": "pharm",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "preop",
+      "diabetes"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "perioperative management of blood glucose in adults with diabetes mellitus",
+      "guidelineRefs": [
+        "FDA drug safety communication on SGLT2 inhibitors 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-preop-004",
+    "stem": "A 46-year-old woman with primary adrenal insufficiency is scheduled for laparoscopic cholecystectomy. She takes oral hydrocortisone twice daily and fludrocortisone once daily, and her disease has been stable. Blood pressure is 118/72 mm Hg. Serum sodium is 138 mEq/L and potassium is 4.4 mEq/L. Which of the following is the most appropriate perioperative glucocorticoid plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continue her usual oral hydrocortisone dose only"
+      },
+      {
+        "key": "B",
+        "text": "IV hydrocortisone at induction, then extra doses for about 24 hours"
+      },
+      {
+        "key": "C",
+        "text": "Hold all glucocorticoids on the day of surgery"
+      },
+      {
+        "key": "D",
+        "text": "Replace hydrocortisone with fludrocortisone alone"
+      },
+      {
+        "key": "E",
+        "text": "Give glucocorticoids only if hypotension develops"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Patients with primary adrenal insufficiency cannot mount a cortisol response to surgery. They need stress-dose IV hydrocortisone at induction, with supplemental doses until they recover, then a return to their usual regimen.",
+    "distractorRationale": {
+      "A": "Her adrenal glands cannot raise cortisol under surgical stress, so her usual dose is not enough.",
+      "C": "Stopping glucocorticoids in primary adrenal insufficiency can precipitate adrenal crisis.",
+      "D": "Fludrocortisone replaces mineralocorticoid only and provides no glucocorticoid stress coverage.",
+      "E": "Waiting for hypotension risks an adrenal crisis; coverage is given before the stress."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-primary-adrenal-insufficiency",
+    "taskCategoryId": "pharm",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "preop",
+      "adrenal"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "treatment of adrenal insufficiency in adults perioperative stress dosing",
+      "guidelineRefs": [
+        "Endocrine Society primary adrenal insufficiency guideline 2016"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-preop-005",
+    "stem": "A 34-year-old woman is scheduled for elective laparoscopic cholecystectomy under general anesthesia at 10:00 AM. She is healthy apart from symptomatic gallstones and has no diabetes or reflux symptoms. She asks until what time she may drink clear apple juice without pulp on the morning of surgery. Which of the following is the latest appropriate time?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2:00 AM"
+      },
+      {
+        "key": "B",
+        "text": "4:00 AM"
+      },
+      {
+        "key": "C",
+        "text": "6:00 AM"
+      },
+      {
+        "key": "D",
+        "text": "8:00 AM"
+      },
+      {
+        "key": "E",
+        "text": "9:30 AM"
+      }
+    ],
+    "answer": "D",
+    "explanation": "For healthy patients having elective procedures, clear liquids such as water, pulp-free juice and black coffee are allowed until 2 hours before anesthesia. Shorter fasting improves comfort without increasing aspiration risk.",
+    "distractorRationale": {
+      "A": "Eight hours applies to fried or fatty foods and meat, not clear liquids.",
+      "B": "Six hours applies to a light meal or nonhuman milk, not clear liquids.",
+      "C": "Four hours applies to breast milk; clear liquids are allowed later.",
+      "E": "Thirty minutes is too short; clear liquids should stop 2 hours before anesthesia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "health-maint",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "preop",
+      "npo",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "preoperative fasting guidelines",
+      "guidelineRefs": [
+        "ASA practice guidelines for preoperative fasting 2023"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-prof-001",
+    "stem": "An 82-year-old man is brought to the emergency department with a 12-hour history of a painful, irreducible right inguinal bulge and vomiting. He has dementia and is oriented only to self; he cannot describe his problem or the proposed operation. He has no advance directive or health care power of attorney. His daughter, who lives with him, is at the bedside. The surgeon recommends urgent hernia repair. Which of the following is the most appropriate way to obtain consent?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Obtain consent from the daughter as his surrogate"
+      },
+      {
+        "key": "B",
+        "text": "Obtain consent from the patient because he agrees"
+      },
+      {
+        "key": "C",
+        "text": "Request a court-appointed guardian before surgery"
+      },
+      {
+        "key": "D",
+        "text": "Ask the hospital ethics committee to give consent"
+      },
+      {
+        "key": "E",
+        "text": "Proceed without consent under the emergency exception"
+      }
+    ],
+    "answer": "A",
+    "explanation": "A patient who lacks capacity needs a surrogate decision-maker. With no advance directive or designated agent, state law usually gives authority to close family, such as an adult child, who decides based on what the patient would want.",
+    "distractorRationale": {
+      "B": "Agreement is not consent; he cannot understand or weigh the decision, so he lacks capacity for it.",
+      "C": "Guardianship takes time and is unnecessary when an appropriate surrogate is available.",
+      "D": "Ethics committees advise; they do not act as surrogate decision-makers.",
+      "E": "The emergency exception applies when no surrogate can be reached in time; his daughter is present."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-legal-medical-ethics",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ethics",
+      "consent",
+      "capacity"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "informed procedural consent surrogate decision making"
+    }
+  },
+  {
+    "id": "w1-proph-001",
+    "stem": "A 63-year-old man undergoes open right hemicolectomy for colon adenocarcinoma. He has no history of bleeding, and hemostasis at the end of the operation was secure. Platelet count is 240,000/mm³ and creatinine is 0.9 mg/dL. Which of the following is the most appropriate venous thromboembolism prophylaxis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Early ambulation without other prophylaxis"
+      },
+      {
+        "key": "B",
+        "text": "Intermittent pneumatic compression devices alone"
+      },
+      {
+        "key": "C",
+        "text": "Enoxaparin while in the hospital, stopped at discharge"
+      },
+      {
+        "key": "D",
+        "text": "Enoxaparin and compression in hospital, enoxaparin continued for 4 weeks"
+      },
+      {
+        "key": "E",
+        "text": "Warfarin with a target INR of 2 to 3 for 3 months"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Major abdominal surgery for cancer puts him at high VTE risk with low bleeding risk. He should receive pharmacologic plus mechanical prophylaxis in hospital and extended low-molecular-weight heparin for about 4 weeks after surgery.",
+    "distractorRationale": {
+      "A": "Ambulation alone is for low-risk patients; major cancer surgery is high risk.",
+      "B": "Mechanical prophylaxis alone is for patients whose bleeding risk is too high for anticoagulants.",
+      "C": "VTE risk after cancer surgery persists for weeks after discharge.",
+      "E": "This is treatment-intensity anticoagulation, not prophylaxis, and adds bleeding risk."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-deep-venous-thrombosis",
+    "taskCategoryId": "health-maint",
+    "topicId": "periop-prophylaxis",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "vte",
+      "prophylaxis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "prevention of venous thromboembolism in adult nonorthopedic surgical patients",
+      "guidelineRefs": [
+        "ACCP antithrombotic therapy guidelines, 9th ed.",
+        "ASCO VTE prophylaxis in patients with cancer 2023"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-proph-002",
+    "stem": "A 45-year-old woman is in the preoperative area for elective laparoscopic cholecystectomy, which is scheduled to start in 2 hours. She has no drug allergies and weighs 72 kg. Cefazolin is ordered as surgical site infection prophylaxis. Which of the following is the most appropriate timing of the dose?",
+    "options": [
+      {
+        "key": "A",
+        "text": "On arrival in the preoperative area, 2 hours early"
+      },
+      {
+        "key": "B",
+        "text": "Within 60 minutes before the skin incision"
+      },
+      {
+        "key": "C",
+        "text": "Immediately after the skin incision"
+      },
+      {
+        "key": "D",
+        "text": "At the end of the operation, before skin closure"
+      },
+      {
+        "key": "E",
+        "text": "The evening before surgery"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Prophylactic antibiotics work only if tissue concentrations are adequate when the incision is made. Cefazolin is given within the 60 minutes before incision; vancomycin and fluoroquinolones start within 120 minutes because of longer infusion times.",
+    "distractorRationale": {
+      "A": "Given this early, tissue levels may already be falling by the time of incision.",
+      "C": "Prophylaxis must be in the tissue at the moment of incision, not after it.",
+      "D": "A dose at closure misses the period when contamination occurs.",
+      "E": "Levels would be far too low by incision the next day."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-infectious-bacterial",
+    "taskCategoryId": "pharm",
+    "topicId": "periop-prophylaxis",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "antibiotics",
+      "prophylaxis",
+      "ssi"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "antimicrobial prophylaxis for prevention of surgical site infection in adults",
+      "guidelineRefs": [
+        "ASHP/IDSA/SIS/SHEA clinical practice guidelines for antimicrobial prophylaxis in surgery 2013"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-proph-003",
+    "stem": "A 67-year-old woman is on postoperative day 7 after open sigmoid colectomy. She has received subcutaneous unfractionated heparin since surgery. Her platelet count has fallen from 260,000/mm³ before surgery to 98,000/mm³. Her left calf is swollen, and duplex ultrasonography shows a new popliteal vein thrombosis. She has no bleeding. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continue heparin and transfuse platelets"
+      },
+      {
+        "key": "B",
+        "text": "Switch from heparin to enoxaparin"
+      },
+      {
+        "key": "C",
+        "text": "Stop heparin and start warfarin"
+      },
+      {
+        "key": "D",
+        "text": "Stop heparin and place an IVC filter only"
+      },
+      {
+        "key": "E",
+        "text": "Stop heparin and start argatroban"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A platelet fall of more than 50% 5 to 10 days after starting heparin, with new thrombosis, is typical of heparin-induced thrombocytopenia. All heparin is stopped and a non-heparin anticoagulant such as argatroban is started, without waiting for confirmatory testing.",
+    "distractorRationale": {
+      "A": "Continued heparin drives the immune reaction, and platelet transfusion can worsen thrombosis in HIT.",
+      "B": "Low-molecular-weight heparin cross-reacts with HIT antibodies and is contraindicated.",
+      "C": "Starting warfarin alone in acute HIT can cause venous limb gangrene; it is added only after platelets recover on a non-heparin anticoagulant.",
+      "D": "A filter does not treat the hypercoagulable state, and HIT carries high arterial and venous clot risk."
+    },
+    "contentCategoryId": "heme",
+    "blueprintTopicId": "heme-thrombocytopenias",
+    "taskCategoryId": "pharm",
+    "topicId": "periop-prophylaxis",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "hit",
+      "anticoagulation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of heparin-induced thrombocytopenia",
+      "guidelineRefs": [
+        "ASH guidelines for heparin-induced thrombocytopenia 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-001",
+    "stem": "A 48-year-old man with small bowel obstruction receives 7 L of 0.9% sodium chloride over 36 hours. He is now hemodynamically stable with good urine output. Serum studies show sodium 143 mEq/L, potassium 3.9 mEq/L, chloride 117 mEq/L, bicarbonate 17 mEq/L and a normal lactate. Which of the following best explains his acid-base disorder?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lactic acid production from bowel ischemia"
+      },
+      {
+        "key": "B",
+        "text": "Ketoacid production from starvation"
+      },
+      {
+        "key": "C",
+        "text": "A large chloride load from the infused fluid"
+      },
+      {
+        "key": "D",
+        "text": "Distal (type 1) renal tubular acidosis"
+      },
+      {
+        "key": "E",
+        "text": "Bicarbonate loss from diarrhea"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Normal saline contains equal amounts of sodium and chloride, far more chloride than plasma. Large volumes raise serum chloride and lower bicarbonate, causing a non-anion-gap (hyperchloremic) metabolic acidosis; his anion gap is 143 − (117 + 17) = 9.",
+    "distractorRationale": {
+      "A": "Lactic acidosis raises the anion gap, and his lactate is normal.",
+      "B": "Ketoacidosis raises the anion gap; his gap is normal at 9.",
+      "D": "Nothing suggests a tubular defect, and the timing fits the fluid he received.",
+      "E": "Diarrhea causes a normal-gap acidosis, but he has a bowel obstruction, not diarrhea."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-acid-base",
+    "taskCategoryId": "sci",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "acid-base",
+      "fluids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "intravenous fluid resuscitation hyperchloremic metabolic acidosis saline",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-002",
+    "stem": "A 70-year-old woman with gastric outlet obstruction from peptic ulcer disease has vomited repeatedly for 4 days. Blood pressure is 102/64 mm Hg and pulse is 108/min. Mucous membranes are dry. Serum sodium is 133 mEq/L, potassium 2.9 mEq/L, chloride 84 mEq/L and bicarbonate 36 mEq/L. Which of the following is the most appropriate initial intravenous fluid?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.9% sodium chloride with potassium chloride"
+      },
+      {
+        "key": "B",
+        "text": "5% dextrose in water at a maintenance rate"
+      },
+      {
+        "key": "C",
+        "text": "0.45% sodium chloride without potassium"
+      },
+      {
+        "key": "D",
+        "text": "3% sodium chloride by slow infusion"
+      },
+      {
+        "key": "E",
+        "text": "Sodium bicarbonate in 5% dextrose"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Vomiting causes loss of acid, chloride and volume, producing hypokalemic, hypochloremic metabolic alkalosis. Isotonic saline restores volume and chloride, which lets the kidneys excrete bicarbonate, and added potassium corrects the deficit.",
+    "distractorRationale": {
+      "B": "Free water does not restore volume or chloride and will worsen hyponatremia.",
+      "C": "Half-normal saline gives too little chloride and sodium for resuscitation, and she needs potassium.",
+      "D": "Hypertonic saline is for severe symptomatic hyponatremia, not volume and chloride repletion.",
+      "E": "She already has metabolic alkalosis; bicarbonate would worsen it."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-electrolyte",
+    "taskCategoryId": "clin-int",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "electrolytes",
+      "alkalosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "metabolic alkalosis treatment saline responsive",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-003",
+    "stem": "A 39-year-old woman is on postoperative day 2 after open ventral hernia repair. Since surgery she has received 5% dextrose in 0.45% sodium chloride at 125 mL/h and IV morphine for pain. Today she reports headache and nausea and is mildly confused. She appears euvolemic. Serum sodium is 124 mEq/L (139 mEq/L before surgery) and glucose is 104 mg/dL. Urine osmolality is 480 mOsm/kg. Which of the following is the most likely cause of her hyponatremia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cerebral salt wasting from occult head injury"
+      },
+      {
+        "key": "B",
+        "text": "Excess free water with high antidiuretic hormone"
+      },
+      {
+        "key": "C",
+        "text": "Unrecognized primary adrenal insufficiency"
+      },
+      {
+        "key": "D",
+        "text": "Pseudohyponatremia from hyperglycemia"
+      },
+      {
+        "key": "E",
+        "text": "Primary polydipsia with dilute urine"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pain, nausea, opioids and surgical stress all raise antidiuretic hormone after surgery. Giving hypotonic fluid in that setting leads to water retention and hyponatremia with concentrated urine, which is why isotonic fluids are preferred for postoperative maintenance.",
+    "distractorRationale": {
+      "A": "Cerebral salt wasting causes volume depletion and follows intracranial disease, neither of which is present.",
+      "C": "Nothing suggests adrenal disease; her sodium was normal before surgery.",
+      "D": "Her glucose is normal, so there is no translocational hyponatremia.",
+      "E": "Primary polydipsia produces maximally dilute urine; hers is concentrated."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-electrolyte",
+    "taskCategoryId": "dx",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "electrolytes",
+      "hyponatremia"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "postoperative hyponatremia",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-004",
+    "stem": "A 66-year-old man is on postoperative day 2 after repair of a ruptured abdominal aortic aneurysm. He has oliguric acute kidney injury. Serum potassium is 7.0 mEq/L. ECG shows peaked T waves and a widened QRS complex. Blood pressure is 128/70 mm Hg. Which of the following is the most appropriate initial treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral sodium polystyrene sulfonate"
+      },
+      {
+        "key": "B",
+        "text": "IV furosemide"
+      },
+      {
+        "key": "C",
+        "text": "Nebulized albuterol"
+      },
+      {
+        "key": "D",
+        "text": "IV calcium gluconate"
+      },
+      {
+        "key": "E",
+        "text": "Urgent hemodialysis"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Hyperkalemia with ECG changes is an emergency. IV calcium stabilizes the cardiac membrane within minutes; then potassium is shifted into cells (insulin with glucose, beta-agonists) and removed from the body (dialysis, binders, diuretics).",
+    "distractorRationale": {
+      "A": "Binders act over hours and do not protect the heart now.",
+      "B": "A loop diuretic acts slowly and depends on urine output, which he lacks.",
+      "C": "Albuterol shifts potassium into cells but does not stabilize the myocardium; it follows calcium.",
+      "E": "Dialysis may be needed, but it takes time to start; the heart must be protected first."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-electrolyte",
+    "taskCategoryId": "pharm",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "electrolytes",
+      "hyperkalemia"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "treatment and prevention of hyperkalemia in adults",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-005",
+    "stem": "A 58-year-old man weighing 80 kg is on postoperative day 1 after open sigmoid colectomy. Urine output has been 15 mL/h for the past 4 hours. Temperature is 37.4°C (99.3°F), pulse is 114/min and blood pressure is 98/62 mm Hg. Mucous membranes are dry and the abdomen is appropriately tender. He received no IV contrast. The urinary catheter flushes easily. Serum creatinine has risen from 0.9 to 1.4 mg/dL, and BUN is 32 mg/dL. Which of the following is the most likely cause of his decreased urine output?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acute tubular necrosis from contrast"
+      },
+      {
+        "key": "B",
+        "text": "Urinary catheter obstruction"
+      },
+      {
+        "key": "C",
+        "text": "Acute interstitial nephritis from antibiotics"
+      },
+      {
+        "key": "D",
+        "text": "Bilateral ureteral injury"
+      },
+      {
+        "key": "E",
+        "text": "Intravascular volume depletion"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Tachycardia, low blood pressure, dry mucous membranes, a BUN-to-creatinine ratio above 20 and a patent catheter point to prerenal oliguria from hypovolemia, common after bowel surgery. The usual next step is a crystalloid bolus and reassessment.",
+    "distractorRationale": {
+      "A": "He received no contrast, and the picture fits volume depletion.",
+      "B": "The catheter flushes easily, ruling out obstruction there.",
+      "C": "AIN usually takes days to weeks after drug exposure and may have rash or eosinophilia.",
+      "D": "Bilateral ureteral injury typically causes abrupt anuria, not tachycardia with dry mucous membranes."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-acute-kidney-prerenal",
+    "taskCategoryId": "dx",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "aki",
+      "oliguria"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation of acute kidney injury among hospitalized adult patients",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-001",
+    "stem": "A 55-year-old woman is on postoperative day 1 after laparoscopic left colectomy. This morning her temperature is 38.2°C (100.8°F). Pulse is 88/min, blood pressure 124/76 mm Hg, respiratory rate 16/min and oxygen saturation 97% on room air. She is walking in the hall and passing flatus. Her lungs are clear, the port sites are clean and dry, and the abdomen is soft and appropriately tender. She has no urinary catheter. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Blood cultures and IV piperacillin-tazobactam"
+      },
+      {
+        "key": "B",
+        "text": "CT of the abdomen and pelvis with IV contrast"
+      },
+      {
+        "key": "C",
+        "text": "Observation with ambulation and incentive spirometry"
+      },
+      {
+        "key": "D",
+        "text": "Chest radiograph and sputum culture"
+      },
+      {
+        "key": "E",
+        "text": "Oral cephalexin for presumed wound infection"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Low-grade fever in the first 48 hours after surgery is usually the inflammatory response to the operation. With normal vital signs and a reassuring exam, the right step is observation with continued mobilization rather than cultures, imaging or antibiotics.",
+    "distractorRationale": {
+      "A": "Nothing suggests infection; empiric broad-spectrum antibiotics add harm without benefit.",
+      "B": "CT is for suspected leak or abscess, which usually presents later and with abnormal findings.",
+      "D": "She has no respiratory symptoms or abnormal lung findings.",
+      "E": "Her port sites are clean; wound infections usually appear around day 5."
+    },
+    "contentCategoryId": "id",
+    "blueprintTopicId": "id-sepsis-systemic-inflammatory-response-syndrome",
+    "taskCategoryId": "clin-int",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "postop-fever"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "fever in the surgical patient",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-002",
+    "stem": "A 34-year-old man is on postoperative day 5 after open appendectomy for nonperforated appendicitis. He reports increasing pain at the incision. Temperature is 37.9°C (100.2°F) and pulse is 90/min. The incision has 1 cm of surrounding erythema, and its inferior end is fluctuant with purulent drainage. The abdomen is otherwise soft and nontender. Leukocyte count is 10,800/mm³. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral cephalexin and warm compresses"
+      },
+      {
+        "key": "B",
+        "text": "CT of the abdomen and pelvis"
+      },
+      {
+        "key": "C",
+        "text": "IV vancomycin and piperacillin-tazobactam"
+      },
+      {
+        "key": "D",
+        "text": "Open the incision, drain it and pack the wound"
+      },
+      {
+        "key": "E",
+        "text": "Return to the operating room for washout"
+      }
+    ],
+    "answer": "D",
+    "explanation": "This is a superficial incisional surgical site infection with a fluctuant collection. The key treatment is opening the wound to drain it, followed by packing or dressings; antibiotics are added only for significant surrounding cellulitis, systemic signs or immunocompromise.",
+    "distractorRationale": {
+      "A": "Antibiotics alone do not treat an undrained collection of pus.",
+      "B": "The infection is clearly superficial and the abdomen is benign; imaging is not needed now.",
+      "C": "He has no systemic signs or spreading cellulitis that would need IV antibiotics.",
+      "E": "A superficial incisional infection is treated at the bedside."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-infectious-bacterial",
+    "taskCategoryId": "clin-int",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ssi",
+      "wound"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of the evaluation and management of surgical site infection",
+      "guidelineRefs": [
+        "IDSA skin and soft tissue infection guideline 2014"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-003",
+    "stem": "A 61-year-old man with type 2 diabetes is on postoperative day 2 after open sigmoid colectomy for perforated diverticulitis. He reports severe incisional pain that is much worse than yesterday. Temperature is 38.9°C (102°F), pulse is 128/min and blood pressure is 96/58 mm Hg. The skin around the incision is dusky and bronze with thin grayish drainage, and crepitus is felt 6 cm from the wound edge. Serum sodium is 129 mEq/L and leukocyte count is 24,000/mm³. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Necrotizing soft-tissue infection"
+      },
+      {
+        "key": "B",
+        "text": "Superficial incisional surgical site infection"
+      },
+      {
+        "key": "C",
+        "text": "Wound hematoma"
+      },
+      {
+        "key": "D",
+        "text": "Wound seroma"
+      },
+      {
+        "key": "E",
+        "text": "Contact dermatitis from the skin prep"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pain out of proportion to the exam, dusky or bronze skin, thin gray drainage, crepitus and sepsis within days of surgery indicate a necrotizing soft-tissue infection. It needs immediate surgical debridement and broad-spectrum antibiotics.",
+    "distractorRationale": {
+      "B": "Superficial SSI does not cause crepitus, skin discoloration or septic physiology this early.",
+      "C": "A hematoma causes swelling and bruising, not crepitus, fever and shock.",
+      "D": "A seroma is a painless collection of clear fluid without systemic toxicity.",
+      "E": "Dermatitis is itchy and superficial, without crepitus or sepsis."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-infectious-bacterial",
+    "taskCategoryId": "dx",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "nsti",
+      "wound",
+      "emergency"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "necrotizing soft tissue infections",
+      "guidelineRefs": [
+        "IDSA skin and soft tissue infection guideline 2014"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-or-001",
+    "stem": "A 25-year-old physician assistant student is gowned and gloved and assisting with an open inguinal hernia repair. While adjusting a light handle that has a sterile cover, the student's gloved hand slips and brushes the unsterile edge of the light fixture. No one else appears to notice. Which of the following is the most appropriate action?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continue, because the contact was brief"
+      },
+      {
+        "key": "B",
+        "text": "Wipe the glove with an alcohol pad and continue"
+      },
+      {
+        "key": "C",
+        "text": "Wait until the end of the case to mention it"
+      },
+      {
+        "key": "D",
+        "text": "Remove the gown and gloves and leave the room"
+      },
+      {
+        "key": "E",
+        "text": "Announce the contamination and have the glove changed"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Sterile technique depends on honest reporting. The student should say what happened, step back and have the glove changed; announced contamination is routine, while hidden contamination puts the patient at risk.",
+    "distractorRationale": {
+      "A": "Any contact with an unsterile surface contaminates the glove, however brief.",
+      "B": "Alcohol does not make a contaminated glove sterile.",
+      "C": "A contaminated glove near the wound risks infection for the rest of the case.",
+      "D": "Only the contaminated glove needs changing; leaving is unnecessary."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-risk-management",
+    "topicId": "or-sterile-technique",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sterile-technique",
+      "patient-safety"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "principles of sterile technique in the operating room",
+      "guidelineRefs": [
+        "AORN Guidelines for Perioperative Practice"
+      ]
+    }
+  },
+  {
+    "id": "w1-preop-006",
+    "stem": "An 8-month-old boy is scheduled for elective right inguinal hernia repair under general anesthesia at 8:00 AM. He is healthy, exclusively breastfed and takes no medications. His mother asks when she should last breastfeed him that morning. Which of the following is the latest appropriate time?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Midnight"
+      },
+      {
+        "key": "B",
+        "text": "2:00 AM"
+      },
+      {
+        "key": "C",
+        "text": "4:00 AM"
+      },
+      {
+        "key": "D",
+        "text": "6:00 AM"
+      },
+      {
+        "key": "E",
+        "text": "7:00 AM"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Breast milk may be given until 4 hours before anesthesia; infant formula and nonhuman milk until 6 hours; clear liquids until 2 hours. Avoiding unnecessarily long fasts keeps infants comfortable and well hydrated.",
+    "distractorRationale": {
+      "A": "Eight hours applies to fatty or fried solid food, not breast milk.",
+      "B": "Six hours applies to infant formula and nonhuman milk, not breast milk.",
+      "D": "Two hours applies to clear liquids, not breast milk.",
+      "E": "One hour is too short for any milk before anesthesia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "health-maint",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "preop",
+      "npo",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "preoperative fasting in children",
+      "guidelineRefs": [
+        "ASA practice guidelines for preoperative fasting 2023"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-006",
+    "stem": "A 4-year-old girl weighing 15 kg is admitted after laparoscopic appendectomy for nonperforated appendicitis. She is nauseated and not yet drinking. Her vital signs are normal and she appears well hydrated. Using standard maintenance calculations, which of the following is the most appropriate hourly maintenance IV fluid rate?",
+    "options": [
+      {
+        "key": "A",
+        "text": "40 mL/h"
+      },
+      {
+        "key": "B",
+        "text": "50 mL/h"
+      },
+      {
+        "key": "C",
+        "text": "60 mL/h"
+      },
+      {
+        "key": "D",
+        "text": "75 mL/h"
+      },
+      {
+        "key": "E",
+        "text": "100 mL/h"
+      }
+    ],
+    "answer": "B",
+    "explanation": "By the 4-2-1 rule, she needs 4 mL/kg/h for the first 10 kg (40 mL/h) plus 2 mL/kg/h for the next 5 kg (10 mL/h), or 50 mL/h. Isotonic fluid with dextrose is generally used for maintenance in children.",
+    "distractorRationale": {
+      "A": "This counts only the first 10 kg and leaves out the next 5 kg.",
+      "C": "This uses 4 mL/kg/h for all 15 kg.",
+      "D": "This is 1.5 times maintenance, more than a well-hydrated child needs.",
+      "E": "This is double maintenance and risks fluid overload and hyponatremia."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-fluid-imbalances",
+    "taskCategoryId": "clin-int",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "fluids",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "maintenance intravenous fluid therapy in children",
+      "guidelineRefs": [
+        "AAP clinical practice guideline: maintenance intravenous fluids in children 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-wound-001",
+    "stem": "A 6-year-old boy is brought to the emergency department 1 hour after falling against a coffee table. He has a clean, superficial 2-cm linear laceration on the forehead that gapes slightly. His tetanus immunizations are up to date. After irrigation and local anesthesia, which of the following is the most appropriate suture for closure?",
+    "options": [
+      {
+        "key": "A",
+        "text": "6-0 nylon"
+      },
+      {
+        "key": "B",
+        "text": "3-0 silk"
+      },
+      {
+        "key": "C",
+        "text": "2-0 polyglactin"
+      },
+      {
+        "key": "D",
+        "text": "0 polypropylene"
+      },
+      {
+        "key": "E",
+        "text": "4-0 chromic gut"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Facial lacerations are closed with fine suture to minimize scarring: 6-0 nonabsorbable monofilament such as nylon, removed in about 5 days. Fast-absorbing gut or tissue adhesive are also reasonable choices in children to avoid suture removal.",
+    "distractorRationale": {
+      "B": "Silk is too thick for the face and causes more tissue reaction and scarring.",
+      "C": "This is a thick absorbable suture used for deep tissue, not facial skin.",
+      "D": "This is heavy suture for fascia, far too thick for facial skin.",
+      "E": "Chromic gut causes more inflammation and is thicker than ideal on the face."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-lacerations",
+    "taskCategoryId": "clin-int",
+    "topicId": "wound-closure",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "laceration",
+      "sutures",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "closure of minor skin wounds with sutures",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-preop-007",
+    "stem": "A 62-year-old man is seen in the surgery clinic to schedule elective repair of a reducible left inguinal hernia. He has hypertension and hyperlipidemia. Which of the following findings in his history most warrants further evaluation before surgery?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hypertension well controlled with lisinopril"
+      },
+      {
+        "key": "B",
+        "text": "Appendectomy at age 20 without complications"
+      },
+      {
+        "key": "C",
+        "text": "Seasonal allergic rhinitis treated with a nasal spray"
+      },
+      {
+        "key": "D",
+        "text": "Chest pressure with exertion that began 2 weeks ago"
+      },
+      {
+        "key": "E",
+        "text": "Knee osteoarthritis that limits long walks"
+      }
+    ],
+    "answer": "D",
+    "explanation": "New exertional chest pressure is new-onset angina, an unstable coronary syndrome. Elective surgery should be postponed and the symptom evaluated, because active cardiac conditions carry a high perioperative risk.",
+    "distractorRationale": {
+      "A": "Controlled hypertension does not need further evaluation before surgery.",
+      "B": "A remote uncomplicated operation adds no risk.",
+      "C": "Allergic rhinitis does not affect surgical risk.",
+      "E": "This may limit exercise, but new chest symptoms are the urgent concern."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-acute-coronary-syndrome",
+    "taskCategoryId": "hp",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "preop",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation of cardiac risk prior to noncardiac surgery",
+      "guidelineRefs": [
+        "ACC/AHA 2024 guideline for perioperative cardiovascular management for noncardiac surgery"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-preop-008",
+    "stem": "A 29-year-old woman is evaluated before elective laparoscopic cholecystectomy. She takes no medications. Which of the following findings in her history most suggests an inherited bleeding disorder?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bruising on her shins after playing soccer"
+      },
+      {
+        "key": "B",
+        "text": "Bleeding after a tooth extraction that required a return visit"
+      },
+      {
+        "key": "C",
+        "text": "A nosebleed during a cold last winter"
+      },
+      {
+        "key": "D",
+        "text": "A father with a deep venous thrombosis at age 70"
+      },
+      {
+        "key": "E",
+        "text": "Spotting between periods when starting oral contraceptives"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bleeding after dental work or surgery that needs medical attention is one of the most useful clues to an inherited bleeding disorder such as von Willebrand disease. A structured bleeding history is a better screen than routine coagulation tests.",
+    "distractorRationale": {
+      "A": "Bruising at sites of trauma is expected and not a sign of a bleeding disorder.",
+      "C": "Isolated nosebleeds with upper respiratory infections are common and nonspecific.",
+      "D": "This suggests clotting, not bleeding, and has little hereditary weight at that age.",
+      "E": "Breakthrough bleeding on new contraceptives is common and expected."
+    },
+    "contentCategoryId": "heme",
+    "blueprintTopicId": "heme-clotting-factor-disorders",
+    "taskCategoryId": "hp",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "preop",
+      "history",
+      "bleeding"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to the adult with a suspected bleeding disorder"
+    }
+  },
+  {
+    "id": "w1-preop-009",
+    "stem": "A 32-year-old man is scheduled for elective laparoscopic repair of a reducible right inguinal hernia. He is healthy, takes no medications, exercises regularly and has no personal or family history of bleeding or problems with anesthesia. Examination is normal apart from the hernia. Which of the following preoperative tests is most appropriate?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Complete blood count"
+      },
+      {
+        "key": "B",
+        "text": "Basic metabolic panel"
+      },
+      {
+        "key": "C",
+        "text": "12-lead ECG"
+      },
+      {
+        "key": "D",
+        "text": "Chest radiograph"
+      },
+      {
+        "key": "E",
+        "text": "No preoperative testing"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Routine preoperative testing in healthy patients having low-risk surgery does not improve outcomes and can lead to delays and further testing for false positives. Tests should be ordered only to answer a specific clinical question.",
+    "distractorRationale": {
+      "A": "There is no expected blood loss or sign of anemia to justify it.",
+      "B": "He has no kidney disease, diabetes or medications that affect electrolytes.",
+      "C": "He has no cardiac disease or symptoms, and this is low-risk surgery.",
+      "D": "He has no cardiopulmonary symptoms or findings."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "dx-studies",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "preop",
+      "testing"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "preoperative medical evaluation of the healthy adult patient",
+      "guidelineRefs": [
+        "Choosing Wisely: American Society of Anesthesiologists"
+      ]
+    }
+  },
+  {
+    "id": "w1-proph-004",
+    "stem": "A 69-year-old woman is on postoperative day 5 after open ventral hernia repair. She reports new swelling and aching of her left calf. Temperature is 37.3°C (99.1°F), pulse is 92/min and oxygen saturation is 97% on room air. She has no chest pain or dyspnea. The left calf is 3 cm larger in circumference than the right and is tender along the deep veins. Which of the following is the most appropriate next diagnostic study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Serum D-dimer concentration"
+      },
+      {
+        "key": "B",
+        "text": "CT pulmonary angiography of the chest"
+      },
+      {
+        "key": "C",
+        "text": "Compression ultrasonography of the leg"
+      },
+      {
+        "key": "D",
+        "text": "Contrast venography of the left leg"
+      },
+      {
+        "key": "E",
+        "text": "Ankle-brachial index measurement"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A postoperative patient with unilateral calf swelling and tenderness has a high probability of DVT. Compression ultrasonography is the first-line test; D-dimer is not helpful after surgery because it is almost always elevated.",
+    "distractorRationale": {
+      "A": "D-dimer is elevated after surgery and cannot rule out DVT when clinical probability is high.",
+      "B": "She has no symptoms of pulmonary embolism.",
+      "D": "Venography is invasive and has been replaced by ultrasound for routine diagnosis.",
+      "E": "The ankle-brachial index assesses arterial disease, not venous thrombosis."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-deep-venous-thrombosis",
+    "taskCategoryId": "dx-studies",
+    "topicId": "periop-prophylaxis",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "dvt",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation and diagnosis of the nonpregnant adult with suspected deep vein thrombosis of the lower extremity",
+      "highRisk": true
+    }
+  }
+]

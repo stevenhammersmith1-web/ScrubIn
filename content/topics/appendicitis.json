@@ -3,7 +3,7 @@
   "title": "Acute appendicitis (adult and pediatric)",
   "week": 2,
   "days": [6],
-  "blueprintTopicIds": ["gi-sample-appendicitis"],
+  "blueprintTopicIds": ["gi-appendicitis"],
   "setting": ["ED", "OR", "inpatient"],
   "pediatric": true,
   "summary": "Appendicitis is the most common cause of emergency abdominal surgery. Obstruction of the appendiceal lumen leads to distension, bacterial overgrowth, ischemia and, if untreated, perforation. The classic story is vague periumbilical pain that moves to the right lower quadrant, followed by anorexia, nausea and low-grade fever. Diagnosis combines history, exam, labs and imaging: CT in most adults, ultrasound first in children and pregnant patients. Standard treatment for uncomplicated disease is laparoscopic appendectomy with preoperative antibiotics. Selected uncomplicated cases may be managed with antibiotics alone, with a meaningful recurrence rate. A perforated appendix with a contained abscess is often drained percutaneously and treated with antibiotics first.",

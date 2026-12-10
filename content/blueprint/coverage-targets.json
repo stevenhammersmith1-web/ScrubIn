@@ -1,12 +1,10 @@
 {
   "enforce": false,
   "bankTotalMin": 500,
-  "perContentCategoryMin": 10,
-  "surgicalBlueprintTopicMinQuestions": 4,
-  "finalExamWeightTolerancePct": 2,
+  "genSurgTopicMinQuestions": 4,
+  "finalExamTaskTolerancePct": 2,
   "taskWeightTolerancePct": 3,
   "pediatricPct": { "min": 12, "max": 15 },
   "surgicalPctMin": 60,
-  "answerLetterPct": { "min": 16, "max": 24 },
-  "surgicalBlueprintTopicIds": ["gi-sample-appendicitis", "gi-sample-cholecystitis"]
+  "answerLetterPct": { "min": 16, "max": 24 }
 }

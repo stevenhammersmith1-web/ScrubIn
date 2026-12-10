@@ -3,11 +3,26 @@
     "id": "prof-consent-001",
     "stem": "A 58-year-old woman is scheduled for an elective laparoscopic cholecystectomy for symptomatic cholelithiasis. In the preoperative area she tells the physician assistant student that she does not understand why the operation is needed and asks what would happen if she did not have it. She is alert, oriented and able to repeat back information accurately. The consent form was signed in clinic 2 weeks ago. Which of the following is the most appropriate next step?",
     "options": [
-      { "key": "A", "text": "Proceed with surgery because the consent form is already signed" },
-      { "key": "B", "text": "Ask her family to decide on her behalf" },
-      { "key": "C", "text": "Have the surgeon discuss the indications, risks, benefits and alternatives again before proceeding" },
-      { "key": "D", "text": "Request a psychiatry consultation to assess capacity" },
-      { "key": "E", "text": "Give a sedative to reduce her anxiety and then proceed" }
+      {
+        "key": "A",
+        "text": "Proceed with surgery because the consent form is already signed"
+      },
+      {
+        "key": "B",
+        "text": "Ask her family to decide on her behalf"
+      },
+      {
+        "key": "C",
+        "text": "Have the surgeon discuss the indications, risks, benefits and alternatives again before proceeding"
+      },
+      {
+        "key": "D",
+        "text": "Request a psychiatry consultation to assess capacity"
+      },
+      {
+        "key": "E",
+        "text": "Give a sedative to reduce her anxiety and then proceed"
+      }
     ],
     "answer": "C",
     "explanation": "Informed consent is a process, not a signature. A patient who no longer understands the indications or alternatives has not given informed consent, so the surgeon should revisit the discussion and confirm her decision before proceeding.",
@@ -18,17 +33,20 @@
       "E": "Sedating a patient who is questioning the operation undermines her autonomy and her consent."
     },
     "contentCategoryId": "prof",
-    "blueprintTopicId": "prof-sample-informed-consent",
-    "taskCategoryId": "health-maint",
+    "blueprintTopicId": "prof-legal-medical-ethics",
     "week": 4,
     "difficulty": 1,
     "pediatric": false,
     "surgical": true,
-    "tags": ["sample", "ethics", "consent"],
+    "tags": [
+      "sample",
+      "ethics",
+      "consent"
+    ],
     "verification": {
       "status": "needs_review",
       "uptodateQuery": "informed consent for surgery",
-      "notes": "Phase 0 sample. The task category for professional-practice items needs a decision in Phase 1 once the PDF is transcribed."
+      "notes": "Phase 0 sample."
     }
   }
 ]

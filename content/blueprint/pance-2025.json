@@ -1,50 +1,3985 @@
 {
   "source": {
-    "title": "NCCPA PANCE Content Blueprint",
+    "title": "Content Blueprint for the Physician Assistant National Certifying Examination (PANCE)",
     "effective": "2025-01",
-    "file": "source/ (Steven adds the PDF here)",
-    "transcribed": false
+    "file": "source/PANCE-Blueprint-2025.pdf (not committed; nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf)",
+    "transcribed": true,
+    "transcribedOn": "2026-12-10"
   },
+  "scope": "General surgery. Topics with genSurg: true are the app's scope; all other topics are transcribed for traceability only.",
   "contentCategories": [
-    { "id": "cv", "name": "Cardiovascular", "weightPct": 11, "topics": [
-      { "id": "cv-sample-atrial-fibrillation", "name": "SAMPLE: Atrial fibrillation (replace in Phase 1)" }
-    ] },
-    { "id": "pulm", "name": "Pulmonary", "weightPct": 9, "topics": [] },
-    { "id": "gi", "name": "GI/Nutrition", "weightPct": 8, "topics": [
-      { "id": "gi-sample-appendicitis", "name": "SAMPLE: Appendicitis (replace in Phase 1)" },
-      { "id": "gi-sample-cholecystitis", "name": "SAMPLE: Cholecystitis (replace in Phase 1)" }
-    ] },
-    { "id": "msk", "name": "Musculoskeletal", "weightPct": 8, "topics": [] },
-    { "id": "id", "name": "Infectious Disease", "weightPct": 7, "topics": [] },
-    { "id": "neuro", "name": "Neurologic", "weightPct": 7, "topics": [] },
-    { "id": "psych", "name": "Psychiatry/Behavioral", "weightPct": 7, "topics": [] },
-    { "id": "repro", "name": "Reproductive", "weightPct": 7, "topics": [] },
-    { "id": "endo", "name": "Endocrine", "weightPct": 6, "topics": [] },
-    { "id": "eent", "name": "EENT", "weightPct": 6, "topics": [] },
-    { "id": "heme", "name": "Hematologic", "weightPct": 5, "topics": [] },
-    { "id": "renal", "name": "Renal", "weightPct": 5, "topics": [] },
-    { "id": "derm", "name": "Dermatologic", "weightPct": 4, "topics": [] },
-    { "id": "gu", "name": "Genitourinary", "weightPct": 4, "topics": [] }
+    {
+      "id": "cv",
+      "name": "Cardiovascular System",
+      "weightPct": 11,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "cv-cardiomyopathy-dilated",
+          "name": "Dilated",
+          "parentGroup": "Cardiomyopathy",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-cardiomyopathy-hypertrophic",
+          "name": "Hypertrophic",
+          "parentGroup": "Cardiomyopathy",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-cardiomyopathy-restrictive",
+          "name": "Restrictive",
+          "parentGroup": "Cardiomyopathy",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-cardiomyopathy-stress",
+          "name": "Stress",
+          "parentGroup": "Cardiomyopathy",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-atrial-fibrillation",
+          "name": "Atrial fibrillation",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-atrial-flutter",
+          "name": "Atrial flutter",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-atrial-tachycardia",
+          "name": "Atrial tachycardia",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-atrioventricular-block",
+          "name": "Atrioventricular block",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-bradycardia",
+          "name": "Bradycardia",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-bundle-branch-block",
+          "name": "Bundle branch block",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-idioventricular-rhythm",
+          "name": "Idioventricular rhythm",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-junctional-rhythms",
+          "name": "Junctional rhythms",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-premature-contractions",
+          "name": "Premature contractions",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-qt-prolongation",
+          "name": "QT prolongation",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-sick-sinus-syndrome",
+          "name": "Sick sinus syndrome",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-sinus-arrhythmia",
+          "name": "Sinus arrhythmia",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-torsades-de-pointes",
+          "name": "Torsades de pointes",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-ventricular-fibrillation",
+          "name": "Ventricular fibrillation",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-ventricular-tachycardia",
+          "name": "Ventricular tachycardia",
+          "parentGroup": "Conduction disorders/dysrhythmias",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-atrial-septal-defect",
+          "name": "Atrial septal defect",
+          "parentGroup": "Congenital heart disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-coarctation-of-aorta",
+          "name": "Coarctation of aorta",
+          "parentGroup": "Congenital heart disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-patent-ductus-arteriosus",
+          "name": "Patent ductus arteriosus",
+          "parentGroup": "Congenital heart disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-patent-foramen-ovale",
+          "name": "Patent foramen ovale",
+          "parentGroup": "Congenital heart disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-tetralogy-of-fallot",
+          "name": "Tetralogy of Fallot",
+          "parentGroup": "Congenital heart disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-transposition-of-the-great-vessels",
+          "name": "Transposition of the great vessels",
+          "parentGroup": "Congenital heart disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-ventricular-septal-defect",
+          "name": "Ventricular septal defect",
+          "parentGroup": "Congenital heart disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-acute-coronary-syndrome",
+          "name": "Acute coronary syndrome",
+          "parentGroup": "Coronary artery disease",
+          "pdfPage": 2,
+          "genSurg": true,
+          "examples": [
+            "Angina pectoris",
+            "Non-ST-segment elevation myocardial infarction",
+            "ST-segment elevation myocardial infarction",
+            "Unstable angina"
+          ]
+        },
+        {
+          "id": "cv-atherosclerosis",
+          "name": "Atherosclerosis",
+          "parentGroup": "Coronary artery disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-heart-failure",
+          "name": "Heart failure",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-primary-hypertension",
+          "name": "Primary hypertension",
+          "parentGroup": "Hypertension",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-secondary-hypertension",
+          "name": "Secondary hypertension",
+          "parentGroup": "Hypertension",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-hypertensive-emergencies",
+          "name": "Hypertensive emergencies",
+          "parentGroup": "Hypertension",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-orthostatic-hypotension",
+          "name": "Orthostatic hypotension",
+          "parentGroup": "Hypotension",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-vasovagal-hypotension",
+          "name": "Vasovagal hypotension",
+          "parentGroup": "Hypotension",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-lipid",
+          "name": "Lipid disorders",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-shock-cardiogenic",
+          "name": "Cardiogenic",
+          "parentGroup": "Shock",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-shock-distributive",
+          "name": "Distributive",
+          "parentGroup": "Shock",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-shock-hypovolemic",
+          "name": "Hypovolemic",
+          "parentGroup": "Shock",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-shock-obstructive",
+          "name": "Obstructive",
+          "parentGroup": "Shock",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-cardiac-tamponade",
+          "name": "Cardiac tamponade",
+          "parentGroup": "Traumatic, infectious, and inflammatory heart conditions",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-infective-endocarditis",
+          "name": "Infective endocarditis",
+          "parentGroup": "Traumatic, infectious, and inflammatory heart conditions",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-myocarditis",
+          "name": "Myocarditis",
+          "parentGroup": "Traumatic, infectious, and inflammatory heart conditions",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-pericardial-effusion",
+          "name": "Pericardial effusion",
+          "parentGroup": "Traumatic, infectious, and inflammatory heart conditions",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-pericarditis",
+          "name": "Pericarditis",
+          "parentGroup": "Traumatic, infectious, and inflammatory heart conditions",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-valvular-aortic",
+          "name": "Aortic",
+          "parentGroup": "Valvular disorders",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-valvular-mitral",
+          "name": "Mitral",
+          "parentGroup": "Valvular disorders",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-valvular-pulmonary",
+          "name": "Pulmonary",
+          "parentGroup": "Valvular disorders",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-valvular-tricuspid",
+          "name": "Tricuspid",
+          "parentGroup": "Valvular disorders",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-aortic-aneurysm-dissection",
+          "name": "Aortic aneurysm/dissection",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-arterial-embolism-thrombosis",
+          "name": "Arterial embolism/thrombosis",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-arteriovenous-malformation",
+          "name": "Arteriovenous malformation",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-deep-venous-thrombosis",
+          "name": "Deep venous thrombosis",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-giant-cell-arteritis",
+          "name": "Giant cell arteritis",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": false
+        },
+        {
+          "id": "cv-peripheral-artery-disease",
+          "name": "Peripheral artery disease",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-phlebitis-thrombophlebitis",
+          "name": "Phlebitis/thrombophlebitis",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-varicose-veins",
+          "name": "Varicose veins",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": true
+        },
+        {
+          "id": "cv-venous-insufficiency",
+          "name": "Venous insufficiency",
+          "parentGroup": "Vascular disease",
+          "pdfPage": 2,
+          "genSurg": true
+        }
+      ]
+    },
+    {
+      "id": "derm",
+      "name": "Dermatologic System",
+      "weightPct": 4,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "derm-acne-vulgaris",
+          "name": "Acne vulgaris",
+          "parentGroup": "Acneiform eruptions",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-folliculitis",
+          "name": "Folliculitis",
+          "parentGroup": "Acneiform eruptions",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-perioral-dermatitis",
+          "name": "Perioral dermatitis",
+          "parentGroup": "Acneiform eruptions",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-rosacea",
+          "name": "Rosacea",
+          "parentGroup": "Acneiform eruptions",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-erythema-multiforme",
+          "name": "Erythema multiforme",
+          "parentGroup": "Desquamation",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-stevens-johnson-syndrome",
+          "name": "Stevens-Johnson syndrome",
+          "parentGroup": "Desquamation",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-toxic-epidermal-necrolysis",
+          "name": "Toxic epidermal necrolysis",
+          "parentGroup": "Desquamation",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-alopecia",
+          "name": "Alopecia",
+          "parentGroup": "Diseases/disorders of the hair and nails",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-onychomycosis",
+          "name": "Onychomycosis",
+          "parentGroup": "Diseases/disorders of the hair and nails",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-paronychia-felon",
+          "name": "Paronychia/felon",
+          "parentGroup": "Diseases/disorders of the hair and nails",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-envenomations-arthropod-bite-reactions",
+          "name": "Envenomations and arthropod bite reactions",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-infectious-bacterial",
+          "name": "Bacterial",
+          "parentGroup": "Infectious diseases",
+          "pdfPage": 3,
+          "genSurg": true,
+          "examples": [
+            "Cellulitis",
+            "Erysipelas",
+            "Impetigo"
+          ]
+        },
+        {
+          "id": "derm-infectious-fungal",
+          "name": "Fungal",
+          "parentGroup": "Infectious diseases",
+          "pdfPage": 3,
+          "genSurg": false,
+          "examples": [
+            "Candidiasis",
+            "Dermatophyte infections"
+          ]
+        },
+        {
+          "id": "derm-infectious-parasitic",
+          "name": "Parasitic",
+          "parentGroup": "Infectious diseases",
+          "pdfPage": 3,
+          "genSurg": false,
+          "examples": [
+            "Lice",
+            "Scabies"
+          ]
+        },
+        {
+          "id": "derm-infectious-viral",
+          "name": "Viral",
+          "parentGroup": "Infectious diseases",
+          "pdfPage": 3,
+          "genSurg": false,
+          "examples": [
+            "Condyloma acuminatum",
+            "Exanthems",
+            "Hand-foot-and-mouth disease",
+            "Herpes simplex",
+            "Molluscum contagiosum",
+            "Varicella-zoster virus infections",
+            "Verrucae"
+          ]
+        },
+        {
+          "id": "derm-actinic-keratosis",
+          "name": "Actinic keratosis",
+          "parentGroup": "Keratotic disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-seborrheic-keratosis",
+          "name": "Seborrheic keratosis",
+          "parentGroup": "Keratotic disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-neoplasms-benign",
+          "name": "Benign",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-neoplasms-malignant",
+          "name": "Malignant",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-neoplasms-premalignant",
+          "name": "Premalignant",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-atopic-dermatitis",
+          "name": "Atopic dermatitis",
+          "parentGroup": "Papulosquamous disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-contact-dermatitis",
+          "name": "Contact dermatitis",
+          "parentGroup": "Papulosquamous disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-drug-eruptions",
+          "name": "Drug eruptions",
+          "parentGroup": "Papulosquamous disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-eczema",
+          "name": "Eczema",
+          "parentGroup": "Papulosquamous disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-lichen-planus",
+          "name": "Lichen planus",
+          "parentGroup": "Papulosquamous disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-pityriasis-rosea",
+          "name": "Pityriasis rosea",
+          "parentGroup": "Papulosquamous disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-psoriasis",
+          "name": "Psoriasis",
+          "parentGroup": "Papulosquamous disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-seborrheic-dermatitis",
+          "name": "Seborrheic dermatitis",
+          "parentGroup": "Papulosquamous disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-melasma",
+          "name": "Melasma",
+          "parentGroup": "Pigment disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-vitiligo",
+          "name": "Vitiligo",
+          "parentGroup": "Pigment disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-burns",
+          "name": "Burns",
+          "parentGroup": "Skin integrity",
+          "pdfPage": 3,
+          "genSurg": true
+        },
+        {
+          "id": "derm-lacerations",
+          "name": "Lacerations",
+          "parentGroup": "Skin integrity",
+          "pdfPage": 3,
+          "genSurg": true
+        },
+        {
+          "id": "derm-pressure-injury",
+          "name": "Pressure injury",
+          "parentGroup": "Skin integrity",
+          "pdfPage": 3,
+          "genSurg": true
+        },
+        {
+          "id": "derm-cherry-angioma",
+          "name": "Cherry angioma",
+          "parentGroup": "Vascular abnormalities",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-hemangioma",
+          "name": "Hemangioma",
+          "parentGroup": "Vascular abnormalities",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-purpura",
+          "name": "Purpura",
+          "parentGroup": "Vascular abnormalities",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-stasis-dermatitis",
+          "name": "Stasis dermatitis",
+          "parentGroup": "Vascular abnormalities",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-telangiectasia",
+          "name": "Telangiectasia",
+          "parentGroup": "Vascular abnormalities",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-pemphigoid",
+          "name": "Pemphigoid",
+          "parentGroup": "Vesiculobullous disease",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-pemphigus",
+          "name": "Pemphigus",
+          "parentGroup": "Vesiculobullous disease",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-acanthosis-nigricans",
+          "name": "Acanthosis nigricans",
+          "parentGroup": "Other dermatologic disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-hidradenitis-suppurativa",
+          "name": "Hidradenitis suppurativa",
+          "parentGroup": "Other dermatologic disorders",
+          "pdfPage": 3,
+          "genSurg": true
+        },
+        {
+          "id": "derm-lipomas-epidermal-inclusion-cysts",
+          "name": "Lipomas/epidermal inclusion cysts",
+          "parentGroup": "Other dermatologic disorders",
+          "pdfPage": 3,
+          "genSurg": true
+        },
+        {
+          "id": "derm-photosensitivity-reactions",
+          "name": "Photosensitivity reactions",
+          "parentGroup": "Other dermatologic disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        },
+        {
+          "id": "derm-pilonidal-disease",
+          "name": "Pilonidal disease",
+          "parentGroup": "Other dermatologic disorders",
+          "pdfPage": 3,
+          "genSurg": true
+        },
+        {
+          "id": "derm-urticaria",
+          "name": "Urticaria",
+          "parentGroup": "Other dermatologic disorders",
+          "pdfPage": 3,
+          "genSurg": false
+        }
+      ]
+    },
+    {
+      "id": "endo",
+      "name": "Endocrine System",
+      "weightPct": 6,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "endo-cushing-syndrome",
+          "name": "Cushing syndrome",
+          "parentGroup": "Adrenal disorders",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-pheochromocytoma",
+          "name": "Pheochromocytoma",
+          "parentGroup": "Adrenal disorders",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-primary-adrenal-insufficiency",
+          "name": "Primary adrenal insufficiency",
+          "parentGroup": "Adrenal disorders",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-diabetes-mellitus-type-1",
+          "name": "Type 1",
+          "parentGroup": "Diabetes mellitus",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-diabetes-mellitus-type-2",
+          "name": "Type 2",
+          "parentGroup": "Diabetes mellitus",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-hypogonadism",
+          "name": "Hypogonadism",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-metabolic-syndrome",
+          "name": "Metabolic syndrome",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-multiple-endocrine-neoplasia",
+          "name": "Multiple endocrine neoplasia",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-neoplastic-syndrome",
+          "name": "Neoplastic syndrome",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-primary-endocrine-malignancy",
+          "name": "Primary endocrine malignancy",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-hyperparathyroidism",
+          "name": "Hyperparathyroidism",
+          "parentGroup": "Parathyroid disorders",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-hypoparathyroidism",
+          "name": "Hypoparathyroidism",
+          "parentGroup": "Parathyroid disorders",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-acromegaly-gigantism",
+          "name": "Acromegaly/gigantism",
+          "parentGroup": "Pituitary disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-cushing-disease",
+          "name": "Cushing disease",
+          "parentGroup": "Pituitary disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-diabetes-insipidus",
+          "name": "Diabetes insipidus",
+          "parentGroup": "Pituitary disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-dwarfism",
+          "name": "Dwarfism",
+          "parentGroup": "Pituitary disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-pituitary-adenoma",
+          "name": "Pituitary adenoma",
+          "parentGroup": "Pituitary disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-prolactinoma",
+          "name": "Prolactinoma",
+          "parentGroup": "Pituitary disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-siadh",
+          "name": "SIADH",
+          "parentGroup": "Pituitary disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-goiter",
+          "name": "Goiter",
+          "parentGroup": "Thyroid disorders",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-hyperthyroidism",
+          "name": "Hyperthyroidism",
+          "parentGroup": "Thyroid disorders",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-hypothyroidism",
+          "name": "Hypothyroidism",
+          "parentGroup": "Thyroid disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        },
+        {
+          "id": "endo-thyroid-nodules",
+          "name": "Thyroid nodules",
+          "parentGroup": "Thyroid disorders",
+          "pdfPage": 4,
+          "genSurg": true
+        },
+        {
+          "id": "endo-thyroiditis",
+          "name": "Thyroiditis",
+          "parentGroup": "Thyroid disorders",
+          "pdfPage": 4,
+          "genSurg": false
+        }
+      ]
+    },
+    {
+      "id": "eent",
+      "name": "Eyes, Ears, Nose, and Throat",
+      "weightPct": 6,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "eent-conjunctivitis",
+          "name": "Conjunctivitis",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-corneal-disorders",
+          "name": "Corneal disorders",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Cataract",
+            "Corneal ulcer",
+            "Infectious",
+            "Keratitis",
+            "Pterygium"
+          ]
+        },
+        {
+          "id": "eent-inflammatory-disorders",
+          "name": "Inflammatory disorders",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Iritis",
+            "Scleritis",
+            "Uveitis"
+          ]
+        },
+        {
+          "id": "eent-lacrimal-disorders",
+          "name": "Lacrimal disorders",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Dacryoadenitis",
+            "Dacryocystitis",
+            "Dacryostenosis",
+            "Keratoconjunctivitis sicca"
+          ]
+        },
+        {
+          "id": "eent-lid-disorders",
+          "name": "Lid disorders",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Blepharitis",
+            "Chalazion",
+            "Ectropion",
+            "Entropion",
+            "Hordeolum"
+          ]
+        },
+        {
+          "id": "eent-neuro-ophthalmologic-disorders",
+          "name": "Neuro-ophthalmologic disorders",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Nystagmus",
+            "Optic neuritis",
+            "Papilledema"
+          ]
+        },
+        {
+          "id": "eent-orbital-disorders",
+          "name": "Orbital disorders",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Orbital cellulitis",
+            "Periorbital cellulitis"
+          ]
+        },
+        {
+          "id": "eent-retinal-disorders",
+          "name": "Retinal disorders",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Macular degeneration",
+            "Retinal detachment",
+            "Retinopathy"
+          ]
+        },
+        {
+          "id": "eent-retinal-vascular-occlusion",
+          "name": "Retinal vascular occlusion",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-vision-abnormalities",
+          "name": "Vision abnormalities",
+          "parentGroup": "Eye disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Amaurosis fugax",
+            "Amblyopia",
+            "Glaucoma",
+            "Strabismus",
+            "Presbyopia"
+          ]
+        },
+        {
+          "id": "eent-external-ear",
+          "name": "External ear",
+          "parentGroup": "Ear disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Cerumen impaction",
+            "Otitis externa"
+          ]
+        },
+        {
+          "id": "eent-inner-ear",
+          "name": "Inner ear",
+          "parentGroup": "Ear disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Acoustic neuroma",
+            "Dysfunction of eustachian tube",
+            "Labyrinthitis",
+            "Vertigo"
+          ]
+        },
+        {
+          "id": "eent-middle-ear",
+          "name": "Middle ear",
+          "parentGroup": "Ear disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Cholesteatoma",
+            "Otitis media",
+            "Otosclerosis",
+            "Tympanic membrane perforation"
+          ]
+        },
+        {
+          "id": "eent-hearing-impairment",
+          "name": "Hearing impairment",
+          "parentGroup": "Ear disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Conductive",
+            "Sensorineural"
+          ]
+        },
+        {
+          "id": "eent-other-abnormalities-of-the-ear",
+          "name": "Other abnormalities of the ear",
+          "parentGroup": "Ear disorders",
+          "pdfPage": 5,
+          "genSurg": false,
+          "examples": [
+            "Mastoiditis",
+            "Meniere disease",
+            "Tinnitus"
+          ]
+        },
+        {
+          "id": "eent-foreign-bodies-eyes-ears-nose-throat",
+          "name": "Foreign bodies of the eyes, ears, nose, and throat",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-barotrauma-of-the-ear",
+          "name": "Barotrauma of the ear",
+          "parentGroup": "Trauma of the eyes, ears, nose, and throat",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-blowout-fracture",
+          "name": "Blowout fracture",
+          "parentGroup": "Trauma of the eyes, ears, nose, and throat",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-corneal-abrasion",
+          "name": "Corneal abrasion",
+          "parentGroup": "Trauma of the eyes, ears, nose, and throat",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-globe-rupture",
+          "name": "Globe rupture",
+          "parentGroup": "Trauma of the eyes, ears, nose, and throat",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-hyphema",
+          "name": "Hyphema",
+          "parentGroup": "Trauma of the eyes, ears, nose, and throat",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-neoplasms-benign",
+          "name": "Benign",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-neoplasms-malignant",
+          "name": "Malignant",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-epistaxis",
+          "name": "Epistaxis",
+          "parentGroup": "Nose/sinus disorders",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-nasal-polyps",
+          "name": "Nasal polyps",
+          "parentGroup": "Nose/sinus disorders",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-rhinitis",
+          "name": "Rhinitis",
+          "parentGroup": "Nose/sinus disorders",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-sinusitis",
+          "name": "Sinusitis",
+          "parentGroup": "Nose/sinus disorders",
+          "pdfPage": 5,
+          "genSurg": false
+        },
+        {
+          "id": "eent-infectious-inflammatory-disorders",
+          "name": "Infectious/inflammatory disorders",
+          "parentGroup": "Oropharyngeal disorders",
+          "pdfPage": 6,
+          "genSurg": false,
+          "examples": [
+            "Angioedema",
+            "Aphthous ulcers",
+            "Candidiasis",
+            "Deep neck infection",
+            "Dental abscess",
+            "Dental caries",
+            "Epiglottitis",
+            "Gingivitis",
+            "Laryngitis",
+            "Peritonsillar abscess",
+            "Pharyngitis"
+          ]
+        },
+        {
+          "id": "eent-salivary-disorders",
+          "name": "Salivary disorders",
+          "parentGroup": "Oropharyngeal disorders",
+          "pdfPage": 6,
+          "genSurg": false,
+          "examples": [
+            "Parotitis",
+            "Sialadenitis"
+          ]
+        },
+        {
+          "id": "eent-other-oropharyngeal-disorders",
+          "name": "Other oropharyngeal disorders",
+          "parentGroup": "Oropharyngeal disorders",
+          "pdfPage": 6,
+          "genSurg": false,
+          "examples": [
+            "Leukoplakia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gi",
+      "name": "Gastrointestinal System/Nutrition",
+      "weightPct": 8,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "gi-acute-cholecystitis",
+          "name": "Acute cholecystitis",
+          "parentGroup": "Biliary disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-chronic-cholecystitis",
+          "name": "Chronic cholecystitis",
+          "parentGroup": "Biliary disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-cholangitis",
+          "name": "Cholangitis",
+          "parentGroup": "Biliary disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-cholelithiasis",
+          "name": "Cholelithiasis",
+          "parentGroup": "Biliary disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-abscess-fistula",
+          "name": "Abscess/fistula",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-anal-fissure",
+          "name": "Anal fissure",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-constipation",
+          "name": "Constipation",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-diverticular-disease",
+          "name": "Diverticular disease",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-fecal-impaction-incontinence",
+          "name": "Fecal impaction/incontinence",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-hemorrhoids",
+          "name": "Hemorrhoids",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-ileus",
+          "name": "Ileus",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-inflammatory-bowel-disease",
+          "name": "Inflammatory bowel disease",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-irritable-bowel-syndrome",
+          "name": "Irritable bowel syndrome",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-ischemic-bowel-disease",
+          "name": "Ischemic bowel disease",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-colorectal-obstruction",
+          "name": "Obstruction",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-colorectal-polyps",
+          "name": "Polyps",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-rectal-prolapse",
+          "name": "Rectal prolapse",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-toxic-megacolon",
+          "name": "Toxic megacolon",
+          "parentGroup": "Colorectal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-diarrhea",
+          "name": "Diarrhea",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-esophagitis",
+          "name": "Esophagitis",
+          "parentGroup": "Esophageal disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-gastroesophageal-reflux-disease",
+          "name": "Gastroesophageal reflux disease",
+          "parentGroup": "Esophageal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-mallory-weiss-tear",
+          "name": "Mallory-Weiss tear",
+          "parentGroup": "Esophageal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-motility-disorders",
+          "name": "Motility disorders",
+          "parentGroup": "Esophageal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-esophageal-strictures",
+          "name": "Strictures",
+          "parentGroup": "Esophageal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-varices",
+          "name": "Varices",
+          "parentGroup": "Esophageal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-zenker-diverticulum",
+          "name": "Zenker diverticulum",
+          "parentGroup": "Esophageal disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-gastritis",
+          "name": "Gastritis",
+          "parentGroup": "Gastric disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-gastroparesis",
+          "name": "Gastroparesis",
+          "parentGroup": "Gastric disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-peptic-ulcer-disease",
+          "name": "Peptic ulcer disease",
+          "parentGroup": "Gastric disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-pyloric-stenosis",
+          "name": "Pyloric stenosis",
+          "parentGroup": "Gastric disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-gastrointestinal-bleeding",
+          "name": "Gastrointestinal bleeding",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-acute-hepatitis",
+          "name": "Acute hepatitis",
+          "parentGroup": "Hepatic disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-chronic-hepatitis",
+          "name": "Chronic hepatitis",
+          "parentGroup": "Hepatic disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-cirrhosis",
+          "name": "Cirrhosis",
+          "parentGroup": "Hepatic disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-fatty-liver",
+          "name": "Fatty liver",
+          "parentGroup": "Hepatic disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-portal-hypertension",
+          "name": "Portal hypertension",
+          "parentGroup": "Hepatic disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-hernias",
+          "name": "Hernias",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-hyperemesis",
+          "name": "Hyperemesis",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-ingestion-toxic-substances-foreign-bodies",
+          "name": "Ingestion of toxic substances or foreign bodies",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-phenylketonuria",
+          "name": "Phenylketonuria",
+          "parentGroup": "Metabolic disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-rickets",
+          "name": "Rickets",
+          "parentGroup": "Metabolic disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-neoplasms-benign",
+          "name": "Benign",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-neoplasms-malignant",
+          "name": "Malignant",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-food-allergies-and-food-sensitivities",
+          "name": "Food allergies and food sensitivities",
+          "parentGroup": "Nutrition",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-hypervitaminosis-hypovitaminosis",
+          "name": "Hypervitaminosis/hypovitaminosis",
+          "parentGroup": "Nutrition",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-malabsorption",
+          "name": "Malabsorption",
+          "parentGroup": "Nutrition",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-refeeding-syndrome",
+          "name": "Refeeding syndrome",
+          "parentGroup": "Nutrition",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-obesity",
+          "name": "Obesity",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-acute-pancreatitis",
+          "name": "Acute pancreatitis",
+          "parentGroup": "Pancreatic disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-chronic-pancreatitis",
+          "name": "Chronic pancreatitis",
+          "parentGroup": "Pancreatic disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-appendicitis",
+          "name": "Appendicitis",
+          "parentGroup": "Small intestine disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-celiac-disease",
+          "name": "Celiac disease",
+          "parentGroup": "Small intestine disorders",
+          "pdfPage": 7,
+          "genSurg": false
+        },
+        {
+          "id": "gi-intussusception",
+          "name": "Intussusception",
+          "parentGroup": "Small intestine disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-small-intestine-obstruction",
+          "name": "Obstruction",
+          "parentGroup": "Small intestine disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        },
+        {
+          "id": "gi-small-intestine-polyps",
+          "name": "Polyps",
+          "parentGroup": "Small intestine disorders",
+          "pdfPage": 7,
+          "genSurg": true
+        }
+      ]
+    },
+    {
+      "id": "gu",
+      "name": "Genitourinary System",
+      "weightPct": 4,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "gu-benign-prostatic-hyperplasia",
+          "name": "Benign prostatic hyperplasia",
+          "pdfPage": 8,
+          "genSurg": true
+        },
+        {
+          "id": "gu-bladder-incontinence",
+          "name": "Incontinence",
+          "parentGroup": "Bladder disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-overactive-bladder",
+          "name": "Overactive bladder",
+          "parentGroup": "Bladder disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-bladder-prolapse",
+          "name": "Prolapse",
+          "parentGroup": "Bladder disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-cryptorchidism",
+          "name": "Cryptorchidism",
+          "parentGroup": "Congenital and acquired abnormalities",
+          "pdfPage": 8,
+          "genSurg": true
+        },
+        {
+          "id": "gu-peyronie-disease",
+          "name": "Peyronie disease",
+          "parentGroup": "Congenital and acquired abnormalities",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-congenital-acquired-trauma",
+          "name": "Trauma",
+          "parentGroup": "Congenital and acquired abnormalities",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-vesicoureteral-reflux",
+          "name": "Vesicoureteral reflux",
+          "parentGroup": "Congenital and acquired abnormalities",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-cystitis",
+          "name": "Cystitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 8,
+          "genSurg": true
+        },
+        {
+          "id": "gu-epididymitis",
+          "name": "Epididymitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-fournier-gangrene",
+          "name": "Fournier gangrene",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 8,
+          "genSurg": true
+        },
+        {
+          "id": "gu-orchitis",
+          "name": "Orchitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-prostatitis",
+          "name": "Prostatitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-pyelonephritis",
+          "name": "Pyelonephritis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-urethritis",
+          "name": "Urethritis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-neoplasms-bladder",
+          "name": "Bladder",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-neoplasms-penile",
+          "name": "Penile",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-neoplasms-prostate",
+          "name": "Prostate",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-neoplasms-testicular",
+          "name": "Testicular",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-nephrolithiasis-urolithiasis",
+          "name": "Nephrolithiasis/urolithiasis",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-erectile-dysfunction",
+          "name": "Erectile dysfunction",
+          "parentGroup": "Penile disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-hypospadias-epispadias",
+          "name": "Hypospadias/epispadias",
+          "parentGroup": "Penile disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-paraphimosis-phimosis",
+          "name": "Paraphimosis/phimosis",
+          "parentGroup": "Penile disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-priapism",
+          "name": "Priapism",
+          "parentGroup": "Penile disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-hydrocele-varicocele",
+          "name": "Hydrocele/varicocele",
+          "parentGroup": "Testicular disorders",
+          "pdfPage": 8,
+          "genSurg": true
+        },
+        {
+          "id": "gu-testicular-torsion",
+          "name": "Testicular torsion",
+          "parentGroup": "Testicular disorders",
+          "pdfPage": 8,
+          "genSurg": true
+        },
+        {
+          "id": "gu-urethral-prolapse",
+          "name": "Prolapse",
+          "parentGroup": "Urethral disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        },
+        {
+          "id": "gu-urethral-stricture",
+          "name": "Stricture",
+          "parentGroup": "Urethral disorders",
+          "pdfPage": 8,
+          "genSurg": false
+        }
+      ]
+    },
+    {
+      "id": "heme",
+      "name": "Hematologic System",
+      "weightPct": 5,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "heme-autoimmune",
+          "name": "Autoimmune disorders",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-clotting-factor-disorders",
+          "name": "Clotting factor disorders",
+          "parentGroup": "Coagulation disorders",
+          "pdfPage": 9,
+          "genSurg": true
+        },
+        {
+          "id": "heme-thrombocytopenias",
+          "name": "Thrombocytopenias",
+          "parentGroup": "Coagulation disorders",
+          "pdfPage": 9,
+          "genSurg": true
+        },
+        {
+          "id": "heme-anemia",
+          "name": "Anemia",
+          "parentGroup": "Cytopenias",
+          "pdfPage": 9,
+          "genSurg": true
+        },
+        {
+          "id": "heme-leukopenia",
+          "name": "Leukopenia",
+          "parentGroup": "Cytopenias",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-polycythemia",
+          "name": "Polycythemia",
+          "parentGroup": "Cytoses",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-thrombocytosis",
+          "name": "Thrombocytosis",
+          "parentGroup": "Cytoses",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-g6pd-deficiency",
+          "name": "G6PD deficiency",
+          "parentGroup": "Hereditary disorders",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-hemochromatosis",
+          "name": "Hemochromatosis",
+          "parentGroup": "Hereditary disorders",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-sickle-cell-disease",
+          "name": "Sickle cell disease",
+          "parentGroup": "Hereditary disorders",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-thalassemia",
+          "name": "Thalassemia",
+          "parentGroup": "Hereditary disorders",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-immunologic",
+          "name": "Immunologic disorders",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-acute-chronic-lymphocytic-leukemia",
+          "name": "Acute/chronic lymphocytic leukemia",
+          "parentGroup": "Neoplasms, premalignancies, and malignancies",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-acute-chronic-myelogenous-leukemia",
+          "name": "Acute/chronic myelogenous leukemia",
+          "parentGroup": "Neoplasms, premalignancies, and malignancies",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-lymphoma",
+          "name": "Lymphoma",
+          "parentGroup": "Neoplasms, premalignancies, and malignancies",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-multiple-myeloma",
+          "name": "Multiple myeloma",
+          "parentGroup": "Neoplasms, premalignancies, and malignancies",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-myelodysplasia",
+          "name": "Myelodysplasia",
+          "parentGroup": "Neoplasms, premalignancies, and malignancies",
+          "pdfPage": 9,
+          "genSurg": false
+        },
+        {
+          "id": "heme-transfusion-reaction",
+          "name": "Transfusion reaction",
+          "pdfPage": 9,
+          "genSurg": true
+        }
+      ]
+    },
+    {
+      "id": "id",
+      "name": "Infectious Diseases",
+      "weightPct": 7,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "id-bartonella",
+          "name": "Bartonella",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-botulism",
+          "name": "Botulism",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-campylobacter-jejuni-infection",
+          "name": "Campylobacter jejuni infection",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-chancroid",
+          "name": "Chancroid",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-chlamydia",
+          "name": "Chlamydia",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-cholera",
+          "name": "Cholera",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-clostridioides-difficile-infection",
+          "name": "Clostridioides difficile infection",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": true
+        },
+        {
+          "id": "id-diphtheria",
+          "name": "Diphtheria",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-gonococcal-infections",
+          "name": "Gonococcal infections",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-methicillin-resistant-staphylococcus-aureus-infections",
+          "name": "Methicillin-resistant Staphylococcus aureus infections",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": true
+        },
+        {
+          "id": "id-rheumatic-fever",
+          "name": "Rheumatic fever",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-rocky-mountain-spotted-fever",
+          "name": "Rocky Mountain spotted fever",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-salmonellosis",
+          "name": "Salmonellosis",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-shigellosis",
+          "name": "Shigellosis",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-tetanus",
+          "name": "Tetanus",
+          "parentGroup": "Bacterial diseases",
+          "pdfPage": 10,
+          "genSurg": true
+        },
+        {
+          "id": "id-blastomycosis",
+          "name": "Blastomycosis",
+          "parentGroup": "Fungal diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-candidiasis",
+          "name": "Candidiasis",
+          "parentGroup": "Fungal diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-coccidioidomycosis",
+          "name": "Coccidioidomycosis",
+          "parentGroup": "Fungal diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-cryptococcosis",
+          "name": "Cryptococcosis",
+          "parentGroup": "Fungal diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-histoplasmosis",
+          "name": "Histoplasmosis",
+          "parentGroup": "Fungal diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-pneumocystis",
+          "name": "Pneumocystis",
+          "parentGroup": "Fungal diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-atypical-mycobacterial-disease",
+          "name": "Atypical mycobacterial disease",
+          "parentGroup": "Mycobacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-tuberculosis",
+          "name": "Tuberculosis",
+          "parentGroup": "Mycobacterial diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-amebiasis",
+          "name": "Amebiasis",
+          "parentGroup": "Parasitic diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-giardiasis",
+          "name": "Giardiasis",
+          "parentGroup": "Parasitic diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-helminth-infestations",
+          "name": "Helminth infestations",
+          "parentGroup": "Parasitic diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-malaria",
+          "name": "Malaria",
+          "parentGroup": "Parasitic diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-pinworms",
+          "name": "Pinworms",
+          "parentGroup": "Parasitic diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-toxoplasmosis",
+          "name": "Toxoplasmosis",
+          "parentGroup": "Parasitic diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-trichomoniasis",
+          "name": "Trichomoniasis",
+          "parentGroup": "Parasitic diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-congenital-varicella",
+          "name": "Congenital varicella",
+          "parentGroup": "Perinatal transmission of disorders",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-herpes-simplex-virus",
+          "name": "Herpes simplex virus",
+          "parentGroup": "Perinatal transmission of disorders",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-human-papillomavirus",
+          "name": "Human papillomavirus",
+          "parentGroup": "Perinatal transmission of disorders",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-zika-virus",
+          "name": "Zika virus",
+          "parentGroup": "Perinatal transmission of disorders",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-group-b-streptococcus",
+          "name": "Group B streptococcus",
+          "parentGroup": "Perinatal transmission of disorders",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-prion",
+          "name": "Prion diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-sepsis-systemic-inflammatory-response-syndrome",
+          "name": "Sepsis/systemic inflammatory response syndrome",
+          "pdfPage": 10,
+          "genSurg": true
+        },
+        {
+          "id": "id-lyme-disease",
+          "name": "Lyme disease",
+          "parentGroup": "Spirochetal diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-syphilis",
+          "name": "Syphilis",
+          "parentGroup": "Spirochetal diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-coronavirus-infections",
+          "name": "Coronavirus infections",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-cytomegalovirus-infections",
+          "name": "Cytomegalovirus infections",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-epstein-barr-virus-infections",
+          "name": "Epstein-Barr virus infections",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-erythema-infectiosum",
+          "name": "Erythema infectiosum",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-herpes-simplex-virus-infections",
+          "name": "Herpes simplex virus infections",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-hiv-aids",
+          "name": "HIV/AIDS",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-human-papillomavirus-infections",
+          "name": "Human papillomavirus infections",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-influenza",
+          "name": "Influenza",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-measles",
+          "name": "Measles",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-mumps",
+          "name": "Mumps",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-polio",
+          "name": "Polio",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-rabies",
+          "name": "Rabies",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-roseola",
+          "name": "Roseola",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-rubella",
+          "name": "Rubella",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        },
+        {
+          "id": "id-varicella-zoster-virus-infections",
+          "name": "Varicella-zoster virus infections",
+          "parentGroup": "Viral diseases",
+          "pdfPage": 10,
+          "genSurg": false
+        }
+      ]
+    },
+    {
+      "id": "msk",
+      "name": "Musculoskeletal System",
+      "weightPct": 8,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "msk-chest-rib-deformities",
+          "name": "Deformities",
+          "parentGroup": "Chest/rib disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-chest-rib-fractures",
+          "name": "Fractures",
+          "parentGroup": "Chest/rib disorders",
+          "pdfPage": 11,
+          "genSurg": true
+        },
+        {
+          "id": "msk-compartment-syndrome",
+          "name": "Compartment syndrome",
+          "pdfPage": 11,
+          "genSurg": true
+        },
+        {
+          "id": "msk-osteoarthritis",
+          "name": "Osteoarthritis",
+          "parentGroup": "Degenerative diseases",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-osteomyelitis",
+          "name": "Osteomyelitis",
+          "parentGroup": "Infectious diseases",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-septic-arthritis",
+          "name": "Septic arthritis",
+          "parentGroup": "Infectious diseases",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-avascular-necrosis",
+          "name": "Avascular necrosis",
+          "parentGroup": "Lower extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-developmental-dysplasia",
+          "name": "Developmental dysplasia",
+          "parentGroup": "Lower extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-extensor-mechanism-injuries",
+          "name": "Extensor mechanism injuries",
+          "parentGroup": "Lower extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-lower-extremity-fractures-dislocations",
+          "name": "Fractures/dislocations",
+          "parentGroup": "Lower extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-osgood-schlatter-disease",
+          "name": "Osgood-Schlatter disease",
+          "parentGroup": "Lower extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-slipped-capital-femoral-epiphysis",
+          "name": "Slipped capital femoral epiphysis",
+          "parentGroup": "Lower extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-lower-extremity-soft-tissue-injuries",
+          "name": "Soft-tissue injuries",
+          "parentGroup": "Lower extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-neoplasms-benign",
+          "name": "Benign",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-neoplasms-malignant",
+          "name": "Malignant",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-paget-disease-of-bone",
+          "name": "Paget disease of bone",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-connective-tissue-diseases",
+          "name": "Connective tissue diseases",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-fibromyalgia",
+          "name": "Fibromyalgia",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-gout-pseudogout",
+          "name": "Gout/pseudogout",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-juvenile-rheumatoid-arthritis",
+          "name": "Juvenile rheumatoid arthritis",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-osteoporosis",
+          "name": "Osteoporosis",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-polyarteritis-nodosa",
+          "name": "Polyarteritis nodosa",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-polymyalgia-rheumatica",
+          "name": "Polymyalgia rheumatica",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-polymyositis",
+          "name": "Polymyositis",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-reactive-arthritis",
+          "name": "Reactive arthritis",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-rheumatoid-arthritis",
+          "name": "Rheumatoid arthritis",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-sjogren-syndrome",
+          "name": "Sjögren syndrome",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-systemic-lupus-erythematosus",
+          "name": "Systemic lupus erythematosus",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-systemic-sclerosis-scleroderma",
+          "name": "Systemic sclerosis (scleroderma)",
+          "parentGroup": "Rheumatologic disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-ankylosing-spondylitis",
+          "name": "Ankylosing spondylitis",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-herniated-disk-disease",
+          "name": "Herniated disk disease",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-kyphosis",
+          "name": "Kyphosis",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-scoliosis",
+          "name": "Scoliosis",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-spinal-stenosis",
+          "name": "Spinal stenosis",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-spondylolisthesis",
+          "name": "Spondylolisthesis",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-spondylolysis",
+          "name": "Spondylolysis",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-sprain-strain",
+          "name": "Sprain/strain",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-torticollis",
+          "name": "Torticollis",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-spinal-trauma",
+          "name": "Trauma",
+          "parentGroup": "Spinal disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-thoracic-outlet-syndrome",
+          "name": "Thoracic outlet syndrome",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-upper-extremity-fractures-dislocations",
+          "name": "Fractures/dislocations",
+          "parentGroup": "Upper extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        },
+        {
+          "id": "msk-upper-extremity-soft-tissue-injuries",
+          "name": "Soft-tissue injuries",
+          "parentGroup": "Upper extremity disorders",
+          "pdfPage": 11,
+          "genSurg": false
+        }
+      ]
+    },
+    {
+      "id": "neuro",
+      "name": "Neurologic System",
+      "weightPct": 7,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "neuro-arteriovenous-malformation",
+          "name": "Arteriovenous malformation",
+          "parentGroup": "Cerebrovascular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-cerebral-aneurysm",
+          "name": "Cerebral aneurysm",
+          "parentGroup": "Cerebrovascular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-coma",
+          "name": "Coma",
+          "parentGroup": "Cerebrovascular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-hydrocephalus",
+          "name": "Hydrocephalus",
+          "parentGroup": "Cerebrovascular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-intracranial-hemorrhage",
+          "name": "Intracranial hemorrhage",
+          "parentGroup": "Cerebrovascular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-stroke",
+          "name": "Stroke",
+          "parentGroup": "Cerebrovascular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-syncope",
+          "name": "Syncope",
+          "parentGroup": "Cerebrovascular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-transient-ischemic-attack",
+          "name": "Transient ischemic attack",
+          "parentGroup": "Cerebrovascular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-concussion",
+          "name": "Concussion",
+          "parentGroup": "Closed head injuries",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-postconcussion-syndrome",
+          "name": "Postconcussion syndrome",
+          "parentGroup": "Closed head injuries",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-traumatic-brain-injury",
+          "name": "Traumatic brain injury",
+          "parentGroup": "Closed head injuries",
+          "pdfPage": 12,
+          "genSurg": true
+        },
+        {
+          "id": "neuro-cranial-nerve-palsies",
+          "name": "Cranial nerve palsies",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-encephalopathic",
+          "name": "Encephalopathic disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-cluster-headache",
+          "name": "Cluster headache",
+          "parentGroup": "Headaches",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-migraine",
+          "name": "Migraine",
+          "parentGroup": "Headaches",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-tension-headache",
+          "name": "Tension headache",
+          "parentGroup": "Headaches",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-encephalitis",
+          "name": "Encephalitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-meningitis",
+          "name": "Meningitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-essential-tremor",
+          "name": "Essential tremor",
+          "parentGroup": "Movement disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-huntington-disease",
+          "name": "Huntington disease",
+          "parentGroup": "Movement disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-parkinson-disease",
+          "name": "Parkinson disease",
+          "parentGroup": "Movement disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-restless-legs-syndrome",
+          "name": "Restless legs syndrome",
+          "parentGroup": "Movement disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-tourette-disorder",
+          "name": "Tourette disorder",
+          "parentGroup": "Movement disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-tardive-dyskinesia",
+          "name": "Tardive dyskinesia",
+          "parentGroup": "Movement disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-neoplasms-benign",
+          "name": "Benign",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-neoplasms-malignant",
+          "name": "Malignant",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-complex-regional-pain-syndrome",
+          "name": "Complex regional pain syndrome",
+          "parentGroup": "Nerve disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-guillain-barre-syndrome",
+          "name": "Guillain-Barré syndrome",
+          "parentGroup": "Nerve disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-mononeuropathies",
+          "name": "Mononeuropathies",
+          "parentGroup": "Nerve disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-peripheral-neuropathies",
+          "name": "Peripheral neuropathies",
+          "parentGroup": "Nerve disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-cognitive-impairment",
+          "name": "Cognitive impairment",
+          "parentGroup": "Neurocognitive disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-delirium",
+          "name": "Delirium",
+          "parentGroup": "Neurocognitive disorders",
+          "pdfPage": 12,
+          "genSurg": true
+        },
+        {
+          "id": "neuro-cerebral-palsy",
+          "name": "Cerebral palsy",
+          "parentGroup": "Neuromuscular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-multiple-sclerosis",
+          "name": "Multiple sclerosis",
+          "parentGroup": "Neuromuscular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-myasthenia-gravis",
+          "name": "Myasthenia gravis",
+          "parentGroup": "Neuromuscular disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-focal-seizures",
+          "name": "Focal seizures",
+          "parentGroup": "Seizure disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-generalized-seizures",
+          "name": "Generalized seizures",
+          "parentGroup": "Seizure disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-status-epilepticus",
+          "name": "Status epilepticus",
+          "parentGroup": "Seizure disorders",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-cauda-equina-syndrome",
+          "name": "Cauda equina syndrome",
+          "parentGroup": "Spinal cord syndromes",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-epidural-abscess",
+          "name": "Epidural abscess",
+          "parentGroup": "Spinal cord syndromes",
+          "pdfPage": 12,
+          "genSurg": false
+        },
+        {
+          "id": "neuro-spinal-cord-injuries",
+          "name": "Spinal cord injuries",
+          "parentGroup": "Spinal cord syndromes",
+          "pdfPage": 12,
+          "genSurg": true
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychiatry/Behavioral Science",
+      "weightPct": 7,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "psych-child-abuse",
+          "name": "Child abuse",
+          "parentGroup": "Abuse and neglect",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-elder-abuse",
+          "name": "Elder abuse",
+          "parentGroup": "Abuse and neglect",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-intimate-partner-violence",
+          "name": "Intimate partner violence",
+          "parentGroup": "Abuse and neglect",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-physical-abuse",
+          "name": "Physical abuse",
+          "parentGroup": "Abuse and neglect",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-psychological-abuse",
+          "name": "Psychological abuse",
+          "parentGroup": "Abuse and neglect",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-sexual-abuse",
+          "name": "Sexual abuse",
+          "parentGroup": "Abuse and neglect",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-generalized-anxiety-disorder",
+          "name": "Generalized anxiety disorder",
+          "parentGroup": "Anxiety disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-panic-disorder",
+          "name": "Panic disorder",
+          "parentGroup": "Anxiety disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-phobias",
+          "name": "Phobias",
+          "parentGroup": "Anxiety disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-bipolar-related",
+          "name": "Bipolar and related disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-major-depressive-disorder",
+          "name": "Major depressive disorder",
+          "parentGroup": "Depressive disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-persistent-depressive-disorder-dysthymia",
+          "name": "Persistent depressive disorder (dysthymia)",
+          "parentGroup": "Depressive disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-premenstrual-dysphoric-disorder",
+          "name": "Premenstrual dysphoric disorder",
+          "parentGroup": "Depressive disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-suicidal-homicidal-behaviors",
+          "name": "Suicidal/homicidal behaviors",
+          "parentGroup": "Depressive disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-disruptive-impulse-control-conduct",
+          "name": "Disruptive, impulse-control, and conduct disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-dissociative",
+          "name": "Dissociative disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-feeding-eating",
+          "name": "Feeding and eating disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-human-sexuality-gender-dysphoria",
+          "name": "Human sexuality and gender dysphoria",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-attention-deficit-hyperactivity-disorder",
+          "name": "Attention-deficit/hyperactivity disorder",
+          "parentGroup": "Neurodevelopmental disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-autism-spectrum-disorder",
+          "name": "Autism spectrum disorder",
+          "parentGroup": "Neurodevelopmental disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-obsessive-compulsive-related",
+          "name": "Obsessive-compulsive and related disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-personality",
+          "name": "Personality disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-psychogenic-nonepileptic-seizure",
+          "name": "Psychogenic nonepileptic seizure",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-schizophrenia-spectrum-other-psychotic",
+          "name": "Schizophrenia spectrum and other psychotic disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-sleep-wake",
+          "name": "Sleep-wake disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-somatic-symptom-related",
+          "name": "Somatic symptom and related disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-substance-related-addictive",
+          "name": "Substance-related and addictive disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-adjustment-disorders",
+          "name": "Adjustment disorders",
+          "parentGroup": "Trauma- and stressor-related disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-bereavement",
+          "name": "Bereavement",
+          "parentGroup": "Trauma- and stressor-related disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        },
+        {
+          "id": "psych-post-traumatic-stress-disorder",
+          "name": "Post-traumatic stress disorder",
+          "parentGroup": "Trauma- and stressor-related disorders",
+          "pdfPage": 13,
+          "genSurg": false
+        }
+      ]
+    },
+    {
+      "id": "pulm",
+      "name": "Pulmonary System",
+      "weightPct": 9,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "pulm-acute-respiratory-distress-syndrome",
+          "name": "Acute respiratory distress syndrome",
+          "pdfPage": 14,
+          "genSurg": true
+        },
+        {
+          "id": "pulm-foreign-body-aspiration",
+          "name": "Foreign body aspiration",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-hyaline-membrane",
+          "name": "Hyaline membrane disease",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-acute-bronchiolitis",
+          "name": "Acute bronchiolitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-acute-bronchitis",
+          "name": "Acute bronchitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-acute-epiglottitis",
+          "name": "Acute epiglottitis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-croup",
+          "name": "Croup",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-empyema",
+          "name": "Empyema",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-influenza",
+          "name": "Influenza",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-pertussis",
+          "name": "Pertussis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-pneumonias",
+          "name": "Pneumonias",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": true,
+          "examples": [
+            "Bacterial",
+            "Fungal",
+            "HIV-related",
+            "Viral"
+          ]
+        },
+        {
+          "id": "pulm-respiratory-syncytial-virus-infection",
+          "name": "Respiratory syncytial virus infection",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-tuberculosis",
+          "name": "Tuberculosis",
+          "parentGroup": "Infectious disorders",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-neoplasms-benign",
+          "name": "Benign",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-neoplasms-malignant",
+          "name": "Malignant",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-carcinoid-tumors",
+          "name": "Carcinoid tumors",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-obesity-hypoventilation-syndrome",
+          "name": "Obesity hypoventilation syndrome",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-asthma",
+          "name": "Asthma",
+          "parentGroup": "Obstructive pulmonary diseases",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-chronic-obstructive-pulmonary-disease",
+          "name": "Chronic obstructive pulmonary disease",
+          "parentGroup": "Obstructive pulmonary diseases",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-cystic-fibrosis",
+          "name": "Cystic fibrosis",
+          "parentGroup": "Obstructive pulmonary diseases",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-pleural",
+          "name": "Pleural diseases",
+          "pdfPage": 14,
+          "genSurg": true
+        },
+        {
+          "id": "pulm-cor-pulmonale",
+          "name": "Cor pulmonale",
+          "parentGroup": "Pulmonary circulation",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-pulmonary-edema",
+          "name": "Pulmonary edema",
+          "parentGroup": "Pulmonary circulation",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-pulmonary-embolism",
+          "name": "Pulmonary embolism",
+          "parentGroup": "Pulmonary circulation",
+          "pdfPage": 14,
+          "genSurg": true
+        },
+        {
+          "id": "pulm-pulmonary-hypertension",
+          "name": "Pulmonary hypertension",
+          "parentGroup": "Pulmonary circulation",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-idiopathic-pulmonary-fibrosis",
+          "name": "Idiopathic pulmonary fibrosis",
+          "parentGroup": "Restrictive pulmonary diseases",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-pneumoconiosis",
+          "name": "Pneumoconiosis",
+          "parentGroup": "Restrictive pulmonary diseases",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-sarcoidosis",
+          "name": "Sarcoidosis",
+          "parentGroup": "Restrictive pulmonary diseases",
+          "pdfPage": 14,
+          "genSurg": false
+        },
+        {
+          "id": "pulm-sleep-apnea",
+          "name": "Sleep apnea",
+          "pdfPage": 14,
+          "genSurg": false
+        }
+      ]
+    },
+    {
+      "id": "renal",
+      "name": "Renal System",
+      "weightPct": 5,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "renal-acid-base",
+          "name": "Acid-base disorders",
+          "pdfPage": 15,
+          "genSurg": true
+        },
+        {
+          "id": "renal-acute-kidney-intrinsic",
+          "name": "Intrinsic",
+          "parentGroup": "Acute kidney injury and acute renal failure",
+          "pdfPage": 15,
+          "genSurg": true
+        },
+        {
+          "id": "renal-acute-kidney-prerenal",
+          "name": "Prerenal",
+          "parentGroup": "Acute kidney injury and acute renal failure",
+          "pdfPage": 15,
+          "genSurg": true
+        },
+        {
+          "id": "renal-acute-kidney-postrenal",
+          "name": "Postrenal",
+          "parentGroup": "Acute kidney injury and acute renal failure",
+          "pdfPage": 15,
+          "genSurg": true
+        },
+        {
+          "id": "renal-chronic-kidney-end-stage-renal",
+          "name": "Chronic kidney disease/end-stage renal disease",
+          "pdfPage": 15,
+          "genSurg": false
+        },
+        {
+          "id": "renal-horseshoe-kidney",
+          "name": "Horseshoe kidney",
+          "parentGroup": "Congenital or structural renal disorders",
+          "pdfPage": 15,
+          "genSurg": false
+        },
+        {
+          "id": "renal-hydronephrosis",
+          "name": "Hydronephrosis",
+          "parentGroup": "Congenital or structural renal disorders",
+          "pdfPage": 15,
+          "genSurg": false
+        },
+        {
+          "id": "renal-polycystic-kidney-disease",
+          "name": "Polycystic kidney disease",
+          "parentGroup": "Congenital or structural renal disorders",
+          "pdfPage": 15,
+          "genSurg": false
+        },
+        {
+          "id": "renal-electrolyte",
+          "name": "Electrolyte disorders",
+          "pdfPage": 15,
+          "genSurg": true
+        },
+        {
+          "id": "renal-fluid-imbalances",
+          "name": "Fluid imbalances",
+          "pdfPage": 15,
+          "genSurg": true
+        },
+        {
+          "id": "renal-renal-cell-carcinoma",
+          "name": "Renal cell carcinoma",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 15,
+          "genSurg": false
+        },
+        {
+          "id": "renal-wilms-tumor",
+          "name": "Wilms tumor",
+          "parentGroup": "Neoplasms",
+          "pdfPage": 15,
+          "genSurg": false
+        },
+        {
+          "id": "renal-renovascular",
+          "name": "Renovascular disease",
+          "pdfPage": 15,
+          "genSurg": false
+        },
+        {
+          "id": "renal-rhabdomyolysis",
+          "name": "Rhabdomyolysis",
+          "pdfPage": 15,
+          "genSurg": true
+        }
+      ]
+    },
+    {
+      "id": "repro",
+      "name": "Reproductive System",
+      "weightPct": 7,
+      "pdfPage": 1,
+      "topics": [
+        {
+          "id": "repro-breast-abscess",
+          "name": "Abscess",
+          "parentGroup": "Breast disorders",
+          "pdfPage": 16,
+          "genSurg": true
+        },
+        {
+          "id": "repro-fibroadenoma",
+          "name": "Fibroadenoma",
+          "parentGroup": "Breast disorders",
+          "pdfPage": 16,
+          "genSurg": true
+        },
+        {
+          "id": "repro-fibrocystic-changes",
+          "name": "Fibrocystic changes",
+          "parentGroup": "Breast disorders",
+          "pdfPage": 16,
+          "genSurg": true
+        },
+        {
+          "id": "repro-galactorrhea",
+          "name": "Galactorrhea",
+          "parentGroup": "Breast disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-gynecomastia",
+          "name": "Gynecomastia",
+          "parentGroup": "Breast disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-mastitis",
+          "name": "Mastitis",
+          "parentGroup": "Breast disorders",
+          "pdfPage": 16,
+          "genSurg": true
+        },
+        {
+          "id": "repro-cervicitis",
+          "name": "Cervicitis",
+          "parentGroup": "Cervical disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-cervical-dysplasia",
+          "name": "Dysplasia",
+          "parentGroup": "Cervical disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-contraceptive-methods",
+          "name": "Contraceptive methods",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-human-sexuality-gender-identity",
+          "name": "Human sexuality and gender identity",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-infertility",
+          "name": "Infertility",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-menopause",
+          "name": "Menopause",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-menstrual",
+          "name": "Menstrual disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-neoplasms-breast-benign",
+          "name": "Benign",
+          "parentGroup": "Neoplasms of the breast and reproductive tract",
+          "pdfPage": 16,
+          "genSurg": true
+        },
+        {
+          "id": "repro-neoplasms-breast-malignant",
+          "name": "Malignant",
+          "parentGroup": "Neoplasms of the breast and reproductive tract",
+          "pdfPage": 16,
+          "genSurg": true
+        },
+        {
+          "id": "repro-ovarian-cysts",
+          "name": "Cysts",
+          "parentGroup": "Ovarian disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-polycystic-ovary-syndrome",
+          "name": "Polycystic ovary syndrome",
+          "parentGroup": "Ovarian disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-ovarian-torsion",
+          "name": "Torsion",
+          "parentGroup": "Ovarian disorders",
+          "pdfPage": 16,
+          "genSurg": true
+        },
+        {
+          "id": "repro-pelvic-inflammatory",
+          "name": "Pelvic inflammatory disease",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-abruptio-placentae",
+          "name": "Abruptio placentae",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-breech-presentation",
+          "name": "Breech presentation",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-cervical-insufficiency",
+          "name": "Cervical insufficiency",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-cesarean-and-operative-delivery",
+          "name": "Cesarean and operative delivery",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-classifications-of-abortion",
+          "name": "Classifications of abortion",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-ectopic-pregnancy",
+          "name": "Ectopic pregnancy",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": true
+        },
+        {
+          "id": "repro-fetal-distress",
+          "name": "Fetal distress",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-gestational-diabetes",
+          "name": "Gestational diabetes",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-gestational-trophoblastic-disease",
+          "name": "Gestational trophoblastic disease",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-hypertensive-disorders-of-pregnancy",
+          "name": "Hypertensive disorders of pregnancy",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-labor-delivery",
+          "name": "Labor/delivery",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-multiple-gestation",
+          "name": "Multiple gestation",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-placenta-previa",
+          "name": "Placenta previa",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-postnatal-postpartum-care",
+          "name": "Postnatal/postpartum care",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-postpartum-hemorrhage",
+          "name": "Postpartum hemorrhage",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-postpartum-pituitary-disorders",
+          "name": "Postpartum pituitary disorders",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-postpartum-psychiatric-disorders",
+          "name": "Postpartum psychiatric disorders",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-preconception-prenatal-care",
+          "name": "Preconception/prenatal care",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-prelabor-rupture-of-membranes",
+          "name": "Prelabor rupture of membranes",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-rh-incompatibility",
+          "name": "Rh incompatibility",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-shoulder-dystocia",
+          "name": "Shoulder dystocia",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-umbilical-cord-prolapse",
+          "name": "Umbilical cord prolapse",
+          "parentGroup": "Pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-trauma-in-physical",
+          "name": "Physical",
+          "parentGroup": "Trauma in pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-trauma-in-psychological",
+          "name": "Psychological",
+          "parentGroup": "Trauma in pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-trauma-in-sexual",
+          "name": "Sexual",
+          "parentGroup": "Trauma in pregnancy",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-endometriosis",
+          "name": "Endometriosis",
+          "parentGroup": "Uterine disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-leiomyoma",
+          "name": "Leiomyoma",
+          "parentGroup": "Uterine disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-uterine-prolapse",
+          "name": "Prolapse",
+          "parentGroup": "Uterine disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-bartholin-gland-cysts",
+          "name": "Bartholin gland cysts",
+          "parentGroup": "Vaginal/vulvar disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-cystocele",
+          "name": "Cystocele",
+          "parentGroup": "Vaginal/vulvar disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-vaginal-vulvar-prolapse",
+          "name": "Prolapse",
+          "parentGroup": "Vaginal/vulvar disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-rectocele",
+          "name": "Rectocele",
+          "parentGroup": "Vaginal/vulvar disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        },
+        {
+          "id": "repro-vaginitis",
+          "name": "Vaginitis",
+          "parentGroup": "Vaginal/vulvar disorders",
+          "pdfPage": 16,
+          "genSurg": false
+        }
+      ]
+    }
   ],
   "taskCategories": [
-    { "id": "hp", "name": "History & Physical", "weightPct": 16 },
-    { "id": "dx-studies", "name": "Diagnostic & Lab Studies", "weightPct": 10 },
-    { "id": "dx", "name": "Most Likely Diagnosis", "weightPct": 18 },
-    { "id": "health-maint", "name": "Health Maintenance/Education/Prevention", "weightPct": 11 },
-    { "id": "clin-int", "name": "Clinical Intervention", "weightPct": 16 },
-    { "id": "pharm", "name": "Pharmaceutical Therapeutics", "weightPct": 15 },
-    { "id": "sci", "name": "Applying Foundational Science", "weightPct": 8 }
+    {
+      "id": "hp",
+      "name": "History Taking and Performing Physical Examination",
+      "weightPct": 16,
+      "pdfPage": 17
+    },
+    {
+      "id": "dx-studies",
+      "name": "Using Diagnostic and Laboratory Studies",
+      "weightPct": 10,
+      "pdfPage": 17
+    },
+    {
+      "id": "dx",
+      "name": "Formulating the Most Likely Diagnosis",
+      "weightPct": 18,
+      "pdfPage": 17
+    },
+    {
+      "id": "health-maint",
+      "name": "Health Maintenance, Patient Education, and Preventive Measures",
+      "group": "Managing Patients",
+      "weightPct": 11,
+      "pdfPage": 18
+    },
+    {
+      "id": "clin-int",
+      "name": "Clinical Intervention",
+      "group": "Managing Patients",
+      "weightPct": 16,
+      "pdfPage": 18
+    },
+    {
+      "id": "pharm",
+      "name": "Pharmaceutical Therapeutics",
+      "group": "Managing Patients",
+      "weightPct": 15,
+      "pdfPage": 19
+    },
+    {
+      "id": "sci",
+      "name": "Applying Foundational Scientific Concepts",
+      "weightPct": 8,
+      "pdfPage": 19
+    }
   ],
   "professionalPractice": {
     "id": "prof",
     "weightPct": 6,
+    "pdfPage": 1,
     "subtopics": [
-      { "id": "prof-sample-informed-consent", "name": "SAMPLE: Informed consent (replace in Phase 1)" }
+      {
+        "id": "prof-legal-medical-ethics",
+        "name": "Legal/medical ethics",
+        "pdfPage": 20,
+        "genSurg": true,
+        "examples": [
+          "Informed consent and refusal process",
+          "Living will, advance directives, organ donation, code status (e.g., do not resuscitate, do not intubate), medical power of attorney",
+          "Medicolegal issues",
+          "Patient preferences related to health care (e.g., cultural, religious, gender)",
+          "Patient/provider rights and responsibilities and termination of the patient-provider relationship, including against medical advice",
+          "Privacy, security, and responsibility related to medical record documentation and management",
+          "Caring for patients with cognitive impairment"
+        ]
+      },
+      {
+        "id": "prof-medical-informatics",
+        "name": "Medical informatics",
+        "pdfPage": 20,
+        "genSurg": false,
+        "examples": [
+          "Billing/coding to maintain accuracy and completeness for reimbursement and administrative purposes",
+          "Using appropriate medical informatics sources"
+        ]
+      },
+      {
+        "id": "prof-patient-care-communication",
+        "name": "Patient care and communication (individual patients)",
+        "pdfPage": 20,
+        "genSurg": true,
+        "examples": [
+          "Affordable and effective health care that is patient specific",
+          "Communication and care preferences of diverse patient populations",
+          "Impact of social determinants of health",
+          "Acknowledging and applying patient/provider rights and responsibilities",
+          "Establishing clinical rapport",
+          "Patient-based interactions, including the ability to demonstrate cultural humility and competency",
+          "Providing patient advice and education regarding the informed consent and refusal process",
+          "Providing patient counseling related to end-of-life decisions"
+        ]
+      },
+      {
+        "id": "prof-pa-role",
+        "name": "PA role in professional practice",
+        "pdfPage": 20,
+        "genSurg": true,
+        "examples": [
+          "Professional and clinical limitations, scope of practice",
+          "Practice parameters: malpractice, mandated reporting, conflict of interest, impaired provider, ethical principles, effects of implicit bias",
+          "Communicating and consulting with members of the health care team"
+        ]
+      },
+      {
+        "id": "prof-professional-development",
+        "name": "Professional development",
+        "pdfPage": 20,
+        "genSurg": false,
+        "examples": [
+          "Continuing medical education resources",
+          "Critically analyzing evidence-based medicine",
+          "Identifying and interpreting data from medical informatics sources and identifying appropriate reference sources"
+        ]
+      },
+      {
+        "id": "prof-public-health",
+        "name": "Public health (population/society)",
+        "pdfPage": 21,
+        "genSurg": false,
+        "examples": [
+          "Basic disaster preparedness and response",
+          "Infection control measures and response to outbreaks",
+          "Occupational health issues as they pertain to health care as well as non-health care workers",
+          "Population health, travel health, and epidemiology of disease states",
+          "Protecting vulnerable populations and recognizing disparities in provision of and access to health care"
+        ]
+      },
+      {
+        "id": "prof-risk-management",
+        "name": "Risk management",
+        "pdfPage": 21,
+        "genSurg": true,
+        "examples": [
+          "Accountability",
+          "Effective resource management and utilization",
+          "Quality improvement and patient safety",
+          "Ensuring patient safety and avoiding medical errors"
+        ]
+      }
     ]
   },
   "notes": [
-    "PHASE 0 PLACEHOLDER. Category and task weights come from CLAUDE.md §4.1 and must be checked against the PDF. Topic lists are samples only; Phase 1 transcribes every topic from the PDF with page numbers.",
-    "Surgical topics are about 8–10% of PANCE; pediatric conditions about 12–15%.",
-    "Task categories total 94%; Professional Practice is the remaining 6%."
+    "Medical content is 94% of the exam; Professional Practice is the other 6% (PDF p. 1).",
+    "Every medical content question is coded to one task area; Professional Practice questions are not (PDF p. 1 footnote).",
+    "Surgical topics are 8% to 10% of PANCE questions; pediatric conditions 12% to 15% (PDF p. 1).",
+    "Topic = a bulleted entry in the PDF; its sub-bullets are listed as examples. A heading with no bullets is itself a topic.",
+    "Category weights are on PDF p. 1 and repeated in each category heading; task weights on p. 1 and pp. 17-19."
   ]
 }

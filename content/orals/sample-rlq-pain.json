@@ -3,7 +3,7 @@
   "title": "SAMPLE: Young adult with right lower quadrant pain",
   "difficulty": 1,
   "durationMin": 10,
-  "blueprintTopicIds": ["gi-sample-appendicitis"],
+  "blueprintTopicIds": ["gi-appendicitis"],
   "topicIds": ["appendicitis"],
   "stages": [
     {

@@ -1,17 +1,15 @@
-Content category,History & Physical,Diagnostic & Lab Studies,Most Likely Diagnosis,Health Maintenance/Education/Prevention,Clinical Intervention,Pharmaceutical Therapeutics,Applying Foundational Science,Total
-"Cardiovascular",0,0,0,0,0,0,0,0
-"Pulmonary",0,0,0,0,0,0,0,0
-"GI/Nutrition",0,1,0,0,1,0,0,2
-"Musculoskeletal",0,0,0,0,0,0,0,0
-"Infectious Disease",0,0,0,0,0,0,0,0
-"Neurologic",0,0,0,0,0,0,0,0
-"Psychiatry/Behavioral",0,0,0,0,0,0,0,0
-"Reproductive",0,0,0,0,0,0,0,0
-"Endocrine",0,0,0,0,0,0,0,0
-"EENT",0,0,0,0,0,0,0,0
-"Hematologic",0,0,0,0,0,0,0,0
-"Renal",0,0,0,0,0,0,0,0
-"Dermatologic",0,0,0,0,0,0,0,0
-"Genitourinary",0,0,0,0,0,0,0,0
-"Professional Practice",0,0,0,1,0,0,0,1
-Total,0,1,0,1,1,0,0,3
+Content category,"History Taking and Performing Physical Examination","Using Diagnostic and Laboratory Studies","Formulating the Most Likely Diagnosis","Health Maintenance, Patient Education, and Preventive Measures","Clinical Intervention","Pharmaceutical Therapeutics","Applying Foundational Scientific Concepts","No task (Prof. Practice)",Total
+"Cardiovascular System",0,0,0,0,0,0,0,0,0
+"Dermatologic System",0,0,0,0,0,0,0,0,0
+"Endocrine System",0,0,0,0,0,0,0,0,0
+"Gastrointestinal System/Nutrition",0,1,0,0,1,0,0,0,2
+"Genitourinary System",0,0,0,0,0,0,0,0,0
+"Hematologic System",0,0,0,0,0,0,0,0,0
+"Infectious Diseases",0,0,0,0,0,0,0,0,0
+"Musculoskeletal System",0,0,0,0,0,0,0,0,0
+"Neurologic System",0,0,0,0,0,0,0,0,0
+"Pulmonary System",0,0,0,0,0,0,0,0,0
+"Renal System",0,0,0,0,0,0,0,0,0
+"Reproductive System",0,0,0,0,0,0,0,0,0
+"Professional Practice",0,0,0,0,0,0,0,1,1
+Total,0,1,0,0,1,0,0,1,3

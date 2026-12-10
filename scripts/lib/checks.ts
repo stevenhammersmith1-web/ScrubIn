@@ -15,10 +15,18 @@ const HIGH_RISK_PATTERN =
 export function blueprintIndex(bp: ContentBundle['blueprint']) {
   const categoryIds = new Set([...bp.contentCategories.map((c) => c.id), bp.professionalPractice.id]);
   const topicToCategory = new Map<string, string>();
-  for (const c of bp.contentCategories) for (const t of c.topics) topicToCategory.set(t.id, c.id);
-  for (const t of bp.professionalPractice.subtopics) topicToCategory.set(t.id, bp.professionalPractice.id);
+  const inScope = new Set<string>();
+  for (const c of bp.contentCategories)
+    for (const t of c.topics) {
+      topicToCategory.set(t.id, c.id);
+      if (t.genSurg) inScope.add(t.id);
+    }
+  for (const t of bp.professionalPractice.subtopics) {
+    topicToCategory.set(t.id, bp.professionalPractice.id);
+    if (t.genSurg) inScope.add(t.id);
+  }
   const taskIds = new Set(bp.taskCategories.map((t) => t.id));
-  return { categoryIds, topicToCategory, taskIds };
+  return { categoryIds, topicToCategory, taskIds, inScope };
 }
 
 export function checkContent(
@@ -27,8 +35,13 @@ export function checkContent(
 ): CheckResult {
   const errors: string[] = [];
   const warnings: string[] = [];
-  const { blueprint: bp, targets } = b;
-  const { categoryIds, topicToCategory, taskIds } = blueprintIndex(bp);
+  const { blueprint: bp } = b;
+  const { categoryIds, topicToCategory, taskIds, inScope } = blueprintIndex(bp);
+  const profId = bp.professionalPractice.id;
+  // Everything the app teaches must sit in the general-surgery scope (genSurg: true in the blueprint).
+  const scopeCheck = (where: string, bt: string) => {
+    if (topicToCategory.has(bt) && !inScope.has(bt)) errors.push(`${where}: blueprint topic "${bt}" is outside the general-surgery scope`);
+  };
 
   // --- blueprint ---
   const allBpIds = [...categoryIds, ...topicToCategory.keys(), ...taskIds];
@@ -44,8 +57,7 @@ export function checkContent(
   } else {
     warnings.push('blueprint: not yet transcribed from the NCCPA PDF (Phase 1)');
   }
-  for (const id of targets.surgicalBlueprintTopicIds)
-    if (!topicToCategory.has(id)) errors.push(`coverage-targets: unknown surgical blueprint topic "${id}"`);
+  if (inScope.size === 0) errors.push('blueprint: no topics are marked genSurg: true');
 
   // --- ids unique per type ---
   for (const [type, ids] of [
@@ -61,14 +73,20 @@ export function checkContent(
 
   // --- topics ---
   for (const t of b.topics)
-    for (const bt of t.blueprintTopicIds)
+    for (const bt of t.blueprintTopicIds) {
       if (!topicToCategory.has(bt)) errors.push(`topic ${t.id}: unknown blueprint topic "${bt}"`);
+      scopeCheck(`topic ${t.id}`, bt);
+    }
 
   // --- questions ---
   for (const q of b.questions) {
     const where = `question ${q.id}`;
     if (!categoryIds.has(q.contentCategoryId)) errors.push(`${where}: unknown contentCategoryId "${q.contentCategoryId}"`);
-    if (!taskIds.has(q.taskCategoryId)) errors.push(`${where}: unknown taskCategoryId "${q.taskCategoryId}"`);
+    if (q.contentCategoryId === profId) {
+      if (q.taskCategoryId) errors.push(`${where}: Professional Practice questions have no task category (PDF p. 1)`);
+    } else if (!q.taskCategoryId) errors.push(`${where}: taskCategoryId is required`);
+    else if (!taskIds.has(q.taskCategoryId)) errors.push(`${where}: unknown taskCategoryId "${q.taskCategoryId}"`);
+    scopeCheck(where, q.blueprintTopicId);
     const cat = topicToCategory.get(q.blueprintTopicId);
     if (!cat) errors.push(`${where}: unknown blueprintTopicId "${q.blueprintTopicId}"`);
     else if (cat !== q.contentCategoryId)
@@ -82,8 +100,10 @@ export function checkContent(
 
   // --- orals ---
   for (const o of b.orals) {
-    for (const bt of o.blueprintTopicIds)
+    for (const bt of o.blueprintTopicIds) {
       if (!topicToCategory.has(bt)) errors.push(`oral ${o.id}: unknown blueprint topic "${bt}"`);
+      scopeCheck(`oral ${o.id}`, bt);
+    }
     for (const t of o.topicIds) if (!topicById.has(t)) errors.push(`oral ${o.id}: unknown topic "${t}"`);
   }
 

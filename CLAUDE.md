@@ -99,14 +99,20 @@ UpToDate deep link pattern (opens in the student's own logged-in session):
 `https://www.uptodate.com/contents/search?search=<encodeURIComponent(uptodateQuery)>`
 
 ### 4.1 Blueprint (`pance-2025.json`)
-- `contentCategories[]`: `{ id, name, weightPct, topics: [{ id, name, parentGroup }] }`. Covers all **14 organ systems**.
-- `taskCategories[]`: `{ id, name, weightPct }`
-- `professionalPractice`: `{ weightPct: 6, subtopics[] }`
+- `contentCategories[]`: `{ id, name, weightPct, pdfPage, topics: [{ id, name, parentGroup?, examples?, pdfPage, genSurg }] }`. All **14 organ systems**, transcribed in full.
+- `taskCategories[]`: `{ id, name, group?, weightPct, pdfPage }`
+- `professionalPractice`: `{ id: "prof", weightPct: 6, subtopics[] }` (7 sections, PDF pp. 20–21)
 - `notes`: surgical topics are about 8–10% of PANCE, and pediatric conditions about 12–15%.
 
-**Source:** NCCPA *PANCE Content Blueprint, effective January 2025* (nccpa.net). Steven will put the PDF in `/content/blueprint/source/`. **Transcribe the topic list from that PDF. Do not work from memory.** Record the PDF's page number on each topic for traceability.
+**Source:** NCCPA *PANCE Content Blueprint, effective January 2025*, saved at `/content/blueprint/source/PANCE-Blueprint-2025.pdf` (git-ignored). **Transcribed in Phase 1 (2026-12-10).** Do not edit topics from memory; re-check the PDF.
 
-Weights for reference (verify against the PDF):
+Transcription rules: a bulleted entry in the PDF is a topic and its sub-bullets are its `examples`; a heading with no bullets is itself a topic. IDs are `<category>-<name>`, with the heading added when a name repeats within a system or is generic (`gi-colorectal-obstruction`, `cv-shock-cardiogenic`).
+
+**Scope flag.** `genSurg: true` marks the topics this app teaches (general surgery, mostly GI). Everything else is transcribed for traceability only. Topic pages, questions and orals may only use in-scope topics; `npm run validate` enforces this. To widen or narrow the scope, flip `genSurg` in the JSON.
+
+**Professional Practice questions have no task category** (PDF p. 1 footnote): omit `taskCategoryId` on them. Every other question needs one.
+
+Weights (checked against PDF p. 1 in Phase 1):
 
 | Content category | % |
 |---|---|
@@ -159,7 +165,7 @@ PANCE style: a clinical vignette with **5 options and one best answer**.
   id, stem, options: [{ key: "A"…"E", text }], answer: "A"…"E",
   explanation: string,                       // why the correct answer is right
   distractorRationale: Record<"A"…"E", string>, // why each wrong option is wrong
-  contentCategoryId, blueprintTopicId, taskCategoryId,
+  contentCategoryId, blueprintTopicId, taskCategoryId?,   // no task for Professional Practice (§4.1)
   topicId, week, difficulty: 1|2|3,
   pediatric: boolean, surgical: boolean,
   tags: string[],
@@ -252,28 +258,36 @@ Each day includes:
 
 ---
 
-## 6. PANCE blueprint coverage — "hit every section"
+## 6. PANCE blueprint coverage — general surgery scope
 
-Two layers:
+Decided 2026-12-10: **the app covers general surgery topics only**, which is mostly GI plus the surgical topics in other systems. It does not try to cover the whole PANCE.
 
-1. **Surgical depth.** Every blueprint topic a surgical PA manages (biliary, colorectal, hernias, small intestine, pancreatic, GI bleeding, vascular disease, breast, thyroid/parathyroid/adrenal, skin integrity/burns, compartment syndrome, chest/rib fractures, shock, sepsis, fluids/electrolytes/acid–base, testicular torsion, Fournier gangrene, pilonidal disease, hidradenitis, etc.) gets a full topic page plus at least 4 questions.
-2. **Whole-blueprint breadth.** Each of the 14 organ systems and Professional Practice gets at least **10 questions**. Wherever possible, these are framed as **the surgical patient with a non-surgical problem**: post-op afib (CV), post-op delirium (neuro/psych), hyperglycemia in a surgical patient (endo), post-op UTI or urinary retention (GU), perioperative anemia/HIT (heme), C. difficile after antibiotics (ID), etc.
+The scope is the set of blueprint topics with `genSurg: true` (§4.1): 107 medical topics plus 4 Professional Practice sections at transcription. It follows the §5 curriculum:
+- GI (biliary, colorectal, anorectal, esophageal, gastric, GI bleeding, hepatic/portal hypertension, hernias, neoplasms, pancreatic, small intestine, obesity, refeeding)
+- vascular disease, shock, cardiac tamponade, post-op MI (CV); skin integrity/burns, soft-tissue infection, pilonidal, hidradenitis, lipoma/cyst (derm)
+- thyroid/parathyroid/adrenal, MEN, perioperative diabetes (endo); breast disorders and neoplasms, ovarian torsion, ectopic pregnancy (repro)
+- testicular torsion, Fournier gangrene, cryptorchidism, hydrocele, post-op urinary retention/UTI (GU)
+- perioperative and critical care: sepsis, C. difficile, MRSA, tetanus (ID); coagulopathy, HIT, anemia, transfusion reaction (heme); ARDS, pneumonia, pleural disease, PE (pulm); fluids, electrolytes, acid–base, AKI, rhabdomyolysis (renal); delirium, TBI, spinal cord injury (neuro); chest/rib fractures, compartment syndrome (MSK)
+- Professional Practice: legal/medical ethics, patient care and communication, PA role, risk management
+
+Every in-scope topic gets at least 4 questions; the core topics also get a full topic page.
 
 ### Coverage targets (`coverage-targets.json`)
 - **Question bank total:** ≥ 500 questions at v1.0 (build in batches; see phases)
-- **Per content category:** ≥ 10 questions, and the **final exam** distribution matches blueprint weights ± 2%
-- **Per task category:** each task area is represented, and the bank's distribution is within ± 3% of blueprint task weights
+- **Per in-scope topic:** ≥ 4 questions (`genSurgTopicMinQuestions`)
+- **Per task category:** each task area is represented, and the bank's mix (questions with a task) is within ± 3% of blueprint task weights. The **final exam's** task mix is within ± 2%.
 - **Pediatric:** 12–15% of questions
-- **Surgical:** ≥ 60% of the bank (this is a surgery rotation), while still meeting every category minimum
+- **Surgical:** ≥ 60% of the bank is a surgical condition (`surgical: true`); the rest is the perioperative medicine that is in scope
 - **Answer key balance:** each letter A–E is 16–24% of correct answers
+- `"enforce": false` until Phase 6; then set it to `true` so the build fails on gaps.
 
 ### `coverage-report.ts` must output
-- A **matrix** of content category × task category with question counts (Markdown and CSV in `/reports`)
-- A list of **blueprint topics with zero coverage**, highlighted
-- Pediatric and surgical percentages, and the answer-key letter distribution
-- A **non-zero exit code** if any minimum fails. Wire it into `npm run build` so the app can't ship with gaps.
+- A **matrix** of in-scope content category × task category with question counts (Markdown and CSV in `/reports`)
+- A list of **in-scope topics under the minimum**, with zero-coverage topics highlighted and PDF page numbers
+- Pediatric and surgical percentages, the task mix, and the answer-key letter distribution
+- A **non-zero exit code** if any minimum fails and `enforce` is true. It runs in `npm run build`.
 
-The app also has a **Blueprint** screen: an accordion of the 14 systems showing each student's % correct per category and task area, to show where they're weak.
+The app also has a **Blueprint** screen: an accordion of the in-scope systems showing each student's % correct per category and task area, to show where they're weak.
 
 ---
 
@@ -335,7 +349,7 @@ Bottom tab bar: **Today · Curriculum · Quiz · Orals · More**
 | **3. Week 2 content** | Topics for days 6–10, 120 questions, Mock Oral #1 (e.g., RUQ pain → cholangitis) | Same as above |
 | **4. Week 3 content** | Topics for days 11–15, 120 questions, Mock Oral #2 (e.g., trauma with hypotension) | Same |
 | **5. Week 4 content** | Topics for days 16–20, 120 questions, Mock Orals #3–4 (e.g., post-op day 5 fever/leak; SBO in a patient with prior surgery) | Same |
-| **6. Breadth fill** | Questions that fill every remaining blueprint gap (non-surgical systems, professional practice, peds) | `coverage-report` exits 0 |
+| **6. Gap fill** | Questions that bring every in-scope topic to its minimum and fix the task, pediatric and answer-key mix; set `enforce: true` | `coverage-report` exits 0 |
 | **7. Exams & spaced review** | Final exam generator weighted by blueprint, spaced-repetition engine, progress dashboards | Unit tests for weighting and scheduling pass |
 | **8. Reviewer workflow** | Reviewer Mode, export/apply verification, badges | Round-trip test: export → apply → statuses updated |
 | **9. Polish & ship** | Accessibility pass, single-file build, deploy to GitHub Pages, QR code to the link | Works on iOS Safari and Android Chrome, offline, add-to-home-screen |
@@ -364,3 +378,4 @@ Bottom tab bar: **Today · Curriculum · Quiz · Orals · More**
 4. **Reviewer name and initials:** still open; set in `src/app/config.ts` when known.
 5. **Local protocol notes:** yes, as the optional `localProtocol` field on topics (§4.6).
 6. **Claude for students:** none. Claude is a build tool only (§1, §8).
+7. **Scope:** general surgery topics only, mostly GI (§6). Out-of-scope blueprint topics stay in the JSON with `genSurg: false`.

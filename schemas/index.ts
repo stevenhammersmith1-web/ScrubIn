@@ -30,16 +30,23 @@ export const BlueprintTopic = z
   .object({
     id,
     name: nonEmpty,
-    parentGroup: z.string().optional(),
+    parentGroup: z.string().optional(), // the PDF heading the topic sits under
+    examples: z.array(nonEmpty).optional(), // the PDF's sub-bullets
     pdfPage: z.number().int().positive().optional(), // required once source.transcribed is true
+    genSurg: z.boolean(), // in the app's general-surgery scope (CLAUDE.md §6)
   })
   .strict();
+export type BlueprintTopic = z.infer<typeof BlueprintTopic>;
+
+const pdfPage = z.number().int().positive().optional();
 
 export const ContentCategory = z
-  .object({ id, name: nonEmpty, weightPct: z.number().min(0).max(100), topics: z.array(BlueprintTopic) })
+  .object({ id, name: nonEmpty, weightPct: z.number().min(0).max(100), pdfPage, topics: z.array(BlueprintTopic) })
   .strict();
 
-export const TaskCategory = z.object({ id, name: nonEmpty, weightPct: z.number().min(0).max(100) }).strict();
+export const TaskCategory = z
+  .object({ id, name: nonEmpty, group: z.string().optional(), weightPct: z.number().min(0).max(100), pdfPage })
+  .strict();
 
 export const Blueprint = z
   .object({
@@ -49,12 +56,14 @@ export const Blueprint = z
         effective: nonEmpty,
         file: z.string().optional(),
         transcribed: z.boolean(), // false until Phase 1 transcribes the PDF
+        transcribedOn: isoDate.optional(),
       })
       .strict(),
+    scope: z.string().optional(),
     contentCategories: z.array(ContentCategory).min(1),
     taskCategories: z.array(TaskCategory).min(1),
     professionalPractice: z
-      .object({ id, weightPct: z.number(), subtopics: z.array(BlueprintTopic) })
+      .object({ id, weightPct: z.number(), pdfPage, subtopics: z.array(BlueprintTopic) })
       .strict(),
     notes: z.array(z.string()),
   })
@@ -66,14 +75,12 @@ export const CoverageTargets = z
   .object({
     enforce: z.boolean(), // when true, coverage failures fail the build
     bankTotalMin: z.number().int(),
-    perContentCategoryMin: z.number().int(),
-    surgicalBlueprintTopicMinQuestions: z.number().int(),
-    finalExamWeightTolerancePct: z.number(),
-    taskWeightTolerancePct: z.number(),
+    genSurgTopicMinQuestions: z.number().int(), // every in-scope blueprint topic
+    finalExamTaskTolerancePct: z.number(), // final exam task mix vs blueprint task weights (Phase 7)
+    taskWeightTolerancePct: z.number(), // bank task mix vs blueprint task weights
     pediatricPct: z.object({ min: z.number(), max: z.number() }).strict(),
     surgicalPctMin: z.number(),
     answerLetterPct: z.object({ min: z.number(), max: z.number() }).strict(),
-    surgicalBlueprintTopicIds: z.array(id),
   })
   .strict();
 export type CoverageTargets = z.infer<typeof CoverageTargets>;
@@ -120,7 +127,7 @@ export const Question = z
     distractorRationale: z.partialRecord(Letter, z.string()), // one entry per wrong option
     contentCategoryId: id,
     blueprintTopicId: id,
-    taskCategoryId: id,
+    taskCategoryId: id.optional(), // required except for Professional Practice, which has no task area (PDF p. 1)
     topicId: id.optional(), // breadth questions may have no rotation topic page
     week: z.number().int().min(1).max(4),
     difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),

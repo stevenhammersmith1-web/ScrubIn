@@ -18,7 +18,7 @@
       "E": "The diagnosis is already established; repeat imaging only delays treatment."
     },
     "contentCategoryId": "gi",
-    "blueprintTopicId": "gi-sample-appendicitis",
+    "blueprintTopicId": "gi-appendicitis",
     "taskCategoryId": "clin-int",
     "topicId": "appendicitis",
     "week": 2,
@@ -53,7 +53,7 @@
       "E": "Contrast CT is accurate but carries radiation; it follows a nondiagnostic ultrasound in children."
     },
     "contentCategoryId": "gi",
-    "blueprintTopicId": "gi-sample-appendicitis",
+    "blueprintTopicId": "gi-appendicitis",
     "taskCategoryId": "dx-studies",
     "topicId": "appendicitis",
     "week": 2,

@@ -1,0 +1,64 @@
+{
+  "id": "postop-orders-pain",
+  "title": "Postoperative orders, pain control and enhanced recovery",
+  "week": 1,
+  "days": [5],
+  "blueprintTopicIds": ["prof-risk-management"],
+  "setting": ["inpatient"],
+  "pediatric": false,
+  "summary": "Postoperative orders turn the operative plan into care on the ward. A structured checklist makes sure nothing is missed: admission details, vitals, activity, nursing care, diet, fluids, medications, labs and when to call. Pain control should be multimodal: scheduled non-opioid medicines and regional or local anesthesia form the base, and opioids are added at the lowest effective dose for the shortest time. Enhanced recovery pathways bundle evidence-based steps such as early feeding, early walking, limited fluids and avoiding routine tubes and drains, which shorten recovery. Prescribe opioids at discharge thoughtfully, in small amounts, with safe storage and disposal advice.",
+  "keyPoints": [
+    "A common order checklist is ADC VAAN DISMAL: admit, diagnosis, condition, vitals, activity, allergies, nursing, diet, IV fluids, special instructions, medications, ambulation and labs.",
+    "Multimodal analgesia combines acetaminophen, NSAIDs when safe, and regional or local anesthetic techniques to reduce opioid needs.",
+    "Acetaminophen has a daily maximum, lower in patients with liver disease, heavy alcohol use or low body weight; count hidden acetaminophen in combination products.",
+    "NSAIDs are avoided or used cautiously with kidney injury, bleeding risk, peptic ulcer disease or heart failure.",
+    "In opioid-naive patients, use short-acting opioids for breakthrough pain; avoid long-acting or extended-release opioids.",
+    "Monitor for opioid-induced sedation and respiratory depression, especially with sleep apnea, older age or other sedatives.",
+    "Give a bowel regimen with scheduled opioids to prevent constipation.",
+    "Enhanced recovery includes early oral intake, early mobilization, avoiding routine nasogastric tubes and drains, and goal-directed fluids.",
+    "At discharge, prescribe the smallest opioid supply expected to be needed, check the state prescription monitoring program where required, and teach safe storage and disposal."
+  ],
+  "presentation": [
+    "Assess pain with a numeric scale and by function: can the patient breathe deeply, cough and walk?",
+    "Watch for sedation before respiratory depression; check sedation scores with opioid use",
+    "Note nausea, constipation, urinary retention and confusion as opioid adverse effects"
+  ],
+  "workup": [
+    "Review kidney and liver function before choosing NSAIDs and acetaminophen doses",
+    "Screen for opioid use disorder and chronic opioid use before surgery",
+    "Check the prescription monitoring program when prescribing controlled substances"
+  ],
+  "management": [
+    "Schedule acetaminophen and, when safe, an NSAID around the clock",
+    "Use opioids as needed for breakthrough pain at the lowest effective dose",
+    "Incentive spirometry and early ambulation to prevent pulmonary complications",
+    "Naloxone for opioid-induced respiratory depression",
+    "Consider a naloxone prescription at discharge for patients at higher risk of overdose"
+  ],
+  "complications": [
+    "Opioid-induced respiratory depression",
+    "Ileus and constipation",
+    "Urinary retention",
+    "Postoperative delirium",
+    "Persistent opioid use after surgery"
+  ],
+  "pimpQuestions": [
+    { "q": "What does 'multimodal analgesia' mean?", "a": "Combining drugs and techniques with different mechanisms (acetaminophen, NSAIDs, regional anesthesia, opioids as needed) to improve pain control and reduce opioid use." },
+    { "q": "What is the reversal agent for opioids?", "a": "Naloxone." },
+    { "q": "Name three opioid adverse effects you monitor for after surgery.", "a": "Sedation and respiratory depression, constipation or ileus, nausea, urinary retention, delirium." },
+    { "q": "Why avoid extended-release opioids in an opioid-naive postoperative patient?", "a": "They raise the risk of respiratory depression and are not meant for acute pain." },
+    { "q": "Name three elements of an enhanced recovery pathway.", "a": "Early feeding, early mobilization, multimodal analgesia, avoiding routine drains and NG tubes, goal-directed fluids." },
+    { "q": "When should you worry an NSAID is unsafe after surgery?", "a": "With acute kidney injury, active bleeding risk, peptic ulcer disease or significant heart failure." }
+  ],
+  "pearls": [
+    "Sedation comes before respiratory depression: a sleepy patient on opioids needs a closer look, not another dose.",
+    "Ask the patient what pain level lets them walk and cough; that is a better goal than zero.",
+    "Always write the bowel regimen with the opioid order."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "management of acute perioperative pain in adults",
+    "guidelineRefs": ["CDC clinical practice guideline for prescribing opioids for pain 2022", "ERAS Society guidelines", "APS/ASA guidelines on management of postoperative pain 2016"],
+    "notes": "No doses are given on purpose. The reviewer may want to add a specific acetaminophen maximum and local opioid prescribing limits."
+  }
+}

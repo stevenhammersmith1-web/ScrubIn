@@ -237,7 +237,15 @@ export const CurriculumDay = z
     quiz: z.object({ todayCount: z.number().int(), spiralCount: z.number().int() }).strict(),
     pimpCount: z.number().int(),
     verifyTask: nonEmpty.optional(), // "Verify one fact in UpToDate" task; filled in during content phases
-    exam: z.object({ id, title: nonEmpty, questionCount: z.number().int().positive() }).strict().optional(),
+    exam: z
+      .object({
+        id,
+        title: nonEmpty,
+        questionCount: z.number().int().positive(),
+        questionIds: z.array(id).optional(), // fixed question set, so every student sits the same exam
+      })
+      .strict()
+      .optional(),
     oralIds: z.array(id).optional(),
     tools: z.array(z.enum(['instruments', 'flashcards', 'sutures'])).optional(), // in-app references for the day
   })

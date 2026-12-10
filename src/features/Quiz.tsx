@@ -4,6 +4,9 @@ import { EmailProgressButton } from '../components/EmailProgress';
 import { questions, categoryName } from '../app/content';
 import { newSession, recordAnswer, saveSession, getSessions, type QuizSession } from '../lib/records';
 import type { Letter } from '../../schemas/index.ts';
+import { examDefs } from './Exam';
+import { href } from '../app/router';
+import { getExamProgress } from '../lib/exams';
 
 const pct = (c: number, t: number) => (t ? Math.round((100 * c) / t) : 0);
 
@@ -44,6 +47,17 @@ export function Quiz() {
           <p class="muted">{questions.length} questions in the bank. Explanations show after each answer.</p>
           <button class="btn" disabled={!questions.length} onClick={() => { setSession(newSession('Practice', 'practice')); setI(0); }}>Start</button>
         </Card>
+        {examDefs.length > 0 && (
+          <Card>
+            <h2>Exams (timed)</h2>
+            <p class="muted">One minute per question, explanations at the end.</p>
+            {examDefs.map((e) => (
+              <a class="btn btn-secondary tool-btn" href={href('exam', e.id)}>
+                {e.title} · {e.questionIds.length} questions{getExamProgress()?.examId === e.id ? ' · resume' : ''}
+              </a>
+            ))}
+          </Card>
+        )}
         {recent.length > 0 && (
           <Card>
             <h3>Recent scores</h3>
@@ -54,7 +68,7 @@ export function Quiz() {
         )}
         <Card>
           <h3>Coming in Phase 7</h3>
-          <p class="muted">Daily quiz, custom filters, missed questions, spaced review, weekly exams and the timed final exam.</p>
+          <p class="muted">Daily quiz, custom filters, missed questions, spaced review, and the blueprint-weighted final exam.</p>
         </Card>
       </Page>
     );

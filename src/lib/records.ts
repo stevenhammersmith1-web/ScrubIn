@@ -50,3 +50,14 @@ export const getCheckpointsSent = () => load<Record<string, string>>('checkpoint
 export function markCheckpointSent(id: string): void {
   save('checkpointsSent', { ...getCheckpointsSent(), [id]: new Date().toISOString() });
 }
+
+/** Adds a finished exam's answers to the answer log (unanswered questions are not logged). */
+export function logExamAnswers(sessionId: string, qs: readonly Question[], answers: Record<string, Letter>): void {
+  const log = getAnswers();
+  const at = new Date().toISOString();
+  for (const q of qs) {
+    const chosen = answers[q.id];
+    if (chosen) (log[q.id] ??= []).push({ at, chosen, correct: chosen === q.answer, sessionId });
+  }
+  save('answers', log);
+}

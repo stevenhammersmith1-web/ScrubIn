@@ -17,19 +17,19 @@ Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 | Infectious Diseases | · | 1 | 1 | 1 | 1 | · | · | · | 4 |
 | Musculoskeletal System | · | · | · | · | · | · | · | · | 0 |
 | Neurologic System | 1 | · | · | · | · | · | · | · | 1 |
-| Pulmonary System | · | · | 2 | · | · | 1 | · | · | 3 |
+| Pulmonary System | · | · | 2 | · | · | · | · | · | 2 |
 | Renal System | 1 | · | 2 | · | 2 | 2 | 2 | · | 9 |
 | Reproductive System | · | · | · | · | · | · | · | · | 0 |
-| Professional Practice | · | · | · | · | · | · | · | 6 | 6 |
+| Professional Practice | · | · | · | · | · | · | · | 7 | 7 |
 
 ## Mix
 
 - Pediatric: **14.3%** (target 12–15%)
 - Surgical: **66.7%** (target ≥ 60%)
 - Answer key: A 19% · B 20.6% · C 20.6% · D 20.6% · E 19% (target 16–24% each)
-- Task mix: History Taking and Performing Physical Examination 17.5% (target 17%) · Using Diagnostic and Laboratory Studies 10.5% (target 10.6%) · Formulating the Most Likely Diagnosis 17.5% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 10.5% (target 11.7%) · Clinical Intervention 17.5% (target 17%) · Pharmaceutical Therapeutics 17.5% (target 16%) · Applying Foundational Scientific Concepts 8.8% (target 8.5%)
+- Task mix: History Taking and Performing Physical Examination 17.9% (target 17%) · Using Diagnostic and Laboratory Studies 10.7% (target 10.6%) · Formulating the Most Likely Diagnosis 17.9% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 10.7% (target 11.7%) · Clinical Intervention 17.9% (target 17%) · Pharmaceutical Therapeutics 16.1% (target 16%) · Applying Foundational Scientific Concepts 8.9% (target 8.5%)
 
-## In-scope topics under 4 questions (106 of 111)
+## In-scope topics under 4 questions (105 of 111)
 
 **Cardiovascular System**
 
@@ -145,7 +145,7 @@ Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 **Pulmonary System**
 
 - ⚠️ Acute respiratory distress syndrome — 0 (`pulm-acute-respiratory-distress-syndrome`, PDF p. 14)
-- Infectious disorders › Pneumonias — 2 (`pulm-pneumonias`, PDF p. 14)
+- Infectious disorders › Pneumonias — 1 (`pulm-pneumonias`, PDF p. 14)
 - ⚠️ Pleural diseases — 0 (`pulm-pleural`, PDF p. 14)
 - Pulmonary circulation › Pulmonary embolism — 1 (`pulm-pulmonary-embolism`, PDF p. 14)
 
@@ -174,11 +174,10 @@ Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 - Legal/medical ethics — 2 (`prof-legal-medical-ethics`, PDF p. 20)
 - Patient care and communication (individual patients) — 1 (`prof-patient-care-communication`, PDF p. 20)
 - ⚠️ PA role in professional practice — 0 (`prof-pa-role`, PDF p. 20)
-- Risk management — 3 (`prof-risk-management`, PDF p. 21)
 
 ## Failed targets
 
 - bank has 63 questions; target ≥ 500
-- 106 of 111 in-scope topics have < 4 questions (81 have none)
+- 105 of 111 in-scope topics have < 4 questions (81 have none)
 
 _The final exam's task mix (± 2%) is checked by the exam generator tests (Phase 7)._

@@ -137,6 +137,16 @@ export function checkContent(
         else if (!t.days.includes(d.day)) errors.push(`curriculum day ${d.day}: topic ${tid} does not list day ${d.day} in its days`);
       }
       for (const oid of d.oralIds ?? []) if (!oralIds.has(oid)) errors.push(`curriculum day ${d.day}: unknown oral "${oid}"`);
+      const ex = d.exam;
+      if (ex?.questionIds) {
+        const known = new Set(b.questions.map((q) => q.id));
+        for (const qid of ex.questionIds) if (!known.has(qid)) errors.push(`exam ${ex.id}: unknown question "${qid}"`);
+        for (const dup of duplicates(ex.questionIds)) errors.push(`exam ${ex.id}: question "${dup}" appears twice`);
+        if (ex.questionIds.length !== ex.questionCount)
+          errors.push(`exam ${ex.id}: has ${ex.questionIds.length} questions but questionCount is ${ex.questionCount}`);
+        const late = b.questions.filter((q) => ex.questionIds!.includes(q.id) && q.week > w.week);
+        for (const q of late) errors.push(`exam ${ex.id}: question ${q.id} is from week ${q.week}, after this exam`);
+      }
     }
   }
   for (const t of b.topics)

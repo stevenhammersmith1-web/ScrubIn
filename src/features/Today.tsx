@@ -103,7 +103,12 @@ export function Today() {
           {day.exam && (
             <Card class="card-accent">
               <h3>{day.exam.title}</h3>
-              <p class="muted">{day.exam.questionCount} questions. Exam mode arrives in Phase 7.</p>
+              <p class="muted">{day.exam.questionCount} questions, timed at 1 minute each.</p>
+              {day.exam.questionIds ? (
+                <a class="btn" href={href('exam', day.exam.id)}>Start {day.exam.title}</a>
+              ) : (
+                <p class="muted small">This exam is written in a later phase.</p>
+              )}
             </Card>
           )}
           {day.verifyTask && (

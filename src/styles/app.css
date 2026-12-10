@@ -156,3 +156,14 @@ p { margin: 0.4rem 0; }
 .tool-btn { margin-bottom: 0.5rem; }
 .guide-entry { border-top: 1px solid var(--border); padding: 0.4rem 0; }
 .guide-entry summary { min-height: 44px; display: flex; align-items: center; flex-wrap: wrap; gap: 0.25rem; font-weight: 600; cursor: pointer; }
+
+/* Exams */
+.option.selected { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+.chip-warn { background: var(--warn-bg); color: var(--warn-text); border-color: var(--warn-text); }
+.exam-bar { justify-content: space-between; }
+.jump { margin-top: 1rem; }
+.jump summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+.jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 0.35rem; }
+.jump-btn { min-height: 44px; border-radius: 8px; border: 2px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
+.jump-btn.done { background: var(--accent-soft); border-color: var(--accent); }
+.jump-btn.here { outline: 3px solid var(--text); outline-offset: 1px; }

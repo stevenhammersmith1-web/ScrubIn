@@ -7,6 +7,7 @@ import { Curriculum, DayPage, TopicPage } from '../features/Curriculum';
 import { Quiz } from '../features/Quiz';
 import { Orals, OralRunner } from '../features/Orals';
 import { More } from '../features/More';
+import { ExamPage } from '../features/Exam';
 import { Instruments, InstrumentPage, Flashcards, Sutures } from '../features/Instruments';
 
 function Screen({ route }: { route: string[] }) {
@@ -16,6 +17,7 @@ function Screen({ route }: { route: string[] }) {
     case 'day': return <DayPage n={Number(arg)} />;
     case 'topic': return <TopicPage id={arg} />;
     case 'quiz': return <Quiz />;
+    case 'exam': return <ExamPage id={arg} />;
     case 'orals': return <Orals />;
     case 'oral': return <OralRunner id={arg} />;
     case 'more': return <More />;

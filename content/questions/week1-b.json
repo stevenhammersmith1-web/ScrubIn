@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "w1-preop-010",
+    "stem": "A 66-year-old woman is evaluated before elective open right hemicolectomy. She has type 2 diabetes treated with insulin and had a transient ischemic attack 3 years ago. She has no chest pain. Which of the following questions best assesses her functional capacity?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Can you climb two flights of stairs without stopping?"
+      },
+      {
+        "key": "B",
+        "text": "Do you get short of breath when lying flat?"
+      },
+      {
+        "key": "C",
+        "text": "How many pillows do you sleep on at night?"
+      },
+      {
+        "key": "D",
+        "text": "Do you have swelling in your ankles?"
+      },
+      {
+        "key": "E",
+        "text": "How far can you walk before your knees start to hurt?"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Climbing two flights of stairs corresponds to at least 4 metabolic equivalents (METs). Patients who can do this without symptoms generally need no further cardiac testing before noncardiac surgery.",
+    "distractorRationale": {
+      "B": "Orthopnea screens for heart failure; it does not measure exercise capacity.",
+      "C": "This also screens for orthopnea, not functional capacity.",
+      "D": "Edema is a sign of volume overload, not a measure of exercise tolerance.",
+      "E": "This measures joint limitation, which can hide cardiac symptoms rather than test them."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-acute-coronary-syndrome",
+    "taskCategoryId": "hp",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "preop",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation of cardiac risk prior to noncardiac surgery functional capacity",
+      "guidelineRefs": [
+        "ACC/AHA 2024 guideline for perioperative cardiovascular management for noncardiac surgery"
+      ]
+    }
+  },
+  {
+    "id": "w1-proph-005",
+    "stem": "A 58-year-old man is on postoperative day 4 after open repair of a ventral hernia. He reports aching in his right leg. Which of the following examination findings most increases the likelihood of deep venous thrombosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Calf pain with passive dorsiflexion of the foot"
+      },
+      {
+        "key": "B",
+        "text": "Calf circumference 3 cm larger than the other leg"
+      },
+      {
+        "key": "C",
+        "text": "Pitting edema of both ankles"
+      },
+      {
+        "key": "D",
+        "text": "Absent dorsalis pedis pulse on that side"
+      },
+      {
+        "key": "E",
+        "text": "Varicose veins that were present before surgery"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Unilateral calf swelling more than 3 cm compared with the other leg is one of the Wells criteria for DVT, along with localized tenderness along the deep veins and pitting edema of the symptomatic leg. Homans sign has poor accuracy.",
+    "distractorRationale": {
+      "A": "Homans sign is unreliable and is not part of validated DVT scores.",
+      "C": "Bilateral edema suggests a systemic cause such as fluid overload.",
+      "D": "An absent pulse suggests arterial disease, not venous thrombosis.",
+      "E": "Preexisting varicose veins are not a sign of acute DVT."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-deep-venous-thrombosis",
+    "taskCategoryId": "hp",
+    "topicId": "periop-prophylaxis",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "dvt",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation and diagnosis of deep vein thrombosis of the lower extremity Wells",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-007",
+    "stem": "A 30-year-old man weighing 70 kg is brought to the emergency department after a stab wound to the thigh. He lost about 1,000 mL of blood, roughly 20% of his blood volume, before bleeding was controlled with direct pressure. Which of the following findings is most likely on initial examination?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Systolic blood pressure of 70 mm Hg with cool skin"
+      },
+      {
+        "key": "B",
+        "text": "Pulse of 60/min with warm, flushed skin"
+      },
+      {
+        "key": "C",
+        "text": "Pulse of 112/min with a narrowed pulse pressure"
+      },
+      {
+        "key": "D",
+        "text": "Confusion and lethargy with a pulse of 150/min"
+      },
+      {
+        "key": "E",
+        "text": "No urine output despite a normal pulse"
+      }
+    ],
+    "answer": "C",
+    "explanation": "With a loss of about 15% to 30% of blood volume (ATLS class II), heart rate rises and pulse pressure narrows while systolic pressure is usually maintained. Tachycardia is often the earliest sign of hemorrhage.",
+    "distractorRationale": {
+      "A": "Marked hypotension appears with larger losses, above about 30% of blood volume.",
+      "B": "Bradycardia with warm skin suggests neurogenic or distributive shock, not hemorrhage.",
+      "D": "Altered mental status develops with larger losses (class III to IV).",
+      "E": "Anuria is seen with severe (class IV) hemorrhage."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-hypovolemic",
+    "taskCategoryId": "hp",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "shock",
+      "hemorrhage"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "initial management of moderate to severe hemorrhage in the adult trauma patient",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-008",
+    "stem": "A 72-year-old woman is on postoperative day 3 after open sigmoid colectomy. She has had high nasogastric tube output and has received IV fluids without potassium. Serum potassium is 2.6 mEq/L. Which of the following findings is most likely on examination?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetany with hyperactive deep tendon reflexes"
+      },
+      {
+        "key": "B",
+        "text": "A positive Chvostek sign"
+      },
+      {
+        "key": "C",
+        "text": "Pitting edema of both legs"
+      },
+      {
+        "key": "D",
+        "text": "Muscle weakness and absent bowel sounds"
+      },
+      {
+        "key": "E",
+        "text": "Confusion with a generalized seizure"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Hypokalemia impairs skeletal and smooth muscle function, causing weakness and ileus with absent or reduced bowel sounds. Severe hypokalemia also causes arrhythmias, so the ECG should be checked and potassium replaced.",
+    "distractorRationale": {
+      "A": "Tetany and hyperreflexia point to hypocalcemia or hypomagnesemia.",
+      "B": "Chvostek sign is a feature of hypocalcemia.",
+      "C": "Edema reflects volume overload, not hypokalemia.",
+      "E": "Seizures are typical of severe hyponatremia, not hypokalemia."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-electrolyte",
+    "taskCategoryId": "hp",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "electrolytes",
+      "hypokalemia"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical manifestations and treatment of hypokalemia in adults",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-preop-011",
+    "stem": "A 3-year-old boy is scheduled this morning for elective repair of a reducible umbilical hernia. His mother reports that he developed a cough and runny nose 2 days ago. Which of the following findings would most warrant postponing the operation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Clear rhinorrhea without fever"
+      },
+      {
+        "key": "B",
+        "text": "An occasional dry cough"
+      },
+      {
+        "key": "C",
+        "text": "Sneezing and watery eyes"
+      },
+      {
+        "key": "D",
+        "text": "Mild nasal congestion that clears with suction"
+      },
+      {
+        "key": "E",
+        "text": "Temperature of 38.9°C (102°F) with wheezing"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Children with upper respiratory infections have more airway events under anesthesia, but mild illness rarely requires cancellation. Fever, lower respiratory findings such as wheezing, or a child who looks ill warrants postponing an elective operation.",
+    "distractorRationale": {
+      "A": "A mild upper respiratory infection with clear discharge usually does not require cancellation.",
+      "B": "A mild dry cough alone is not a reason to postpone.",
+      "C": "These suggest allergy or a mild cold, not lower respiratory disease.",
+      "D": "Congestion that clears easily does not raise anesthetic risk significantly."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "hp",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "preop",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "anesthesia for the child with a recent upper respiratory infection",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-004",
+    "stem": "A 74-year-old man is on postoperative day 4 after open repair of a perforated duodenal ulcer. He has a new cough productive of yellow sputum. Temperature is 38.7°C (101.7°F), pulse 104/min, respiratory rate 24/min and oxygen saturation 90% on room air. Crackles are heard over the right lower lung field. Leukocyte count is 16,500/mm³. Chest radiograph shows a new right lower lobe consolidation. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hospital-acquired pneumonia"
+      },
+      {
+        "key": "B",
+        "text": "Atelectasis"
+      },
+      {
+        "key": "C",
+        "text": "Pulmonary embolism"
+      },
+      {
+        "key": "D",
+        "text": "Acute respiratory distress syndrome"
+      },
+      {
+        "key": "E",
+        "text": "Pulmonary edema from fluid overload"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Fever, purulent sputum, leukocytosis, hypoxemia and a new focal infiltrate more than 48 hours after admission define hospital-acquired pneumonia. Upper abdominal surgery, older age and limited mobility increase the risk.",
+    "distractorRationale": {
+      "B": "Atelectasis does not usually cause productive cough, fever this high and a lobar consolidation.",
+      "C": "PE causes hypoxemia and tachycardia but not productive cough with focal crackles and consolidation.",
+      "D": "ARDS causes bilateral infiltrates and severe hypoxemia, not a single lobar consolidation.",
+      "E": "Edema produces bilateral findings, not a focal lobar infiltrate with purulent sputum."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-pneumonias",
+    "taskCategoryId": "dx",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "postop-fever",
+      "pneumonia"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation and diagnostic evaluation of hospital-acquired pneumonia",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-005",
+    "stem": "A 79-year-old woman is on postoperative day 4 after open repair of an incarcerated femoral hernia. She has had an indwelling urinary catheter since surgery. Today her temperature is 38.4°C (101.1°F) and she has new suprapubic discomfort. She has no flank pain or costovertebral angle tenderness. Lungs are clear, the incision is clean, and the calves are nontender. Urinalysis shows positive leukocyte esterase, positive nitrite and many white blood cells. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Superficial incisional surgical site infection"
+      },
+      {
+        "key": "B",
+        "text": "Catheter-associated urinary tract infection"
+      },
+      {
+        "key": "C",
+        "text": "Asymptomatic bacteriuria from the catheter"
+      },
+      {
+        "key": "D",
+        "text": "Acute pyelonephritis from ascending infection"
+      },
+      {
+        "key": "E",
+        "text": "Drug fever from prophylactic antibiotics"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fever and suprapubic symptoms with pyuria in a patient with an indwelling catheter indicate catheter-associated UTI. Every catheter day raises the risk, so catheters should be removed as early as possible after surgery.",
+    "distractorRationale": {
+      "A": "The incision is clean.",
+      "C": "She has fever and suprapubic symptoms, so this is not asymptomatic.",
+      "D": "She has no flank pain or costovertebral angle tenderness.",
+      "E": "Her urinalysis and symptoms point to a urinary source."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-cystitis",
+    "taskCategoryId": "dx",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "postop-fever",
+      "uti"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "catheter-associated urinary tract infection in adults",
+      "guidelineRefs": [
+        "IDSA catheter-associated UTI guideline 2009"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-006",
+    "stem": "A 68-year-old woman is on postoperative day 6 after open cholecystectomy for gangrenous cholecystitis. She has received IV piperacillin-tazobactam for 5 days. She now has 7 watery stools in 24 hours with crampy lower abdominal pain. Temperature is 38.3°C (100.9°F). The abdomen is mildly distended and diffusely tender without peritoneal signs. Leukocyte count is 19,000/mm³. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bile acid diarrhea after cholecystectomy"
+      },
+      {
+        "key": "B",
+        "text": "Ischemic colitis"
+      },
+      {
+        "key": "C",
+        "text": "Clostridioides difficile infection"
+      },
+      {
+        "key": "D",
+        "text": "Retained common bile duct stone"
+      },
+      {
+        "key": "E",
+        "text": "Viral gastroenteritis"
+      }
+    ],
+    "answer": "C",
+    "explanation": "New diarrhea (three or more unformed stools in 24 hours) after broad-spectrum antibiotics, with fever and leukocytosis, is C. difficile infection until proven otherwise. A leukocyte count above 15,000/mm³ marks severe disease.",
+    "distractorRationale": {
+      "A": "Post-cholecystectomy diarrhea is mild and does not cause fever and marked leukocytosis.",
+      "B": "Ischemic colitis usually causes bloody diarrhea and occurs after aortic surgery or low-flow states.",
+      "D": "A retained stone causes pain, jaundice or pancreatitis, not watery diarrhea.",
+      "E": "Fever, marked leukocytosis and recent broad-spectrum antibiotics make C. difficile far more likely."
+    },
+    "contentCategoryId": "id",
+    "blueprintTopicId": "id-clostridioides-difficile-infection",
+    "taskCategoryId": "dx",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "postop-fever",
+      "c-diff"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Clostridioides difficile infection in adults clinical manifestations and diagnosis",
+      "guidelineRefs": [
+        "IDSA/SHEA C. difficile guideline 2021 update"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-proph-006",
+    "stem": "A 62-year-old woman is on postoperative day 3 after open right hemicolectomy for colon cancer. Her VTE prophylaxis was held for 2 days because of bleeding concerns. She suddenly becomes short of breath with pleuritic chest pain. Pulse is 122/min, blood pressure 108/70 mm Hg, respiratory rate 28/min and oxygen saturation 86% on room air. Lungs are clear and breath sounds are equal bilaterally. ECG shows sinus tachycardia. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atelectasis"
+      },
+      {
+        "key": "B",
+        "text": "Acute myocardial infarction"
+      },
+      {
+        "key": "C",
+        "text": "Aspiration pneumonia"
+      },
+      {
+        "key": "D",
+        "text": "Pulmonary embolism"
+      },
+      {
+        "key": "E",
+        "text": "Pneumothorax"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Sudden dyspnea, pleuritic chest pain, tachycardia and hypoxemia with clear lungs in a postoperative cancer patient whose prophylaxis was held strongly suggest pulmonary embolism. CT pulmonary angiography is the usual confirmatory test.",
+    "distractorRationale": {
+      "A": "Atelectasis does not cause sudden severe hypoxemia with pleuritic pain and clear lungs.",
+      "B": "MI is possible after surgery, but pleuritic pain and hypoxemia with clear lungs point to PE.",
+      "C": "Aspiration causes fever, crackles and an infiltrate, not sudden onset with clear lungs.",
+      "E": "Breath sounds are equal, and she has no central line or chest trauma."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-pulmonary-embolism",
+    "taskCategoryId": "dx",
+    "topicId": "periop-prophylaxis",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pe",
+      "vte"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation, evaluation, and diagnosis of the nonpregnant adult with suspected acute pulmonary embolism",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-007",
+    "stem": "A 10-year-old boy is on postoperative day 6 after laparoscopic appendectomy for perforated appendicitis. He has had fevers to 38.8°C (101.8°F) for 2 days, lower abdominal pain, frequent small loose stools and a feeling of rectal pressure. The abdomen is mildly distended and tender in the suprapubic region. The port sites are clean. Leukocyte count is 17,000/mm³. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Viral gastroenteritis"
+      },
+      {
+        "key": "B",
+        "text": "Port-site infection"
+      },
+      {
+        "key": "C",
+        "text": "Urinary tract infection"
+      },
+      {
+        "key": "D",
+        "text": "Adhesive small bowel obstruction"
+      },
+      {
+        "key": "E",
+        "text": "Pelvic abscess"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Intra-abdominal abscess is the most common complication after perforated appendicitis. A pelvic abscess irritates the rectum and bladder, causing tenesmus, small frequent stools and suprapubic pain. CT or ultrasound confirms it, and most are treated with drainage and antibiotics.",
+    "distractorRationale": {
+      "A": "Fever and leukocytosis this long after perforated appendicitis, with rectal pressure, suggest a postoperative collection.",
+      "B": "The port sites are clean.",
+      "C": "Rectal pressure and small loose stools point to a pelvic collection irritating the rectum.",
+      "D": "Obstruction causes vomiting and absent stools rather than frequent small stools and fever."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "dx",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "postop-fever",
+      "abscess",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute appendicitis in children postoperative abscess",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-preop-012",
+    "stem": "A 55-year-old man with type 2 diabetes is on postoperative day 1 after emergency laparoscopic cholecystectomy. He took his usual empagliflozin the morning of surgery. He has had little to eat or drink and reports nausea and malaise. Pulse is 108/min and respiratory rate is 26/min. Serum glucose is 182 mg/dL, sodium 138 mEq/L, chloride 102 mEq/L and bicarbonate 12 mEq/L. Serum beta-hydroxybutyrate is elevated. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Euglycemic diabetic ketoacidosis"
+      },
+      {
+        "key": "B",
+        "text": "Hyperosmolar hyperglycemic state"
+      },
+      {
+        "key": "C",
+        "text": "Lactic acidosis from metformin"
+      },
+      {
+        "key": "D",
+        "text": "Starvation ketosis"
+      },
+      {
+        "key": "E",
+        "text": "Hyperchloremic acidosis from saline"
+      }
+    ],
+    "answer": "A",
+    "explanation": "SGLT2 inhibitors can cause diabetic ketoacidosis with glucose below about 250 mg/dL, especially with fasting and surgical stress. He has an anion-gap acidosis (138 − 102 − 12 = 24) with ketones, which is why these drugs are held for at least 3 days before elective surgery.",
+    "distractorRationale": {
+      "B": "HHS requires marked hyperglycemia and hyperosmolality without significant ketoacidosis.",
+      "C": "His ketones are elevated, which points to ketoacidosis.",
+      "D": "Starvation ketosis rarely lowers bicarbonate below about 18 mEq/L.",
+      "E": "His anion gap is elevated at 24, which saline does not cause."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-diabetes-mellitus-type-2",
+    "taskCategoryId": "dx",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "diabetes",
+      "dka"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "euglycemic diabetic ketoacidosis SGLT2 inhibitors",
+      "guidelineRefs": [
+        "FDA drug safety communication on SGLT2 inhibitors 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-008",
+    "stem": "A 66-year-old man is on postoperative day 5 after sigmoid colectomy with primary anastomosis for adenocarcinoma. He has new fever to 38.8°C (101.8°F), pulse of 118/min, worsening abdominal pain and intolerance of his diet. The abdomen is distended and tender in the left lower quadrant without diffuse peritonitis. Leukocyte count is 18,200/mm³. Which of the following is the most appropriate next diagnostic study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Upright and supine abdominal radiographs"
+      },
+      {
+        "key": "B",
+        "text": "CT of the abdomen and pelvis with contrast"
+      },
+      {
+        "key": "C",
+        "text": "Flexible sigmoidoscopy to view the anastomosis"
+      },
+      {
+        "key": "D",
+        "text": "Ultrasonography of the abdomen and pelvis"
+      },
+      {
+        "key": "E",
+        "text": "Repeat leukocyte count in 24 hours"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fever, tachycardia, worsening pain and ileus around day 5 after colorectal surgery suggest anastomotic leak or abscess. CT with IV contrast, often with rectal contrast, is the best test in a stable patient; diffuse peritonitis or instability would go straight to the operating room.",
+    "distractorRationale": {
+      "A": "Free air is expected after surgery, and plain films cannot show a leak or abscess.",
+      "C": "Endoscopy and insufflation risk disrupting a fresh anastomosis.",
+      "D": "Bowel gas and the incision limit ultrasound after abdominal surgery.",
+      "E": "Waiting delays diagnosis of a possible leak in a tachycardic, febrile patient."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-neoplasms-malignant",
+    "taskCategoryId": "dx-studies",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "postop-fever",
+      "leak",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "anastomotic leak after colorectal surgery diagnosis",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fever-009",
+    "stem": "A 71-year-old man is on postoperative day 5 after open ventral hernia repair. He received cefazolin at surgery and then 4 days of oral amoxicillin-clavulanate for cellulitis near the incision. He now has 5 unformed stools in 24 hours and mild crampy abdominal pain. Temperature is 37.9°C (100.2°F). He takes no laxatives. Which of the following is the most appropriate diagnostic test?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stool culture for enteric pathogens"
+      },
+      {
+        "key": "B",
+        "text": "Stool examination for ova and parasites"
+      },
+      {
+        "key": "C",
+        "text": "Stool C. difficile toxin or nucleic acid test"
+      },
+      {
+        "key": "D",
+        "text": "CT of the abdomen and pelvis"
+      },
+      {
+        "key": "E",
+        "text": "Colonoscopy with mucosal biopsy"
+      }
+    ],
+    "answer": "C",
+    "explanation": "New, unexplained diarrhea (three or more unformed stools in 24 hours) after antibiotics, without laxatives, should be tested for C. difficile with a stool toxin or nucleic acid amplification test. Only unformed stool is tested, and test of cure is not recommended.",
+    "distractorRationale": {
+      "A": "Bacterial enteric infections rarely begin after several days in hospital.",
+      "B": "Parasites are an unlikely cause of new diarrhea after antibiotics in hospital.",
+      "D": "CT is for suspected complications such as toxic megacolon, not first-line diagnosis.",
+      "E": "Endoscopy is invasive and rarely needed; stool testing makes the diagnosis."
+    },
+    "contentCategoryId": "id",
+    "blueprintTopicId": "id-clostridioides-difficile-infection",
+    "taskCategoryId": "dx-studies",
+    "topicId": "postop-fever-wounds",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "c-diff",
+      "testing"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Clostridioides difficile infection in adults diagnosis testing",
+      "guidelineRefs": [
+        "IDSA/SHEA C. difficile guideline 2021 update"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-proph-007",
+    "stem": "A 70-year-old woman is on postoperative day 8 after open abdominal aortic aneurysm repair. She has received subcutaneous heparin since surgery. Her platelet count has fallen from 230,000/mm³ to 90,000/mm³ over 3 days. She has no bleeding, no recent transfusion and no other apparent cause. Heparin has been stopped and argatroban started. Which of the following is the most appropriate test to support the diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Peripheral smear for schistocytes"
+      },
+      {
+        "key": "B",
+        "text": "Bone marrow biopsy"
+      },
+      {
+        "key": "C",
+        "text": "Prothrombin time and INR"
+      },
+      {
+        "key": "D",
+        "text": "PF4-heparin antibody immunoassay"
+      },
+      {
+        "key": "E",
+        "text": "Fibrinogen and D-dimer levels"
+      }
+    ],
+    "answer": "D",
+    "explanation": "When the clinical probability of HIT is intermediate or high, an immunoassay for antibodies against platelet factor 4–heparin complexes is sent; a negative result makes HIT unlikely. A functional assay such as the serotonin release assay can confirm a positive result.",
+    "distractorRationale": {
+      "A": "Schistocytes suggest thrombotic microangiopathy, not HIT.",
+      "B": "HIT is a peripheral immune process; marrow examination adds nothing.",
+      "C": "PT/INR does not test for HIT antibodies.",
+      "E": "These assess DIC and are nonspecific after surgery."
+    },
+    "contentCategoryId": "heme",
+    "blueprintTopicId": "heme-thrombocytopenias",
+    "taskCategoryId": "dx-studies",
+    "topicId": "periop-prophylaxis",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "hit",
+      "testing"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation and diagnosis of heparin-induced thrombocytopenia",
+      "guidelineRefs": [
+        "ASH guidelines for heparin-induced thrombocytopenia 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-wound-002",
+    "stem": "A 45-year-old man is on postoperative day 3 after open inguinal hernia repair, and his incision is healing normally. Which of the following cell types is most important for moving the wound from the inflammatory phase to the proliferative phase of healing?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Neutrophils"
+      },
+      {
+        "key": "B",
+        "text": "Platelets"
+      },
+      {
+        "key": "C",
+        "text": "Eosinophils"
+      },
+      {
+        "key": "D",
+        "text": "Mast cells"
+      },
+      {
+        "key": "E",
+        "text": "Macrophages"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Macrophages arrive after neutrophils, clear debris and release growth factors that recruit fibroblasts and stimulate angiogenesis and collagen synthesis. Without macrophages, wounds fail to progress to the proliferative phase.",
+    "distractorRationale": {
+      "A": "Neutrophils dominate the first 1 to 2 days and clear bacteria, but wounds can heal without them.",
+      "B": "Platelets start hemostasis and release early growth factors but do not direct the later phases.",
+      "C": "Eosinophils play little role in normal wound healing.",
+      "D": "Mast cells release histamine early but do not coordinate tissue repair."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-lacerations",
+    "taskCategoryId": "sci",
+    "topicId": "wound-closure",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "wound-healing",
+      "science"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "basic principles of wound healing",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-009",
+    "stem": "A 50-year-old woman is on postoperative day 1 after open cholecystectomy. Her urine output is about 0.5 mL/kg/h with normal blood pressure and pulse. Urine osmolality is 650 mOsm/kg and urine sodium is 12 mEq/L. Which of the following hormonal responses to surgery best explains these findings?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increased ADH and aldosterone release"
+      },
+      {
+        "key": "B",
+        "text": "Decreased cortisol and catecholamine release"
+      },
+      {
+        "key": "C",
+        "text": "Increased atrial natriuretic peptide release"
+      },
+      {
+        "key": "D",
+        "text": "Decreased renin and angiotensin II release"
+      },
+      {
+        "key": "E",
+        "text": "Increased insulin release and sensitivity"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The stress response to surgery raises antidiuretic hormone, which concentrates the urine and retains water, and activates renin-angiotensin-aldosterone, which retains sodium (low urine sodium). This is why urine output often falls modestly in the first postoperative day.",
+    "distractorRationale": {
+      "B": "Surgical stress increases cortisol and catecholamines.",
+      "C": "ANP promotes sodium and water excretion, the opposite of these findings.",
+      "D": "The renin-angiotensin system is activated after surgery.",
+      "E": "Surgery causes insulin resistance, and insulin does not concentrate urine."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-fluid-imbalances",
+    "taskCategoryId": "sci",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "physiology",
+      "fluids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "physiologic response to surgery antidiuretic hormone aldosterone",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-proph-008",
+    "stem": "A 60-year-old man begins subcutaneous enoxaparin for VTE prophylaxis after open sigmoid colectomy. Which of the following best describes how enoxaparin prevents clot formation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It directly binds and inhibits thrombin"
+      },
+      {
+        "key": "B",
+        "text": "It enhances antithrombin, mainly against factor Xa"
+      },
+      {
+        "key": "C",
+        "text": "It blocks synthesis of vitamin K-dependent factors"
+      },
+      {
+        "key": "D",
+        "text": "It irreversibly inhibits platelet cyclooxygenase"
+      },
+      {
+        "key": "E",
+        "text": "It blocks the platelet P2Y12 ADP receptor"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Low-molecular-weight heparins bind antithrombin and accelerate its inactivation of factor Xa, with less effect on thrombin than unfractionated heparin. They are cleared by the kidneys, so doses are adjusted in severe kidney disease.",
+    "distractorRationale": {
+      "A": "This describes direct thrombin inhibitors such as argatroban and dabigatran.",
+      "C": "This describes warfarin.",
+      "D": "This describes aspirin.",
+      "E": "This describes clopidogrel and related drugs."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-deep-venous-thrombosis",
+    "taskCategoryId": "sci",
+    "topicId": "periop-prophylaxis",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "anticoagulation",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "heparin and LMW heparin dosing and adverse effects mechanism"
+    }
+  },
+  {
+    "id": "w1-preop-013",
+    "stem": "A 52-year-old man who smokes one pack of cigarettes daily is scheduled for elective open ventral hernia repair in 6 weeks. He asks whether quitting now is worthwhile. Which of the following is the most accurate counseling?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quitting helps only if he stops a year before"
+      },
+      {
+        "key": "B",
+        "text": "Quitting shortly before surgery raises lung risk"
+      },
+      {
+        "key": "C",
+        "text": "Quitting now lowers wound and lung complications"
+      },
+      {
+        "key": "D",
+        "text": "Switching to cigars will lower his risk"
+      },
+      {
+        "key": "E",
+        "text": "Quitting the morning of surgery is enough"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Smoking impairs wound healing and raises wound infection, hernia recurrence and pulmonary complications. Quitting at least 4 weeks before surgery reduces these risks, and surgeons often require it before elective hernia repair.",
+    "distractorRationale": {
+      "A": "Benefits begin within weeks; a year is not required.",
+      "B": "This old concern has not been supported; quitting at any time helps.",
+      "D": "Cigars still deliver nicotine and carbon monoxide.",
+      "E": "One day reduces carbon monoxide but not wound or lung complications."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "health-maint",
+    "topicId": "preop-assessment",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "preop",
+      "smoking",
+      "prevention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "smoking cessation before surgery"
+    }
+  },
+  {
+    "id": "w1-wound-003",
+    "stem": "A 6-year-old girl is brought to the emergency department after stepping on a rusty nail in a barn. She has a puncture wound on the sole of the foot contaminated with dirt. She completed her 5-dose DTaP series at age 4 years. Which of the following is the most appropriate tetanus prophylaxis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tdap vaccine now"
+      },
+      {
+        "key": "B",
+        "text": "DTaP vaccine and tetanus immune globulin"
+      },
+      {
+        "key": "C",
+        "text": "Tetanus immune globulin alone"
+      },
+      {
+        "key": "D",
+        "text": "No tetanus vaccine or immune globulin"
+      },
+      {
+        "key": "E",
+        "text": "DTaP vaccine now"
+      }
+    ],
+    "answer": "D",
+    "explanation": "For contaminated wounds, a tetanus booster is given if 5 or more years have passed since the last dose; for clean minor wounds, if 10 or more years. Tetanus immune globulin is added only when the patient has had fewer than 3 doses or the history is unknown.",
+    "distractorRationale": {
+      "A": "Her last dose was 2 years ago, less than the 5-year threshold for dirty wounds.",
+      "B": "Immune globulin is only for those with fewer than 3 doses or unknown history.",
+      "C": "She is fully immunized, so passive immunization is not needed.",
+      "E": "A booster is not due; her last dose was 2 years ago."
+    },
+    "contentCategoryId": "id",
+    "blueprintTopicId": "id-tetanus",
+    "taskCategoryId": "health-maint",
+    "topicId": "wound-closure",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "tetanus",
+      "pediatric",
+      "prevention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "tetanus prophylaxis wound management",
+      "guidelineRefs": [
+        "CDC tetanus prophylaxis in wound management"
+      ]
+    }
+  },
+  {
+    "id": "w1-fluid-010",
+    "stem": "A 47-year-old woman is in the recovery unit 3 hours after laparoscopic cholecystectomy. Her pulse has risen to 128/min and her blood pressure has fallen to 84/50 mm Hg despite 2 L of lactated Ringer solution. Her abdomen is increasingly distended and tender. Hemoglobin is 8.1 g/dL, compared with 13.2 g/dL before surgery. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continue crystalloid boluses and observe"
+      },
+      {
+        "key": "B",
+        "text": "CT angiography of the abdomen"
+      },
+      {
+        "key": "C",
+        "text": "Start norepinephrine and observe in the ICU"
+      },
+      {
+        "key": "D",
+        "text": "Transfuse and recheck hemoglobin in 6 hours"
+      },
+      {
+        "key": "E",
+        "text": "Transfuse and return to the operating room"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Hypotension unresponsive to fluid, abdominal distension and a falling hemoglobin early after surgery indicate ongoing intra-abdominal hemorrhage. She needs blood products and prompt return to the operating room to control the bleeding.",
+    "distractorRationale": {
+      "A": "More crystalloid dilutes clotting factors and does not stop bleeding.",
+      "B": "An unstable patient should not go to the CT scanner.",
+      "C": "Vasopressors do not treat hemorrhagic shock and delay definitive control.",
+      "D": "Ongoing hemorrhage with instability needs source control now, not observation."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-hypovolemic",
+    "taskCategoryId": "clin-int",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hemorrhage",
+      "shock"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "postoperative hemorrhage after laparoscopic cholecystectomy",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-wound-004",
+    "stem": "A 40-year-old farmer comes to the emergency department 20 hours after cutting his lower leg on farm machinery. The 6-cm laceration has ragged edges and is heavily contaminated with soil and manure. There is no exposed bone or tendon, and distal neurovascular function is intact. His tetanus immunization is up to date. After irrigation and debridement, which of the following is the most appropriate wound management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leave open, then consider delayed primary closure"
+      },
+      {
+        "key": "B",
+        "text": "Primary closure with simple interrupted sutures"
+      },
+      {
+        "key": "C",
+        "text": "Primary closure with skin staples"
+      },
+      {
+        "key": "D",
+        "text": "Tissue adhesive closure"
+      },
+      {
+        "key": "E",
+        "text": "Primary closure with a subcuticular suture"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Wounds that are heavily contaminated or presenting late carry a high infection risk if closed. They are irrigated, debrided and left open with dressings, then closed in a few days if clean (delayed primary closure) or allowed to heal by secondary intention.",
+    "distractorRationale": {
+      "B": "Closing a heavily contaminated, delayed wound traps bacteria and risks infection.",
+      "C": "The closure method does not change the infection risk of closing a dirty wound.",
+      "D": "Adhesive is for small, clean, low-tension wounds.",
+      "E": "A contaminated wound should not be closed primarily by any technique."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-lacerations",
+    "taskCategoryId": "clin-int",
+    "topicId": "wound-closure",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "laceration",
+      "wound"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "closure of skin wounds with sutures contaminated wound delayed primary closure",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-or-002",
+    "stem": "A 38-year-old man is in the preoperative area before laparoscopic inguinal hernia repair. He has dense hair on the lower abdomen over the planned port sites. Which of the following is the most appropriate approach to hair removal?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Shave the abdomen with a razor the night before"
+      },
+      {
+        "key": "B",
+        "text": "Clip the hair just before surgery if needed"
+      },
+      {
+        "key": "C",
+        "text": "Shave with a razor in the operating room"
+      },
+      {
+        "key": "D",
+        "text": "Have the patient shave at home that morning"
+      },
+      {
+        "key": "E",
+        "text": "Shave only the umbilical port site with a razor"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Hair should be left in place unless it interferes with the operation. If it must be removed, it is clipped, not shaved, as close to surgery as possible, because razors cause microscopic cuts that increase surgical site infection.",
+    "distractorRationale": {
+      "A": "Razors cause small skin cuts that become colonized overnight, raising infection risk.",
+      "C": "Razor shaving raises infection risk whenever it is done.",
+      "D": "Home razor shaving has the same infection risk.",
+      "E": "Any razor use increases SSI risk; clippers should be used."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-infectious-bacterial",
+    "taskCategoryId": "clin-int",
+    "topicId": "or-sterile-technique",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sterile-technique",
+      "ssi"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "preoperative hair removal surgical site infection prevention",
+      "guidelineRefs": [
+        "CDC guideline for prevention of surgical site infection 2017",
+        "WHO global guidelines for prevention of surgical site infection 2018"
+      ]
+    }
+  },
+  {
+    "id": "w1-pain-001",
+    "stem": "A 64-year-old man is on postoperative day 1 after laparoscopic right colectomy. His pain is controlled with scheduled acetaminophen and as-needed oxycodone, and the team wants to add an NSAID to reduce opioid use. Serum creatinine is 0.8 mg/dL. Which of the following findings in his history most strongly argues against giving ketorolac?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hypertension controlled with amlodipine"
+      },
+      {
+        "key": "B",
+        "text": "Allergy to sulfonamide antibiotics"
+      },
+      {
+        "key": "C",
+        "text": "Bleeding duodenal ulcer treated 3 months ago"
+      },
+      {
+        "key": "D",
+        "text": "Type 2 diabetes treated with metformin"
+      },
+      {
+        "key": "E",
+        "text": "Gout controlled with allopurinol"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Ketorolac inhibits prostaglandin synthesis and platelet function, raising the risk of GI bleeding, especially with a recent peptic ulcer. Other reasons to avoid it include acute kidney injury, active bleeding risk and significant heart failure.",
+    "distractorRationale": {
+      "A": "Controlled hypertension is not a contraindication to a short NSAID course.",
+      "B": "Sulfonamide allergy does not cross-react with ketorolac.",
+      "D": "Diabetes alone, with normal kidney function, does not preclude short-term NSAIDs.",
+      "E": "Gout is not a contraindication; NSAIDs are used to treat gout flares."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "pharm",
+    "topicId": "postop-orders-pain",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "analgesia",
+      "nsaids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "nonselective NSAIDs overview of adverse effects ketorolac",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-fluid-011",
+    "stem": "A 59-year-old woman is on postoperative day 4 after small bowel resection. Despite 80 mEq of IV potassium chloride over 2 days, her serum potassium remains 3.0 mEq/L. Serum magnesium is 1.1 mg/dL. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Double the IV potassium chloride rate"
+      },
+      {
+        "key": "B",
+        "text": "Add spironolactone"
+      },
+      {
+        "key": "C",
+        "text": "Switch to oral potassium citrate"
+      },
+      {
+        "key": "D",
+        "text": "Give IV magnesium sulfate"
+      },
+      {
+        "key": "E",
+        "text": "Start a loop diuretic"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Magnesium deficiency increases renal potassium wasting, so hypokalemia will not correct until magnesium is replaced. Low magnesium is common after bowel surgery, with high GI losses and with some medications.",
+    "distractorRationale": {
+      "A": "Faster IV potassium risks arrhythmias and won't correct the cause of ongoing loss.",
+      "B": "Spironolactone is not a treatment for acute postoperative hypokalemia.",
+      "C": "Changing the potassium salt does not address the magnesium deficit.",
+      "E": "Loop diuretics increase potassium and magnesium loss."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-electrolyte",
+    "taskCategoryId": "pharm",
+    "topicId": "fluids-electrolytes",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "electrolytes",
+      "magnesium"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hypomagnesemia causes and treatment refractory hypokalemia",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-or-003",
+    "stem": "During the time-out for a 54-year-old woman scheduled for left inguinal hernia repair, the circulator reads the consent form aloud: left inguinal hernia repair. The physician assistant student notices that the site marking on the patient's skin is on the right groin. The surgeon has already picked up the scalpel. Which of the following is the most appropriate action?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Say nothing, since the surgeon examined the patient"
+      },
+      {
+        "key": "B",
+        "text": "Mention it to the surgeon after the case"
+      },
+      {
+        "key": "C",
+        "text": "Quietly tell the circulator after the incision"
+      },
+      {
+        "key": "D",
+        "text": "Mark the left side to match the consent"
+      },
+      {
+        "key": "E",
+        "text": "Speak up immediately so the team stops to resolve it"
+      }
+    ],
+    "answer": "E",
+    "explanation": "The time-out exists so any team member can stop the case when identity, procedure, site or side don't match. The student should speak up at once; the team then rechecks the consent, records and patient before anyone makes an incision.",
+    "distractorRationale": {
+      "A": "Wrong-site surgery happens when team members assume someone else checked.",
+      "B": "After the incision is too late to prevent a wrong-site operation.",
+      "C": "The discrepancy must be resolved before incision.",
+      "D": "Changing the marking without verification could cause the error the time-out exists to prevent."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-risk-management",
+    "topicId": "or-sterile-technique",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "patient-safety",
+      "time-out"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "patient safety in the operating room universal protocol wrong-site surgery",
+      "guidelineRefs": [
+        "Joint Commission Universal Protocol",
+        "WHO Surgical Safety Checklist"
+      ]
+    }
+  }
+]

@@ -1,15 +1,15 @@
 Content category,"History Taking and Performing Physical Examination","Using Diagnostic and Laboratory Studies","Formulating the Most Likely Diagnosis","Health Maintenance, Patient Education, and Preventive Measures","Clinical Intervention","Pharmaceutical Therapeutics","Applying Foundational Scientific Concepts","No task (Prof. Practice)",Total
-"Cardiovascular System",1,1,0,1,1,1,0,0,5
-"Dermatologic System",0,0,1,0,2,1,0,0,4
-"Endocrine System",0,0,0,0,0,2,0,0,2
-"Gastrointestinal System/Nutrition",0,2,0,2,1,0,0,0,5
-"Genitourinary System",0,0,0,0,0,0,0,0,0
-"Hematologic System",1,0,0,0,0,1,0,0,2
-"Infectious Diseases",0,0,0,0,1,0,0,0,1
+"Cardiovascular System",4,1,0,1,2,1,1,0,10
+"Dermatologic System",0,0,1,0,4,1,1,0,7
+"Endocrine System",0,0,1,0,0,2,0,0,3
+"Gastrointestinal System/Nutrition",1,3,1,3,1,1,0,0,10
+"Genitourinary System",0,0,1,0,0,0,0,0,1
+"Hematologic System",1,1,0,0,0,1,0,0,3
+"Infectious Diseases",0,1,1,1,1,0,0,0,4
 "Musculoskeletal System",0,0,0,0,0,0,0,0,0
 "Neurologic System",0,0,0,0,0,0,0,0,0
-"Pulmonary System",0,0,0,0,0,0,0,0,0
-"Renal System",0,0,2,0,2,1,1,0,6
+"Pulmonary System",0,0,2,0,0,0,0,0,2
+"Renal System",1,0,2,0,2,2,2,0,9
 "Reproductive System",0,0,0,0,0,0,0,0,0
-"Professional Practice",0,0,0,0,0,0,0,3,3
-Total,2,3,3,3,7,6,1,3,28
+"Professional Practice",0,0,0,0,0,0,0,4,4
+Total,7,6,9,5,10,8,4,4,53

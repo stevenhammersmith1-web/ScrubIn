@@ -1161,8 +1161,7 @@
       "uptodateQuery": "evaluation of cardiac risk prior to noncardiac surgery",
       "guidelineRefs": [
         "ACC/AHA 2024 guideline for perioperative cardiovascular management for noncardiac surgery"
-      ],
-      "highRisk": true
+      ]
     }
   },
   {

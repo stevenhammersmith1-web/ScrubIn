@@ -3,6 +3,7 @@ import { useSettings, updateSettings, reloadSettings, type Settings } from '../a
 import { exportAll, importAll, resetAll } from '../lib/storage';
 import { instruments, instrumentSvg, blueprint } from '../app/content';
 import { href } from '../app/router';
+import { EmailProgressButton } from '../components/EmailProgress';
 import { APP_NAME } from '../app/config';
 
 function download(name: string, text: string) {
@@ -19,6 +20,14 @@ export function More() {
     <Page title="More">
       <Card>
         <h2>Settings</h2>
+        <label class="field">
+          Your name
+          <input value={s.studentName} autocomplete="name" onChange={(e) => updateSettings({ studentName: e.currentTarget.value.trim() })} />
+        </label>
+        <label class="field">
+          Preceptor email
+          <input type="email" value={s.preceptorEmail} onChange={(e) => updateSettings({ preceptorEmail: e.currentTarget.value.trim() })} />
+        </label>
         <label class="field">
           Rotation start date
           <input type="date" value={s.startDate ?? ''} onChange={(e) => updateSettings({ startDate: e.currentTarget.value || null })} />
@@ -44,6 +53,12 @@ export function More() {
       <Card>
         <h2><a href={href('instruments')}>Instrument library</a></h2>
         <p class="muted">{instruments.length} instruments</p>
+      </Card>
+
+      <Card>
+        <h2>Send progress</h2>
+        <p class="muted">Emails your name, quiz and exam scores, and % correct by system. The app also reminds you at the end of each week.</p>
+        <EmailProgressButton />
       </Card>
 
       <Card>

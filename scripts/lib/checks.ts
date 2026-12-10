@@ -92,6 +92,16 @@ export function checkContent(
     else if (cat !== q.contentCategoryId)
       errors.push(`${where}: blueprint topic "${q.blueprintTopicId}" belongs to "${cat}", not "${q.contentCategoryId}"`);
     if (q.topicId && !topicById.has(q.topicId)) errors.push(`${where}: unknown topicId "${q.topicId}"`);
+    // PANCE / board item-writing style (CLAUDE.md §4.3)
+    if (!q.stem.trim().endsWith('?')) errors.push(`${where}: stem must end with a lead-in question ("Which of the following…?")`);
+    if (!/\b\d+-(year|month|week|day)-old\b/.test(q.stem)) warnings.push(`${where}: vignette gives no age ("a 45-year-old…")`);
+    for (const o of q.options)
+      if (/\b(always|never)\b/i.test(o.text)) warnings.push(`${where}: option ${o.key} uses an absolute ("always"/"never"), a testwise cue`);
+    const lens = q.options.map((o) => o.text.length);
+    const correctLen = q.options.find((o) => o.key === q.answer)!.text.length;
+    const othersMean = (lens.reduce((a, b) => a + b, 0) - correctLen) / 4;
+    if (correctLen === Math.max(...lens) && correctLen > 1.6 * othersMean)
+      warnings.push(`${where}: the correct option is much longer than the others, a testwise cue`);
     const texts = q.options.map((o) => o.text.trim().toLowerCase());
     if (new Set(texts).size !== texts.length) errors.push(`${where}: duplicate option text`);
     if (q.distractorRationale[q.answer]?.trim())

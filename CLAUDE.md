@@ -22,7 +22,7 @@ All content is anchored to **UpToDate** as the source of truth.
 
 ### Non-negotiables
 - **No PHI, ever.** The app stores nothing about patients and has no free-text fields meant for patient details.
-- **No backend in v1.** It's a static site. Progress lives on the device (localStorage, wrapped in try/catch) and can be exported or imported as JSON.
+- **No backend in v1.** It's a static site. Progress lives on the device (localStorage, wrapped in try/catch) and can be exported or imported as JSON. Progress reaches the preceptor by email: the app opens the student's own mail app with a filled-in `mailto:` summary, and the student presses Send.
 - **No AI in the app.** No calls to Claude or any other AI service, no API keys, no copy-a-prompt features. Claude Code writes the content at build time; the shipped app is self-contained.
 - **No scraped or copied licensed content.** Never paste UpToDate text, figures or images into the repo. UpToDate is linked to, not copied. All prose is written originally.
 - **No copyrighted images.** Draw instrument illustrations as original SVG, or use photos the owner supplies in `/content/media/`.
@@ -178,6 +178,12 @@ Writing rules:
 - Use generic drug names only, and give lab values with units.
 - Options are homogeneous (all diagnoses, all drugs, etc.).
 - Spread correct answers roughly evenly across A–E. The coverage script checks this.
+- Write in the style of NCCPA/NBME board items; never copy real PANCE or practice-exam items. `npm run validate` enforces or warns on:
+  - error: the stem must end with a lead-in question ("…?")
+  - warning: the vignette gives no age ("a 45-year-old…")
+  - warning: an option uses "always"/"never"
+  - warning: the correct option is much longer than the others (a testwise cue)
+- Prefer lead-ins that ask for a decision: "most likely diagnosis", "most appropriate next step in management", "most appropriate pharmacotherapy", "most likely to confirm the diagnosis", "underlying mechanism".
 
 ### 4.4 Mock oral case (`/content/orals/*.json`)
 ```ts
@@ -320,7 +326,7 @@ Bottom tab bar: **Today · Curriculum · Quiz · Orals · More**
 - **Curriculum:** weeks → days → topic pages (summary, key points, presentation/workup/management/complications, pimp questions in flip cards, pearls, "Open in UpToDate").
 - **Quiz:**
   - modes: *Daily*, *Custom* (filter by system/task/topic/week/difficulty), *Missed questions*, *Spaced review*, *Weekly exam*, *Final exam*
-  - tutor mode (explanations shown immediately) vs exam mode (timed, explanations at the end; final exam about 72 s per question, the PANCE pace)
+  - tutor mode (explanations shown immediately) vs exam mode (timed, explanations at the end; final exam 60 s per question, the PANCE pace: 5 blocks of 60 questions, 60 minutes each)
   - on review, show the explanation and the rationale for every wrong option
 - **Orals:**
   - stage-by-stage case runner with a "Request data" button to reveal labs/imaging
@@ -329,7 +335,13 @@ Bottom tab bar: **Today · Curriculum · Quiz · Orals · More**
   - a score summary and debrief
 - **Instruments:** a browsable library plus flashcard quiz (name ↔ picture ↔ use)
 - **Progress:** % correct overall, by content category, by task category, by week; the blueprint heat map; exam history; **Export results** (JSON and a printable summary page) for the preceptor
-- **More:** settings (start date, theme, text size), disclaimer, about/sources, data import/export, reset
+- **More:** settings (student name, preceptor email, start date, theme, text size), **Email progress to preceptor**, disclaimer, about/sources, data import/export, reset
+
+### Student name and progress emails (added 2026-12-10)
+- The welcome screen asks for the student's name and start date; the name goes on every report.
+- **Email progress:** builds a plain-text summary and opens the student's mail app via `mailto:`. It contains the name, rotation day, % correct on first try overall and by system, and the last 15 quiz/exam scores. No backend, nothing is sent automatically.
+- **Checkpoints:** on days 5, 10, 15 and 20, Today shows a card prompting the student to send progress until they tap it. The end-of-quiz screen also offers to email the score.
+- The preceptor address is `PRECEPTOR_EMAIL` in `src/app/config.ts` (public once deployed) or typed by the student in Settings.
 
 ### UX requirements
 - Tap targets ≥ 44 px, readable at arm's length (base font 17 px), one-handed use

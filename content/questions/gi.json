@@ -3,11 +3,26 @@
     "id": "gi-appy-001",
     "stem": "A 24-year-old man comes to the emergency department with 18 hours of abdominal pain that began around the umbilicus and is now in the right lower quadrant. He has anorexia and has vomited once. Temperature is 38.1°C (100.6°F), pulse 98/min, blood pressure 128/76 mm Hg. He has focal tenderness and guarding in the right lower quadrant without diffuse rigidity. Leukocyte count is 14,200/mm³. CT of the abdomen and pelvis with IV contrast shows a dilated, thick-walled appendix with periappendiceal fat stranding and no abscess or free air. Which of the following is the most appropriate next step in management?",
     "options": [
-      { "key": "A", "text": "Colonoscopy" },
-      { "key": "B", "text": "Laparoscopic appendectomy after IV antibiotics" },
-      { "key": "C", "text": "Percutaneous drainage" },
-      { "key": "D", "text": "Discharge with oral analgesics and follow-up in 48 hours" },
-      { "key": "E", "text": "Repeat CT in 24 hours" }
+      {
+        "key": "A",
+        "text": "Colonoscopy"
+      },
+      {
+        "key": "B",
+        "text": "Laparoscopic appendectomy after IV antibiotics"
+      },
+      {
+        "key": "C",
+        "text": "Percutaneous drainage"
+      },
+      {
+        "key": "D",
+        "text": "Discharge with oral analgesics and follow-up in 48 hours"
+      },
+      {
+        "key": "E",
+        "text": "Repeat CT in 24 hours"
+      }
     ],
     "answer": "B",
     "explanation": "This is uncomplicated acute appendicitis confirmed on CT. The standard treatment is IV antibiotics before incision followed by laparoscopic appendectomy. Delay increases the risk of perforation.",
@@ -25,11 +40,17 @@
     "difficulty": 1,
     "pediatric": false,
     "surgical": true,
-    "tags": ["sample", "appendicitis", "acute-abdomen"],
+    "tags": [
+      "sample",
+      "appendicitis",
+      "acute-abdomen"
+    ],
     "verification": {
       "status": "needs_review",
       "uptodateQuery": "acute appendicitis in adults management",
-      "guidelineRefs": ["WSES Jerusalem guidelines 2020"],
+      "guidelineRefs": [
+        "WSES Jerusalem guidelines 2020"
+      ],
       "highRisk": true,
       "notes": "Phase 0 sample. highRisk because it states vital signs and a leukocyte count."
     }
@@ -38,11 +59,26 @@
     "id": "gi-appy-002",
     "stem": "A 7-year-old girl is brought to the emergency department by her father because of 1 day of abdominal pain, decreased appetite and one episode of vomiting. The pain started near her umbilicus and now hurts most in the right lower quadrant, and it is worse when she hops. Temperature is 38.0°C (100.4°F), pulse 112/min. She has right lower quadrant tenderness with voluntary guarding. Leukocyte count is 13,500/mm³; urinalysis is normal. Which of the following is the most appropriate initial imaging study?",
     "options": [
-      { "key": "A", "text": "Abdominal radiograph" },
-      { "key": "B", "text": "CT of the abdomen and pelvis without contrast" },
-      { "key": "C", "text": "MRI of the abdomen and pelvis" },
-      { "key": "D", "text": "Graded-compression ultrasound of the right lower quadrant" },
-      { "key": "E", "text": "CT of the abdomen and pelvis with IV contrast" }
+      {
+        "key": "A",
+        "text": "Plain abdominal radiograph, two views"
+      },
+      {
+        "key": "B",
+        "text": "CT of the abdomen and pelvis without contrast"
+      },
+      {
+        "key": "C",
+        "text": "MRI of the abdomen and pelvis without contrast"
+      },
+      {
+        "key": "D",
+        "text": "Ultrasound of the right lower quadrant"
+      },
+      {
+        "key": "E",
+        "text": "CT of the abdomen and pelvis with IV contrast"
+      }
     ],
     "answer": "D",
     "explanation": "In children with suspected appendicitis, ultrasound is the first imaging test because it avoids ionizing radiation and is accurate in experienced hands. CT or MRI is reserved for a nondiagnostic ultrasound when doubt remains.",
@@ -60,11 +96,18 @@
     "difficulty": 1,
     "pediatric": true,
     "surgical": true,
-    "tags": ["sample", "appendicitis", "pediatric", "imaging"],
+    "tags": [
+      "sample",
+      "appendicitis",
+      "pediatric",
+      "imaging"
+    ],
     "verification": {
       "status": "needs_review",
       "uptodateQuery": "acute appendicitis in children diagnostic imaging",
-      "guidelineRefs": ["ACR Appropriateness Criteria: right lower quadrant pain"],
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria: right lower quadrant pain"
+      ],
       "highRisk": true,
       "notes": "Phase 0 sample."
     }

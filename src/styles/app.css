@@ -135,3 +135,6 @@ p { margin: 0.4rem 0; }
 .tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.1rem; min-height: 44px; font-size: 0.75rem; text-decoration: none; color: var(--muted); }
 .tabbar a.active { color: var(--accent); font-weight: 700; }
 .tab-icon { font-size: 1.3rem; line-height: 1; }
+.small { font-size: 0.85rem; }
+.email-setup { border-top: 1px solid var(--border); margin-top: 0.5rem; padding-top: 0.5rem; }
+.score { font-size: 2rem; font-weight: 700; margin: 0.2rem 0; }

@@ -18,6 +18,7 @@ const svgs = import.meta.glob('../../content/instruments/svg/*.svg', { eager: tr
 export const instrumentSvg = (file: string) => svgs[`../../content/instruments/svg/${file}`];
 
 export const topicById = new Map(topics.map((t) => [t.id, t]));
+export const questionById = new Map(questions.map((q) => [q.id, q]));
 export const oralById = new Map(orals.map((o) => [o.id, o]));
 export const allDays = curriculum.flatMap((w) => w.days);
 export const dayByNumber = new Map(allDays.map((d) => [d.day, d]));

@@ -5,15 +5,15 @@
     "options": [
       {
         "key": "A",
-        "text": "Proceed with surgery because the consent form is already signed"
+        "text": "Proceed because the consent form is already signed"
       },
       {
         "key": "B",
-        "text": "Ask her family to decide on her behalf"
+        "text": "Ask her family to make the decision for her"
       },
       {
         "key": "C",
-        "text": "Have the surgeon discuss the indications, risks, benefits and alternatives again before proceeding"
+        "text": "Have the surgeon review the indications and alternatives again"
       },
       {
         "key": "D",
@@ -21,7 +21,7 @@
       },
       {
         "key": "E",
-        "text": "Give a sedative to reduce her anxiety and then proceed"
+        "text": "Give a sedative for her anxiety and then proceed"
       }
     ],
     "answer": "C",

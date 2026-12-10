@@ -3,6 +3,9 @@ import { useSettings, updateSettings } from '../app/settings';
 import { parseLocalDate, rotationDay, TOTAL_DAYS, toIsoDate } from '../lib/rotation';
 import { dayByNumber, topicById } from '../app/content';
 import { href } from '../app/router';
+import { EmailProgressButton } from '../components/EmailProgress';
+import { CHECKPOINTS } from '../lib/progress';
+import { getCheckpointsSent } from '../lib/records';
 
 export function Today() {
   const s = useSettings();
@@ -12,14 +15,26 @@ export function Today() {
     return (
       <Page title="Welcome">
         <Card>
-          <h2>When does your rotation start?</h2>
-          <p>Pick your first day. The app counts weekdays from it to show each day's plan.</p>
+          <h2>Let's set up your rotation</h2>
+          <p>Your name goes on the progress reports you send your preceptor. The start date lets the app count weekdays to show each day's plan.</p>
           <label class="field">
-            Start date
+            Your name
+            <input id="name" autocomplete="name" value={s.studentName} />
+          </label>
+          <label class="field">
+            Rotation start date
             <input type="date" value={toIsoDate(new Date())} id="start" />
           </label>
-          <button class="btn" onClick={() => updateSettings({ startDate: (document.getElementById('start') as HTMLInputElement).value })}>
-            Save start date
+          <button
+            class="btn"
+            onClick={() =>
+              updateSettings({
+                studentName: (document.getElementById('name') as HTMLInputElement).value.trim(),
+                startDate: (document.getElementById('start') as HTMLInputElement).value || null,
+              })
+            }
+          >
+            Save
           </button>
         </Card>
       </Page>
@@ -48,8 +63,19 @@ export function Today() {
   }
 
   const day = dayByNumber.get(n);
+  // The latest checkpoint reached prompts the student to email progress until they've sent it.
+  const checkpoint = [...CHECKPOINTS].reverse().find((c) => n >= c.day);
+  const sentAt = checkpoint ? getCheckpointsSent()[checkpoint.id] : undefined;
   return (
     <Page title={`Day ${n} of ${TOTAL_DAYS}`}>
+      {s.studentName && <p class="muted">Hi, {s.studentName.split(' ')[0]}.</p>}
+      {checkpoint && !sentAt && (
+        <Card class="card-accent">
+          <h3>{checkpoint.label}: send your progress</h3>
+          <p class="muted">Email your scores to your preceptor.</p>
+          <EmailProgressButton checkpoint={checkpoint.label} checkpointId={checkpoint.id} />
+        </Card>
+      )}
       {day ? (
         <>
           <Card>

@@ -1,30 +1,57 @@
 import { useState } from 'preact/hooks';
 import { Page, Card, ReviewBadge, UpToDateButton } from '../components/ui';
+import { EmailProgressButton } from '../components/EmailProgress';
 import { questions, categoryName } from '../app/content';
-import { load, save } from '../lib/storage';
-import type { Letter, Question } from '../../schemas/index.ts';
+import { newSession, recordAnswer, saveSession, getSessions, type QuizSession } from '../lib/records';
+import type { Letter } from '../../schemas/index.ts';
 
-type AnswerLog = Record<string, { at: string; chosen: Letter; correct: boolean }[]>;
+const pct = (c: number, t: number) => (t ? Math.round((100 * c) / t) : 0);
 
-function record(q: Question, chosen: Letter) {
-  const log = load<AnswerLog>('answers', {});
-  (log[q.id] ??= []).push({ at: new Date().toISOString(), chosen, correct: chosen === q.answer });
-  save('answers', log);
-}
-
-// Phase 0: tutor mode over the whole bank. Daily/custom/missed/spaced/exam modes come in Phase 7.
+// Phase 0–2: tutor mode over the whole bank. Daily/custom/missed/spaced/exam modes come in Phase 7.
 export function Quiz() {
   const [i, setI] = useState<number | null>(null);
   const [chosen, setChosen] = useState<Letter | null>(null);
+  const [session, setSession] = useState<QuizSession | null>(null);
+  const [done, setDone] = useState<QuizSession | null>(null);
 
-  if (i === null) {
+  if (done) {
+    return (
+      <Page title="Quiz complete">
+        <Card class="card-accent">
+          <p class="eyebrow">{done.title}</p>
+          <p class="score">{done.correct} / {done.total} ({pct(done.correct, done.total)}%)</p>
+          <ul class="bullets">
+            {Object.entries(done.byCategory).map(([id, v]) => (
+              <li>{categoryName.get(id) ?? id}: {v.correct}/{v.total}</li>
+            ))}
+          </ul>
+        </Card>
+        <Card>
+          <h3>Send this score</h3>
+          <EmailProgressButton label="Email scores to preceptor" />
+        </Card>
+        <button class="btn btn-secondary" onClick={() => setDone(null)}>Back to Quiz</button>
+      </Page>
+    );
+  }
+
+  if (i === null || !session) {
+    const recent = getSessions().filter((s) => s.total > 0).slice(-5).reverse();
     return (
       <Page title="Quiz">
         <Card>
           <h2>Practice (tutor mode)</h2>
           <p class="muted">{questions.length} questions in the bank. Explanations show after each answer.</p>
-          <button class="btn" disabled={!questions.length} onClick={() => setI(0)}>Start</button>
+          <button class="btn" disabled={!questions.length} onClick={() => { setSession(newSession('Practice', 'practice')); setI(0); }}>Start</button>
         </Card>
+        {recent.length > 0 && (
+          <Card>
+            <h3>Recent scores</h3>
+            <ul class="bullets">
+              {recent.map((s) => <li>{s.at.slice(0, 10)} {s.title}: {s.correct}/{s.total} ({pct(s.correct, s.total)}%){s.finished ? '' : ' · unfinished'}</li>)}
+            </ul>
+          </Card>
+        )}
         <Card>
           <h3>Coming in Phase 7</h3>
           <p class="muted">Daily quiz, custom filters, missed questions, spaced review, weekly exams and the timed final exam.</p>
@@ -34,10 +61,16 @@ export function Quiz() {
   }
 
   const q = questions[i];
-  const done = chosen !== null;
+  const answered = chosen !== null;
+  const last = i + 1 >= questions.length;
   const next = () => {
     setChosen(null);
-    setI(i + 1 < questions.length ? i + 1 : null);
+    if (!last) return setI(i + 1);
+    const finished = { ...session, finished: true };
+    saveSession(finished);
+    setDone(finished);
+    setSession(null);
+    setI(null);
   };
 
   return (
@@ -49,14 +82,14 @@ export function Quiz() {
       <Card><p class="stem">{q.stem}</p></Card>
       <div class="options" role="group" aria-label="Answer options">
         {q.options.map((o) => {
-          const state = !done ? '' : o.key === q.answer ? 'correct' : o.key === chosen ? 'wrong' : 'dim';
+          const state = !answered ? '' : o.key === q.answer ? 'correct' : o.key === chosen ? 'wrong' : 'dim';
           return (
             <button
               class={`option ${state}`}
-              disabled={done}
+              disabled={answered}
               onClick={() => {
                 setChosen(o.key);
-                record(q, o.key);
+                setSession(recordAnswer(session, q, o.key));
               }}
             >
               <span class="opt-key">{o.key}</span> {o.text}
@@ -64,7 +97,7 @@ export function Quiz() {
           );
         })}
       </div>
-      {done && (
+      {answered && (
         <>
           <Card class={chosen === q.answer ? 'card-good' : 'card-bad'}>
             <h3>{chosen === q.answer ? 'Correct' : `Incorrect. The answer is ${q.answer}.`}</h3>
@@ -82,7 +115,7 @@ export function Quiz() {
             </dl>
           </Card>
           <UpToDateButton query={q.verification.uptodateQuery} />
-          <button class="btn" onClick={next}>{i + 1 < questions.length ? 'Next question' : 'Finish'}</button>
+          <button class="btn" onClick={next}>{last ? 'Finish and see score' : 'Next question'}</button>
         </>
       )}
     </Page>

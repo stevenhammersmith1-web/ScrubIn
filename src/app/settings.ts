@@ -1,14 +1,17 @@
 import { useEffect, useState } from 'preact/hooks';
 import { load, save } from '../lib/storage';
+import { PRECEPTOR_EMAIL } from './config';
 
 export interface Settings {
+  studentName: string;
+  preceptorEmail: string;
   startDate: string | null; // YYYY-MM-DD
   theme: 'system' | 'light' | 'dark';
   textSize: 'normal' | 'large' | 'larger';
   disclaimerAccepted: boolean;
 }
 
-const DEFAULTS: Settings = { startDate: null, theme: 'system', textSize: 'normal', disclaimerAccepted: false };
+const DEFAULTS: Settings = { studentName: '', preceptorEmail: PRECEPTOR_EMAIL, startDate: null, theme: 'system', textSize: 'normal', disclaimerAccepted: false };
 let current: Settings = { ...DEFAULTS, ...load<Partial<Settings>>('settings', {}) };
 const listeners = new Set<(s: Settings) => void>();
 

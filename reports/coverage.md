@@ -1,6 +1,6 @@
 # General-surgery blueprint coverage
 
-Generated 2026-12-10 · 53 questions · 111 in-scope blueprint topics
+Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 
 **Targets enforced:** no (report only until Phase 6)
 
@@ -9,27 +9,27 @@ Generated 2026-12-10 · 53 questions · 111 in-scope blueprint topics
 | Category | History Taking and Performing Physical Examination | Using Diagnostic and Laboratory Studies | Formulating the Most Likely Diagnosis | Health Maintenance, Patient Education, and Preventive Measures | Clinical Intervention | Pharmaceutical Therapeutics | Applying Foundational Scientific Concepts | No task (Prof. Practice) | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Cardiovascular System | 4 | 1 | · | 1 | 2 | 1 | 1 | · | 10 |
-| Dermatologic System | · | · | 1 | · | 4 | 1 | 1 | · | 7 |
+| Dermatologic System | 1 | · | 2 | · | 4 | 1 | 2 | · | 10 |
 | Endocrine System | · | · | 1 | · | · | 2 | · | · | 3 |
-| Gastrointestinal System/Nutrition | 1 | 3 | 1 | 3 | 1 | 1 | · | · | 10 |
-| Genitourinary System | · | · | 1 | · | · | · | · | · | 1 |
+| Gastrointestinal System/Nutrition | 1 | 3 | 1 | 4 | 1 | 2 | · | · | 12 |
+| Genitourinary System | 1 | · | 1 | · | · | · | · | · | 2 |
 | Hematologic System | 1 | 1 | · | · | · | 1 | · | · | 3 |
 | Infectious Diseases | · | 1 | 1 | 1 | 1 | · | · | · | 4 |
 | Musculoskeletal System | · | · | · | · | · | · | · | · | 0 |
-| Neurologic System | · | · | · | · | · | · | · | · | 0 |
-| Pulmonary System | · | · | 2 | · | · | · | · | · | 2 |
+| Neurologic System | 1 | · | · | · | · | · | · | · | 1 |
+| Pulmonary System | · | · | 2 | · | · | 1 | · | · | 3 |
 | Renal System | 1 | · | 2 | · | 2 | 2 | 2 | · | 9 |
 | Reproductive System | · | · | · | · | · | · | · | · | 0 |
-| Professional Practice | · | · | · | · | · | · | · | 4 | 4 |
+| Professional Practice | · | · | · | · | · | · | · | 6 | 6 |
 
 ## Mix
 
-- Pediatric: **13.2%** (target 12–15%)
-- Surgical: **66%** (target ≥ 60%)
-- Answer key: A 18.9% · B 20.8% · C 20.8% · D 20.8% · E 18.9% (target 16–24% each)
-- Task mix: History Taking and Performing Physical Examination 14.3% (target 17%) · Using Diagnostic and Laboratory Studies 12.2% (target 10.6%) · Formulating the Most Likely Diagnosis 18.4% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 10.2% (target 11.7%) · Clinical Intervention 20.4% (target 17%) · Pharmaceutical Therapeutics 16.3% (target 16%) · Applying Foundational Scientific Concepts 8.2% (target 8.5%)
+- Pediatric: **14.3%** (target 12–15%)
+- Surgical: **66.7%** (target ≥ 60%)
+- Answer key: A 19% · B 20.6% · C 20.6% · D 20.6% · E 19% (target 16–24% each)
+- Task mix: History Taking and Performing Physical Examination 17.5% (target 17%) · Using Diagnostic and Laboratory Studies 10.5% (target 10.6%) · Formulating the Most Likely Diagnosis 17.5% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 10.5% (target 11.7%) · Clinical Intervention 17.5% (target 17%) · Pharmaceutical Therapeutics 17.5% (target 16%) · Applying Foundational Scientific Concepts 8.8% (target 8.5%)
 
-## In-scope topics under 4 questions (107 of 111)
+## In-scope topics under 4 questions (106 of 111)
 
 **Cardiovascular System**
 
@@ -49,7 +49,6 @@ Generated 2026-12-10 · 53 questions · 111 in-scope blueprint topics
 **Dermatologic System**
 
 - ⚠️ Skin integrity › Burns — 0 (`derm-burns`, PDF p. 3)
-- Skin integrity › Lacerations — 3 (`derm-lacerations`, PDF p. 3)
 - ⚠️ Skin integrity › Pressure injury — 0 (`derm-pressure-injury`, PDF p. 3)
 - ⚠️ Other dermatologic disorders › Hidradenitis suppurativa — 0 (`derm-hidradenitis-suppurativa`, PDF p. 3)
 - ⚠️ Other dermatologic disorders › Lipomas/epidermal inclusion cysts — 0 (`derm-lipomas-epidermal-inclusion-cysts`, PDF p. 3)
@@ -80,7 +79,7 @@ Generated 2026-12-10 · 53 questions · 111 in-scope blueprint topics
 - ⚠️ Colorectal disorders › Anal fissure — 0 (`gi-anal-fissure`, PDF p. 7)
 - ⚠️ Colorectal disorders › Diverticular disease — 0 (`gi-diverticular-disease`, PDF p. 7)
 - ⚠️ Colorectal disorders › Hemorrhoids — 0 (`gi-hemorrhoids`, PDF p. 7)
-- ⚠️ Colorectal disorders › Ileus — 0 (`gi-ileus`, PDF p. 7)
+- Colorectal disorders › Ileus — 2 (`gi-ileus`, PDF p. 7)
 - ⚠️ Colorectal disorders › Inflammatory bowel disease — 0 (`gi-inflammatory-bowel-disease`, PDF p. 7)
 - ⚠️ Colorectal disorders › Ischemic bowel disease — 0 (`gi-ischemic-bowel-disease`, PDF p. 7)
 - ⚠️ Colorectal disorders › Obstruction — 0 (`gi-colorectal-obstruction`, PDF p. 7)
@@ -111,7 +110,7 @@ Generated 2026-12-10 · 53 questions · 111 in-scope blueprint topics
 
 **Genitourinary System**
 
-- ⚠️ Benign prostatic hyperplasia — 0 (`gu-benign-prostatic-hyperplasia`, PDF p. 8)
+- Benign prostatic hyperplasia — 1 (`gu-benign-prostatic-hyperplasia`, PDF p. 8)
 - ⚠️ Congenital and acquired abnormalities › Cryptorchidism — 0 (`gu-cryptorchidism`, PDF p. 8)
 - Infectious disorders › Cystitis — 1 (`gu-cystitis`, PDF p. 8)
 - ⚠️ Infectious disorders › Fournier gangrene — 0 (`gu-fournier-gangrene`, PDF p. 8)
@@ -140,13 +139,13 @@ Generated 2026-12-10 · 53 questions · 111 in-scope blueprint topics
 **Neurologic System**
 
 - ⚠️ Closed head injuries › Traumatic brain injury — 0 (`neuro-traumatic-brain-injury`, PDF p. 12)
-- ⚠️ Neurocognitive disorders › Delirium — 0 (`neuro-delirium`, PDF p. 12)
+- Neurocognitive disorders › Delirium — 1 (`neuro-delirium`, PDF p. 12)
 - ⚠️ Spinal cord syndromes › Spinal cord injuries — 0 (`neuro-spinal-cord-injuries`, PDF p. 12)
 
 **Pulmonary System**
 
 - ⚠️ Acute respiratory distress syndrome — 0 (`pulm-acute-respiratory-distress-syndrome`, PDF p. 14)
-- Infectious disorders › Pneumonias — 1 (`pulm-pneumonias`, PDF p. 14)
+- Infectious disorders › Pneumonias — 2 (`pulm-pneumonias`, PDF p. 14)
 - ⚠️ Pleural diseases — 0 (`pulm-pleural`, PDF p. 14)
 - Pulmonary circulation › Pulmonary embolism — 1 (`pulm-pulmonary-embolism`, PDF p. 14)
 
@@ -173,14 +172,13 @@ Generated 2026-12-10 · 53 questions · 111 in-scope blueprint topics
 **Professional Practice**
 
 - Legal/medical ethics — 2 (`prof-legal-medical-ethics`, PDF p. 20)
-- ⚠️ Patient care and communication (individual patients) — 0 (`prof-patient-care-communication`, PDF p. 20)
+- Patient care and communication (individual patients) — 1 (`prof-patient-care-communication`, PDF p. 20)
 - ⚠️ PA role in professional practice — 0 (`prof-pa-role`, PDF p. 20)
-- Risk management — 2 (`prof-risk-management`, PDF p. 21)
+- Risk management — 3 (`prof-risk-management`, PDF p. 21)
 
 ## Failed targets
 
-- bank has 53 questions; target ≥ 500
-- task "Clinical Intervention": 20.4% of items; target 17% ± 3
-- 107 of 111 in-scope topics have < 4 questions (85 have none)
+- bank has 63 questions; target ≥ 500
+- 106 of 111 in-scope topics have < 4 questions (81 have none)
 
 _The final exam's task mix (± 2%) is checked by the exam generator tests (Phase 7)._

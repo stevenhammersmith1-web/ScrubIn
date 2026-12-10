@@ -1,0 +1,520 @@
+[
+  {
+    "id": "w1-pain-002",
+    "stem": "A 74-year-old man is on postoperative day 0 after open left inguinal hernia repair under spinal anesthesia. He has benign prostatic hyperplasia treated with tamsulosin. Eight hours after surgery he has not voided and reports lower abdominal discomfort and restlessness. He has received IV hydromorphone twice. Pulse is 96/min and blood pressure is 152/88 mm Hg. Which of the following is the most appropriate next step in evaluation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bladder scan of the bladder volume"
+      },
+      {
+        "key": "B",
+        "text": "Serum creatinine and electrolytes"
+      },
+      {
+        "key": "C",
+        "text": "CT of the abdomen and pelvis"
+      },
+      {
+        "key": "D",
+        "text": "Urinalysis and urine culture"
+      },
+      {
+        "key": "E",
+        "text": "Renal ultrasonography for hydronephrosis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Older men with prostatic hyperplasia who have spinal anesthesia, opioids and groin surgery are at high risk of postoperative urinary retention. A bedside bladder scan confirms a full bladder, which is then drained by catheter.",
+    "distractorRationale": {
+      "B": "Kidney tests do not show whether the bladder is full; retention is a mechanical problem.",
+      "C": "CT is unnecessary when a bedside scan answers the question.",
+      "D": "He cannot void, and infection is not the main concern on the day of surgery.",
+      "E": "Hydronephrosis is a late finding; a bladder scan shows retention directly."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-benign-prostatic-hyperplasia",
+    "taskCategoryId": "hp",
+    "topicId": "postop-orders-pain",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "urinary-retention",
+      "postop"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "postoperative urinary retention",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-pain-003",
+    "stem": "An 83-year-old woman is on postoperative day 2 after open repair of an incarcerated umbilical hernia. The night nurse reports that she was pulling at her IV and talking to people who were not there, but she seems calm and oriented this morning. Before surgery she lived alone and managed her own medications. Which of the following findings would best support a diagnosis of delirium rather than dementia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gradual memory loss over the past 2 years"
+      },
+      {
+        "key": "B",
+        "text": "Inattention that fluctuates over the day"
+      },
+      {
+        "key": "C",
+        "text": "Difficulty naming common objects"
+      },
+      {
+        "key": "D",
+        "text": "Normal level of alertness at all times"
+      },
+      {
+        "key": "E",
+        "text": "Poor performance on a clock-drawing test"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Delirium is an acute disturbance of attention and awareness that fluctuates during the day. Its key features are acute onset, a fluctuating course and inattention, plus either disorganized thinking or an altered level of consciousness.",
+    "distractorRationale": {
+      "A": "Slow, progressive memory loss is typical of dementia.",
+      "C": "Naming difficulty is a cortical sign common in dementia.",
+      "D": "Delirium often alters alertness; constant normal alertness argues against it.",
+      "E": "Clock drawing is impaired in both conditions and does not distinguish them."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-delirium",
+    "taskCategoryId": "hp",
+    "topicId": "postop-orders-pain",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "delirium",
+      "postop"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "diagnosis of delirium and confusional states"
+    }
+  },
+  {
+    "id": "w1-wound-005",
+    "stem": "A 9-year-old boy is brought to the emergency department after cutting the palm side of his right index finger on broken glass. The laceration is 2 cm long over the middle phalanx. He is right-handed. Before the wound is anesthetized and repaired, which of the following is the most important part of the examination?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Capillary refill in the other fingers"
+      },
+      {
+        "key": "B",
+        "text": "Grip strength compared with the other hand"
+      },
+      {
+        "key": "C",
+        "text": "Two-point discrimination and flexor tendon testing"
+      },
+      {
+        "key": "D",
+        "text": "Elbow and shoulder range of motion"
+      },
+      {
+        "key": "E",
+        "text": "Palpation of the radial pulse"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Digital nerves and flexor tendons run just under the skin on the palm side of the fingers. Sensation (two-point discrimination) and isolated flexor tendon function must be tested before local anesthetic is given, because anesthesia masks nerve injury.",
+    "distractorRationale": {
+      "A": "Other fingers are uninjured; the examination focuses on the injured digit.",
+      "B": "Grip strength is nonspecific and does not isolate nerve or tendon injury.",
+      "D": "Proximal joints are not involved in a finger laceration.",
+      "E": "A radial pulse does not show digital nerve or tendon damage."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-lacerations",
+    "taskCategoryId": "hp",
+    "topicId": "wound-closure",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "laceration",
+      "exam",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation of finger lacerations tendon and digital nerve injury",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-pain-004",
+    "stem": "A 61-year-old woman is scheduled for elective laparoscopic sigmoid colectomy within an enhanced recovery after surgery (ERAS) pathway. At her preoperative visit she asks what she can do to help her bowel function return sooner after surgery. Which of the following is the most appropriate advice?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stay in bed for the first 3 days after surgery"
+      },
+      {
+        "key": "B",
+        "text": "Avoid all food and drink until she passes flatus"
+      },
+      {
+        "key": "C",
+        "text": "Ask for a nasogastric tube for the first 2 days"
+      },
+      {
+        "key": "D",
+        "text": "Chew gum and walk on the first day after surgery"
+      },
+      {
+        "key": "E",
+        "text": "Request scheduled IV opioids instead of oral pills"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Enhanced recovery pathways shorten ileus with early feeding, early walking, chewing gum, opioid-sparing analgesia and avoidance of routine nasogastric tubes and fluid overload.",
+    "distractorRationale": {
+      "A": "Bed rest prolongs ileus and raises VTE and pulmonary risk.",
+      "B": "Early oral intake is safe after colectomy and is part of ERAS.",
+      "C": "Routine nasogastric tubes do not hasten recovery and cause discomfort.",
+      "E": "Opioids slow the bowel; ERAS uses multimodal opioid-sparing pain control."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-ileus",
+    "taskCategoryId": "health-maint",
+    "topicId": "postop-orders-pain",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "eras",
+      "ileus",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "enhanced recovery after colorectal surgery",
+      "guidelineRefs": [
+        "ERAS Society guidelines for colorectal surgery 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-pain-005",
+    "stem": "A 28-year-old man is being discharged on postoperative day 1 after laparoscopic appendectomy. He has a prescription for a small supply of oxycodone along with scheduled acetaminophen and ibuprofen. He lives with two young children. Which of the following is the most appropriate counseling about the opioid?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Take it on a schedule even when pain is mild"
+      },
+      {
+        "key": "B",
+        "text": "Save unused pills for future injuries"
+      },
+      {
+        "key": "C",
+        "text": "Take it with alcohol to help sleep"
+      },
+      {
+        "key": "D",
+        "text": "Stop acetaminophen and ibuprofen while taking it"
+      },
+      {
+        "key": "E",
+        "text": "Store it locked up and dispose of leftover pills promptly"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Safe opioid prescribing includes the smallest effective supply, non-opioid analgesics as the base, and teaching about secure storage and disposal. Unused pills in the home are a common source of misuse and of accidental ingestion by children.",
+    "distractorRationale": {
+      "A": "Opioids are for severe pain not controlled by other analgesics, not scheduled use.",
+      "B": "Leftover opioids are a major source of misuse and accidental poisoning.",
+      "C": "Alcohol with opioids increases the risk of respiratory depression.",
+      "D": "Non-opioid analgesics are the foundation of pain control and reduce opioid need."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-risk-management",
+    "topicId": "postop-orders-pain",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "opioid-stewardship",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "safe opioid prescribing after surgery storage and disposal"
+    }
+  },
+  {
+    "id": "w1-pain-006",
+    "stem": "A 52-year-old woman is in the recovery unit after laparoscopic cholecystectomy. She has vomited twice and reports severe nausea. She received ondansetron before the end of the operation. Her ECG is normal and she has no Parkinson disease. Which of the following is the most appropriate rescue antiemetic?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prochlorperazine"
+      },
+      {
+        "key": "B",
+        "text": "A second dose of ondansetron"
+      },
+      {
+        "key": "C",
+        "text": "Oral omeprazole"
+      },
+      {
+        "key": "D",
+        "text": "Loperamide"
+      },
+      {
+        "key": "E",
+        "text": "Docusate"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Rescue treatment for postoperative nausea and vomiting should use a drug from a different class than the one given for prophylaxis. After a 5-HT3 antagonist such as ondansetron, options include a dopamine antagonist such as prochlorperazine or an antihistamine.",
+    "distractorRationale": {
+      "B": "Repeating a drug from the same class within 6 hours adds little benefit.",
+      "C": "Proton pump inhibitors reduce acid; they do not treat nausea.",
+      "D": "Loperamide slows the bowel and treats diarrhea, not nausea.",
+      "E": "Docusate is a stool softener with no antiemetic effect."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-ileus",
+    "taskCategoryId": "pharm",
+    "topicId": "postop-orders-pain",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "ponv",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "postoperative nausea and vomiting treatment",
+      "guidelineRefs": [
+        "Fourth consensus guidelines for the management of postoperative nausea and vomiting 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-pain-007",
+    "stem": "A 70-year-old man is on postoperative day 1 after open right hemicolectomy. He has a hydromorphone patient-controlled analgesia pump. The nurse finds him difficult to arouse. Respiratory rate is 6/min, oxygen saturation is 84% on room air and the pupils are pinpoint. Which of the following is the most appropriate immediate treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV flumazenil"
+      },
+      {
+        "key": "B",
+        "text": "IV naloxone with stimulation and oxygen"
+      },
+      {
+        "key": "C",
+        "text": "Emergency intubation without other treatment"
+      },
+      {
+        "key": "D",
+        "text": "IV physostigmine"
+      },
+      {
+        "key": "E",
+        "text": "Increase the PCA lockout interval"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pinpoint pupils, sedation and slow breathing on an opioid pump indicate opioid-induced respiratory depression. The pump is stopped, the airway supported, and naloxone given in small repeated doses until breathing improves, avoiding full reversal of analgesia.",
+    "distractorRationale": {
+      "A": "Flumazenil reverses benzodiazepines, not opioids.",
+      "C": "Opioid-induced respiratory depression is reversible; naloxone often avoids intubation.",
+      "D": "Physostigmine treats anticholinergic toxicity.",
+      "E": "He needs reversal now, not an adjustment for later."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-risk-management",
+    "topicId": "postop-orders-pain",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "opioids",
+      "respiratory-depression",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute opioid intoxication in adults naloxone",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-or-004",
+    "stem": "A 35-year-old woman is having her abdomen prepped for laparoscopic cholecystectomy. The circulating nurse paints the skin with chlorhexidine gluconate in 70% isopropyl alcohol and waits 3 minutes before draping. Which of the following best explains the reason for waiting?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chlorhexidine needs time to be absorbed into the blood"
+      },
+      {
+        "key": "B",
+        "text": "Waiting allows the skin to cool before incision"
+      },
+      {
+        "key": "C",
+        "text": "The prep must dry to work and to avoid fire"
+      },
+      {
+        "key": "D",
+        "text": "Alcohol must evaporate before it kills bacteria"
+      },
+      {
+        "key": "E",
+        "text": "The drapes stick better to skin that is cool"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Alcohol-based skin preps are flammable. Letting them dry completely before draping and using cautery prevents surgical fires and allows chlorhexidine to bind to the skin, where it keeps working for hours.",
+    "distractorRationale": {
+      "A": "Skin antiseptics act on the skin surface, not systemically.",
+      "B": "Skin temperature does not affect the prep's antimicrobial action.",
+      "D": "Alcohol kills bacteria quickly on contact; drying matters for fire and residual action.",
+      "E": "Drape adherence is not the main safety reason for the wait."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-infectious-bacterial",
+    "taskCategoryId": "sci",
+    "topicId": "or-sterile-technique",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sterile-technique",
+      "fire-safety"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "preoperative skin antisepsis alcohol-based surgical fire",
+      "guidelineRefs": [
+        "AORN Guidelines for Perioperative Practice",
+        "CDC guideline for prevention of surgical site infection 2017"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w1-wound-006",
+    "stem": "A 58-year-old man is on postoperative day 6 after an open midline laparotomy for small bowel obstruction. While coughing he feels something give way, and a large amount of salmon-colored fluid soaks his dressing. Vital signs are normal. The skin edges are intact, and no bowel is visible. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Superficial wound seroma"
+      },
+      {
+        "key": "B",
+        "text": "Enterocutaneous fistula"
+      },
+      {
+        "key": "C",
+        "text": "Incisional hernia"
+      },
+      {
+        "key": "D",
+        "text": "Fascial dehiscence"
+      },
+      {
+        "key": "E",
+        "text": "Superficial surgical site infection"
+      }
+    ],
+    "answer": "D",
+    "explanation": "A sudden gush of serosanguinous (salmon-colored) fluid from a laparotomy wound around days 5 to 8 is the classic sign of fascial dehiscence, even when the skin is intact. The patient needs a sterile moist dressing, an abdominal binder and evaluation for return to the operating room.",
+    "distractorRationale": {
+      "A": "A seroma is a collection above the fascia and rarely produces this sudden drainage after coughing.",
+      "B": "Fistula drainage is bilious or feculent, not serosanguinous fluid after a cough.",
+      "C": "Incisional hernias develop months later, not on day 6.",
+      "E": "Infection causes purulent drainage, erythema and fever."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-lacerations",
+    "taskCategoryId": "dx",
+    "topicId": "wound-closure",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "dehiscence",
+      "wound"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "wound dehiscence after laparotomy"
+    }
+  },
+  {
+    "id": "w1-or-005",
+    "stem": "A 14-year-old boy is brought to the operating room for laparoscopic appendectomy. As anesthesia is about to begin, the physician assistant student, who has been standing for 3 hours without eating, feels lightheaded, warm and nauseated while scrubbed at the table. Which of the following is the most appropriate action?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lock the knees and keep standing still"
+      },
+      {
+        "key": "B",
+        "text": "Lean on the sterile drapes for support"
+      },
+      {
+        "key": "C",
+        "text": "Keep quiet to avoid disrupting the case"
+      },
+      {
+        "key": "D",
+        "text": "Bend down to touch the floor to recover"
+      },
+      {
+        "key": "E",
+        "text": "Tell the team and step away from the field to sit down"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Students who feel faint should say so and step back from the field to sit down; the team would much rather replace a student than catch one. Eating beforehand, staying hydrated and shifting weight between the legs help prevent fainting.",
+    "distractorRationale": {
+      "A": "Locking the knees reduces venous return and makes fainting more likely.",
+      "B": "Leaning on the field contaminates it and does not prevent fainting.",
+      "C": "Fainting at the table risks injury to the student and the patient.",
+      "D": "Bending over contaminates the gown and does not address the problem safely."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-patient-care-communication",
+    "topicId": "or-sterile-technique",
+    "week": 1,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "or-etiquette",
+      "safety",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "vasovagal syncope prevention",
+      "highRisk": true
+    }
+  }
+]

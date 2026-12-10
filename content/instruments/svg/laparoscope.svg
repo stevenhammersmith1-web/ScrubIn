@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Laparoscope">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 48 L44 48 L44 72 L14 72 Z"/>
+    <path d="M44 54 L60 54 L60 66 L44 66"/>
+    <path d="M60 56 L226 56 L222 64 L60 64"/>
+    <path d="M90 56 L90 30 L110 30" stroke-width="3"/>
+  </g>
+</svg>

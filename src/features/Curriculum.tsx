@@ -26,6 +26,8 @@ export function Curriculum() {
   );
 }
 
+const TOOL_LABELS = { instruments: 'Instrument library', flashcards: 'Instrument flashcards', sutures: 'Sutures, needles and knots' } as const;
+
 export function DayPage({ n }: { n: number }) {
   const d = dayByNumber.get(n);
   if (!d) return <Page title="Not found" back={href('curriculum')}><Card>No such day.</Card></Page>;
@@ -42,6 +44,12 @@ export function DayPage({ n }: { n: number }) {
           <p class="muted">Content for this day is written in a later phase.</p>
         )}
       </Card>
+      {d.tools && d.tools.length > 0 && (
+        <Card>
+          <h3>Study tools for today</h3>
+          {d.tools.map((t) => <a class="btn btn-secondary tool-btn" href={href(t)}>{TOOL_LABELS[t]}</a>)}
+        </Card>
+      )}
       {d.verifyTask && <Card><h3>Verify one fact in UpToDate</h3><p>{d.verifyTask}</p></Card>}
     </Page>
   );

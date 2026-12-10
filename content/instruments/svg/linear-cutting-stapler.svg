@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Linear cutting stapler">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 44 L84 44 L84 92 L60 92 L60 70 L14 70 Z"/>
+    <path d="M84 48 L226 48 L226 58 L84 58 M84 62 L226 62 L226 72 L84 72"/>
+    <path d="M96 53 L220 53 M96 67 L220 67" stroke-width="1.5" stroke-dasharray="4 4"/>
+  </g>
+</svg>

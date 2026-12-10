@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Senn retractor">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 60 L190 60"/>
+    <path d="M190 60 L214 44 L214 36 M190 60 L214 60 L214 52 M190 60 L214 76 L214 68" stroke-width="3"/>
+    <path d="M50 60 L28 60 L28 84 L44 84" stroke-width="3"/>
+  </g>
+</svg>

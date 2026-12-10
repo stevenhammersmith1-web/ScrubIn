@@ -1,24 +1,1145 @@
 [
   {
+    "id": "scalpel-handle-3",
+    "name": "No. 3 scalpel handle",
+    "aliases": [
+      "Knife handle",
+      "Bard-Parker handle"
+    ],
+    "category": "cutting",
+    "description": "A flat handle that takes the smaller blades (No. 10, 11 and 15). A longer version, the No. 7, reaches deeper.",
+    "commonUses": [
+      "Skin incisions",
+      "Sharp dissection with a No. 10 or 15 blade"
+    ],
+    "handlingTips": [
+      "Load and remove blades with a needle driver, never with your fingers.",
+      "Pass it through a neutral zone (a basin or magnetic pad) rather than hand to hand."
+    ],
+    "svg": "scalpel-handle-3.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "No. 3 scalpel handle surgical instrument"
+    }
+  },
+  {
+    "id": "blade-10",
+    "name": "No. 10 blade",
+    "aliases": [
+      "Ten blade"
+    ],
+    "category": "cutting",
+    "description": "A large blade with a curved cutting edge (the belly). It cuts with a long, smooth stroke.",
+    "commonUses": [
+      "Long skin incisions such as a laparotomy",
+      "Incising thick tissue"
+    ],
+    "handlingTips": [
+      "Cut with the belly, not the tip.",
+      "Hold it like a dinner knife for long strokes."
+    ],
+    "svg": "blade-10.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "No. 10 blade surgical instrument"
+    }
+  },
+  {
+    "id": "blade-11",
+    "name": "No. 11 blade",
+    "aliases": [
+      "Eleven blade",
+      "Stab blade"
+    ],
+    "category": "cutting",
+    "description": "A triangular blade with a sharp point and a straight edge, used for stabbing rather than slicing.",
+    "commonUses": [
+      "Incision and drainage of abscesses",
+      "Stab incisions for drains and trocars",
+      "Opening a vessel (arteriotomy)"
+    ],
+    "handlingTips": [
+      "Cut away from yourself and your hand.",
+      "Watch the depth: the point goes in further than you expect."
+    ],
+    "svg": "blade-11.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "No. 11 blade surgical instrument"
+    }
+  },
+  {
+    "id": "blade-15",
+    "name": "No. 15 blade",
+    "aliases": [
+      "Fifteen blade"
+    ],
+    "category": "cutting",
+    "description": "A small version of the No. 10 with a short curved belly, for short, precise cuts.",
+    "commonUses": [
+      "Excising skin lesions",
+      "Short incisions on the face, hands or fingers",
+      "Fine dissection"
+    ],
+    "handlingTips": [
+      "Hold it like a pencil for control.",
+      "Use the belly, not the point, for skin."
+    ],
+    "svg": "blade-15.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "No. 15 blade surgical instrument"
+    }
+  },
+  {
     "id": "mayo-scissors",
     "name": "Mayo scissors",
-    "aliases": ["Heavy scissors", "Suture scissors (straight)"],
+    "aliases": [
+      "Heavy scissors",
+      "Suture scissors (straight)"
+    ],
     "category": "cutting",
     "description": "Heavy scissors with semi-blunt blades. Straight Mayos cut suture; curved Mayos cut dense tissue such as fascia.",
-    "commonUses": ["Cutting suture (straight)", "Cutting fascia and other tough tissue (curved)"],
-    "handlingTips": ["Never use tissue scissors such as Metzenbaums to cut suture.", "Pass with the handles toward the surgeon and the curve matching their hand."],
+    "commonUses": [
+      "Cutting suture (straight)",
+      "Cutting fascia and other tough tissue (curved)"
+    ],
+    "handlingTips": [
+      "Never use tissue scissors such as Metzenbaums to cut suture.",
+      "Pass with the handles toward the surgeon and the curve matching their hand."
+    ],
     "svg": "mayo-scissors.svg",
-    "quizable": true
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Mayo scissors surgical instrument"
+    }
+  },
+  {
+    "id": "metzenbaum-scissors",
+    "name": "Metzenbaum scissors",
+    "aliases": [
+      "Metz",
+      "Metzenbaums"
+    ],
+    "category": "cutting",
+    "description": "Long, light scissors with short, curved, blunt blades on long handles. The main tissue-dissecting scissors.",
+    "commonUses": [
+      "Dissecting delicate tissue",
+      "Spreading to open tissue planes",
+      "Cutting thin tissue deep in the abdomen"
+    ],
+    "handlingTips": [
+      "Never cut suture with Metzenbaums: it dulls them.",
+      "Tips curve up when held correctly, so the surgeon sees what they cut."
+    ],
+    "svg": "metzenbaum-scissors.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Metzenbaum scissors surgical instrument"
+    }
+  },
+  {
+    "id": "iris-scissors",
+    "name": "Iris scissors",
+    "aliases": [
+      "Iris"
+    ],
+    "category": "cutting",
+    "description": "Small, sharp-pointed scissors with very fine blades, originally made for eye surgery.",
+    "commonUses": [
+      "Fine dissection in plastic and skin surgery",
+      "Trimming skin edges",
+      "Cutting fine suture"
+    ],
+    "handlingTips": [
+      "Keep them for fine work; heavy tissue damages the tips."
+    ],
+    "svg": "iris-scissors.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Iris scissors surgical instrument"
+    }
+  },
+  {
+    "id": "potts-scissors",
+    "name": "Potts scissors",
+    "aliases": [
+      "Potts-Smith scissors",
+      "Angled scissors"
+    ],
+    "category": "cutting",
+    "description": "Fine scissors with blades angled to the side, so they can extend an opening in a vessel along its length.",
+    "commonUses": [
+      "Extending an arteriotomy or venotomy",
+      "Opening small ducts"
+    ],
+    "handlingTips": [
+      "The angle lets the blade slide along the vessel lumen; pass with the angle oriented as the surgeon needs."
+    ],
+    "svg": "potts-scissors.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Potts scissors surgical instrument"
+    }
   },
   {
     "id": "adson-forceps",
     "name": "Adson forceps",
-    "aliases": ["Adson pickups"],
+    "aliases": [
+      "Adson pickups"
+    ],
     "category": "grasping",
     "description": "Small tissue forceps with a broad thumb grip and a narrow tip, with or without teeth. Used for delicate skin handling.",
-    "commonUses": ["Holding skin edges during closure", "Handling delicate superficial tissue"],
-    "handlingTips": ["Toothed Adsons hold skin with less crush injury than smooth forceps.", "Hold like a pencil, not in a fist."],
+    "commonUses": [
+      "Holding skin edges during closure",
+      "Handling delicate superficial tissue"
+    ],
+    "handlingTips": [
+      "Toothed Adsons hold skin with less crush injury than smooth forceps.",
+      "Hold like a pencil, not in a fist."
+    ],
     "svg": "adson-forceps.svg",
-    "quizable": true
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Adson forceps surgical instrument"
+    }
+  },
+  {
+    "id": "adson-brown-forceps",
+    "name": "Adson-Brown forceps",
+    "aliases": [
+      "Browns",
+      "Brown-Adson forceps"
+    ],
+    "category": "grasping",
+    "description": "Adson-style forceps with two rows of many fine interlocking teeth at the tip, which spread the grip over more tissue.",
+    "commonUses": [
+      "Handling skin and subcutaneous tissue with little crush",
+      "Plastic and skin closure"
+    ],
+    "handlingTips": [
+      "The many small teeth hold well without tearing; still grasp the dermis, not the epidermis."
+    ],
+    "svg": "adson-brown-forceps.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Adson-Brown forceps surgical instrument"
+    }
+  },
+  {
+    "id": "debakey-forceps",
+    "name": "DeBakey forceps",
+    "aliases": [
+      "DeBakeys",
+      "Vascular pickups"
+    ],
+    "category": "grasping",
+    "description": "Long atraumatic forceps with fine lengthwise grooves on the tips. The standard forceps for delicate tissue.",
+    "commonUses": [
+      "Handling bowel and blood vessels",
+      "Holding tissue deep in the abdomen",
+      "Grasping a needle while suturing"
+    ],
+    "handlingTips": [
+      "Atraumatic: the safe choice for bowel and vessels.",
+      "Available in several lengths; match the depth of the field."
+    ],
+    "svg": "debakey-forceps.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "DeBakey forceps surgical instrument"
+    }
+  },
+  {
+    "id": "russian-forceps",
+    "name": "Russian forceps",
+    "aliases": [
+      "Russians"
+    ],
+    "category": "grasping",
+    "description": "Forceps with broad, rounded, serrated tips that give a firm grip on bulky tissue.",
+    "commonUses": [
+      "Holding thick tissue such as fascia or the uterus",
+      "Grasping tissue during closure of deep layers"
+    ],
+    "handlingTips": [
+      "They grip firmly; avoid them on bowel and vessels."
+    ],
+    "svg": "russian-forceps.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Russian forceps surgical instrument"
+    }
+  },
+  {
+    "id": "toothed-tissue-forceps",
+    "name": "Toothed tissue forceps",
+    "aliases": [
+      "Rat-tooth forceps",
+      "1 × 2 forceps"
+    ],
+    "category": "grasping",
+    "description": "Forceps with interlocking teeth at the tip (one tooth on one side, two on the other) for a secure hold on tough tissue.",
+    "commonUses": [
+      "Holding fascia",
+      "Holding skin edges",
+      "Grasping tough tissue"
+    ],
+    "handlingTips": [
+      "Never use on bowel or vessels: the teeth puncture them."
+    ],
+    "svg": "toothed-tissue-forceps.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Toothed tissue forceps surgical instrument"
+    }
+  },
+  {
+    "id": "allis-clamp",
+    "name": "Allis clamp",
+    "aliases": [
+      "Allis"
+    ],
+    "category": "grasping",
+    "description": "A ring-handled clamp with short interlocking teeth on slightly flared jaws. It holds firmly but is traumatic.",
+    "commonUses": [
+      "Grasping fascia or tissue that will be removed",
+      "Holding breast tissue or a hernia sac",
+      "Lifting skin edges in some closures"
+    ],
+    "handlingTips": [
+      "Traumatic: do not use on bowel that will stay in the patient.",
+      "Close only to the first or second ratchet to limit crush."
+    ],
+    "svg": "allis-clamp.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Allis clamp surgical instrument"
+    }
+  },
+  {
+    "id": "babcock-clamp",
+    "name": "Babcock clamp",
+    "aliases": [
+      "Babcock"
+    ],
+    "category": "grasping",
+    "description": "A ring-handled clamp with rounded, fenestrated, smooth jaws that encircle tissue without crushing it.",
+    "commonUses": [
+      "Holding bowel",
+      "Holding the appendix",
+      "Grasping tubular structures such as the fallopian tube"
+    ],
+    "handlingTips": [
+      "Atraumatic: the clamp of choice for bowel.",
+      "Use only the first ratchet."
+    ],
+    "svg": "babcock-clamp.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Babcock clamp surgical instrument"
+    }
+  },
+  {
+    "id": "sponge-forceps",
+    "name": "Sponge forceps",
+    "aliases": [
+      "Sponge stick",
+      "Foerster forceps"
+    ],
+    "category": "grasping",
+    "description": "A long ring-handled clamp with oval, ring-shaped jaws, usually loaded with a folded gauze sponge.",
+    "commonUses": [
+      "Prepping the skin",
+      "Blunt dissection and blotting deep in a wound",
+      "Applying pressure to a bleeding point"
+    ],
+    "handlingTips": [
+      "A loaded sponge stick counts as a sponge: it must be in the count.",
+      "Lock the sponge in firmly so it can't come loose in the patient."
+    ],
+    "svg": "sponge-forceps.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Sponge forceps surgical instrument"
+    }
+  },
+  {
+    "id": "mosquito-hemostat",
+    "name": "Mosquito hemostat",
+    "aliases": [
+      "Mosquito",
+      "Halsted mosquito"
+    ],
+    "category": "clamping",
+    "description": "The smallest hemostat, with short, fine, curved jaws serrated along their full length.",
+    "commonUses": [
+      "Clamping small bleeding vessels",
+      "Tagging the ends of sutures",
+      "Fine dissection in small spaces"
+    ],
+    "handlingTips": [
+      "Too delicate for thick tissue: it springs open.",
+      "Pass with the curve matching the surgeon's hand."
+    ],
+    "svg": "mosquito-hemostat.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Mosquito hemostat surgical instrument"
+    }
+  },
+  {
+    "id": "kelly-clamp",
+    "name": "Kelly clamp",
+    "aliases": [
+      "Kelly",
+      "Crile clamp (full serrations)",
+      "Hemostat"
+    ],
+    "category": "clamping",
+    "description": "A medium hemostat with curved jaws. Kellys have serrations on the front half of the jaws; the similar Crile is serrated all the way.",
+    "commonUses": [
+      "Clamping bleeding vessels before tying",
+      "Clamping tissue pedicles",
+      "Blunt dissection by spreading"
+    ],
+    "handlingTips": [
+      "Close only as many ratchet clicks as needed.",
+      "Pass so the curve points the way the surgeon will use it."
+    ],
+    "svg": "kelly-clamp.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Kelly clamp surgical instrument"
+    }
+  },
+  {
+    "id": "kocher-clamp",
+    "name": "Kocher clamp",
+    "aliases": [
+      "Ochsner clamp",
+      "Kocher"
+    ],
+    "category": "clamping",
+    "description": "A heavy straight clamp with crosswise serrations and interlocking teeth at the tip for a grip that won't slip.",
+    "commonUses": [
+      "Grasping fascia during closure",
+      "Holding tough tissue that will be removed",
+      "Clamping a tissue pedicle firmly"
+    ],
+    "handlingTips": [
+      "The teeth injure tissue: never use it on bowel that stays or on vessels."
+    ],
+    "svg": "kocher-clamp.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Kocher clamp surgical instrument"
+    }
+  },
+  {
+    "id": "right-angle-clamp",
+    "name": "Right-angle clamp",
+    "aliases": [
+      "Mixter clamp",
+      "Right angle"
+    ],
+    "category": "clamping",
+    "description": "A clamp whose jaws bend at about 90 degrees, so the tips can pass behind a structure.",
+    "commonUses": [
+      "Dissecting around vessels and ducts, such as the cystic duct",
+      "Passing a tie around a vessel"
+    ],
+    "handlingTips": [
+      "To pass a tie, load the suture end in the tips and hand the clamp tips-down.",
+      "Spread gently: the tips can tear veins behind the structure."
+    ],
+    "svg": "right-angle-clamp.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Right-angle clamp surgical instrument"
+    }
+  },
+  {
+    "id": "satinsky-clamp",
+    "name": "Satinsky clamp",
+    "aliases": [
+      "Side-biting clamp",
+      "Partial occlusion clamp"
+    ],
+    "category": "clamping",
+    "description": "A vascular clamp with curved, atraumatic jaws that clamp the side of a large vessel while blood still flows through it.",
+    "commonUses": [
+      "Partially occluding the aorta or vena cava",
+      "Clamping a vessel wall for an anastomosis"
+    ],
+    "handlingTips": [
+      "Atraumatic serrations protect the vessel wall; close gently."
+    ],
+    "svg": "satinsky-clamp.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Satinsky clamp surgical instrument"
+    }
+  },
+  {
+    "id": "doyen-clamp",
+    "name": "Doyen intestinal clamp",
+    "aliases": [
+      "Bowel clamp",
+      "Noncrushing intestinal clamp"
+    ],
+    "category": "clamping",
+    "description": "A long, light clamp with flexible jaws and lengthwise grooves that close the bowel without crushing it.",
+    "commonUses": [
+      "Closing the bowel lumen to stop spillage during an anastomosis",
+      "Holding bowel ends during resection"
+    ],
+    "handlingTips": [
+      "Noncrushing: it holds without damaging the bowel that stays.",
+      "Close gently; it is not meant to clamp vessels."
+    ],
+    "svg": "doyen-clamp.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Doyen intestinal clamp surgical instrument"
+    }
+  },
+  {
+    "id": "army-navy-retractor",
+    "name": "Army-Navy retractor",
+    "aliases": [
+      "Army-Navy",
+      "US Army retractor"
+    ],
+    "category": "retracting",
+    "description": "A double-ended handheld retractor with a short and a long right-angled blade.",
+    "commonUses": [
+      "Retracting skin and superficial tissue in small incisions",
+      "Hernia repair and open appendectomy"
+    ],
+    "handlingTips": [
+      "Retract steadily and keep still: the surgeon needs a stable view.",
+      "Pass the end the surgeon needs, with the blade facing the wound."
+    ],
+    "svg": "army-navy-retractor.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Army-Navy retractor surgical instrument"
+    }
+  },
+  {
+    "id": "richardson-retractor",
+    "name": "Richardson retractor",
+    "aliases": [
+      "Rich",
+      "Richardson"
+    ],
+    "category": "retracting",
+    "description": "A sturdy handheld retractor with a broad right-angled blade, for deeper retraction of the abdominal wall.",
+    "commonUses": [
+      "Retracting the abdominal wall in open abdominal surgery",
+      "Exposing deeper layers of large incisions"
+    ],
+    "handlingTips": [
+      "Pull steadily against the wound edge, not the bowel.",
+      "Hold with a firm grip; ask before repositioning."
+    ],
+    "svg": "richardson-retractor.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Richardson retractor surgical instrument"
+    }
+  },
+  {
+    "id": "deaver-retractor",
+    "name": "Deaver retractor",
+    "aliases": [
+      "Deaver"
+    ],
+    "category": "retracting",
+    "description": "A handheld retractor with a smooth, wide, question-mark-shaped blade that reaches deep into the abdomen.",
+    "commonUses": [
+      "Retracting the liver, bowel or other organs deep in the abdomen",
+      "Exposing deep structures"
+    ],
+    "handlingTips": [
+      "Cover organs with a moist lap sponge under the blade.",
+      "Pull gently and steadily to avoid tearing the liver or spleen."
+    ],
+    "svg": "deaver-retractor.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Deaver retractor surgical instrument"
+    }
+  },
+  {
+    "id": "senn-retractor",
+    "name": "Senn retractor",
+    "aliases": [
+      "Senn",
+      "Small rake retractor"
+    ],
+    "category": "retracting",
+    "description": "A small double-ended handheld retractor: one end has three sharp or blunt prongs, the other a flat right-angled blade.",
+    "commonUses": [
+      "Retracting skin and superficial tissue in small incisions",
+      "Excision of skin lesions"
+    ],
+    "handlingTips": [
+      "Sharp prongs can puncture gloves: keep fingers clear.",
+      "Use the flat end on delicate tissue."
+    ],
+    "svg": "senn-retractor.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Senn retractor surgical instrument"
+    }
+  },
+  {
+    "id": "weitlaner-retractor",
+    "name": "Weitlaner retractor",
+    "aliases": [
+      "Weitlaner",
+      "Self-retaining retractor (small)"
+    ],
+    "category": "retracting",
+    "description": "A self-retaining retractor with ring handles, a ratchet and pronged arms that hold a small incision open on their own.",
+    "commonUses": [
+      "Holding superficial incisions open, such as for hernia repair",
+      "Freeing an assistant's hands in small cases"
+    ],
+    "handlingTips": [
+      "Release the ratchet before removing it, or it will tear tissue.",
+      "Prongs point down into the wound, away from the surgeon."
+    ],
+    "svg": "weitlaner-retractor.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Weitlaner retractor surgical instrument"
+    }
+  },
+  {
+    "id": "balfour-retractor",
+    "name": "Balfour retractor",
+    "aliases": [
+      "Balfour"
+    ],
+    "category": "retracting",
+    "description": "A large self-retaining frame with two side blades that hold a laparotomy open, plus an optional center blade for the bladder.",
+    "commonUses": [
+      "Holding a midline laparotomy open",
+      "Exposure for bowel and pelvic surgery"
+    ],
+    "handlingTips": [
+      "Pad the blades with moist lap sponges to protect the skin and bowel.",
+      "Make sure no bowel is caught under the blades."
+    ],
+    "svg": "balfour-retractor.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Balfour retractor surgical instrument"
+    }
+  },
+  {
+    "id": "malleable-retractor",
+    "name": "Malleable retractor",
+    "aliases": [
+      "Ribbon retractor",
+      "Malleable"
+    ],
+    "category": "retracting",
+    "description": "A flat, bendable metal ribbon that can be shaped to fit the space being retracted.",
+    "commonUses": [
+      "Protecting bowel during fascial closure",
+      "Deep retraction in odd-shaped spaces"
+    ],
+    "handlingTips": [
+      "Bend it to the shape the surgeon asks for before passing it.",
+      "During fascial closure, keep the bowel below it and the needle above it."
+    ],
+    "svg": "malleable-retractor.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Malleable retractor surgical instrument"
+    }
+  },
+  {
+    "id": "skin-hook",
+    "name": "Skin hook",
+    "aliases": [
+      "Single hook",
+      "Double hook"
+    ],
+    "category": "retracting",
+    "description": "A fine handle with one or two small sharp hooks at the tip for lifting skin edges with very little crush.",
+    "commonUses": [
+      "Lifting skin edges in plastic closures",
+      "Retracting small flaps"
+    ],
+    "handlingTips": [
+      "The hooks are sharp: hand it with the tip down and away from both of you."
+    ],
+    "svg": "skin-hook.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Skin hook surgical instrument"
+    }
+  },
+  {
+    "id": "mayo-hegar-needle-driver",
+    "name": "Mayo-Hegar needle driver",
+    "aliases": [
+      "Needle holder",
+      "Needle driver",
+      "Mayo-Hegar"
+    ],
+    "category": "suturing",
+    "description": "A ring-handled needle holder with short, heavy jaws and crosshatched grip, used for most medium needles.",
+    "commonUses": [
+      "Driving medium and large needles in fascia and soft tissue",
+      "Instrument ties"
+    ],
+    "handlingTips": [
+      "Load the needle near the tip of the jaws, about two-thirds of the way back from the point.",
+      "Pass it ready to use, with the needle point facing the surgeon's thumb.",
+      "Hold suture tails when passing so they don't drag off the field."
+    ],
+    "svg": "mayo-hegar-needle-driver.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Mayo-Hegar needle driver surgical instrument"
+    }
+  },
+  {
+    "id": "webster-needle-driver",
+    "name": "Webster needle driver",
+    "aliases": [
+      "Fine needle holder",
+      "Webster"
+    ],
+    "category": "suturing",
+    "description": "A small, light needle holder with fine jaws for small needles and fine suture.",
+    "commonUses": [
+      "Skin closure, especially on the face and hands",
+      "Fine suture on small needles"
+    ],
+    "handlingTips": [
+      "Large needles bend in its fine jaws; use a Mayo-Hegar for those."
+    ],
+    "svg": "webster-needle-driver.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Webster needle driver surgical instrument"
+    }
+  },
+  {
+    "id": "yankauer-suction",
+    "name": "Yankauer suction",
+    "aliases": [
+      "Tonsil suction",
+      "Yankauer"
+    ],
+    "category": "suction",
+    "description": "A rigid, angled suction tip with a bulbous end and holes that resist clogging. Handles large volumes.",
+    "commonUses": [
+      "Clearing blood and fluid in open surgery",
+      "Suctioning the mouth and throat"
+    ],
+    "handlingTips": [
+      "Keep the tip clear of bowel and omentum, which it can suck in.",
+      "Hold your thumb over the vent hole (if it has one) for stronger suction."
+    ],
+    "svg": "yankauer-suction.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Yankauer suction surgical instrument"
+    }
+  },
+  {
+    "id": "poole-suction",
+    "name": "Poole suction",
+    "aliases": [
+      "Poole",
+      "Pool suction"
+    ],
+    "category": "suction",
+    "description": "A straight suction tube inside a perforated outer sheath, so bowel and omentum don't plug the tip.",
+    "commonUses": [
+      "Suctioning large amounts of fluid in the abdomen, such as irrigation or ascites"
+    ],
+    "handlingTips": [
+      "Remove the outer sheath for a narrower, stronger tip when needed."
+    ],
+    "svg": "poole-suction.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Poole suction surgical instrument"
+    }
+  },
+  {
+    "id": "frazier-suction",
+    "name": "Frazier suction",
+    "aliases": [
+      "Frazier"
+    ],
+    "category": "suction",
+    "description": "A thin, angled suction tip with a thumb hole on the handle that controls the strength of suction.",
+    "commonUses": [
+      "Fine suction in small spaces",
+      "Neurosurgery, ENT and plastic surgery"
+    ],
+    "handlingTips": [
+      "Cover the thumb hole for suction; uncover it to reduce suction near delicate tissue.",
+      "Clear clogs with the stylet."
+    ],
+    "svg": "frazier-suction.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Frazier suction surgical instrument"
+    }
+  },
+  {
+    "id": "skin-stapler",
+    "name": "Skin stapler",
+    "aliases": [
+      "Stapler"
+    ],
+    "category": "stapling",
+    "description": "A disposable hand-held device that closes skin quickly with metal staples.",
+    "commonUses": [
+      "Closing long incisions quickly",
+      "Scalp lacerations"
+    ],
+    "handlingTips": [
+      "An assistant everts the skin edges with forceps while the surgeon fires.",
+      "Staples are removed later with a staple remover."
+    ],
+    "svg": "skin-stapler.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Skin stapler surgical instrument"
+    }
+  },
+  {
+    "id": "linear-cutting-stapler",
+    "name": "Linear cutting stapler",
+    "aliases": [
+      "GIA stapler",
+      "Linear cutter"
+    ],
+    "category": "stapling",
+    "description": "A stapler with two long jaws that fires rows of staples on each side and cuts between them, dividing and sealing tissue at once.",
+    "commonUses": [
+      "Dividing bowel",
+      "Creating side-to-side bowel anastomoses",
+      "Dividing the stomach or lung tissue"
+    ],
+    "handlingTips": [
+      "Load the correct staple height for the tissue thickness; ask if unsure.",
+      "Keep track of fired loads and keep them off the field."
+    ],
+    "svg": "linear-cutting-stapler.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Linear cutting stapler surgical instrument"
+    }
+  },
+  {
+    "id": "circular-stapler",
+    "name": "Circular stapler",
+    "aliases": [
+      "EEA stapler",
+      "End-to-end anastomosis stapler"
+    ],
+    "category": "stapling",
+    "description": "A stapler with a round head and a separate anvil that joins two hollow organs end to end and cuts a round opening.",
+    "commonUses": [
+      "Colorectal anastomosis after low anterior resection",
+      "Esophageal and gastric anastomoses"
+    ],
+    "handlingTips": [
+      "After firing, the two tissue rings (\"donuts\") are checked for completeness and saved.",
+      "Open and remove it slowly and gently."
+    ],
+    "svg": "circular-stapler.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Circular stapler surgical instrument"
+    }
+  },
+  {
+    "id": "veress-needle",
+    "name": "Veress needle",
+    "aliases": [
+      "Insufflation needle"
+    ],
+    "category": "laparoscopic",
+    "description": "A needle with a spring-loaded blunt inner stylet that pops forward once the sharp tip enters the abdomen, protecting the organs.",
+    "commonUses": [
+      "Entering the abdomen to insufflate carbon dioxide (closed technique)"
+    ],
+    "handlingTips": [
+      "Low opening pressure and a free-flowing saline drop test suggest correct placement.",
+      "Check that the spring action works before passing it."
+    ],
+    "svg": "veress-needle.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "laparoscopic entry techniques Veress needle"
+    }
+  },
+  {
+    "id": "trocar",
+    "name": "Laparoscopic trocar",
+    "aliases": [
+      "Port",
+      "Trocar and cannula"
+    ],
+    "category": "laparoscopic",
+    "description": "A hollow tube (cannula) with a valve that keeps gas in, placed with a pointed or blunt inner obturator. Instruments pass through it.",
+    "commonUses": [
+      "Access for the camera and instruments in laparoscopy"
+    ],
+    "handlingTips": [
+      "Ports come in sizes measured in millimeters; match the instrument to the port.",
+      "Watch every port go in on camera after the first one."
+    ],
+    "svg": "trocar.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "laparoscopic port placement trocar"
+    }
+  },
+  {
+    "id": "laparoscope",
+    "name": "Laparoscope",
+    "aliases": [
+      "Scope",
+      "Camera"
+    ],
+    "category": "laparoscopic",
+    "description": "A rigid telescope that carries light into the abdomen and the picture to the camera. The lens may look straight ahead (0°) or at an angle (30°).",
+    "commonUses": [
+      "Viewing the abdomen during laparoscopy"
+    ],
+    "handlingTips": [
+      "As the camera driver, keep the horizon level and the working instruments in the center of view.",
+      "Warm the lens or use antifog to stop fogging.",
+      "The light cable gets hot: never lay it on the drapes or the patient."
+    ],
+    "svg": "laparoscope.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Laparoscope surgical instrument"
+    }
+  },
+  {
+    "id": "laparoscopic-grasper",
+    "name": "Laparoscopic grasper",
+    "aliases": [
+      "Atraumatic grasper",
+      "Bowel grasper"
+    ],
+    "category": "laparoscopic",
+    "description": "A long-shafted instrument with fenestrated, atraumatic jaws for holding tissue through a port.",
+    "commonUses": [
+      "Holding the gallbladder or bowel",
+      "Retracting organs during laparoscopy"
+    ],
+    "handlingTips": [
+      "Keep graspers in view on screen whenever they move.",
+      "Grasp broadly and gently; small bites tear tissue."
+    ],
+    "svg": "laparoscopic-grasper.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Laparoscopic grasper surgical instrument"
+    }
+  },
+  {
+    "id": "maryland-dissector",
+    "name": "Maryland dissector",
+    "aliases": [
+      "Maryland",
+      "Curved dissector"
+    ],
+    "category": "laparoscopic",
+    "description": "A long-shafted dissector with curved, tapered jaws for fine dissection. It can usually deliver cautery.",
+    "commonUses": [
+      "Dissecting the cystic duct and artery in the hepatocystic triangle",
+      "Spreading tissue planes"
+    ],
+    "handlingTips": [
+      "Spread gently and close the jaws before moving through tissue."
+    ],
+    "svg": "maryland-dissector.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Maryland dissector surgical instrument"
+    }
+  },
+  {
+    "id": "hook-cautery",
+    "name": "Laparoscopic hook",
+    "aliases": [
+      "L-hook",
+      "Hook cautery"
+    ],
+    "category": "laparoscopic",
+    "description": "A long-shafted monopolar cautery instrument with an L-shaped hook tip.",
+    "commonUses": [
+      "Dissecting the gallbladder from the liver bed",
+      "Dividing thin tissue layers"
+    ],
+    "handlingTips": [
+      "Lift tissue away from other structures before activating it.",
+      "Keep the hook in view; never activate it off-screen."
+    ],
+    "svg": "hook-cautery.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Laparoscopic hook surgical instrument"
+    }
+  },
+  {
+    "id": "clip-applier",
+    "name": "Clip applier",
+    "aliases": [
+      "Clipper"
+    ],
+    "category": "laparoscopic",
+    "description": "A long-shafted instrument that places small metal or polymer clips across ducts and vessels.",
+    "commonUses": [
+      "Clipping the cystic duct and artery during cholecystectomy",
+      "Closing small vessels"
+    ],
+    "handlingTips": [
+      "The surgeon checks that the clip crosses the whole structure and the tips are visible before closing.",
+      "Reload promptly and confirm a clip is loaded before passing."
+    ],
+    "svg": "clip-applier.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Clip applier surgical instrument"
+    }
+  },
+  {
+    "id": "electrosurgical-pencil",
+    "name": "Electrosurgical pencil",
+    "aliases": [
+      "Bovie",
+      "Cautery",
+      "Electrocautery"
+    ],
+    "category": "other",
+    "description": "A hand-held pencil that delivers monopolar current through a blade or needle tip, with separate cut and coagulate buttons.",
+    "commonUses": [
+      "Cutting tissue",
+      "Coagulating small bleeding vessels"
+    ],
+    "handlingTips": [
+      "Keep it in its holster when not in use to prevent burns and fires.",
+      "Wipe char from the tip with the scratch pad.",
+      "Let alcohol-based preps dry fully before it is used."
+    ],
+    "svg": "electrosurgical-pencil.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Electrosurgical pencil surgical instrument"
+    }
+  },
+  {
+    "id": "towel-clamp",
+    "name": "Towel clamp",
+    "aliases": [
+      "Backhaus towel clamp",
+      "Towel clip"
+    ],
+    "category": "other",
+    "description": "A small ring-handled clamp with sharp, curved tips that pierce and hold drapes together.",
+    "commonUses": [
+      "Securing drapes",
+      "Holding cords and tubing to the drapes"
+    ],
+    "handlingTips": [
+      "Once a towel clamp has pierced the drapes, the tips are no longer sterile: don't move it.",
+      "Sharp tips can catch gloves and skin."
+    ],
+    "svg": "towel-clamp.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Towel clamp surgical instrument"
+    }
+  },
+  {
+    "id": "kittner-dissector",
+    "name": "Kittner dissector",
+    "aliases": [
+      "Peanut",
+      "Kittner"
+    ],
+    "category": "other",
+    "description": "A small, tightly rolled gauze sponge held in a clamp, used for gentle blunt dissection.",
+    "commonUses": [
+      "Blunt dissection of tissue planes",
+      "Pushing tissue gently off a vessel or duct"
+    ],
+    "handlingTips": [
+      "Kittners are counted like sponges: they are small and easy to lose.",
+      "Make sure the peanut is clamped firmly."
+    ],
+    "svg": "kittner-dissector.svg",
+    "quizable": true,
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Kittner dissector surgical instrument"
+    }
   }
 ]

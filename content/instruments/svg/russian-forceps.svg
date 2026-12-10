@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Russian forceps">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 60 L20 40 L120 40 L200 57"/>
+    <path d="M12 60 L20 80 L120 80 L200 63"/>
+    <path d="M40 44 L100 44 M40 52 L100 52 M40 68 L100 68 M40 76 L100 76" stroke-width="2"/>
+    <circle cx="214" cy="60" r="12"/>
+    <path d="M206 52 L206 68 M211 52 L211 68 M216 52 L216 68 M221 52 L221 68" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Circular stapler">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 40 L70 40 L70 96 L50 96 L50 64 L14 64 Z"/>
+    <path d="M70 50 L180 50 M70 60 L180 60"/>
+    <path d="M180 36 L190 36 L190 74 L180 74 Z"/>
+    <path d="M196 55 L206 55"/>
+    <ellipse cx="216" cy="55" rx="10" ry="20"/>
+  </g>
+</svg>

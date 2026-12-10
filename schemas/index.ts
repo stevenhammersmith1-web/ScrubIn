@@ -203,10 +203,28 @@ export const Instrument = z
     svg: z.string().optional(), // file name in content/instruments/svg/
     photo: z.string().optional(), // file name in content/media/ (owner-supplied only)
     quizable: z.boolean(),
+    verification: Verification.optional(),
   })
   .strict();
 export type Instrument = z.infer<typeof Instrument>;
 export const InstrumentFile = z.array(Instrument);
+
+// ---------- Suture and knot reference (Phase 2; content/instruments/suture-guide.json) ----------
+const GuideEntry = z
+  .object({ id, name: nonEmpty, aliases: z.array(z.string()).optional(), facts: z.array(nonEmpty).min(1) })
+  .strict();
+export const SutureGuide = z
+  .object({
+    id,
+    title: nonEmpty,
+    intro: nonEmpty,
+    sections: z
+      .array(z.object({ id, title: nonEmpty, intro: z.string().optional(), entries: z.array(GuideEntry).min(1) }).strict())
+      .min(1),
+    verification: Verification,
+  })
+  .strict();
+export type SutureGuide = z.infer<typeof SutureGuide>;
 
 // ---------- Curriculum (§5) ----------
 export const CurriculumDay = z
@@ -221,6 +239,7 @@ export const CurriculumDay = z
     verifyTask: nonEmpty.optional(), // "Verify one fact in UpToDate" task; filled in during content phases
     exam: z.object({ id, title: nonEmpty, questionCount: z.number().int().positive() }).strict().optional(),
     oralIds: z.array(id).optional(),
+    tools: z.array(z.enum(['instruments', 'flashcards', 'sutures'])).optional(), // in-app references for the day
   })
   .strict();
 

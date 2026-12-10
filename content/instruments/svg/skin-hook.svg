@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Skin hook">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 60 L150 60" stroke-width="7"/>
+    <path d="M150 60 L210 60 Q226 60 226 72 Q226 82 216 80" stroke-width="2.5"/>
+  </g>
+</svg>

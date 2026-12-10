@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Potts scissors">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="26" cy="36" rx="18" ry="12"/>
+    <ellipse cx="26" cy="84" rx="18" ry="12"/>
+    <path d="M42 42 L150 58"/>
+    <path d="M42 78 L150 62"/>
+    <circle cx="150" cy="60" r="3" fill="currentColor"/>
+    <path d="M150 60 L190 58 L222 30"/>
+    <path d="M150 60 L190 62 L218 34"/>
+  </g>
+</svg>

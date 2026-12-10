@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Deaver retractor">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 30 L60 30"/>
+    <path d="M60 22 L60 38 Q150 30 200 46 Q236 70 206 102 Q190 112 176 98"/>
+    <path d="M60 38 Q140 40 190 54 Q220 72 198 94"/>
+  </g>
+</svg>

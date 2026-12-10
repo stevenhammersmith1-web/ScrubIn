@@ -1,7 +1,7 @@
 import { Page, Card, Disclaimer } from '../components/ui';
 import { useSettings, updateSettings, reloadSettings, type Settings } from '../app/settings';
 import { exportAll, importAll, resetAll } from '../lib/storage';
-import { instruments, instrumentSvg, blueprint } from '../app/content';
+import { instruments, blueprint } from '../app/content';
 import { href } from '../app/router';
 import { EmailProgressButton } from '../components/EmailProgress';
 import { APP_NAME } from '../app/config';
@@ -51,8 +51,13 @@ export function More() {
       </Card>
 
       <Card>
-        <h2><a href={href('instruments')}>Instrument library</a></h2>
-        <p class="muted">{instruments.length} instruments</p>
+        <h2>Instruments and sutures</h2>
+        <p class="muted">{instruments.length} instruments with drawings, flashcards, and a suture and knot guide.</p>
+        <div class="row">
+          <a class="btn" href={href('instruments')}>Instrument library</a>
+          <a class="btn btn-secondary" href={href('flashcards')}>Flashcards</a>
+        </div>
+        <a class="btn btn-secondary" href={href('sutures')}>Sutures and knots</a>
       </Card>
 
       <Card>
@@ -112,25 +117,6 @@ export function More() {
           analytics.
         </p>
       </Card>
-    </Page>
-  );
-}
-
-export function Instruments() {
-  return (
-    <Page title="Instruments" back={href('more')}>
-      {instruments.map((i) => (
-        <Card>
-          {i.svg && <div class="instrument-svg" dangerouslySetInnerHTML={{ __html: instrumentSvg(i.svg) ?? '' }} />}
-          <h2>{i.name}</h2>
-          {i.aliases.length > 0 && <p class="muted">Also: {i.aliases.join(', ')}</p>}
-          <p>{i.description}</p>
-          <h3>Uses</h3>
-          <ul class="bullets">{i.commonUses.map((u) => <li>{u}</li>)}</ul>
-          {i.handlingTips.length > 0 && (<><h3>Handling</h3><ul class="bullets">{i.handlingTips.map((u) => <li>{u}</li>)}</ul></>)}
-        </Card>
-      ))}
-      <Card><p class="muted">Flashcard quiz and the full library (≥ 40 instruments) arrive in Phase 2.</p></Card>
     </Page>
   );
 }

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Doyen intestinal clamp">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="26" cy="36" rx="18" ry="12"/>
+    <ellipse cx="26" cy="84" rx="18" ry="12"/>
+    <path d="M42 42 L80 58"/>
+    <path d="M42 78 L80 62"/>
+    <path d="M50 50 l4 -4 l2 5 l4 -4 l2 5" stroke-width="2"/>
+    <path d="M50 70 l4 4 l2 -5 l4 4 l2 -5" stroke-width="2"/>
+    <circle cx="80" cy="60" r="3" fill="currentColor"/>
+    <path d="M80 58 L226 56 M80 62 L226 64"/>
+    <path d="M100 60 L222 60" stroke-width="1.5"/>
+  </g>
+</svg>

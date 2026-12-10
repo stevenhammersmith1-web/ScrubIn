@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Army-Navy retractor">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 50 L200 50 L200 92 M40 50 L40 76"/>
+    <path d="M40 58 L192 58 L192 92 M48 58 L48 76" stroke-width="2"/>
+  </g>
+</svg>

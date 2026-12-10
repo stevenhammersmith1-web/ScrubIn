@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="DeBakey forceps">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 60 L20 46 L120 46 L226 57"/>
+    <path d="M12 60 L20 74 L120 74 L226 63"/>
+    <path d="M40 50 L100 50 M40 58 L100 58 M40 62 L100 62 M40 70 L100 70" stroke-width="2"/>
+    <path d="M130 60 L224 60" stroke-width="1.5"/>
+  </g>
+</svg>

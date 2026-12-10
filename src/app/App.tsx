@@ -6,7 +6,8 @@ import { Today } from '../features/Today';
 import { Curriculum, DayPage, TopicPage } from '../features/Curriculum';
 import { Quiz } from '../features/Quiz';
 import { Orals, OralRunner } from '../features/Orals';
-import { More, Instruments } from '../features/More';
+import { More } from '../features/More';
+import { Instruments, InstrumentPage, Flashcards, Sutures } from '../features/Instruments';
 
 function Screen({ route }: { route: string[] }) {
   const [name, arg] = route;
@@ -19,6 +20,9 @@ function Screen({ route }: { route: string[] }) {
     case 'oral': return <OralRunner id={arg} />;
     case 'more': return <More />;
     case 'instruments': return <Instruments />;
+    case 'instrument': return <InstrumentPage id={arg} />;
+    case 'flashcards': return <Flashcards />;
+    case 'sutures': return <Sutures />;
     default: return <Today />;
   }
 }

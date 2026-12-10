@@ -27,7 +27,11 @@
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "tools": [
+        "instruments",
+        "flashcards"
+      ]
     },
     {
       "day": 3,
@@ -42,7 +46,12 @@
         "spiralCount": 3
       },
       "pimpCount": 5,
-      "verifyTask": "Look up the recommended timing for removing skin sutures by body site and log it."
+      "verifyTask": "Look up the recommended timing for removing skin sutures by body site and log it.",
+      "tools": [
+        "sutures",
+        "instruments",
+        "flashcards"
+      ]
     },
     {
       "day": 4,

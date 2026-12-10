@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Kocher clamp">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="26" cy="36" rx="18" ry="12"/>
+    <ellipse cx="26" cy="84" rx="18" ry="12"/>
+    <path d="M42 42 L100 58"/>
+    <path d="M42 78 L100 62"/>
+    <path d="M50 50 l4 -4 l2 5 l4 -4 l2 5" stroke-width="2"/>
+    <path d="M50 70 l4 4 l2 -5 l4 4 l2 -5" stroke-width="2"/>
+    <circle cx="100" cy="60" r="3" fill="currentColor"/>
+    <path d="M100 58 L220 59.0"/>
+    <path d="M100 62 L220 61.0"/>
+    <path d="M108 57 L108 63 M114 57 L114 63 M120 57 L120 63 M126 57 L126 63 M132 57 L132 63 M138 57 L138 63 M144 57 L144 63 M150 57 L150 63 M156 57 L156 63 M162 57 L162 63 M168 57 L168 63 M174 57 L174 63 M180 57 L180 63 M186 57 L186 63 M192 57 L192 63 M198 57 L198 63 M204 57 L204 63 M210 57 L210 63 M216 57 L216 63" stroke-width="1.5"/>
+    <path d="M220 58 l6 2 l-6 2" stroke-width="2.5"/>
+  </g>
+</svg>

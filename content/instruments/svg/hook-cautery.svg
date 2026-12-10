@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Laparoscopic hook">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 40 L52 40 L60 52 L60 70 L52 70 L40 104 L28 104 L36 70 L20 70 Z"/>
+    <path d="M34 74 Q20 96 10 100" stroke-width="3"/>
+    <ellipse cx="48" cy="88" rx="6" ry="10"/>
+    <path d="M60 56 L220 56 M60 64 L220 64" stroke-width="3"/>
+    <path d="M220 60 L232 60 L232 50" stroke-width="3"/>
+  </g>
+</svg>

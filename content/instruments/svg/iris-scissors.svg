@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Iris scissors">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(30 18) scale(0.7)">
+      <ellipse cx="26" cy="36" rx="18" ry="12"/>
+      <ellipse cx="26" cy="84" rx="18" ry="12"/>
+      <path d="M42 42 L110 58"/>
+      <path d="M42 78 L110 62"/>
+      <circle cx="110" cy="60" r="3" fill="currentColor"/>
+      <path d="M110 60 L150 55 L200 58"/>
+      <path d="M110 60 L150 65 L200 60"/>
+    </g>
+  </g>
+</svg>

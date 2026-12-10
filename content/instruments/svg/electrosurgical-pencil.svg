@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Electrosurgical pencil">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 50 L170 50 L184 56 L184 64 L170 70 L30 70 Q20 60 30 50"/>
+    <path d="M184 60 L222 60" stroke-width="3"/>
+    <path d="M80 50 L80 44 L96 44 L96 50 M110 50 L110 44 L126 44 L126 50" stroke-width="2.5"/>
+    <path d="M28 60 Q10 70 8 100" stroke-width="3"/>
+  </g>
+</svg>

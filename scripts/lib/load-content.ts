@@ -4,7 +4,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import type { ZodType } from 'zod';
 import {
-  Blueprint, CoverageTargets, Topic, QuestionFile, OralCase, InstrumentFile, CurriculumWeek,
+  Blueprint, CoverageTargets, Topic, QuestionFile, OralCase, InstrumentFile, CurriculumWeek, SutureGuide,
 } from '../../schemas/index.ts';
 import type { ContentBundle } from '../../src/lib/content-types.ts';
 
@@ -51,6 +51,8 @@ export function loadContent(contentDir = CONTENT): LoadResult {
   const orals = jsonFiles(join(contentDir, 'orals')).flatMap((f) => parse(f, OralCase) ?? []);
   const instrumentsFile = join(contentDir, 'instruments', 'instruments.json');
   const instruments = existsSync(instrumentsFile) ? parse(instrumentsFile, InstrumentFile) ?? [] : [];
+  const guideFile = join(contentDir, 'instruments', 'suture-guide.json');
+  const sutureGuide = existsSync(guideFile) ? parse(guideFile, SutureGuide) : undefined;
   const curriculum = jsonFiles(join(contentDir, 'curriculum'))
     .flatMap((f) => parse(f, CurriculumWeek) ?? [])
     .sort((a, b) => a.week - b.week);
@@ -60,7 +62,7 @@ export function loadContent(contentDir = CONTENT): LoadResult {
   }
 
   return {
-    bundle: { blueprint: blueprint!, targets: targets!, topics, questions, orals, instruments, curriculum },
+    bundle: { blueprint: blueprint!, targets: targets!, topics, questions, orals, instruments, sutureGuide, curriculum },
     errors,
     files,
   };

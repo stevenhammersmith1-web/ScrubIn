@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Kittner dissector">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="26" cy="36" rx="18" ry="12"/>
+    <ellipse cx="26" cy="84" rx="18" ry="12"/>
+    <path d="M42 42 L100 58"/>
+    <path d="M42 78 L100 62"/>
+    <path d="M50 50 l4 -4 l2 5 l4 -4 l2 5" stroke-width="2"/>
+    <path d="M50 70 l4 4 l2 -5 l4 4 l2 -5" stroke-width="2"/>
+    <circle cx="100" cy="60" r="3" fill="currentColor"/>
+    <path d="M100 58 Q168 58 196 53"/>
+    <path d="M100 62 Q168 62 196 55"/>
+    <ellipse cx="210" cy="52" rx="14" ry="9"/>
+    <path d="M202 48 l10 8 M206 46 l10 8" stroke-width="1.5"/>
+  </g>
+</svg>

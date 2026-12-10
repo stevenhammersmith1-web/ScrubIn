@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Skin stapler">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 30 L180 30 Q210 30 214 48 L214 60 L180 60 L120 60 L104 104 L80 104 L96 60 L40 60 Z"/>
+    <path d="M100 64 L92 90" stroke-width="2"/>
+    <path d="M196 64 l8 0 l0 8 l-8 0" stroke-width="2.5"/>
+  </g>
+</svg>

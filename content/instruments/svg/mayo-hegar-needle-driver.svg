@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Mayo-Hegar needle driver">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="26" cy="36" rx="18" ry="12"/>
+    <ellipse cx="26" cy="84" rx="18" ry="12"/>
+    <path d="M42 42 L150 58"/>
+    <path d="M42 78 L150 62"/>
+    <path d="M50 50 l4 -4 l2 5 l4 -4 l2 5" stroke-width="2"/>
+    <path d="M50 70 l4 4 l2 -5 l4 4 l2 -5" stroke-width="2"/>
+    <circle cx="150" cy="60" r="3" fill="currentColor"/>
+    <path d="M150 58 L222 57 M150 62 L222 63"/>
+    <path d="M150 58 Q160 50 176 54 M150 62 Q160 70 176 66" stroke-width="3"/>
+    <path d="M184 56 L184 64 M189 56 L189 64 M194 56 L194 64 M199 56 L199 64 M204 56 L204 64 M209 56 L209 64 M214 56 L214 64 M219 56 L219 64" stroke-width="1.5"/>
+  </g>
+</svg>

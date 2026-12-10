@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Mosquito hemostat">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(30 18) scale(0.7)">
+      <ellipse cx="26" cy="36" rx="18" ry="12"/>
+      <ellipse cx="26" cy="84" rx="18" ry="12"/>
+      <path d="M42 42 L100 58"/>
+      <path d="M42 78 L100 62"/>
+      <path d="M50 50 l4 -4 l2 5 l4 -4 l2 5" stroke-width="2"/>
+      <path d="M50 70 l4 4 l2 -5 l4 4 l2 -5" stroke-width="2"/>
+      <circle cx="100" cy="60" r="3" fill="currentColor"/>
+      <path d="M100 58 Q170 58 200 49"/>
+      <path d="M100 62 Q170 62 200 51"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,372 @@
+{
+  "id": "suture-guide",
+  "title": "Sutures, needles and knots",
+  "intro": "A quick reference for Days 3 and 5. Brand names are listed only because you will hear them in the OR; ask your preceptor which products your hospital stocks. Strength and absorption times are approximate and vary by size and product.",
+  "sections": [
+    {
+      "id": "basics",
+      "title": "How sutures are described",
+      "entries": [
+        {
+          "id": "absorbable",
+          "name": "Absorbable vs nonabsorbable",
+          "facts": [
+            "Absorbable sutures lose strength and are broken down by the body. Use them for buried layers and tissue that heals quickly.",
+            "Nonabsorbable sutures keep their strength. Use them for skin sutures that will be removed, and for tissue that needs lasting support (vessels, hernia repair).",
+            "Strength loss happens long before the material is fully absorbed: what matters for healing is how long it holds."
+          ]
+        },
+        {
+          "id": "structure",
+          "name": "Monofilament vs braided",
+          "facts": [
+            "Monofilament: a single strand. Slides smoothly through tissue and resists infection, but has 'memory' (springs back) and needs more throws to hold a knot.",
+            "Braided (multifilament): many strands woven together. Easy to handle and holds knots well, but the gaps can harbor bacteria and it drags through tissue."
+          ]
+        },
+        {
+          "id": "origin",
+          "name": "Natural vs synthetic",
+          "facts": [
+            "Natural materials (gut, silk) cause more inflammation and are broken down less predictably.",
+            "Synthetic materials are absorbed by hydrolysis with a predictable timeline and less tissue reaction."
+          ]
+        },
+        {
+          "id": "sizes",
+          "name": "Suture sizes",
+          "facts": [
+            "Sizes run from thick to fine: 2, 1, 0, then 2-0, 3-0, 4-0 and so on down to 10-0. More zeros means finer.",
+            "Typical choices: fascia 0 or 1; subcutaneous and deep dermal 2-0 to 4-0; skin of the trunk and limbs 3-0 or 4-0; face 5-0 or 6-0; small vessels 5-0 to 7-0.",
+            "Use the finest suture that is strong enough for the tissue."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Common suture materials",
+      "intro": "Generic name first, common names after.",
+      "entries": [
+        {
+          "id": "plain-gut",
+          "name": "Plain gut",
+          "aliases": [
+            "Catgut"
+          ],
+          "facts": [
+            "Absorbable, natural, twisted.",
+            "Holds for about 1 week; fully absorbed in about 2 to 3 months.",
+            "Uses: mucosa and tissue that heals fast. A fast-absorbing version is used on facial skin in children so no removal is needed.",
+            "Causes more inflammation than synthetics."
+          ]
+        },
+        {
+          "id": "chromic-gut",
+          "name": "Chromic gut",
+          "facts": [
+            "Absorbable, natural, twisted, treated with chromium salts to slow breakdown.",
+            "Holds for about 2 to 3 weeks.",
+            "Uses: mucosa, oral and perineal repairs."
+          ]
+        },
+        {
+          "id": "polyglactin",
+          "name": "Polyglactin 910",
+          "aliases": [
+            "Vicryl"
+          ],
+          "facts": [
+            "Absorbable, synthetic, braided.",
+            "Holds about half its strength at 3 weeks; absorbed in about 2 to 3 months.",
+            "Uses: subcutaneous and deep dermal layers, bowel anastomoses, tying off vessels.",
+            "A rapid version absorbs faster and is used for skin and mucosa."
+          ]
+        },
+        {
+          "id": "poliglecaprone",
+          "name": "Poliglecaprone 25",
+          "aliases": [
+            "Monocryl"
+          ],
+          "facts": [
+            "Absorbable, synthetic, monofilament.",
+            "Loses most of its strength within 2 to 3 weeks; absorbed in about 3 to 4 months.",
+            "Uses: running subcuticular skin closure, soft tissue that heals quickly."
+          ]
+        },
+        {
+          "id": "polydioxanone",
+          "name": "Polydioxanone",
+          "aliases": [
+            "PDS"
+          ],
+          "facts": [
+            "Absorbable, synthetic, monofilament, long-lasting.",
+            "Holds strength for about 4 to 6 weeks; absorbed in about 6 months.",
+            "Uses: fascial closure, tissue that heals slowly, situations where lasting absorbable support is needed."
+          ]
+        },
+        {
+          "id": "silk",
+          "name": "Silk",
+          "facts": [
+            "Nonabsorbable (slowly degrades over years), natural, braided.",
+            "Handles and ties beautifully, but causes the most tissue reaction.",
+            "Uses: securing drains and lines to the skin, tying off vessels."
+          ]
+        },
+        {
+          "id": "nylon",
+          "name": "Nylon",
+          "aliases": [
+            "Ethilon"
+          ],
+          "facts": [
+            "Nonabsorbable, synthetic, usually monofilament.",
+            "Low tissue reaction but stiff, with memory: needs several throws.",
+            "Uses: skin closure with sutures that will be removed."
+          ]
+        },
+        {
+          "id": "polypropylene",
+          "name": "Polypropylene",
+          "aliases": [
+            "Prolene"
+          ],
+          "facts": [
+            "Nonabsorbable, synthetic, monofilament.",
+            "Very low tissue reaction and very smooth, so knots slip: needs several throws.",
+            "Uses: vascular anastomoses, hernia repair, running fascial closure, skin."
+          ]
+        },
+        {
+          "id": "polyester",
+          "name": "Braided polyester",
+          "aliases": [
+            "Ethibond"
+          ],
+          "facts": [
+            "Nonabsorbable, synthetic, braided, often coated.",
+            "Uses: hernia repair, tendons, cardiac valve sutures."
+          ]
+        },
+        {
+          "id": "steel",
+          "name": "Stainless steel wire",
+          "facts": [
+            "Nonabsorbable, very strong, monofilament or twisted.",
+            "Uses: closing the sternum after cardiac surgery, some orthopedic repairs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "needles",
+      "title": "Needles",
+      "entries": [
+        {
+          "id": "needle-anatomy",
+          "name": "Parts of a needle",
+          "facts": [
+            "Point: the sharp end.",
+            "Body: the middle, where the needle driver grips it.",
+            "Swage: the back end, where the suture is attached.",
+            "Grip the needle about two-thirds of the way back from the point, never on the swage, which bends or breaks."
+          ]
+        },
+        {
+          "id": "taper",
+          "name": "Taper (round-body) needle",
+          "facts": [
+            "Round in cross-section; the point pierces and spreads tissue rather than cutting it.",
+            "Uses: bowel, vessels, fascia and other soft tissue that is easy to tear."
+          ]
+        },
+        {
+          "id": "cutting",
+          "name": "Cutting needle",
+          "facts": [
+            "Triangular, with a cutting edge on the inside of the curve.",
+            "Uses: skin and other tough tissue. The cutting edge faces the wound edge, so sutures can pull through."
+          ]
+        },
+        {
+          "id": "reverse-cutting",
+          "name": "Reverse cutting needle",
+          "facts": [
+            "Triangular, with the cutting edge on the outside of the curve.",
+            "Less likely to cut through tissue as the suture is pulled tight. The usual needle for skin closure."
+          ]
+        },
+        {
+          "id": "blunt",
+          "name": "Blunt needle",
+          "facts": [
+            "A rounded tip that pushes through soft tissue rather than piercing it.",
+            "Uses: fascia and liver. Lowers the risk of needlestick injury."
+          ]
+        },
+        {
+          "id": "needle-shape",
+          "name": "Needle shapes",
+          "facts": [
+            "3/8 circle: the most common shape, used for skin.",
+            "1/2 circle: deeper or tighter spaces, such as the abdomen and pelvis.",
+            "Straight: hand-held for skin, rarely used.",
+            "Larger curves turn more sharply, which helps in a deep, narrow space."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knots",
+      "title": "Knots",
+      "entries": [
+        {
+          "id": "square-knot",
+          "name": "Square knot",
+          "facts": [
+            "Two throws in opposite directions, so the knot lies flat.",
+            "If both throws go the same way, it becomes a granny knot, which can slip.",
+            "Add more throws for monofilament: braided sutures usually need fewer throws than slippery monofilaments."
+          ]
+        },
+        {
+          "id": "surgeons-knot",
+          "name": "Surgeon's knot",
+          "facts": [
+            "The first throw wraps twice (a double throw), then a single throw in the opposite direction.",
+            "The extra friction of the double throw holds tissue under tension while the next throw is laid."
+          ]
+        },
+        {
+          "id": "instrument-tie",
+          "name": "Instrument tie",
+          "facts": [
+            "Hold the long end of the suture in your nondominant hand and the needle driver in your dominant hand.",
+            "Lay the driver on top of the long end and wrap the suture around it (twice for a surgeon's knot).",
+            "Grasp the short end with the driver tips and pull the ends in opposite directions so the throw lies flat.",
+            "For the next throw, wrap the suture the other way around the driver and grasp the short end again.",
+            "Uses the least suture; the standard for skin closure."
+          ]
+        },
+        {
+          "id": "two-hand-tie",
+          "name": "Two-handed tie",
+          "facts": [
+            "Both hands make each throw around the index fingers and thumbs, then the ends are pulled flat in opposite directions.",
+            "The most secure hand tie and the best one for learning: it keeps tension on the suture throughout.",
+            "Practice on a tie board or a drawer handle until it is automatic."
+          ]
+        },
+        {
+          "id": "one-hand-tie",
+          "name": "One-handed tie",
+          "facts": [
+            "One hand makes the throws while the other holds the other end under tension.",
+            "Fast, especially deep in a wound, but easier to tie as a granny knot.",
+            "Learn it after you can tie a two-handed square knot well."
+          ]
+        },
+        {
+          "id": "knot-tips",
+          "name": "Tips for every knot",
+          "facts": [
+            "Pull the ends in opposite directions and parallel to the tissue so the knot lies flat.",
+            "Tighten each throw down to the tissue, not above it.",
+            "Snug, not strangling: tight enough to bring the edges together without blanching them.",
+            "When cutting suture for the surgeon, ask how long the tails should be."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closures",
+      "title": "Closure techniques",
+      "entries": [
+        {
+          "id": "simple-interrupted",
+          "name": "Simple interrupted",
+          "facts": [
+            "Separate stitches, each tied on its own.",
+            "If one fails, the rest hold. Easy to adjust edge alignment. Slower than running stitches."
+          ]
+        },
+        {
+          "id": "simple-running",
+          "name": "Simple running",
+          "facts": [
+            "One continuous suture tied only at each end.",
+            "Fast and spreads tension evenly, but one break can loosen the whole line."
+          ]
+        },
+        {
+          "id": "vertical-mattress",
+          "name": "Vertical mattress",
+          "facts": [
+            "A far-far, near-near stitch in a vertical plane.",
+            "Everts the edges well; used where skin tends to roll inward, such as loose skin."
+          ]
+        },
+        {
+          "id": "horizontal-mattress",
+          "name": "Horizontal mattress",
+          "facts": [
+            "Two bites side by side along the wound, tied on one side.",
+            "Spreads tension and helps control oozing; used for wounds under tension."
+          ]
+        },
+        {
+          "id": "subcuticular",
+          "name": "Running subcuticular",
+          "facts": [
+            "A continuous stitch running just under the skin surface, usually with an absorbable monofilament.",
+            "No stitch marks and nothing to remove; common for surgical incisions."
+          ]
+        },
+        {
+          "id": "deep-dermal",
+          "name": "Buried deep dermal",
+          "facts": [
+            "Absorbable stitches with the knot buried deep, placed before the skin layer.",
+            "Take tension off the skin closure and close dead space."
+          ]
+        },
+        {
+          "id": "staples",
+          "name": "Skin staples",
+          "facts": [
+            "Fast closure for long incisions and the scalp.",
+            "The assistant everts the edges with forceps while the surgeon fires."
+          ]
+        },
+        {
+          "id": "adhesive",
+          "name": "Tissue adhesive and adhesive strips",
+          "facts": [
+            "For small, clean, low-tension wounds.",
+            "No removal needed; strips also support the skin after sutures are removed."
+          ]
+        },
+        {
+          "id": "removal",
+          "name": "When sutures come out",
+          "facts": [
+            "Face: about 3 to 5 days.",
+            "Scalp, trunk and arms: about 7 to 10 days.",
+            "Legs: about 10 to 14 days.",
+            "Over joints or under tension: about 14 days.",
+            "Children and well-perfused areas heal faster; patients with poor healing may need longer. Follow your preceptor's instructions."
+          ]
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "skin laceration repair suture selection",
+    "highRisk": true,
+    "notes": "Strength-retention and absorption times are approximate, vary by suture size and product, and need checking against the manufacturer's information or UpToDate. Suture removal times also vary by source."
+  }
+}

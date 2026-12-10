@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Veress needle">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 46 L70 46 L70 74 L20 74 Z"/>
+    <path d="M70 58 L210 58 L226 60 L210 62 L70 62"/>
+    <path d="M80 54 L100 54" stroke-width="2"/>
+    <path d="M30 46 L30 34 L50 34" stroke-width="3"/>
+  </g>
+</svg>

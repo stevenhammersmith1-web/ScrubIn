@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Weitlaner retractor">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="26" cy="36" rx="18" ry="12"/>
+    <ellipse cx="26" cy="84" rx="18" ry="12"/>
+    <path d="M42 42 L110 58"/>
+    <path d="M42 78 L110 62"/>
+    <circle cx="110" cy="60" r="3" fill="currentColor"/>
+    <path d="M58 54 L58 66" stroke-width="6"/>
+    <path d="M110 60 L190 30 M110 60 L190 90"/>
+    <path d="M190 30 l10 -6 M190 30 l12 2 M190 30 l8 8 M190 90 l10 6 M190 90 l12 -2 M190 90 l8 -8" stroke-width="3"/>
+  </g>
+</svg>

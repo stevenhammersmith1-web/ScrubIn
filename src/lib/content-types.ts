@@ -1,5 +1,5 @@
 import type {
-  Blueprint, CoverageTargets, Topic, Question, OralCase, Instrument, CurriculumWeek,
+  Blueprint, CoverageTargets, Topic, Question, OralCase, Instrument, CurriculumWeek, SutureGuide,
 } from '../../schemas/index.ts';
 
 export interface ContentBundle {
@@ -9,6 +9,7 @@ export interface ContentBundle {
   questions: Question[];
   orals: OralCase[];
   instruments: Instrument[];
+  sutureGuide?: SutureGuide;
   curriculum: CurriculumWeek[];
 }
 
@@ -16,12 +17,18 @@ export interface ContentBundle {
 export type ReviewableItem =
   | { type: 'topic'; item: Topic }
   | { type: 'question'; item: Question }
-  | { type: 'oral'; item: OralCase };
+  | { type: 'oral'; item: OralCase }
+  | { type: 'instrument'; item: Instrument & { verification: NonNullable<Instrument['verification']> } }
+  | { type: 'reference'; item: SutureGuide };
 
-export function reviewableItems(b: Pick<ContentBundle, 'topics' | 'questions' | 'orals'>): ReviewableItem[] {
+export function reviewableItems(
+  b: Pick<ContentBundle, 'topics' | 'questions' | 'orals'> & Partial<Pick<ContentBundle, 'instruments' | 'sutureGuide'>>,
+): ReviewableItem[] {
   return [
     ...b.topics.map((item) => ({ type: 'topic' as const, item })),
     ...b.questions.map((item) => ({ type: 'question' as const, item })),
     ...b.orals.map((item) => ({ type: 'oral' as const, item })),
+    ...(b.instruments ?? []).flatMap((i) => (i.verification ? [{ type: 'instrument' as const, item: { ...i, verification: i.verification } }] : [])),
+    ...(b.sutureGuide ? [{ type: 'reference' as const, item: b.sutureGuide }] : []),
   ];
 }

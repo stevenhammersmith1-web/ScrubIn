@@ -1,6 +1,6 @@
 // All content is bundled at build time (validated by `npm run validate` before every build).
 // The app does not parse with zod at runtime, to keep the bundle small.
-import type { Blueprint, Topic, Question, OralCase, Instrument, CurriculumWeek } from '../../schemas/index.ts';
+import type { Blueprint, Topic, Question, OralCase, Instrument, CurriculumWeek, SutureGuide } from '../../schemas/index.ts';
 import blueprintJson from '../../content/blueprint/pance-2025.json';
 import instrumentsJson from '../../content/instruments/instruments.json';
 
@@ -11,6 +11,9 @@ export const topics = values<Topic>(import.meta.glob('../../content/topics/*.jso
 export const questions = values<Question[]>(import.meta.glob('../../content/questions/*.json', { eager: true, import: 'default' })).flat();
 export const orals = values<OralCase>(import.meta.glob('../../content/orals/*.json', { eager: true, import: 'default' }));
 export const instruments = instrumentsJson as unknown as Instrument[];
+export const instrumentById = new Map(instruments.map((i) => [i.id, i]));
+const guides = values<SutureGuide>(import.meta.glob('../../content/instruments/suture-guide.json', { eager: true, import: 'default' }));
+export const sutureGuide: SutureGuide | undefined = guides[0];
 export const curriculum = values<CurriculumWeek>(import.meta.glob('../../content/curriculum/*.json', { eager: true, import: 'default' }))
   .sort((a, b) => a.week - b.week);
 

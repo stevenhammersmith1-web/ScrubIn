@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="No. 11 blade">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 52 L120 52 L120 68 L30 68 Z" stroke-width="3"/>
+    <path d="M120 52 L150 48 L226 68 L120 68"/>
+    <path d="M60 56 L100 56 L100 64 L60 64 Z" stroke-width="2"/>
+  </g>
+</svg>

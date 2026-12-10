@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Frazier suction">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 50 L96 50 L110 60 L96 70 L14 70 Z" stroke-width="3"/>
+    <circle cx="60" cy="60" r="5"/>
+    <path d="M110 60 L170 60 Q200 62 224 82"/>
+  </g>
+</svg>

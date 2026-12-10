@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="No. 3 scalpel handle">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 52 L170 52 L180 58 M14 68 L170 68 L180 62 M14 52 Q8 60 14 68"/>
+    <path d="M40 56 L140 56 M40 64 L140 64" stroke-width="1.5"/>
+    <path d="M180 58 L214 58 M180 62 L214 62" stroke-width="2.5"/>
+  </g>
+</svg>

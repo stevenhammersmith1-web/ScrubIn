@@ -1,0 +1,69 @@
+{
+  "id": "periop-prophylaxis",
+  "title": "VTE and surgical antibiotic prophylaxis",
+  "week": 1,
+  "days": [4],
+  "blueprintTopicIds": ["cv-deep-venous-thrombosis", "pulm-pulmonary-embolism", "derm-infectious-bacterial"],
+  "setting": ["inpatient", "OR"],
+  "pediatric": false,
+  "summary": "Two kinds of prophylaxis come up in nearly every case. Venous thromboembolism prophylaxis matches the intensity to the patient's risk: a score such as Caprini weighs procedure and patient factors, then early ambulation, mechanical devices, low-dose anticoagulants or a combination are chosen, balanced against bleeding risk. Surgical antibiotic prophylaxis aims to have adequate tissue levels at the moment of incision: the right drug for the likely skin and visceral organisms, given within the hour before incision, redosed for long cases or heavy blood loss, and stopped within 24 hours. Prophylaxis is not treatment; an established infection needs a full course.",
+  "keyPoints": [
+    "Caprini score combines age, procedure type, mobility, cancer, prior VTE and other factors to grade VTE risk after surgery.",
+    "Low-risk patients need only early ambulation; moderate and high-risk patients get pharmacologic prophylaxis, mechanical prophylaxis, or both.",
+    "Low-molecular-weight heparin and subcutaneous unfractionated heparin are the usual pharmacologic options; mechanical prophylaxis is used when bleeding risk is high.",
+    "Extended VTE prophylaxis (about 4 weeks) is recommended after major abdominal or pelvic cancer surgery.",
+    "Cefazolin is the usual prophylactic antibiotic for clean and many clean-contaminated procedures.",
+    "Give the dose within 60 minutes before incision; vancomycin and fluoroquinolones start within 120 minutes because they infuse slowly.",
+    "Redose during long operations (for cefazolin, about every 4 hours) and after major blood loss.",
+    "Colorectal surgery needs anaerobic coverage, for example cefazolin plus metronidazole.",
+    "Stop prophylactic antibiotics within 24 hours after surgery; longer courses add resistance and C. difficile risk without benefit."
+  ],
+  "presentation": [
+    "DVT: unilateral leg swelling, pain, warmth; often silent after surgery",
+    "PE: sudden dyspnea, pleuritic chest pain, tachycardia, hypoxemia",
+    "SSI: wound erythema, drainage, fever, typically several days after surgery"
+  ],
+  "workup": [
+    "Document a VTE risk assessment and bleeding risk on admission and after surgery",
+    "Check platelet count when the patient receives heparin (heparin-induced thrombocytopenia)",
+    "Ask about beta-lactam allergy history in detail; many reported allergies are not true IgE reactions"
+  ],
+  "management": [
+    "Start pharmacologic VTE prophylaxis when hemostasis is secure, often the evening of surgery or the next morning",
+    "Use intermittent pneumatic compression when anticoagulants are contraindicated",
+    "Adjust cefazolin dose for very high body weight",
+    "For a true severe beta-lactam allergy, use clindamycin or vancomycin, adding gram-negative coverage for GI procedures",
+    "Add vancomycin for known MRSA colonization when the procedure warrants it"
+  ],
+  "complications": [
+    "DVT and pulmonary embolism",
+    "Bleeding and wound hematoma from anticoagulants",
+    "Heparin-induced thrombocytopenia",
+    "Surgical site infection",
+    "Clostridioides difficile infection and resistance from prolonged antibiotics"
+  ],
+  "pimpQuestions": [
+    { "q": "When should prophylactic cefazolin be given?", "a": "Within 60 minutes before the incision." },
+    { "q": "Why does vancomycin get a 120-minute window?", "a": "It must be infused slowly, so it is started earlier to finish before incision." },
+    { "q": "How long should prophylactic antibiotics continue after surgery?", "a": "No more than 24 hours; usually a single preoperative dose with redosing as needed." },
+    { "q": "Which patients need extended VTE prophylaxis after discharge?", "a": "Patients who had major abdominal or pelvic surgery for cancer, typically for about 4 weeks." },
+    { "q": "What antibiotic coverage is added for colorectal surgery?", "a": "Anaerobic coverage, such as metronidazole with cefazolin." },
+    { "q": "What lab do you follow in a patient on heparin?", "a": "Platelet count, to catch heparin-induced thrombocytopenia." }
+  ],
+  "pearls": [
+    "Confirm the antibiotic was given during the time-out; it is part of the checklist.",
+    "Mechanical devices only work when they are on the patient and running.",
+    "A penicillin allergy label should be clarified, because cefazolin is usually safe in non-severe penicillin allergy."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "antimicrobial prophylaxis for prevention of surgical site infection in adults",
+    "guidelineRefs": [
+      "ASHP/IDSA/SIS/SHEA clinical practice guidelines for antimicrobial prophylaxis in surgery 2013",
+      "ACCP prevention of VTE in nonorthopedic surgical patients",
+      "CDC guideline for prevention of surgical site infection 2017"
+    ],
+    "highRisk": true,
+    "notes": "Check timing windows, redosing interval, extended prophylaxis duration and the beta-lactam allergy statement."
+  }
+}

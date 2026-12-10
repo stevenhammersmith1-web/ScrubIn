@@ -1,0 +1,71 @@
+{
+  "id": "postop-fever-wounds",
+  "title": "Postoperative fever, wound classes and surgical site infection",
+  "week": 1,
+  "days": [5],
+  "blueprintTopicIds": ["derm-infectious-bacterial", "pulm-pneumonias", "gu-cystitis", "cv-deep-venous-thrombosis"],
+  "setting": ["inpatient"],
+  "pediatric": false,
+  "summary": "Fever after surgery is common, and its timing points to the cause. Fever in the first 48 hours is usually the inflammatory response to surgery itself and often needs no workup beyond an exam. After that, think of pneumonia, urinary tract infection, wound infection, venous thromboembolism, drug fever, C. difficile, and deep infections such as anastomotic leak or abscess, which tend to appear later. Wound classification, from clean to dirty, predicts the risk of surgical site infection. Most superficial infections are treated by opening and draining the wound; antibiotics are added for spreading cellulitis or systemic signs.",
+  "keyPoints": [
+    "Fever in the first 48 hours is usually inflammatory; very early fever with rigidity or high temperature raises concern for malignant hyperthermia, transfusion reaction or necrotizing infection.",
+    "The evidence linking atelectasis to postoperative fever is weak; don't stop looking for another cause.",
+    "Common causes after 48 hours: pneumonia, urinary tract infection, catheter-related infection, wound infection, venous thromboembolism, drug fever and C. difficile.",
+    "Fever around day 5 or later after bowel surgery should prompt consideration of anastomotic leak or intra-abdominal abscess.",
+    "Class I (clean): no entry into the respiratory, GI or genitourinary tract.",
+    "Class II (clean-contaminated): controlled entry into one of those tracts without unusual contamination.",
+    "Class III (contaminated): open fresh traumatic wounds, major breaks in sterile technique, gross GI spillage or acute nonpurulent inflammation.",
+    "Class IV (dirty-infected): pus, perforated viscus or old traumatic wounds with devitalized tissue.",
+    "SSIs are superficial incisional, deep incisional or organ/space, and most appear within 30 days.",
+    "Prevention includes timely antibiotics, clipping not shaving, chlorhexidine-alcohol prep, glucose control and keeping the patient warm."
+  ],
+  "presentation": [
+    "Wound: erythema, warmth, tenderness, induration, purulent drainage",
+    "Pneumonia: cough, sputum, hypoxemia, new infiltrate",
+    "UTI: dysuria, frequency, catheter in place",
+    "DVT/PE: leg swelling, tachycardia, hypoxemia",
+    "Intra-abdominal abscess or leak: worsening pain, ileus, tachycardia, peritonitis"
+  ],
+  "workup": [
+    "Examine the wound, lines, chest, calves and abdomen before ordering tests",
+    "CBC; blood cultures when fever is high or the patient looks unwell",
+    "Urinalysis and culture when urinary symptoms or a catheter is present",
+    "Chest radiograph for respiratory findings",
+    "CT with contrast for suspected leak or abscess, usually after about postoperative day 4 to 5",
+    "C. difficile testing for new diarrhea after antibiotics"
+  ],
+  "management": [
+    "Open superficial wound infections, drain them and pack or dress them",
+    "Add antibiotics for surrounding cellulitis, systemic signs, or immunocompromise",
+    "Percutaneous drainage for accessible abscesses; return to the OR for uncontrolled leak or peritonitis",
+    "Remove unnecessary urinary catheters and central lines",
+    "Treat the identified cause rather than the fever alone"
+  ],
+  "complications": [
+    "Sepsis",
+    "Fascial dehiscence from deep infection",
+    "Necrotizing soft-tissue infection",
+    "Enterocutaneous fistula after leak",
+    "Incisional hernia after wound infection"
+  ],
+  "pimpQuestions": [
+    { "q": "What wound class is an elective cholecystectomy?", "a": "Class II, clean-contaminated." },
+    { "q": "What wound class is a perforated appendicitis with pus?", "a": "Class IV, dirty-infected." },
+    { "q": "What is the main treatment for a superficial wound infection?", "a": "Open and drain the wound; antibiotics only for cellulitis or systemic signs." },
+    { "q": "A patient has fever on postoperative day 6 after colon resection. What must you rule out?", "a": "Anastomotic leak or intra-abdominal abscess." },
+    { "q": "Name two very early causes of fever that need urgent action.", "a": "Malignant hyperthermia and necrotizing soft-tissue infection (also transfusion reaction)." },
+    { "q": "Why clip rather than shave before surgery?", "a": "Razors cause microscopic skin cuts that raise infection risk." }
+  ],
+  "pearls": [
+    "Look at the wound yourself every day; don't rely on the dressing looking clean.",
+    "Crepitus, pain out of proportion or rapidly spreading erythema in a fresh wound is a surgical emergency.",
+    "The common mnemonic 'wind, water, wound, walking, wonder drugs' is a reminder list, not a timetable."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "fever in the surgical patient",
+    "guidelineRefs": ["CDC/NHSN surgical site infection criteria", "CDC guideline for prevention of surgical site infection 2017", "IDSA skin and soft tissue infection guideline 2014"],
+    "highRisk": true,
+    "notes": "Check the wound class definitions against CDC/NHSN, the SSI time window, and the statement about atelectasis."
+  }
+}

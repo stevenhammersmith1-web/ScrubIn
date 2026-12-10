@@ -49,7 +49,8 @@
       "title": "Perioperative foundations",
       "focus": "Pre-op risk (ASA, RCRI), periop medications, NPO, VTE and antibiotic prophylaxis, consent",
       "topicIds": [
-        "preop-assessment"
+        "preop-assessment",
+        "periop-prophylaxis"
       ],
       "readingMinutes": 10,
       "quiz": {
@@ -64,6 +65,8 @@
       "title": "Post-op foundations",
       "focus": "Fluids and electrolytes, post-op orders, pain control, post-op fever, wound classes and SSI, abdominal wall anatomy",
       "topicIds": [
+        "fluids-electrolytes",
+        "postop-fever-wounds",
         "wound-closure"
       ],
       "readingMinutes": 10,
@@ -76,7 +79,8 @@
         "id": "week1-exam",
         "title": "Week 1 exam",
         "questionCount": 40
-      }
+      },
+      "verifyTask": "Look up the CDC surgical wound classes in UpToDate and log which class an elective cholecystectomy falls into."
     }
   ]
 }

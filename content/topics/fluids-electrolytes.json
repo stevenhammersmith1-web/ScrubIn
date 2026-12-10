@@ -1,0 +1,68 @@
+{
+  "id": "fluids-electrolytes",
+  "title": "Perioperative fluids and electrolytes",
+  "week": 1,
+  "days": [5],
+  "blueprintTopicIds": ["renal-fluid-imbalances", "renal-electrolyte"],
+  "setting": ["inpatient", "OR"],
+  "pediatric": false,
+  "summary": "Surgical patients lose fluid from bleeding, drains, nasogastric tubes, insensible losses and fluid shifting into tissues, while stress hormones make them hold salt and water. Order fluids in three parts: correct any deficit, give maintenance needs, and replace ongoing losses with a fluid that matches what is being lost. Balanced crystalloids such as lactated Ringer solution are the usual choice for resuscitation; large volumes of normal saline cause hyperchloremic metabolic acidosis. Watch urine output, vital signs and daily labs, and correct potassium and magnesium, which commonly fall after surgery and slow the return of bowel function.",
+  "keyPoints": [
+    "Maintenance water by the 4-2-1 rule: 4 mL/kg/h for the first 10 kg, 2 mL/kg/h for the next 10 kg, 1 mL/kg/h for each kg above 20.",
+    "A 70-kg adult needs about 110 mL/h of maintenance fluid.",
+    "Adequate urine output in an adult is at least 0.5 mL/kg/h.",
+    "Balanced crystalloids are preferred for large-volume resuscitation; excess normal saline causes non-anion-gap hyperchloremic acidosis.",
+    "Replace nasogastric losses mL for mL with an isotonic fluid plus potassium; vomiting and NG suction cause hypokalemic, hypochloremic metabolic alkalosis.",
+    "Hypotonic maintenance fluids in postoperative patients raise the risk of hyponatremia because antidiuretic hormone is high after surgery.",
+    "Correct chronic hyponatremia slowly to avoid osmotic demyelination.",
+    "Low magnesium makes hypokalemia hard to correct; replace magnesium first or together.",
+    "Treat hyperkalemia with ECG changes by first giving IV calcium to stabilize the heart, then shifting potassium into cells."
+  ],
+  "presentation": [
+    "Hypovolemia: tachycardia, hypotension, low urine output, dry mucous membranes",
+    "Hypervolemia: edema, crackles, rising oxygen requirement, weight gain",
+    "Hypokalemia: weakness, ileus, arrhythmias",
+    "Hyponatremia: nausea, headache, confusion, seizures when severe",
+    "Hyperkalemia: weakness, peaked T waves, wide QRS"
+  ],
+  "workup": [
+    "Daily weights and strict intake and output",
+    "Basic metabolic panel, magnesium and phosphate",
+    "ECG for significant potassium abnormalities",
+    "Serum and urine osmolality and urine sodium for hyponatremia"
+  ],
+  "management": [
+    "Bolus isotonic crystalloid for hypovolemia, then reassess",
+    "Match replacement fluid to the type of loss (gastric, biliary, pancreatic, small bowel)",
+    "Replete potassium orally when possible; limit IV potassium infusion rates",
+    "Stop maintenance fluids once the patient is drinking adequately",
+    "Avoid routine fluid overload: goal-directed or restrictive strategies are part of enhanced recovery pathways"
+  ],
+  "complications": [
+    "Pulmonary edema and bowel wall edema from overload",
+    "Acute kidney injury from under-resuscitation",
+    "Osmotic demyelination from overly rapid sodium correction",
+    "Arrhythmias from potassium or magnesium disorders",
+    "Refeeding syndrome in malnourished patients"
+  ],
+  "pimpQuestions": [
+    { "q": "What is the maintenance rate for an 80-kg adult by the 4-2-1 rule?", "a": "120 mL/h: 40 + 20 + 60." },
+    { "q": "Which acid-base disorder follows prolonged nasogastric suction?", "a": "Hypokalemic, hypochloremic metabolic alkalosis." },
+    { "q": "What acid-base problem do large volumes of normal saline cause?", "a": "Non-anion-gap hyperchloremic metabolic acidosis." },
+    { "q": "What is the minimum acceptable urine output in an adult?", "a": "About 0.5 mL/kg/h." },
+    { "q": "Why might hypokalemia not correct despite replacement?", "a": "Low magnesium causes ongoing renal potassium loss." },
+    { "q": "What is the first drug for hyperkalemia with ECG changes?", "a": "IV calcium (gluconate or chloride) to stabilize the cardiac membrane." }
+  ],
+  "pearls": [
+    "Low urine output after surgery is hypovolemia until proven otherwise, but check the Foley catheter for kinks or clots first.",
+    "Look at the trend, not one number: weights, I/O and sodium tell the fluid story together.",
+    "Write fluids as three orders in your head: deficit, maintenance and replacement."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "maintenance and replacement fluid therapy in adults",
+    "guidelineRefs": ["ERAS Society guidelines for perioperative care", "NICE CG174 intravenous fluid therapy in adults"],
+    "highRisk": true,
+    "notes": "Check the 4-2-1 numbers, urine output threshold and the hyponatremia correction statement (no rate given on purpose)."
+  }
+}

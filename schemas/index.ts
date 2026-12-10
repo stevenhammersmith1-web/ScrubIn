@@ -1,0 +1,223 @@
+// Zod schemas for every content type. See CLAUDE.md §4.
+// Scripts and the app both import from here, so the shape is defined once.
+import { z } from 'zod';
+
+const id = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'ids are kebab-case: lowercase letters, digits, hyphens');
+const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'ISO date YYYY-MM-DD');
+const nonEmpty = z.string().trim().min(1);
+
+// ---------- Verification block (§4) ----------
+export const VerificationStatus = z.enum(['draft', 'needs_review', 'verified', 'flagged']);
+export const Verification = z
+  .object({
+    status: VerificationStatus,
+    uptodateQuery: nonEmpty,
+    uptodateTopicTitle: z.string().optional(),
+    reviewer: z.string().optional(),
+    reviewedOn: isoDate.optional(),
+    notes: z.string().optional(),
+    guidelineRefs: z.array(nonEmpty).optional(),
+    highRisk: z.boolean().optional(), // §7.5: any number, dose or cutoff
+  })
+  .strict()
+  .refine((v) => v.status !== 'verified' || (v.reviewer && v.reviewedOn), {
+    message: 'verified items need reviewer and reviewedOn',
+  });
+export type Verification = z.infer<typeof Verification>;
+
+// ---------- Blueprint (§4.1) ----------
+export const BlueprintTopic = z
+  .object({
+    id,
+    name: nonEmpty,
+    parentGroup: z.string().optional(),
+    pdfPage: z.number().int().positive().optional(), // required once source.transcribed is true
+  })
+  .strict();
+
+export const ContentCategory = z
+  .object({ id, name: nonEmpty, weightPct: z.number().min(0).max(100), topics: z.array(BlueprintTopic) })
+  .strict();
+
+export const TaskCategory = z.object({ id, name: nonEmpty, weightPct: z.number().min(0).max(100) }).strict();
+
+export const Blueprint = z
+  .object({
+    source: z
+      .object({
+        title: nonEmpty,
+        effective: nonEmpty,
+        file: z.string().optional(),
+        transcribed: z.boolean(), // false until Phase 1 transcribes the PDF
+      })
+      .strict(),
+    contentCategories: z.array(ContentCategory).min(1),
+    taskCategories: z.array(TaskCategory).min(1),
+    professionalPractice: z
+      .object({ id, weightPct: z.number(), subtopics: z.array(BlueprintTopic) })
+      .strict(),
+    notes: z.array(z.string()),
+  })
+  .strict();
+export type Blueprint = z.infer<typeof Blueprint>;
+
+// ---------- Coverage targets (§6) ----------
+export const CoverageTargets = z
+  .object({
+    enforce: z.boolean(), // when true, coverage failures fail the build
+    bankTotalMin: z.number().int(),
+    perContentCategoryMin: z.number().int(),
+    surgicalBlueprintTopicMinQuestions: z.number().int(),
+    finalExamWeightTolerancePct: z.number(),
+    taskWeightTolerancePct: z.number(),
+    pediatricPct: z.object({ min: z.number(), max: z.number() }).strict(),
+    surgicalPctMin: z.number(),
+    answerLetterPct: z.object({ min: z.number(), max: z.number() }).strict(),
+    surgicalBlueprintTopicIds: z.array(id),
+  })
+  .strict();
+export type CoverageTargets = z.infer<typeof CoverageTargets>;
+
+// ---------- Topic (§4.2) ----------
+const Setting = z.enum(['inpatient', 'outpatient', 'OR', 'ED']);
+const QA = z.object({ q: nonEmpty, a: nonEmpty }).strict();
+
+export const Topic = z
+  .object({
+    id,
+    title: nonEmpty,
+    week: z.number().int().min(1).max(4),
+    days: z.array(z.number().int().min(1).max(20)).min(1),
+    blueprintTopicIds: z.array(id).min(1),
+    setting: z.array(Setting).min(1),
+    pediatric: z.boolean(),
+    summary: nonEmpty.refine((s) => s.split(/\s+/).length <= 120, 'summary must be ≤120 words'),
+    keyPoints: z.array(nonEmpty).min(5).max(10),
+    presentation: z.array(nonEmpty),
+    workup: z.array(nonEmpty),
+    management: z.array(nonEmpty),
+    complications: z.array(nonEmpty),
+    pimpQuestions: z.array(QA).min(5).max(10),
+    pearls: z.array(nonEmpty),
+    localProtocol: z.string().optional(), // §4.6
+    verification: Verification,
+  })
+  .strict();
+export type Topic = z.infer<typeof Topic>;
+
+// ---------- Question (§4.3) ----------
+export const Letter = z.enum(['A', 'B', 'C', 'D', 'E']);
+export type Letter = z.infer<typeof Letter>;
+export const LETTERS = Letter.options;
+
+export const Question = z
+  .object({
+    id,
+    stem: nonEmpty,
+    options: z.array(z.object({ key: Letter, text: nonEmpty }).strict()).length(5),
+    answer: Letter,
+    explanation: nonEmpty,
+    distractorRationale: z.partialRecord(Letter, z.string()), // one entry per wrong option
+    contentCategoryId: id,
+    blueprintTopicId: id,
+    taskCategoryId: id,
+    topicId: id.optional(), // breadth questions may have no rotation topic page
+    week: z.number().int().min(1).max(4),
+    difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+    pediatric: z.boolean(),
+    surgical: z.boolean(),
+    tags: z.array(z.string()),
+    verification: Verification,
+  })
+  .strict()
+  .superRefine((q, ctx) => {
+    const keys = q.options.map((o) => o.key).join('');
+    if (keys !== 'ABCDE') ctx.addIssue({ code: 'custom', message: `options must be keyed A–E in order, got ${keys}` });
+    for (const L of LETTERS) {
+      if (L === q.answer) continue;
+      if (!q.distractorRationale[L]?.trim())
+        ctx.addIssue({ code: 'custom', message: `distractorRationale.${L} is missing` });
+    }
+    const text = [q.stem, ...q.options.map((o) => o.text)].join(' ');
+    if (/\b(all|none) of the above\b/i.test(text) || /\bEXCEPT\b/.test(text) || /\bof the following\b[^?]*\bexcept\b/i.test(q.stem))
+      ctx.addIssue({ code: 'custom', message: 'avoid "except" and "all/none of the above" items (§4.3)' });
+  });
+export type Question = z.infer<typeof Question>;
+export const QuestionFile = z.array(Question);
+
+// ---------- Mock oral case (§4.4) ----------
+export const RubricDomain = z.enum(['Data gathering', 'Diagnosis', 'Management', 'Complications', 'Communication']);
+
+export const OralStage = z
+  .object({
+    id,
+    examinerPrompt: nonEmpty,
+    revealOnRequest: z.array(z.object({ label: nonEmpty, content: nonEmpty }).strict()).optional(),
+    expectedElements: z.array(nonEmpty).min(1),
+    criticalActions: z.array(nonEmpty),
+    dangerousActions: z.array(nonEmpty),
+    branches: z.array(z.object({ ifStudent: nonEmpty, goTo: id }).strict()).optional(),
+    followUpPimps: z.array(QA),
+  })
+  .strict();
+
+export const OralCase = z
+  .object({
+    id,
+    title: nonEmpty,
+    difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+    durationMin: z.number().int().min(10).max(15),
+    blueprintTopicIds: z.array(id).min(1),
+    topicIds: z.array(id),
+    stages: z.array(OralStage).min(1),
+    rubric: z.array(z.object({ domain: RubricDomain, maxPoints: z.number().int().positive() }).strict()).min(1),
+    debrief: nonEmpty,
+    verification: Verification,
+  })
+  .strict()
+  .superRefine((c, ctx) => {
+    const ids = new Set(c.stages.map((s) => s.id));
+    for (const s of c.stages)
+      for (const b of s.branches ?? [])
+        if (!ids.has(b.goTo)) ctx.addIssue({ code: 'custom', message: `stage ${s.id} branches to unknown stage ${b.goTo}` });
+  });
+export type OralCase = z.infer<typeof OralCase>;
+
+// ---------- Instrument (§4.5) ----------
+export const Instrument = z
+  .object({
+    id,
+    name: nonEmpty,
+    aliases: z.array(z.string()),
+    category: z.enum(['cutting', 'grasping', 'clamping', 'retracting', 'suturing', 'suction', 'stapling', 'laparoscopic', 'other']),
+    description: nonEmpty,
+    commonUses: z.array(nonEmpty).min(1),
+    handlingTips: z.array(nonEmpty),
+    svg: z.string().optional(), // file name in content/instruments/svg/
+    photo: z.string().optional(), // file name in content/media/ (owner-supplied only)
+    quizable: z.boolean(),
+  })
+  .strict();
+export type Instrument = z.infer<typeof Instrument>;
+export const InstrumentFile = z.array(Instrument);
+
+// ---------- Curriculum (§5) ----------
+export const CurriculumDay = z
+  .object({
+    day: z.number().int().min(1).max(20),
+    title: nonEmpty,
+    focus: nonEmpty,
+    topicIds: z.array(id),
+    readingMinutes: z.number().int().positive(),
+    quiz: z.object({ todayCount: z.number().int(), spiralCount: z.number().int() }).strict(),
+    pimpCount: z.number().int(),
+    verifyTask: nonEmpty.optional(), // "Verify one fact in UpToDate" task; filled in during content phases
+    exam: z.object({ id, title: nonEmpty, questionCount: z.number().int().positive() }).strict().optional(),
+    oralIds: z.array(id).optional(),
+  })
+  .strict();
+
+export const CurriculumWeek = z
+  .object({ week: z.number().int().min(1).max(4), title: nonEmpty, days: z.array(CurriculumDay).min(1).max(5) })
+  .strict();
+export type CurriculumWeek = z.infer<typeof CurriculumWeek>;

@@ -1,0 +1,81 @@
+import { Page, Card, ReviewBadge, UpToDateButton, List } from '../components/ui';
+import { curriculum, dayByNumber, topicById } from '../app/content';
+import { href } from '../app/router';
+import { useState } from 'preact/hooks';
+
+export function Curriculum() {
+  return (
+    <Page title="Curriculum">
+      {curriculum.map((w) => (
+        <Card>
+          <p class="eyebrow">Week {w.week}</p>
+          <h2>{w.title}</h2>
+          <ul class="links">
+            {w.days.map((d) => (
+              <li>
+                <a href={href('day', d.day)}>
+                  <span class="day-num">Day {d.day}</span> {d.title}
+                  {d.exam && <span class="chip">Exam</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      ))}
+    </Page>
+  );
+}
+
+export function DayPage({ n }: { n: number }) {
+  const d = dayByNumber.get(n);
+  if (!d) return <Page title="Not found" back={href('curriculum')}><Card>No such day.</Card></Page>;
+  return (
+    <Page title={`Day ${d.day}: ${d.title}`} back={href('curriculum')}>
+      <Card>
+        <p>{d.focus}</p>
+      </Card>
+      <Card>
+        <h3>Topics</h3>
+        {d.topicIds.length ? (
+          <ul class="links">{d.topicIds.map((id) => <li><a href={href('topic', id)}>{topicById.get(id)?.title ?? id}</a></li>)}</ul>
+        ) : (
+          <p class="muted">Content for this day is written in a later phase.</p>
+        )}
+      </Card>
+      {d.verifyTask && <Card><h3>Verify one fact in UpToDate</h3><p>{d.verifyTask}</p></Card>}
+    </Page>
+  );
+}
+
+function FlipCard({ q, a }: { q: string; a: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <button class={`flip ${open ? 'open' : ''}`} onClick={() => setOpen(!open)} aria-expanded={open}>
+      <span class="flip-q">{q}</span>
+      {open ? <span class="flip-a">{a}</span> : <span class="flip-hint">Tap to reveal</span>}
+    </button>
+  );
+}
+
+export function TopicPage({ id }: { id: string }) {
+  const t = topicById.get(id);
+  if (!t) return <Page title="Not found" back={href('curriculum')}><Card>No such topic.</Card></Page>;
+  return (
+    <Page title={t.title} back={href('day', t.days[0])}>
+      <div class="row"><ReviewBadge v={t.verification} /></div>
+      <Card><p>{t.summary}</p></Card>
+      <Card><h3>Key points</h3><List items={t.keyPoints} /></Card>
+      <Card><h3>Presentation</h3><List items={t.presentation} /></Card>
+      <Card><h3>Workup</h3><List items={t.workup} /></Card>
+      <Card><h3>Management</h3><List items={t.management} /></Card>
+      <Card><h3>Complications</h3><List items={t.complications} /></Card>
+      {t.localProtocol && <Card class="card-accent"><h3>Local protocol</h3><p>{t.localProtocol}</p></Card>}
+      <Card>
+        <h3>Attending questions</h3>
+        <div class="flips">{t.pimpQuestions.map((p) => <FlipCard q={p.q} a={p.a} />)}</div>
+      </Card>
+      <Card><h3>Pearls</h3><List items={t.pearls} /></Card>
+      <UpToDateButton query={t.verification.uptodateQuery} />
+    </Page>
+  );
+}

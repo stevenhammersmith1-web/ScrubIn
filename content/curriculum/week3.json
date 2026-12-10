@@ -1,0 +1,71 @@
+{
+  "week": 3,
+  "title": "Breadth",
+  "days": [
+    {
+      "day": 11,
+      "title": "Colorectal",
+      "focus": "Diverticular disease, colorectal cancer and polyps, IBD surgery, ischemic bowel, volvulus, toxic megacolon",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 12,
+      "title": "Anorectal and skin/soft tissue",
+      "focus": "Hemorrhoids, fissure, abscess/fistula, pilonidal, hidradenitis, lipoma/cyst, necrotizing infection, pressure injury",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 13,
+      "title": "Breast & endocrine surgery",
+      "focus": "Breast masses, abscess, mastitis, cancer workup; thyroid nodule, hyperparathyroidism, adrenal incidentaloma, pheochromocytoma",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 14,
+      "title": "Vascular",
+      "focus": "AAA, aortic dissection, PAD/acute limb ischemia, DVT/PE, venous disease, compartment syndrome",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 15,
+      "title": "Trauma",
+      "focus": "ATLS primary/secondary survey, shock classes, chest/abdominal trauma, burns",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5,
+      "exam": {
+        "id": "week3-exam",
+        "title": "Week 3 exam",
+        "questionCount": 50
+      }
+    }
+  ]
+}

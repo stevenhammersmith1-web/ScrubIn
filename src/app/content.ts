@@ -1,0 +1,27 @@
+// All content is bundled at build time (validated by `npm run validate` before every build).
+// The app does not parse with zod at runtime, to keep the bundle small.
+import type { Blueprint, Topic, Question, OralCase, Instrument, CurriculumWeek } from '../../schemas/index.ts';
+import blueprintJson from '../../content/blueprint/pance-2025.json';
+import instrumentsJson from '../../content/instruments/instruments.json';
+
+const values = <T,>(mods: Record<string, unknown>) => Object.values(mods) as T[];
+
+export const blueprint = blueprintJson as unknown as Blueprint;
+export const topics = values<Topic>(import.meta.glob('../../content/topics/*.json', { eager: true, import: 'default' }));
+export const questions = values<Question[]>(import.meta.glob('../../content/questions/*.json', { eager: true, import: 'default' })).flat();
+export const orals = values<OralCase>(import.meta.glob('../../content/orals/*.json', { eager: true, import: 'default' }));
+export const instruments = instrumentsJson as unknown as Instrument[];
+export const curriculum = values<CurriculumWeek>(import.meta.glob('../../content/curriculum/*.json', { eager: true, import: 'default' }))
+  .sort((a, b) => a.week - b.week);
+
+const svgs = import.meta.glob('../../content/instruments/svg/*.svg', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
+export const instrumentSvg = (file: string) => svgs[`../../content/instruments/svg/${file}`];
+
+export const topicById = new Map(topics.map((t) => [t.id, t]));
+export const oralById = new Map(orals.map((o) => [o.id, o]));
+export const allDays = curriculum.flatMap((w) => w.days);
+export const dayByNumber = new Map(allDays.map((d) => [d.day, d]));
+export const categoryName = new Map([
+  ...blueprint.contentCategories.map((c) => [c.id, c.name] as const),
+  [blueprint.professionalPractice.id, 'Professional Practice'] as const,
+]);

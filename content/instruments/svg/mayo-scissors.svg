@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Mayo scissors">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="30" cy="38" rx="20" ry="14"/>
+    <ellipse cx="30" cy="84" rx="20" ry="14"/>
+    <path d="M48 44 L110 60 L228 52"/>
+    <path d="M48 78 L110 60 L228 66"/>
+    <circle cx="110" cy="60" r="4" fill="currentColor"/>
+  </g>
+</svg>

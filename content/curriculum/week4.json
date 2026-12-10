@@ -1,0 +1,71 @@
+{
+  "week": 4,
+  "title": "Complications, Critical Care & Integration",
+  "days": [
+    {
+      "day": 16,
+      "title": "Post-op complications",
+      "focus": "Anastomotic leak, dehiscence/evisceration, SSI, atelectasis/pneumonia, urinary retention, delirium, post-op MI/PE",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 17,
+      "title": "Surgical critical care",
+      "focus": "Sepsis, ARDS, AKI, acid–base, transfusion and anticoagulant reversal, nutrition and refeeding",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 18,
+      "title": "Pediatric & GU emergencies",
+      "focus": "Pyloric stenosis, intussusception, pediatric hernia, testicular torsion, Fournier gangrene, cryptorchidism",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 19,
+      "title": "Foregut, liver & professional practice",
+      "focus": "GERD, varices, Mallory-Weiss, Zenker, cirrhosis/portal hypertension, bariatrics; ethics, consent, capacity, disclosure",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 20,
+      "title": "Final exam & final oral",
+      "focus": "Final exam (120 Qs, timed, blueprint-weighted) and preceptor-graded final mock oral",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 0,
+        "spiralCount": 0
+      },
+      "pimpCount": 5,
+      "exam": {
+        "id": "final-exam",
+        "title": "Final exam",
+        "questionCount": 120
+      }
+    }
+  ]
+}

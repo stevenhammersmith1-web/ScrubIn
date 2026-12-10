@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-label="Adson forceps">
+  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 60 L20 40 L120 40 L226 57"/>
+    <path d="M12 60 L20 80 L120 80 L226 63"/>
+    <path d="M40 44 L100 44 M40 52 L100 52 M40 68 L100 68 M40 76 L100 76" stroke-width="2"/>
+  </g>
+</svg>

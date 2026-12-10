@@ -1,0 +1,133 @@
+// Cross-reference and quality checks that schemas alone can't express.
+// Pure: takes a parsed bundle and file-existence callbacks, returns errors (block) and warnings (report only).
+import type { ContentBundle } from '../../src/lib/content-types.ts';
+import { reviewableItems } from '../../src/lib/content-types.ts';
+
+export interface CheckResult {
+  errors: string[];
+  warnings: string[];
+}
+
+// A number with a clinical unit, a percentage or a threshold: these need reviewer priority (CLAUDE.md §7.5).
+const HIGH_RISK_PATTERN =
+  /\d\s*(mg|mcg|µg|g\b|kg|mL|L\b|units?|U\/|mEq|mmol|mm Hg|mmHg|%|°C|°F|\/min|\/mm³|cm|mm\b|hours?|days?)/i;
+
+export function blueprintIndex(bp: ContentBundle['blueprint']) {
+  const categoryIds = new Set([...bp.contentCategories.map((c) => c.id), bp.professionalPractice.id]);
+  const topicToCategory = new Map<string, string>();
+  for (const c of bp.contentCategories) for (const t of c.topics) topicToCategory.set(t.id, c.id);
+  for (const t of bp.professionalPractice.subtopics) topicToCategory.set(t.id, bp.professionalPractice.id);
+  const taskIds = new Set(bp.taskCategories.map((t) => t.id));
+  return { categoryIds, topicToCategory, taskIds };
+}
+
+export function checkContent(
+  b: ContentBundle,
+  fs: { svgExists: (n: string) => boolean; mediaExists: (n: string) => boolean },
+): CheckResult {
+  const errors: string[] = [];
+  const warnings: string[] = [];
+  const { blueprint: bp, targets } = b;
+  const { categoryIds, topicToCategory, taskIds } = blueprintIndex(bp);
+
+  // --- blueprint ---
+  const allBpIds = [...categoryIds, ...topicToCategory.keys(), ...taskIds];
+  for (const dup of duplicates(allBpIds)) errors.push(`blueprint: duplicate id "${dup}"`);
+  const contentPct = bp.contentCategories.reduce((s, c) => s + c.weightPct, 0) + bp.professionalPractice.weightPct;
+  if (Math.abs(contentPct - 100) > 0.01) warnings.push(`blueprint: content weights + professional practice = ${contentPct}%, expected 100%`);
+  const taskPct = bp.taskCategories.reduce((s, t) => s + t.weightPct, 0) + bp.professionalPractice.weightPct;
+  if (Math.abs(taskPct - 100) > 0.01) warnings.push(`blueprint: task weights + professional practice = ${taskPct}%, expected 100%`);
+  if (bp.source.transcribed) {
+    for (const c of bp.contentCategories)
+      for (const t of c.topics) if (!t.pdfPage) errors.push(`blueprint: topic ${t.id} has no pdfPage`);
+    for (const t of bp.professionalPractice.subtopics) if (!t.pdfPage) errors.push(`blueprint: topic ${t.id} has no pdfPage`);
+  } else {
+    warnings.push('blueprint: not yet transcribed from the NCCPA PDF (Phase 1)');
+  }
+  for (const id of targets.surgicalBlueprintTopicIds)
+    if (!topicToCategory.has(id)) errors.push(`coverage-targets: unknown surgical blueprint topic "${id}"`);
+
+  // --- ids unique per type ---
+  for (const [type, ids] of [
+    ['topic', b.topics.map((t) => t.id)],
+    ['question', b.questions.map((q) => q.id)],
+    ['oral', b.orals.map((o) => o.id)],
+    ['instrument', b.instruments.map((i) => i.id)],
+  ] as const)
+    for (const dup of duplicates(ids)) errors.push(`${type}: duplicate id "${dup}"`);
+
+  const topicById = new Map(b.topics.map((t) => [t.id, t]));
+  const oralIds = new Set(b.orals.map((o) => o.id));
+
+  // --- topics ---
+  for (const t of b.topics)
+    for (const bt of t.blueprintTopicIds)
+      if (!topicToCategory.has(bt)) errors.push(`topic ${t.id}: unknown blueprint topic "${bt}"`);
+
+  // --- questions ---
+  for (const q of b.questions) {
+    const where = `question ${q.id}`;
+    if (!categoryIds.has(q.contentCategoryId)) errors.push(`${where}: unknown contentCategoryId "${q.contentCategoryId}"`);
+    if (!taskIds.has(q.taskCategoryId)) errors.push(`${where}: unknown taskCategoryId "${q.taskCategoryId}"`);
+    const cat = topicToCategory.get(q.blueprintTopicId);
+    if (!cat) errors.push(`${where}: unknown blueprintTopicId "${q.blueprintTopicId}"`);
+    else if (cat !== q.contentCategoryId)
+      errors.push(`${where}: blueprint topic "${q.blueprintTopicId}" belongs to "${cat}", not "${q.contentCategoryId}"`);
+    if (q.topicId && !topicById.has(q.topicId)) errors.push(`${where}: unknown topicId "${q.topicId}"`);
+    const texts = q.options.map((o) => o.text.trim().toLowerCase());
+    if (new Set(texts).size !== texts.length) errors.push(`${where}: duplicate option text`);
+    if (q.distractorRationale[q.answer]?.trim())
+      warnings.push(`${where}: distractorRationale has an entry for the correct answer ${q.answer}; it belongs in explanation`);
+  }
+
+  // --- orals ---
+  for (const o of b.orals) {
+    for (const bt of o.blueprintTopicIds)
+      if (!topicToCategory.has(bt)) errors.push(`oral ${o.id}: unknown blueprint topic "${bt}"`);
+    for (const t of o.topicIds) if (!topicById.has(t)) errors.push(`oral ${o.id}: unknown topic "${t}"`);
+  }
+
+  // --- instruments ---
+  for (const i of b.instruments) {
+    if (i.svg && !fs.svgExists(i.svg)) errors.push(`instrument ${i.id}: missing svg file ${i.svg}`);
+    if (i.photo && !fs.mediaExists(i.photo)) errors.push(`instrument ${i.id}: missing photo ${i.photo}`);
+    if (!i.svg && !i.photo && i.quizable) warnings.push(`instrument ${i.id}: quizable but has no picture`);
+  }
+
+  // --- curriculum ---
+  const seenDays = new Set<number>();
+  for (const w of b.curriculum) {
+    for (const d of w.days) {
+      if (seenDays.has(d.day)) errors.push(`curriculum: day ${d.day} appears twice`);
+      seenDays.add(d.day);
+      if (Math.ceil(d.day / 5) !== w.week) errors.push(`curriculum: day ${d.day} is in week ${w.week}`);
+      for (const tid of d.topicIds) {
+        const t = topicById.get(tid);
+        if (!t) errors.push(`curriculum day ${d.day}: unknown topic "${tid}"`);
+        else if (!t.days.includes(d.day)) errors.push(`curriculum day ${d.day}: topic ${tid} does not list day ${d.day} in its days`);
+      }
+      for (const oid of d.oralIds ?? []) if (!oralIds.has(oid)) errors.push(`curriculum day ${d.day}: unknown oral "${oid}"`);
+    }
+  }
+  for (const t of b.topics)
+    for (const day of t.days) {
+      const d = b.curriculum.flatMap((w) => w.days).find((x) => x.day === day);
+      if (!d?.topicIds.includes(t.id)) warnings.push(`topic ${t.id}: lists day ${day} but that curriculum day doesn't include it`);
+    }
+
+  // --- verification hygiene ---
+  for (const { type, item } of reviewableItems(b)) {
+    const text = JSON.stringify({ ...item, verification: undefined });
+    if (HIGH_RISK_PATTERN.test(text) && !item.verification.highRisk)
+      warnings.push(`${type} ${item.id}: contains a number with a unit but is not tagged highRisk`);
+  }
+
+  return { errors, warnings };
+}
+
+function duplicates(ids: string[]): string[] {
+  const seen = new Set<string>();
+  const dups = new Set<string>();
+  for (const id of ids) (seen.has(id) ? dups : seen).add(id);
+  return [...dups];
+}

@@ -1,0 +1,75 @@
+{
+  "week": 2,
+  "title": "Bread & Butter",
+  "days": [
+    {
+      "day": 6,
+      "title": "Acute abdomen & appendicitis",
+      "focus": "Approach to the acute abdomen; appendicitis in adults and children",
+      "topicIds": [
+        "appendicitis"
+      ],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5,
+      "verifyTask": "Look up the recommended first imaging test for suspected appendicitis in children and in pregnancy, and log what you found.",
+      "oralIds": []
+    },
+    {
+      "day": 7,
+      "title": "Biliary disease",
+      "focus": "Cholelithiasis, acute/chronic cholecystitis, choledocholithiasis, cholangitis",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 8,
+      "title": "Pancreatitis & bowel obstruction",
+      "focus": "Acute/chronic pancreatitis; small bowel obstruction and ileus",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 9,
+      "title": "Hernias",
+      "focus": "Inguinal, femoral, umbilical, ventral; incarcerated and strangulated",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5
+    },
+    {
+      "day": 10,
+      "title": "GI bleeding & PUD",
+      "focus": "Upper/lower GI bleeding; peptic ulcer disease and perforation",
+      "topicIds": [],
+      "readingMinutes": 10,
+      "quiz": {
+        "todayCount": 7,
+        "spiralCount": 3
+      },
+      "pimpCount": 5,
+      "exam": {
+        "id": "week2-exam",
+        "title": "Week 2 exam",
+        "questionCount": 50
+      }
+    }
+  ]
+}

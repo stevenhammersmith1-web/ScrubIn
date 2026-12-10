@@ -1,0 +1,50 @@
+{
+  "source": {
+    "title": "NCCPA PANCE Content Blueprint",
+    "effective": "2025-01",
+    "file": "source/ (Steven adds the PDF here)",
+    "transcribed": false
+  },
+  "contentCategories": [
+    { "id": "cv", "name": "Cardiovascular", "weightPct": 11, "topics": [
+      { "id": "cv-sample-atrial-fibrillation", "name": "SAMPLE: Atrial fibrillation (replace in Phase 1)" }
+    ] },
+    { "id": "pulm", "name": "Pulmonary", "weightPct": 9, "topics": [] },
+    { "id": "gi", "name": "GI/Nutrition", "weightPct": 8, "topics": [
+      { "id": "gi-sample-appendicitis", "name": "SAMPLE: Appendicitis (replace in Phase 1)" },
+      { "id": "gi-sample-cholecystitis", "name": "SAMPLE: Cholecystitis (replace in Phase 1)" }
+    ] },
+    { "id": "msk", "name": "Musculoskeletal", "weightPct": 8, "topics": [] },
+    { "id": "id", "name": "Infectious Disease", "weightPct": 7, "topics": [] },
+    { "id": "neuro", "name": "Neurologic", "weightPct": 7, "topics": [] },
+    { "id": "psych", "name": "Psychiatry/Behavioral", "weightPct": 7, "topics": [] },
+    { "id": "repro", "name": "Reproductive", "weightPct": 7, "topics": [] },
+    { "id": "endo", "name": "Endocrine", "weightPct": 6, "topics": [] },
+    { "id": "eent", "name": "EENT", "weightPct": 6, "topics": [] },
+    { "id": "heme", "name": "Hematologic", "weightPct": 5, "topics": [] },
+    { "id": "renal", "name": "Renal", "weightPct": 5, "topics": [] },
+    { "id": "derm", "name": "Dermatologic", "weightPct": 4, "topics": [] },
+    { "id": "gu", "name": "Genitourinary", "weightPct": 4, "topics": [] }
+  ],
+  "taskCategories": [
+    { "id": "hp", "name": "History & Physical", "weightPct": 16 },
+    { "id": "dx-studies", "name": "Diagnostic & Lab Studies", "weightPct": 10 },
+    { "id": "dx", "name": "Most Likely Diagnosis", "weightPct": 18 },
+    { "id": "health-maint", "name": "Health Maintenance/Education/Prevention", "weightPct": 11 },
+    { "id": "clin-int", "name": "Clinical Intervention", "weightPct": 16 },
+    { "id": "pharm", "name": "Pharmaceutical Therapeutics", "weightPct": 15 },
+    { "id": "sci", "name": "Applying Foundational Science", "weightPct": 8 }
+  ],
+  "professionalPractice": {
+    "id": "prof",
+    "weightPct": 6,
+    "subtopics": [
+      { "id": "prof-sample-informed-consent", "name": "SAMPLE: Informed consent (replace in Phase 1)" }
+    ]
+  },
+  "notes": [
+    "PHASE 0 PLACEHOLDER. Category and task weights come from CLAUDE.md §4.1 and must be checked against the PDF. Topic lists are samples only; Phase 1 transcribes every topic from the PDF with page numbers.",
+    "Surgical topics are about 8–10% of PANCE; pediatric conditions about 12–15%.",
+    "Task categories total 94%; Professional Practice is the remaining 6%."
+  ]
+}

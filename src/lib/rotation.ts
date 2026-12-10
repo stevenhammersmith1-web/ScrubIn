@@ -1,0 +1,33 @@
+// Rotation day math. The student sets a start date; the app counts weekdays (Mon–Fri) from it.
+
+/** Parses YYYY-MM-DD as a local date (not UTC), so the day doesn't shift by timezone. */
+export function parseLocalDate(iso: string): Date | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  if (!m) return null;
+  const d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+  return Number.isNaN(d.getTime()) ? null : d;
+}
+
+export function toIsoDate(d: Date): string {
+  const p = (n: number) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+}
+
+const isWeekday = (d: Date) => d.getDay() !== 0 && d.getDay() !== 6;
+
+/**
+ * Rotation day for `today` given `start` (both local dates).
+ * Returns 0 before the rotation starts. Day 1 is the first weekday on or after `start`.
+ * On a weekend, returns the most recent weekday's number. Values above 20 mean the rotation is over.
+ */
+export function rotationDay(start: Date, today: Date): number {
+  const s = new Date(start.getFullYear(), start.getMonth(), start.getDate());
+  const t = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  if (t < s) return 0;
+  let count = 0;
+  for (const d = new Date(s); d <= t; d.setDate(d.getDate() + 1)) if (isWeekday(d)) count++;
+  return count;
+}
+
+export const TOTAL_DAYS = 20;
+export const weekOfDay = (day: number) => Math.min(4, Math.max(1, Math.ceil(day / 5)));

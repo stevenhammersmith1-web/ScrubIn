@@ -1,0 +1,67 @@
+{
+  "id": "sample-rlq-pain",
+  "title": "SAMPLE: Young adult with right lower quadrant pain",
+  "difficulty": 1,
+  "durationMin": 10,
+  "blueprintTopicIds": ["gi-sample-appendicitis"],
+  "topicIds": ["appendicitis"],
+  "stages": [
+    {
+      "id": "presentation",
+      "examinerPrompt": "You're called to the ED to see a 22-year-old with a day of abdominal pain. What do you want to know?",
+      "revealOnRequest": [
+        { "label": "History", "content": "Pain began around the umbilicus yesterday evening and moved to the right lower quadrant this morning. No appetite. Vomited once after the pain started." },
+        { "label": "Vitals", "content": "Temp 38.2°C, HR 102, BP 124/78, RR 16, SpO2 99% on room air." },
+        { "label": "Exam", "content": "Tender at McBurney point with voluntary guarding. Positive Rovsing sign. No diffuse rigidity." }
+      ],
+      "expectedElements": [
+        "Onset, character and migration of pain",
+        "Anorexia, nausea, vomiting and their timing relative to pain",
+        "Fever, urinary and bowel symptoms",
+        "Last menstrual period and sexual history if the patient could be pregnant",
+        "Focused abdominal exam including peritoneal signs"
+      ],
+      "criticalActions": ["Asks about possible pregnancy"],
+      "dangerousActions": ["Discharges the patient without imaging or surgical evaluation"],
+      "branches": [{ "ifStudent": "Orders labs and imaging", "goTo": "workup" }],
+      "followUpPimps": [
+        { "q": "Why does the pain move?", "a": "Visceral pain from appendiceal distension is felt periumbilically; once the parietal peritoneum is inflamed, pain localizes to the RLQ." }
+      ]
+    },
+    {
+      "id": "workup",
+      "examinerPrompt": "What workup do you order, and how do you manage the patient while you wait?",
+      "revealOnRequest": [
+        { "label": "Labs", "content": "WBC 14,800/mm³ with neutrophilia. Urinalysis normal. Pregnancy test negative." },
+        { "label": "CT abdomen/pelvis with IV contrast", "content": "Dilated appendix with wall thickening and periappendiceal stranding. No abscess, no free air." }
+      ],
+      "expectedElements": [
+        "CBC, BMP, urinalysis, pregnancy test",
+        "CT abdomen/pelvis with IV contrast",
+        "NPO, IV fluids, analgesia",
+        "IV antibiotics once the diagnosis is made",
+        "Surgical consult / plan for laparoscopic appendectomy"
+      ],
+      "criticalActions": ["Starts IV antibiotics before surgery", "Plans appendectomy"],
+      "dangerousActions": [],
+      "followUpPimps": [
+        { "q": "What would you do differently if CT showed a 4 cm walled-off abscess?", "a": "Percutaneous drainage plus IV antibiotics, with appendectomy later if indicated." }
+      ]
+    }
+  ],
+  "rubric": [
+    { "domain": "Data gathering", "maxPoints": 4 },
+    { "domain": "Diagnosis", "maxPoints": 3 },
+    { "domain": "Management", "maxPoints": 4 },
+    { "domain": "Complications", "maxPoints": 2 },
+    { "domain": "Communication", "maxPoints": 2 }
+  ],
+  "debrief": "Strong answers move from a focused history (including pregnancy) to a targeted exam, order CT in a nonpregnant adult, start antibiotics, and plan laparoscopic appendectomy. The key branch point is perforation with abscess, which changes management to drainage first.",
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute appendicitis in adults diagnosis",
+    "guidelineRefs": ["WSES Jerusalem guidelines 2020"],
+    "highRisk": true,
+    "notes": "Phase 0 sample case to exercise the oral runner. Real Mock Oral #1 comes in Phase 3."
+  }
+}

@@ -1,0 +1,6 @@
+type,id,status,highRisk,uptodateQuery,uptodateLink,notes
+question,gi-appy-001,needs_review,yes,"acute appendicitis in adults management",https://www.uptodate.com/contents/search?search=acute%20appendicitis%20in%20adults%20management,"Phase 0 sample. highRisk because it states vital signs and a leukocyte count."
+question,gi-appy-002,needs_review,yes,"acute appendicitis in children diagnostic imaging",https://www.uptodate.com/contents/search?search=acute%20appendicitis%20in%20children%20diagnostic%20imaging,"Phase 0 sample."
+oral,sample-rlq-pain,needs_review,yes,"acute appendicitis in adults diagnosis",https://www.uptodate.com/contents/search?search=acute%20appendicitis%20in%20adults%20diagnosis,"Phase 0 sample case to exercise the oral runner. Real Mock Oral #1 comes in Phase 3."
+topic,appendicitis,needs_review,,"acute appendicitis in adults management",https://www.uptodate.com/contents/search?search=acute%20appendicitis%20in%20adults%20management,"Phase 0 sample topic. Check the antibiotics-only option wording and the pregnancy imaging sequence."
+question,prof-consent-001,needs_review,,"informed consent for surgery",https://www.uptodate.com/contents/search?search=informed%20consent%20for%20surgery,"Phase 0 sample. The task category for professional-practice items needs a decision in Phase 1 once the PDF is transcribed."

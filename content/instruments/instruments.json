@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mayo-scissors",
+    "name": "Mayo scissors",
+    "aliases": ["Heavy scissors", "Suture scissors (straight)"],
+    "category": "cutting",
+    "description": "Heavy scissors with semi-blunt blades. Straight Mayos cut suture; curved Mayos cut dense tissue such as fascia.",
+    "commonUses": ["Cutting suture (straight)", "Cutting fascia and other tough tissue (curved)"],
+    "handlingTips": ["Never use tissue scissors such as Metzenbaums to cut suture.", "Pass with the handles toward the surgeon and the curve matching their hand."],
+    "svg": "mayo-scissors.svg",
+    "quizable": true
+  },
+  {
+    "id": "adson-forceps",
+    "name": "Adson forceps",
+    "aliases": ["Adson pickups"],
+    "category": "grasping",
+    "description": "Small tissue forceps with a broad thumb grip and a narrow tip, with or without teeth. Used for delicate skin handling.",
+    "commonUses": ["Holding skin edges during closure", "Handling delicate superficial tissue"],
+    "handlingTips": ["Toothed Adsons hold skin with less crush injury than smooth forceps.", "Hold like a pencil, not in a fist."],
+    "svg": "adson-forceps.svg",
+    "quizable": true
+  }
+]

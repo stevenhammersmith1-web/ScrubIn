@@ -1,0 +1,81 @@
+{
+  "id": "preop-assessment",
+  "title": "Preoperative assessment and perioperative medications",
+  "week": 1,
+  "days": [4],
+  "blueprintTopicIds": [
+    "endo-diabetes-mellitus-type-2",
+    "endo-primary-adrenal-insufficiency",
+    "heme-clotting-factor-disorders",
+    "cv-acute-coronary-syndrome",
+    "prof-legal-medical-ethics"
+  ],
+  "setting": ["outpatient", "inpatient"],
+  "pediatric": false,
+  "summary": "The preoperative visit asks one question: is this patient as ready as they can be for this operation? Start with a history and exam focused on functional capacity, cardiopulmonary disease, bleeding history and medications. The ASA physical status class describes overall health; the Revised Cardiac Risk Index estimates the risk of major cardiac complications. Order tests only when they could change management. Plan each medication: which anticoagulants and antiplatelets to hold and when, how to adjust diabetes drugs, and whether a patient on chronic steroids needs extra coverage. Confirm fasting instructions and that informed consent was obtained by the person doing the procedure.",
+  "keyPoints": [
+    "ASA physical status runs from I (healthy) to VI (brain-dead organ donor); an E suffix marks an emergency.",
+    "RCRI risk factors: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes and creatinine above 2 mg/dL.",
+    "Poor functional capacity (unable to climb a flight of stairs, about 4 METs) raises concern in a patient with elevated cardiac risk.",
+    "Routine preoperative labs in healthy patients having low-risk surgery are not recommended; test to answer a clinical question.",
+    "Warfarin is usually stopped about 5 days before surgery; bridging with heparin is reserved for patients at high thrombotic risk.",
+    "Direct oral anticoagulants are held for a period based on the drug, kidney function and the bleeding risk of the procedure.",
+    "Metformin is usually held on the day of surgery; SGLT2 inhibitors are stopped several days before because of euglycemic ketoacidosis risk.",
+    "Patients on long-term glucocorticoids should continue their usual dose; some need stress-dose coverage for major surgery.",
+    "Fasting: clear liquids are allowed until 2 hours before anesthesia; a light meal until 6 hours before.",
+    "Informed consent covers the nature of the procedure, risks, benefits and alternatives, including no treatment, and needs a patient with capacity."
+  ],
+  "presentation": [
+    "Exercise tolerance and symptoms of angina, dyspnea or syncope",
+    "Personal or family history of abnormal bleeding or problems with anesthesia",
+    "Obstructive sleep apnea symptoms and airway concerns",
+    "Full medication list including supplements, anticoagulants and GLP-1 receptor agonists",
+    "Frailty, cognition and nutrition in older adults"
+  ],
+  "workup": [
+    "ECG for patients with known cardiovascular disease having intermediate or higher risk surgery",
+    "Hemoglobin when significant blood loss is expected or anemia is suspected",
+    "Basic metabolic panel for kidney disease, diabetes or drugs that affect potassium",
+    "Pregnancy test when pregnancy is possible",
+    "Coagulation studies only with a bleeding history or anticoagulant use"
+  ],
+  "management": [
+    "Defer elective surgery after recent coronary stenting or acute coronary syndrome; coordinate timing with cardiology",
+    "Continue beta-blockers and statins in patients already taking them",
+    "Reduce basal insulin the night before and hold prandial insulin while fasting",
+    "Create a written plan for each held drug, including when to restart",
+    "Optimize modifiable risks before elective surgery: smoking cessation, glucose control, anemia, nutrition"
+  ],
+  "complications": [
+    "Perioperative myocardial infarction",
+    "Bleeding from continued anticoagulation",
+    "Thrombosis from interrupted anticoagulation",
+    "Hypoglycemia or diabetic ketoacidosis",
+    "Adrenal crisis in steroid-dependent patients",
+    "Aspiration from inadequate fasting"
+  ],
+  "pimpQuestions": [
+    { "q": "Name the six RCRI risk factors.", "a": "High-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, creatinine above 2 mg/dL." },
+    { "q": "What is ASA class III?", "a": "A patient with severe systemic disease." },
+    { "q": "How long before surgery can a patient drink clear liquids?", "a": "Up to 2 hours before anesthesia." },
+    { "q": "Why stop SGLT2 inhibitors before surgery?", "a": "They can cause euglycemic diabetic ketoacidosis during fasting and surgical stress." },
+    { "q": "Who should obtain informed consent?", "a": "The clinician performing the procedure, or one who can fully explain it; a student should not obtain consent independently." },
+    { "q": "What four elements does informed consent require?", "a": "Disclosure of the procedure, risks, benefits and alternatives; a patient with capacity; understanding; and a voluntary decision." }
+  ],
+  "pearls": [
+    "The best preoperative test is a careful history.",
+    "Ask about GLP-1 receptor agonists: delayed gastric emptying raises aspiration concerns, and guidance on holding them is still changing.",
+    "Write the restart plan for anticoagulants in the postoperative orders so it isn't forgotten."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "preoperative evaluation and perioperative medication management",
+    "guidelineRefs": [
+      "ACC/AHA 2024 guideline for perioperative cardiovascular management for noncardiac surgery",
+      "ASA practice guidelines for preoperative fasting 2023",
+      "ACCP perioperative management of antithrombotic therapy 2022"
+    ],
+    "highRisk": true,
+    "notes": "Highest-priority review. Check the warfarin hold interval, SGLT2 hold interval, fasting times and stress-dose steroid statement. Guidance on GLP-1 receptor agonists differs between the ASA 2023 statement and the 2024 multisociety guidance, so the pearl is deliberately non-specific."
+  }
+}

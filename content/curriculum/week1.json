@@ -6,13 +6,16 @@
       "day": 1,
       "title": "OR etiquette & sterile technique",
       "focus": "Scrubbing, gowning/gloving, sterile field, time-out, roles, contamination, fainting prevention",
-      "topicIds": [],
+      "topicIds": [
+        "or-sterile-technique"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up your hospital's surgical hand antisepsis policy and the recommended scrub or rub technique in UpToDate, and log one difference."
     },
     {
       "day": 2,
@@ -30,31 +33,39 @@
       "day": 3,
       "title": "Instruments II & wound closure",
       "focus": "Needle drivers, suture types and sizes, needles, knots, skin closure, staplers, laparoscopic instruments and trocars",
-      "topicIds": [],
+      "topicIds": [
+        "wound-closure"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up the recommended timing for removing skin sutures by body site and log it."
     },
     {
       "day": 4,
       "title": "Perioperative foundations",
       "focus": "Pre-op risk (ASA, RCRI), periop medications, NPO, VTE and antibiotic prophylaxis, consent",
-      "topicIds": [],
+      "topicIds": [
+        "preop-assessment"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up how long to hold warfarin and apixaban before a procedure with high bleeding risk, and log it."
     },
     {
       "day": 5,
       "title": "Post-op foundations",
       "focus": "Fluids and electrolytes, post-op orders, pain control, post-op fever, wound classes and SSI, abdominal wall anatomy",
-      "topicIds": [],
+      "topicIds": [
+        "wound-closure"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,

@@ -1,0 +1,65 @@
+{
+  "id": "or-sterile-technique",
+  "title": "OR etiquette and sterile technique",
+  "week": 1,
+  "days": [1],
+  "blueprintTopicIds": ["prof-risk-management"],
+  "setting": ["OR"],
+  "pediatric": false,
+  "summary": "The operating room runs on shared rules that protect the patient from infection and error. Learn who does what: the surgeon and assistant at the field, the scrub person managing instruments, the circulator outside the field, and anesthesia at the head. Sterile technique keeps microbes out of the wound: surgical hand antisepsis, gowning and gloving, and respecting the boundaries of the sterile field. Patient safety steps such as site marking and the time-out stop wrong-site, wrong-patient and wrong-procedure surgery. When you break sterility, say so immediately; nobody will be angry about an announced contamination, only a hidden one. Eat, hydrate and keep your knees unlocked so you don't faint.",
+  "keyPoints": [
+    "Introduce yourself to the circulator and scrub person before the case and ask where to stand and what to bring.",
+    "Surgical hand antisepsis is either a timed scrub with an antiseptic soap or an alcohol-based surgical hand rub, following the product's instructions.",
+    "A sterile gown is considered sterile only in front, from chest to the level of the sterile field, and on the sleeves to about 2 inches above the elbow.",
+    "Anything below the table, below the waist or behind you is not sterile; keep your hands in front of you, above the waist and below the shoulders.",
+    "Scrubbed people pass each other front to front or back to back, and never turn their back to the sterile field.",
+    "If you contaminate a glove or gown, announce it, step back and have it changed; replace or remove any instrument you touched.",
+    "The Universal Protocol has three parts: preprocedure verification, marking the operative site, and a time-out just before incision.",
+    "During the time-out every team member stops and confirms patient identity, procedure, site and side; anyone can speak up.",
+    "Prevent fainting: eat and drink beforehand, shift your weight and flex your knees, and tell the team and step back if you feel lightheaded."
+  ],
+  "presentation": [
+    "Before the case: read the procedure, review the patient's history and imaging, and know the indication",
+    "Arrive early, put on cap, mask and eye protection before scrubbing, and remove jewelry",
+    "Open your own gown and gloves only with the circulator's permission",
+    "Stay quiet and still during the time-out and critical portions of the case"
+  ],
+  "workup": [
+    "Check the surgical consent and site marking are present before the patient enters the room",
+    "Confirm allergies, antibiotic prophylaxis and VTE prophylaxis during the time-out",
+    "Know the sponge, sharps and instrument counts happen before incision, before closure and at skin closure"
+  ],
+  "management": [
+    "Surgical skin prep: chlorhexidine-alcohol is generally preferred unless contraindicated; allow it to dry fully before draping because it is flammable",
+    "Hair removal, when needed, uses clippers rather than razors",
+    "Handle sharps with instruments, use a neutral zone to pass them, and never recap needles by hand",
+    "Report needlestick or splash exposures immediately for occupational health follow-up"
+  ],
+  "complications": [
+    "Surgical site infection from breaks in sterile technique",
+    "Wrong-site, wrong-patient or wrong-procedure surgery",
+    "Retained surgical items when counts are skipped or wrong",
+    "Surgical fires (oxidizer, ignition source and fuel together)",
+    "Sharps injuries to staff"
+  ],
+  "pimpQuestions": [
+    { "q": "What are the three parts of the Universal Protocol?", "a": "Preprocedure verification, marking the site, and a time-out immediately before the procedure." },
+    { "q": "Which parts of a sterile gown are considered sterile?", "a": "The front from chest to the level of the sterile field, and the sleeves from cuff to about 2 inches above the elbow." },
+    { "q": "You touch your mask with a gloved hand. What do you do?", "a": "Say so, step back from the field, and have the glove changed." },
+    { "q": "Who is responsible for the counts?", "a": "The scrub person and circulator perform them together; the surgeon is told the result and acts on a discrepancy." },
+    { "q": "What are the three elements of the fire triangle in the OR?", "a": "An oxidizer (oxygen, nitrous oxide), an ignition source (electrosurgery, lasers) and a fuel (drapes, alcohol prep, hair)." },
+    { "q": "Why let an alcohol-based prep dry before draping?", "a": "Pooled or wet alcohol is a fuel and can ignite with electrosurgery." }
+  ],
+  "pearls": [
+    "When unsure whether something is sterile, treat it as contaminated.",
+    "Keep your hands clasped in front of your chest when you're not doing anything at the field.",
+    "Ask before you touch anything on the back table or Mayo stand."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "surgical hand antisepsis and sterile technique",
+    "guidelineRefs": ["Joint Commission Universal Protocol", "WHO Surgical Safety Checklist", "AORN Guidelines for Perioperative Practice"],
+    "highRisk": true,
+    "notes": "Check the gown sterility boundaries and the skin prep statement against the reviewer's institutional policy."
+  }
+}

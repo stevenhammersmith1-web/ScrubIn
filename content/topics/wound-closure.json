@@ -1,0 +1,65 @@
+{
+  "id": "wound-closure",
+  "title": "Wound closure: sutures, needles, knots and the abdominal wall",
+  "week": 1,
+  "days": [3, 5],
+  "blueprintTopicIds": ["derm-lacerations"],
+  "setting": ["OR", "ED"],
+  "pediatric": false,
+  "summary": "Closing a wound well means matching the suture, needle and technique to the tissue. Sutures are absorbable or nonabsorbable, monofilament or braided, and sized by zeros: more zeros means thinner suture. Cutting needles go through skin; taper needles push through bowel, vessels and other soft tissue. Square knots, with a surgeon's throw when tension is high, hold best. Skin edges should be everted so the scar sits flat as it heals. The abdominal wall is closed layer by layer, and the fascia is what holds the repair together; its closure technique affects the risk of dehiscence and incisional hernia.",
+  "keyPoints": [
+    "Suture size: 2-0 is thicker than 4-0; fine sutures (5-0, 6-0) are used on the face, heavier ones on fascia.",
+    "Absorbable sutures (e.g., polyglactin 910, poliglecaprone 25, polydioxanone) lose strength over weeks; nonabsorbable ones (nylon, polypropylene, silk) are permanent or removed.",
+    "Braided sutures handle and knot well but may harbor bacteria; monofilaments pass through tissue smoothly and resist infection but need more throws.",
+    "Cutting and reverse-cutting needles are for skin and tough tissue; taper (round-body) needles are for bowel, vessels and fascia when tissue tearing is a concern.",
+    "Evert skin edges; vertical mattress sutures evert well and help in lax or thick skin.",
+    "A square knot lies flat; a surgeon's knot adds a double first throw to hold tension.",
+    "Remove skin sutures sooner on the face and later over joints and the back to balance scarring against dehiscence.",
+    "Abdominal wall from outside in: skin, subcutaneous fat (Camper and Scarpa fascia), muscle and aponeuroses, transversalis fascia, preperitoneal fat, peritoneum.",
+    "Below the arcuate line, all the aponeuroses pass in front of the rectus, leaving only transversalis fascia and peritoneum behind it.",
+    "Fascia is closed with a slowly absorbable running suture using small, closely spaced bites, which lowers incisional hernia risk."
+  ],
+  "presentation": [
+    "Lacerations: note mechanism, time since injury, contamination, tetanus status and neurovascular function",
+    "Surgical incisions: know the planned closure for each layer before the end of the case"
+  ],
+  "workup": [
+    "Explore wounds for foreign bodies, tendon or nerve injury before closure",
+    "Imaging for retained glass or metal when suspected",
+    "Check tetanus immunization status for traumatic wounds"
+  ],
+  "management": [
+    "Irrigate and debride devitalized tissue before closing",
+    "Simple interrupted sutures for most lacerations; running and subcuticular closures for clean surgical incisions",
+    "Staples for scalp and long straight incisions where speed matters",
+    "Tissue adhesive for small, low-tension, clean wounds",
+    "Laparoscopy: fascia at larger port sites is usually closed to prevent port-site hernia"
+  ],
+  "complications": [
+    "Wound infection",
+    "Dehiscence and evisceration of fascial closures",
+    "Incisional hernia",
+    "Suture marks (track marks) when sutures stay in too long",
+    "Hypertrophic scar or keloid"
+  ],
+  "pimpQuestions": [
+    { "q": "Which is thicker, 3-0 or 5-0 suture?", "a": "3-0. More zeros means a smaller diameter." },
+    { "q": "Which needle do you use to close bowel?", "a": "A taper (round-body) needle, which spreads tissue rather than cutting it." },
+    { "q": "Name the layers of the abdominal wall from skin to peritoneum.", "a": "Skin, subcutaneous fat (Camper and Scarpa fascia), external oblique, internal oblique, transversus abdominis, transversalis fascia, preperitoneal fat, peritoneum." },
+    { "q": "What is the arcuate line?", "a": "The point below which the posterior rectus sheath is absent and all aponeuroses pass anterior to the rectus." },
+    { "q": "Why use a vertical mattress suture?", "a": "It everts wound edges and closes dead space in thick or lax skin." },
+    { "q": "What does a surgeon's knot add to a square knot?", "a": "A double first throw, which holds tension while the second throw is laid." }
+  ],
+  "pearls": [
+    "Load the needle about two-thirds of the way back from the tip, perpendicular to the needle driver.",
+    "Follow the curve of the needle with your wrist; don't force it straight through tissue.",
+    "Cut suture tails at the length the surgeon asks for; when in doubt, ask."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "closure of skin wounds with sutures",
+    "guidelineRefs": ["European Hernia Society guidelines on closure of abdominal wall incisions 2015"],
+    "highRisk": true,
+    "notes": "Brand names of sutures are left out on purpose; the reviewer may want common OR names added. Check the suture removal timing statement and the fascial closure recommendation."
+  }
+}

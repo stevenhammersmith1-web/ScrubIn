@@ -388,6 +388,7 @@ Bottom tab bar: **Today · Curriculum · Quiz · Orals · More**
 2. **Hosting:** GitHub Pages, deployed by a GitHub Actions workflow on push to `main`.
 3. **Preceptor results:** export file only in v1 (JSON plus a printable summary). No backend.
 4. **Reviewer name and initials:** still open; set in `src/app/config.ts` when known.
+8. **Preceptor email:** progress emails default to Steven's address (`PRECEPTOR_EMAIL` in `src/app/config.ts`, public by Steven's choice). Students can change it in Settings.
 5. **Local protocol notes:** yes, as the optional `localProtocol` field on topics (§4.6).
 6. **Claude for students:** none. Claude is a build tool only (§1, §8).
 7. **Scope:** general surgery topics only, mostly GI (§6). Out-of-scope blueprint topics stay in the JSON with `genSurg: false`.

@@ -12,7 +12,7 @@ export const REVIEWER_INITIALS = '';
 
 // Where students' progress emails go. Leave '' to have each student type it in More → Settings.
 // Anything here is public: it ships in the app and sits in the public GitHub repo.
-export const PRECEPTOR_EMAIL = '';
+export const PRECEPTOR_EMAIL = 'steven.hammersmith1@gmail.com';
 
 export const UPTODATE_SEARCH = 'https://www.uptodate.com/contents/search?search=';
 export const uptodateLink = (query: string) => UPTODATE_SEARCH + encodeURIComponent(query);

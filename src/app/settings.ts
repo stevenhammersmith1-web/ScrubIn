@@ -12,7 +12,12 @@ export interface Settings {
 }
 
 const DEFAULTS: Settings = { studentName: '', preceptorEmail: PRECEPTOR_EMAIL, startDate: null, theme: 'system', textSize: 'normal', disclaimerAccepted: false };
-let current: Settings = { ...DEFAULTS, ...load<Partial<Settings>>('settings', {}) };
+// A blank saved email falls back to the configured preceptor address.
+const fromStorage = (): Settings => {
+  const s = { ...DEFAULTS, ...load<Partial<Settings>>('settings', {}) };
+  return s.preceptorEmail.trim() ? s : { ...s, preceptorEmail: PRECEPTOR_EMAIL };
+};
+let current: Settings = fromStorage();
 const listeners = new Set<(s: Settings) => void>();
 
 export function getSettings(): Settings {
@@ -27,7 +32,7 @@ export function updateSettings(patch: Partial<Settings>): void {
 }
 
 export function reloadSettings(): void {
-  current = { ...DEFAULTS, ...load<Partial<Settings>>('settings', {}) };
+  current = fromStorage();
   applyToDocument(current);
   listeners.forEach((l) => l(current));
 }

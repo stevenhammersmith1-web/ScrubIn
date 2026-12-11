@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "w2-panc-001",
+    "stem": "A 58-year-old man is admitted with acute pancreatitis. On the second hospital day his pain is worse. Pulse is 124/min and blood pressure is 94/56 mm Hg. Hematocrit has fallen from 44% to 33%. Which of the following new examination findings would best support bleeding into the retroperitoneum?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yellow plaques around the eyelids"
+      },
+      {
+        "key": "B",
+        "text": "Bluish discoloration of the flanks"
+      },
+      {
+        "key": "C",
+        "text": "Red, spider-like vessels on the chest"
+      },
+      {
+        "key": "D",
+        "text": "Tender red nodules on both shins"
+      },
+      {
+        "key": "E",
+        "text": "Facial spasm when the cheek is tapped"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Flank ecchymosis (Grey Turner sign) and periumbilical ecchymosis (Cullen sign) appear when blood tracks from the retroperitoneum. They are uncommon and usually take a day or more to develop. With a falling hematocrit and shock, they call for urgent resuscitation and CT angiography.",
+    "distractorRationale": {
+      "A": "Xanthelasma reflects a lipid disorder, not bleeding.",
+      "C": "Spider angiomas suggest chronic liver disease.",
+      "D": "Tender shin nodules suggest erythema nodosum or, rarely, panniculitis.",
+      "E": "This is Chvostek sign, which suggests hypocalcemia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "hp",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pancreatitis",
+      "physical-exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical manifestations and diagnosis of acute pancreatitis",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-cpanc-001",
+    "stem": "A 53-year-old man with a 25-year history of heavy alcohol use and smoking has had episodes of epigastric pain that radiates to the back for 4 years. He has lost 8 kg in the past year. CT shows calcifications throughout the pancreas. Which of the following additional symptoms is most likely to be reported?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Painless bright red blood on the toilet paper"
+      },
+      {
+        "key": "B",
+        "text": "Trouble swallowing solids and then also liquids"
+      },
+      {
+        "key": "C",
+        "text": "Greasy, foul-smelling stools that are hard to flush"
+      },
+      {
+        "key": "D",
+        "text": "Heat intolerance, tremor and frequent palpitations"
+      },
+      {
+        "key": "E",
+        "text": "Colicky flank pain with blood-tinged urine"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Loss of pancreatic exocrine tissue reduces lipase, so fat passes into the stool. Steatorrhea, weight loss and deficiency of fat-soluble vitamins appear when most of the gland has been destroyed. Diabetes is another late finding.",
+    "distractorRationale": {
+      "A": "This suggests hemorrhoids or another anorectal source.",
+      "B": "Progressive dysphagia suggests an esophageal stricture or cancer.",
+      "D": "These symptoms suggest hyperthyroidism.",
+      "E": "This suggests a kidney stone."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-chronic-pancreatitis",
+    "taskCategoryId": "hp",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "chronic-pancreatitis",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "chronic pancreatitis clinical manifestations and diagnosis in adults",
+      "guidelineRefs": [
+        "ACG guideline on chronic pancreatitis 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-001",
+    "stem": "A 66-year-old woman with two earlier abdominal operations is admitted with an adhesive small bowel obstruction. She has a nasogastric tube and IV fluids. On serial examination 10 hours later, which of the following findings would most strongly suggest that the bowel has become strangulated?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pain that has changed from crampy to constant and severe"
+      },
+      {
+        "key": "B",
+        "text": "Nasogastric tube output of 600 mL since it was placed"
+      },
+      {
+        "key": "C",
+        "text": "High-pitched bowel sounds that come with each cramp"
+      },
+      {
+        "key": "D",
+        "text": "Distension that is unchanged since she was admitted"
+      },
+      {
+        "key": "E",
+        "text": "No passage of gas or stool since the day before admission"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Constant severe pain suggests that bowel ischemia has replaced the cramping of simple obstruction. Fever, tachycardia, peritoneal signs, rising leukocyte count and lactate add to the concern. No single sign excludes strangulation, so a change like this should bring the surgeon to the bedside.",
+    "distractorRationale": {
+      "B": "This output is expected and shows that the tube is working.",
+      "C": "These are typical of simple mechanical obstruction.",
+      "D": "Stable distension alone does not indicate ischemia.",
+      "E": "Obstipation is expected in a complete obstruction and does not show ischemia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "hp",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "strangulation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical manifestations and diagnosis of mechanical small bowel obstruction in adults",
+      "guidelineRefs": [
+        "WSES Bologna guidelines for adhesive small bowel obstruction 2017"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-002",
+    "stem": "An 81-year-old woman who weighs 44 kg has 2 days of crampy abdominal pain, bilious vomiting and distension. She has never had abdominal surgery. Abdominal radiographs show dilated loops of small bowel with air-fluid levels. Which of the following parts of the examination is most likely to reveal the cause?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Percussion of the liver span in the midclavicular line"
+      },
+      {
+        "key": "B",
+        "text": "Auscultation for a bruit over the renal arteries"
+      },
+      {
+        "key": "C",
+        "text": "Inspection of the sclerae and palms for jaundice"
+      },
+      {
+        "key": "D",
+        "text": "Testing for shifting dullness with the patient on her side"
+      },
+      {
+        "key": "E",
+        "text": "Palpation of both groins below the inguinal ligament"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Without earlier surgery, adhesions are unlikely and a hernia becomes a leading cause. Femoral hernias are more common in older women, are small and are easily missed. The bulge lies below the inguinal ligament and lateral to the pubic tubercle.",
+    "distractorRationale": {
+      "A": "Liver size does not explain a bowel obstruction.",
+      "B": "A renal bruit suggests renal artery stenosis, which does not block the bowel.",
+      "C": "Jaundice would suggest biliary disease rather than a mechanical bowel obstruction.",
+      "D": "Shifting dullness detects ascites, not a cause of obstruction."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "hp",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "femoral-hernia",
+      "physical-exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "etiologies clinical manifestations and diagnosis of mechanical small bowel obstruction in adults",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-panc-002",
+    "stem": "A 47-year-old woman is admitted with a first episode of acute pancreatitis. Lipase is 2,900 U/L, ALT is 260 U/L, total bilirubin is 1.4 mg/dL and triglycerides are 140 mg/dL. She drinks one glass of wine a month and takes no medications. Vital signs are normal after IV fluids. Which of the following is the most appropriate next study to find the cause?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Daily serum lipase measurements"
+      },
+      {
+        "key": "B",
+        "text": "CT-guided biopsy of the pancreas"
+      },
+      {
+        "key": "C",
+        "text": "Endoscopic retrograde cholangiopancreatography"
+      },
+      {
+        "key": "D",
+        "text": "Right upper quadrant ultrasonography"
+      },
+      {
+        "key": "E",
+        "text": "Serum IgG4 concentration"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Every patient with a first episode of acute pancreatitis needs an ultrasound to look for gallstones, the most common cause. An ALT over about 3 times normal further supports a gallstone cause. If stones are found, cholecystectomy prevents recurrence.",
+    "distractorRationale": {
+      "A": "Repeat lipase does not identify a cause or track severity.",
+      "B": "Biopsy is not used for acute pancreatitis and risks complications.",
+      "C": "ERCP is for cholangitis or a proven duct stone, and it can worsen pancreatitis.",
+      "E": "Autoimmune pancreatitis is uncommon and is considered only after common causes are excluded."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "dx-studies",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pancreatitis",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "etiology of acute pancreatitis gallstones ultrasound",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-003",
+    "stem": "A 59-year-old man who had a colectomy 6 years ago has 1 day of crampy abdominal pain, repeated vomiting and no flatus. Temperature is 37.2°C (99.0°F), pulse is 98/min and blood pressure is 132/78 mm Hg. The abdomen is distended and mildly tender without guarding. Creatinine is 1.0 mg/dL. Which of the following studies is most useful to find the site and cause of the obstruction and to look for ischemia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Supine and upright abdominal radiographs alone"
+      },
+      {
+        "key": "B",
+        "text": "CT of the abdomen and pelvis with IV contrast"
+      },
+      {
+        "key": "C",
+        "text": "Colonoscopy after a full oral bowel preparation"
+      },
+      {
+        "key": "D",
+        "text": "Capsule endoscopy of the entire small intestine"
+      },
+      {
+        "key": "E",
+        "text": "Abdominal MRI without any contrast material"
+      }
+    ],
+    "answer": "B",
+    "explanation": "CT with IV contrast shows the transition point and often the cause. It also shows signs of ischemia such as poor wall enhancement, mesenteric edema and closed loops. Oral contrast is usually unnecessary, because retained fluid outlines the bowel.",
+    "distractorRationale": {
+      "A": "Plain films may show dilated loops but often miss the site, the cause and ischemia.",
+      "C": "A bowel preparation is unsafe with a complete obstruction, and the problem is in the small bowel.",
+      "D": "The capsule can get stuck and worsen the obstruction.",
+      "E": "MRI is slower and less available; it is used mainly in pregnancy or children."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "dx-studies",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "diagnosis of mechanical small bowel obstruction in adults CT",
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria: suspected small-bowel obstruction"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-panc-003",
+    "stem": "A 44-year-old man comes to the emergency department because of 8 hours of severe, constant epigastric pain that goes through to his back. He feels slightly better leaning forward. He has vomited four times. He drinks eight beers a day. Temperature is 37.8°C (100.0°F), pulse is 112/min and blood pressure is 116/70 mm Hg. The epigastrium is tender with reduced bowel sounds. Lipase is 1,650 U/L. Chest radiograph shows no free air. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perforated peptic ulcer"
+      },
+      {
+        "key": "B",
+        "text": "Inferior myocardial infarction"
+      },
+      {
+        "key": "C",
+        "text": "Acute pancreatitis"
+      },
+      {
+        "key": "D",
+        "text": "Acute alcoholic hepatitis"
+      },
+      {
+        "key": "E",
+        "text": "Boerhaave syndrome"
+      }
+    ],
+    "answer": "C",
+    "explanation": "He has two of the three diagnostic criteria: typical pain and a lipase at least 3 times the upper limit of normal. Imaging is not needed to make the diagnosis. Alcohol is the likely cause, but an ultrasound is still done to look for gallstones.",
+    "distractorRationale": {
+      "A": "Perforation causes sudden pain, a rigid abdomen and usually free air; lipase rises only mildly.",
+      "B": "Infarction can cause epigastric pain but does not raise lipase to this level.",
+      "D": "Alcoholic hepatitis causes jaundice and a tender enlarged liver rather than a very high lipase.",
+      "E": "Esophageal rupture follows forceful vomiting and causes chest pain and mediastinal air."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "dx",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pancreatitis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical manifestations and diagnosis of acute pancreatitis",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-panc-004",
+    "stem": "A 50-year-old woman has early fullness after meals and epigastric discomfort. She was in the hospital 7 weeks ago for acute pancreatitis. Temperature is 36.8°C (98.2°F). There is a smooth fullness in the epigastrium. Lipase is mildly raised. CT shows an 8-cm round fluid collection with a well-defined wall next to the pancreas and no solid material inside it. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Walled-off pancreatic necrosis"
+      },
+      {
+        "key": "B",
+        "text": "Acute peripancreatic fluid collection"
+      },
+      {
+        "key": "C",
+        "text": "Mucinous cystic neoplasm"
+      },
+      {
+        "key": "D",
+        "text": "Splenic artery pseudoaneurysm"
+      },
+      {
+        "key": "E",
+        "text": "Pancreatic pseudocyst"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A fluid collection with a mature wall and no solid contents more than 4 weeks after interstitial pancreatitis is a pseudocyst. Many resolve on their own. Drainage, usually by endoscopy, is for symptoms such as early satiety, infection, bleeding or obstruction.",
+    "distractorRationale": {
+      "A": "Walled-off necrosis contains solid debris as well as fluid.",
+      "B": "Early collections occur within the first 4 weeks and lack a defined wall.",
+      "C": "A cystic neoplasm is possible but usually has no recent history of pancreatitis and may have septations.",
+      "D": "A pseudoaneurysm enhances with arterial contrast and can cause sudden bleeding."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "dx",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pancreatitis",
+      "pseudocyst"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to walled-off pancreatic fluid collections in adults",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-004",
+    "stem": "A 79-year-old woman has 3 days of intermittent crampy abdominal pain and vomiting that has become feculent. She has long had right upper quadrant pain after meals and has never had surgery. Temperature is 37.1°C (98.8°F). The abdomen is distended. CT shows dilated small bowel, air in the bile ducts and a 3-cm calcified object in the distal ileum. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gallstone ileus"
+      },
+      {
+        "key": "B",
+        "text": "Adhesive small bowel obstruction"
+      },
+      {
+        "key": "C",
+        "text": "Acute mesenteric ischemia"
+      },
+      {
+        "key": "D",
+        "text": "Cecal volvulus"
+      },
+      {
+        "key": "E",
+        "text": "Emphysematous cholecystitis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "A large gallstone can erode through the gallbladder into the duodenum and lodge in the narrow terminal ileum. Biliary air, small bowel obstruction and an ectopic stone form the Rigler triad. Treatment is surgical removal of the stone through an enterotomy.",
+    "distractorRationale": {
+      "B": "She has had no surgery, and adhesions do not explain biliary air or the calcified object.",
+      "C": "Ischemia causes sudden severe pain and may cause portal venous gas, not an object in the ileum.",
+      "D": "Volvulus shows a dilated, displaced cecum on imaging.",
+      "E": "This causes gas in the gallbladder wall with sepsis and does not block the ileum."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "dx",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "gallstone-ileus"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "gallstone ileus",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-005",
+    "stem": "A 6-day-old boy born at term is brought to the emergency department because of green vomiting for 5 hours. He had been feeding well and passed meconium on the first day of life. He is irritable. Pulse is 184/min. The abdomen is mildly distended. An upper gastrointestinal contrast series shows the duodenojejunal junction to the right of the spine, with a corkscrew appearance of the proximal bowel. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Infantile hypertrophic pyloric stenosis"
+      },
+      {
+        "key": "B",
+        "text": "Hirschsprung disease of the colon"
+      },
+      {
+        "key": "C",
+        "text": "Meconium ileus from cystic fibrosis"
+      },
+      {
+        "key": "D",
+        "text": "Malrotation with midgut volvulus"
+      },
+      {
+        "key": "E",
+        "text": "Physiologic gastroesophageal reflux"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Bilious vomiting in a newborn is a surgical emergency until malrotation with volvulus is excluded. Failure of the gut to rotate leaves a narrow mesentery that can twist and cut off the midgut blood supply. He needs resuscitation and an emergency Ladd procedure.",
+    "distractorRationale": {
+      "A": "Pyloric stenosis causes nonbilious projectile vomiting, usually at 3 to 6 weeks of age.",
+      "B": "Hirschsprung disease causes delayed passage of meconium and distal obstruction.",
+      "C": "Meconium ileus presents in the first day or two with failure to pass meconium.",
+      "E": "Reflux is nonbilious, and the infant is otherwise well."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "dx",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "pediatric",
+      "malrotation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "intestinal malrotation in children",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-panc-005",
+    "stem": "A 38-year-old man is being discharged after a first episode of alcohol-related acute pancreatitis. Ultrasonography showed no gallstones. He smokes one pack of cigarettes a day. He asks how to avoid another attack. Which of the following is the most appropriate advice?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Limit alcohol to weekends and keep smoking for now"
+      },
+      {
+        "key": "B",
+        "text": "Switch from liquor to beer and take a daily multivitamin"
+      },
+      {
+        "key": "C",
+        "text": "Stop drinking alcohol completely and stop smoking"
+      },
+      {
+        "key": "D",
+        "text": "Take pancreatic enzymes with meals for the rest of his life"
+      },
+      {
+        "key": "E",
+        "text": "Have his gallbladder removed within the next few weeks"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Alcohol abstinence lowers the risk of recurrent attacks, and smoking independently raises the risk of recurrence and chronic pancreatitis. A brief intervention in the hospital plus referral for alcohol use treatment is recommended, along with medication to reduce drinking when suitable.",
+    "distractorRationale": {
+      "A": "Any return to alcohol raises the risk of recurrence, and smoking adds to it.",
+      "B": "The type of drink does not matter; the alcohol does the harm.",
+      "D": "Enzymes treat exocrine insufficiency, which he does not have.",
+      "E": "Without gallstones, cholecystectomy does not prevent alcohol-related attacks."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "health-maint",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pancreatitis",
+      "alcohol",
+      "prevention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute pancreatitis prevention of recurrence alcohol",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024"
+      ]
+    }
+  },
+  {
+    "id": "w2-cpanc-002",
+    "stem": "A 61-year-old woman with chronic pancreatitis still has oily stools 1 month after starting pancreatic enzyme capsules. She takes all of her capsules together at bedtime, when she remembers them best. Her weight has dropped 1 kg. Which of the following is the most appropriate counseling?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Take the capsules during each meal and snack"
+      },
+      {
+        "key": "B",
+        "text": "Crush and chew the capsules before each dose"
+      },
+      {
+        "key": "C",
+        "text": "Stop the capsules because they are not working"
+      },
+      {
+        "key": "D",
+        "text": "Eat a fat-free diet instead of using capsules"
+      },
+      {
+        "key": "E",
+        "text": "Double the bedtime dose and skip the daytime doses"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pancreatic enzymes work only when mixed with food. They are taken with the first bite or spread through each meal, with a smaller dose for snacks. If symptoms continue with correct timing, the dose is raised or acid suppression is added.",
+    "distractorRationale": {
+      "B": "Crushing destroys the coating; stomach acid then inactivates the enzymes and the mouth can be irritated.",
+      "C": "The problem is the timing, not the medicine.",
+      "D": "Severe fat restriction worsens weight loss and vitamin deficiency.",
+      "E": "Enzymes taken without food do not help digestion, whatever the dose."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-chronic-pancreatitis",
+    "taskCategoryId": "health-maint",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "chronic-pancreatitis",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "chronic pancreatitis management exocrine insufficiency enzyme replacement",
+      "guidelineRefs": [
+        "ACG guideline on chronic pancreatitis 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-006",
+    "stem": "A 56-year-old man is going home after an adhesive small bowel obstruction that resolved without surgery in 3 days. He is eating and passing stool. He asks what to expect. Which of the following is the most appropriate information to give him?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It will not come back, because the adhesions have now dissolved"
+      },
+      {
+        "key": "B",
+        "text": "Surgery to cut the adhesions is needed before he can travel again"
+      },
+      {
+        "key": "C",
+        "text": "He should take a stimulant laxative every day to prevent blockage"
+      },
+      {
+        "key": "D",
+        "text": "It may come back; return promptly for vomiting with cramping or bloating"
+      },
+      {
+        "key": "E",
+        "text": "He should drink only liquids for 6 months to let the bowel heal"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Adhesive obstruction recurs in a sizable minority of patients. They should know the early symptoms, cramping pain, vomiting, bloating and no passage of gas, and come in early, since delays raise the risk of strangulation.",
+    "distractorRationale": {
+      "A": "Adhesions remain, and recurrence is common after both surgical and nonsurgical treatment.",
+      "B": "Elective adhesiolysis for a resolved obstruction is not routine and can create new adhesions.",
+      "C": "Daily stimulant laxatives do not prevent adhesive obstruction.",
+      "E": "A normal diet can be resumed once the obstruction has resolved."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "health-maint",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of small bowel obstruction in adults recurrence",
+      "guidelineRefs": [
+        "WSES Bologna guidelines for adhesive small bowel obstruction 2017"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-panc-006",
+    "stem": "A 52-year-old woman is admitted with mild gallstone pancreatitis. On hospital day 3 she has no pain, is eating a low-fat diet and has normal vital signs. Lipase and bilirubin have returned to normal. Ultrasonography shows gallstones and a 4-mm common bile duct. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Discharge with cholecystectomy in 3 months"
+      },
+      {
+        "key": "B",
+        "text": "Endoscopic retrograde cholangiopancreatography"
+      },
+      {
+        "key": "C",
+        "text": "Long-term oral ursodiol without any surgery"
+      },
+      {
+        "key": "D",
+        "text": "Laparoscopic distal pancreatectomy this week"
+      },
+      {
+        "key": "E",
+        "text": "Laparoscopic cholecystectomy before discharge"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Mild gallstone pancreatitis is treated with cholecystectomy during the same admission. Waiting leads to more readmissions for gallstone complications. Surgery is delayed only when there is necrosis or large fluid collections.",
+    "distractorRationale": {
+      "A": "Delay leaves a high risk of another attack, including severe pancreatitis or cholangitis.",
+      "B": "Normal bilirubin and a normal duct suggest the stone has passed.",
+      "C": "Ursodiol does not reliably prevent recurrent gallstone pancreatitis.",
+      "D": "The pancreas needs no resection; the gallbladder is the source of the stones."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "clin-int",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pancreatitis",
+      "cholecystectomy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute pancreatitis gallstone cholecystectomy timing",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024"
+      ]
+    }
+  },
+  {
+    "id": "w2-panc-007",
+    "stem": "A 60-year-old man is in the hospital on day 24 of severe necrotizing pancreatitis. He had been improving, but now has a temperature of 39.2°C (102.6°F), pulse of 118/min and a rising leukocyte count. CT shows a walled collection of necrosis with gas bubbles. Blood cultures grow Escherichia coli, and IV meropenem is started. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Immediate open surgical necrosectomy"
+      },
+      {
+        "key": "B",
+        "text": "Catheter or endoscopic drainage of the collection"
+      },
+      {
+        "key": "C",
+        "text": "Observation on antibiotics for 4 more weeks"
+      },
+      {
+        "key": "D",
+        "text": "Laparoscopic cholecystectomy this admission"
+      },
+      {
+        "key": "E",
+        "text": "Total pancreatectomy with islet transplantation"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Gas in a necrotic collection with sepsis means infected necrosis. The step-up approach starts with antibiotics and percutaneous or endoscopic drainage, followed by minimally invasive necrosectomy only if needed. It leads to fewer complications than early open surgery.",
+    "distractorRationale": {
+      "A": "Open necrosectomy as the first step carries higher rates of organ failure, fistula and death.",
+      "C": "He has worsening sepsis from infected necrosis and needs source control.",
+      "D": "Removing the gallbladder does not treat infected necrosis.",
+      "E": "This is an elective operation for chronic pancreatitis, not for infected necrosis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "clin-int",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pancreatitis",
+      "necrosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute pancreatitis infected necrosis step-up approach",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-007",
+    "stem": "A 63-year-old woman with an earlier hysterectomy has 9 hours of severe, constant abdominal pain and vomiting. Temperature is 38.1°C (100.6°F), pulse is 120/min and blood pressure is 108/64 mm Hg. There is localized guarding. Leukocyte count is 17,800/mm³ and lactate is 4.2 mmol/L. CT shows a C-shaped loop of small bowel with two adjacent transition points and reduced wall enhancement. IV fluids and antibiotics are started. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nasogastric decompression for 72 hours"
+      },
+      {
+        "key": "B",
+        "text": "Water-soluble oral contrast challenge"
+      },
+      {
+        "key": "C",
+        "text": "Immediate operative exploration"
+      },
+      {
+        "key": "D",
+        "text": "Repeat CT in 12 hours with oral contrast"
+      },
+      {
+        "key": "E",
+        "text": "Colonoscopic decompression of the loop"
+      }
+    ],
+    "answer": "C",
+    "explanation": "This is a closed-loop obstruction with signs of ischemia: constant pain, fever, guarding, raised lactate and poor enhancement. She needs emergency surgery to release the obstruction and resect any bowel that is not viable. Decompression alone will not help a loop that is blocked at both ends.",
+    "distractorRationale": {
+      "A": "A nonoperative trial is unsafe when there are signs of strangulation.",
+      "B": "The contrast challenge is only for stable patients without ischemia.",
+      "D": "The diagnosis is already clear, and delay costs bowel.",
+      "E": "Colonoscopy cannot reach or treat a small bowel closed loop."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "clin-int",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "strangulation",
+      "surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of small bowel obstruction in adults indications for surgery",
+      "guidelineRefs": [
+        "WSES Bologna guidelines for adhesive small bowel obstruction 2017"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-008",
+    "stem": "A 9-year-old girl who had surgery for perforated appendicitis 2 years ago has 1 day of crampy abdominal pain, distension and bilious vomiting. Temperature is 37.0°C (98.6°F), pulse is 104/min and blood pressure is 104/66 mm Hg. The abdomen is distended and soft without guarding. CT shows dilated small bowel with one transition point, normal bowel enhancement and no free fluid. IV fluids are started. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency laparotomy within the next hour"
+      },
+      {
+        "key": "B",
+        "text": "Nasogastric decompression with serial examinations"
+      },
+      {
+        "key": "C",
+        "text": "Air contrast enema under fluoroscopy"
+      },
+      {
+        "key": "D",
+        "text": "Discharge home with clear liquids by mouth"
+      },
+      {
+        "key": "E",
+        "text": "Oral polyethylene glycol bowel cleansing"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Adhesions are the most common cause of small bowel obstruction after abdominal surgery in children as in adults. Without fever, peritonitis or CT signs of ischemia, initial treatment is nasogastric decompression, fluids and repeated examinations. Surgery is needed if she worsens or fails to improve.",
+    "distractorRationale": {
+      "A": "She has no signs of strangulation, so a trial of decompression is safe.",
+      "C": "An enema treats intussusception, which is not shown here.",
+      "D": "She is vomiting with an obstruction and needs inpatient care.",
+      "E": "Giving a laxative by mouth to a child with an obstruction is dangerous."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "clin-int",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "small bowel obstruction in children adhesive management",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-panc-008",
+    "stem": "A 46-year-old man is admitted with acute pancreatitis that began 5 hours ago. Pulse is 108/min, blood pressure is 118/72 mm Hg, BUN is 24 mg/dL and hematocrit is 47%. He has no heart or kidney disease. Which of the following is the most appropriate initial IV fluid plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "5% dextrose in water at a fixed high rate for 3 full days"
+      },
+      {
+        "key": "B",
+        "text": "Very rapid crystalloid for 48 hours whatever his volume status"
+      },
+      {
+        "key": "C",
+        "text": "Fluid restriction to prevent pancreatic edema from worsening"
+      },
+      {
+        "key": "D",
+        "text": "Hydroxyethyl starch as the main resuscitation fluid on day 1"
+      },
+      {
+        "key": "E",
+        "text": "Moderate-rate lactated Ringer solution with frequent reassessment"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Current evidence supports moderate, goal-directed fluid, usually lactated Ringer solution, with a bolus if the patient is hypovolemic. Pulse, urine output, BUN and hematocrit guide changes in the first 24 hours. Aggressive fluid increased fluid overload in a large trial without preventing severe disease.",
+    "distractorRationale": {
+      "A": "Dextrose in water does not stay in the vessels and can cause hyponatremia.",
+      "B": "Aggressive fluid causes volume overload without better outcomes.",
+      "C": "Early volume loss lowers pancreatic perfusion; restricting fluid is harmful.",
+      "D": "Starch solutions raise the risk of kidney injury and are not recommended."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "pharm",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pancreatitis",
+      "fluids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute pancreatitis fluid replacement",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024",
+        "AGA guideline on initial management of acute pancreatitis 2018"
+      ],
+      "highRisk": true,
+      "notes": "Check current bolus and maintenance rates (the WATERFALL trial, 2022)."
+    }
+  },
+  {
+    "id": "w2-panc-009",
+    "stem": "A 35-year-old man with poorly controlled type 2 diabetes is admitted with acute pancreatitis. Triglycerides are 3,800 mg/dL, glucose is 410 mg/dL and calcium is 8.6 mg/dL. He has no organ failure. He receives IV fluids and analgesia. Which of the following is the most appropriate additional therapy to lower his triglycerides now?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral atorvastatin"
+      },
+      {
+        "key": "B",
+        "text": "IV lipid emulsion"
+      },
+      {
+        "key": "C",
+        "text": "Oral cholestyramine"
+      },
+      {
+        "key": "D",
+        "text": "IV regular insulin infusion"
+      },
+      {
+        "key": "E",
+        "text": "Subcutaneous octreotide"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Triglycerides above about 1,000 mg/dL can cause pancreatitis. Insulin activates lipoprotein lipase, which clears triglycerides, and it also treats his hyperglycemia. Glucose and potassium need close monitoring. Once he is eating, a fibrate and diet changes help prevent recurrence.",
+    "distractorRationale": {
+      "A": "Statins mainly lower LDL cholesterol and act too slowly for this problem.",
+      "B": "A lipid emulsion would raise triglycerides and worsen pancreatitis.",
+      "C": "Bile acid binders can raise triglycerides.",
+      "E": "Octreotide has not been shown to improve outcomes in acute pancreatitis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "pharm",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pancreatitis",
+      "hypertriglyceridemia",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hypertriglyceridemia-induced acute pancreatitis management insulin",
+      "guidelineRefs": [
+        "ACG guideline on acute pancreatitis 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-cpanc-003",
+    "stem": "A 58-year-old man with chronic pancreatitis has had bulky, oily stools and has lost 6 kg in 4 months. Fecal elastase is very low. Hemoglobin A1c is 5.6%. Which of the following is the most appropriate pharmacotherapy for his stool symptoms?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pancrelipase with meals"
+      },
+      {
+        "key": "B",
+        "text": "Loperamide after each stool"
+      },
+      {
+        "key": "C",
+        "text": "Oral metronidazole for 10 days"
+      },
+      {
+        "key": "D",
+        "text": "Cholestyramine before breakfast"
+      },
+      {
+        "key": "E",
+        "text": "Prednisone with a slow taper"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Steatorrhea, weight loss and a low fecal elastase confirm exocrine pancreatic insufficiency. Pancrelipase replaces lipase, protease and amylase and should be taken with food. Fat-soluble vitamin levels and bone density should also be checked.",
+    "distractorRationale": {
+      "B": "Loperamide slows the bowel but does not correct fat malabsorption.",
+      "C": "There is no evidence of infection or bacterial overgrowth.",
+      "D": "Bile acid binders can worsen fat malabsorption.",
+      "E": "Steroids treat autoimmune pancreatitis, not exocrine insufficiency."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-chronic-pancreatitis",
+    "taskCategoryId": "pharm",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "chronic-pancreatitis",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "exocrine pancreatic insufficiency treatment",
+      "guidelineRefs": [
+        "ACG guideline on chronic pancreatitis 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-ileus-001",
+    "stem": "A 76-year-old man has had progressive abdominal distension for 3 days after hip fracture surgery. Nausea is mild. CT shows a cecum 11 cm wide and diffuse colonic dilation with no mechanical obstruction. Potassium and magnesium are normal, opioids have been stopped and a rectal tube has been placed, but he is no better after 48 hours. He has no heart block or asthma, and there is no peritonitis. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Loperamide by nasogastric tube"
+      },
+      {
+        "key": "B",
+        "text": "Glycopyrrolate by IV injection"
+      },
+      {
+        "key": "C",
+        "text": "Morphine by continuous infusion"
+      },
+      {
+        "key": "D",
+        "text": "Lactulose by mouth twice daily"
+      },
+      {
+        "key": "E",
+        "text": "Neostigmine with cardiac monitoring"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Acute colonic pseudo-obstruction (Ogilvie syndrome) follows surgery, trauma or severe illness. If conservative care fails, neostigmine, a cholinesterase inhibitor, usually decompresses the colon within minutes. It can cause severe bradycardia, so the patient is monitored and atropine is kept at the bedside.",
+    "distractorRationale": {
+      "A": "Loperamide slows the colon and would make this worse.",
+      "B": "Anticholinergic drugs reduce colonic motility.",
+      "C": "Opioids are a cause of colonic pseudo-obstruction.",
+      "D": "Bacteria ferment lactulose into gas, which increases distension."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-ileus",
+    "taskCategoryId": "pharm",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ileus",
+      "ogilvie",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute colonic pseudo-obstruction Ogilvie syndrome neostigmine",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-panc-010",
+    "stem": "A 12-year-old girl with epilepsy is brought to the emergency department because of 1 day of severe epigastric pain and vomiting. Her seizures have been well controlled since a new medication was started 4 months ago. Lipase is 1,200 U/L. Triglycerides and calcium are normal, and ultrasonography shows no gallstones. Which of the following medications is the most likely cause?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Valproic acid"
+      },
+      {
+        "key": "B",
+        "text": "Levetiracetam"
+      },
+      {
+        "key": "C",
+        "text": "Ethosuximide"
+      },
+      {
+        "key": "D",
+        "text": "Gabapentin"
+      },
+      {
+        "key": "E",
+        "text": "Clonazepam"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Valproic acid is a well-known cause of drug-induced pancreatitis in children, and it can occur at any time during treatment. The drug is stopped and not restarted, and another antiseizure medication is chosen with neurology. Other drug causes include azathioprine, mercaptopurine and asparaginase.",
+    "distractorRationale": {
+      "B": "Levetiracetam mainly causes irritability and sleepiness; pancreatitis is very rare.",
+      "C": "Ethosuximide commonly causes nausea but is not a typical cause of pancreatitis.",
+      "D": "Gabapentin causes sleepiness and dizziness, not pancreatitis.",
+      "E": "Clonazepam causes sedation and is not a recognized cause of pancreatitis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-pancreatitis",
+    "taskCategoryId": "pharm",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": false,
+    "tags": [
+      "pancreatitis",
+      "pediatric",
+      "adverse-effect"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "causes of acute pancreatitis in children drug-induced valproic acid",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-sbo-009",
+    "stem": "A 48-year-old woman has vomited repeatedly for 2 days because of a proximal small bowel obstruction. Laboratory studies show sodium 136 mEq/L, potassium 2.9 mEq/L, chloride 88 mEq/L and bicarbonate 36 mEq/L. Which of the following is the primary cause of her acid-base disorder?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Loss of bicarbonate in pancreatic fluid"
+      },
+      {
+        "key": "B",
+        "text": "Production of lactate by ischemic bowel"
+      },
+      {
+        "key": "C",
+        "text": "Retention of carbon dioxide by the lungs"
+      },
+      {
+        "key": "D",
+        "text": "Loss of hydrochloric acid in gastric fluid"
+      },
+      {
+        "key": "E",
+        "text": "Reduced excretion of acid by the kidneys"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Vomiting gastric contents removes hydrogen and chloride, which leaves extra bicarbonate in the blood. Volume loss raises aldosterone, so the kidneys save sodium and waste potassium and hydrogen, which keeps the alkalosis going. Treatment is isotonic saline with potassium.",
+    "distractorRationale": {
+      "A": "Loss of bicarbonate-rich fluid would cause metabolic acidosis.",
+      "B": "Lactate would lower the bicarbonate, not raise it.",
+      "C": "A high PaCO2 may be a compensation here, not the cause.",
+      "E": "Failure to excrete acid causes acidosis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "sci",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sbo",
+      "acid-base"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "causes of metabolic alkalosis vomiting",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-cpanc-004",
+    "stem": "A 55-year-old man with long-standing chronic pancreatitis now has diabetes that needs insulin. He has had several episodes of severe hypoglycemia, although his insulin doses are small. Which of the following best explains why he is prone to hypoglycemia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Antibodies that stimulate the insulin receptor"
+      },
+      {
+        "key": "B",
+        "text": "Destruction of glucagon-secreting alpha cells"
+      },
+      {
+        "key": "C",
+        "text": "Increased secretion of cortisol by the adrenals"
+      },
+      {
+        "key": "D",
+        "text": "Reduced clearance of glucose by skeletal muscle"
+      },
+      {
+        "key": "E",
+        "text": "Overgrowth of insulin-secreting beta cells"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Chronic pancreatitis scars the whole islet, so both insulin and glucagon are lost. Without glucagon, the liver cannot respond quickly to a falling glucose. This pancreatogenic (type 3c) diabetes is therefore brittle, and insulin doses and glucose targets should be set with care.",
+    "distractorRationale": {
+      "A": "These antibodies are rare and unrelated to chronic pancreatitis.",
+      "C": "Cortisol raises glucose; excess would cause hyperglycemia.",
+      "D": "Reduced uptake by muscle would raise blood glucose.",
+      "E": "Beta cells are destroyed in this disease, which is why he needs insulin."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-chronic-pancreatitis",
+    "taskCategoryId": "sci",
+    "topicId": "pancreatitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "chronic-pancreatitis",
+      "diabetes",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "pancreatogenic diabetes type 3c chronic pancreatitis",
+      "guidelineRefs": [
+        "ACG guideline on chronic pancreatitis 2020"
+      ]
+    }
+  },
+  {
+    "id": "w2-sbo-prof-001",
+    "stem": "A 64-year-old woman has emergency surgery for a small bowel obstruction. The surgeon finds widespread ovarian cancer. The next morning she is awake and comfortable, and asks the PA, \"What did you find?\" The surgeon has asked the PA to begin the conversation. She is alone in a shared room. Which of the following is the most appropriate first step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tell her the diagnosis and survival statistics right away"
+      },
+      {
+        "key": "B",
+        "text": "Tell her that everything went well and change the subject"
+      },
+      {
+        "key": "C",
+        "text": "Find a private place and ask what she already understands"
+      },
+      {
+        "key": "D",
+        "text": "Call her daughter first and let her pass on the result"
+      },
+      {
+        "key": "E",
+        "text": "Wait for the pathology report before saying anything at all"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Serious news is best given step by step: set up a private space, find out what the patient understands and wants to know, then give the news in plain words with pauses. Respond to her emotions before moving to plans. Offer to have someone with her and make a clear follow-up plan.",
+    "distractorRationale": {
+      "A": "Giving unrequested statistics before checking what she knows and wants can overwhelm her.",
+      "B": "This is misleading and damages trust.",
+      "D": "The patient has capacity; telling family first without permission breaches confidentiality.",
+      "E": "She has asked directly; the team can share what was seen and say what is still pending."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-patient-care-communication",
+    "topicId": "small-bowel-obstruction",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "communication",
+      "serious-news"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "discussing serious news"
+    }
+  }
+]

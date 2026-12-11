@@ -1,0 +1,70 @@
+{
+  "id": "peptic-ulcer-disease",
+  "title": "Peptic ulcer disease and perforation",
+  "week": 2,
+  "days": [10],
+  "blueprintTopicIds": ["gi-peptic-ulcer-disease"],
+  "setting": ["outpatient", "ED", "OR"],
+  "pediatric": false,
+  "summary": "Peptic ulcers are breaks in the lining of the stomach or duodenum. Helicobacter pylori and NSAIDs cause most of them. Duodenal ulcers are more common; gastric ulcers are biopsied because they may be cancer. Uncomplicated disease is treated with a proton pump inhibitor, testing and treatment for H. pylori, and stopping the NSAID. The surgical complications are bleeding, perforation and gastric outlet obstruction. Perforation causes sudden severe pain, a rigid abdomen and free air under the diaphragm. It needs fluids, IV antibiotics, a nasogastric tube and prompt surgery, most often an omental (Graham) patch. Posterior duodenal ulcers bleed from the gastroduodenal artery; anterior ones perforate.",
+  "keyPoints": [
+    "H. pylori and NSAIDs cause most peptic ulcers; smoking slows healing.",
+    "Alarm features (bleeding, weight loss, vomiting, trouble swallowing, anemia, age 60 or older with new dyspepsia) need endoscopy.",
+    "Biopsy gastric ulcers, and confirm healing by endoscopy when cancer is a concern.",
+    "Test for H. pylori with a urea breath test, stool antigen or biopsy; stop PPIs for 2 weeks before testing.",
+    "First-line H. pylori treatment in the US is now bismuth quadruple therapy for 14 days, unless susceptibility results guide another regimen.",
+    "Confirm eradication at least 4 weeks after treatment.",
+    "Perforation: sudden pain, rigid abdomen, free air. Resuscitate, give antibiotics, operate.",
+    "Anterior duodenal ulcers perforate; posterior ones bleed from the gastroduodenal artery.",
+    "Multiple, recurrent or distal ulcers suggest Zollinger-Ellison syndrome: check fasting gastrin off PPIs."
+  ],
+  "presentation": [
+    "Burning epigastric pain; duodenal ulcer pain often improves with food and returns hours later or at night",
+    "Gastric ulcer pain is more often worse with eating",
+    "Perforation: sudden severe epigastric pain that becomes diffuse, rigid abdomen, shoulder pain",
+    "Gastric outlet obstruction: vomiting undigested food, early fullness, succussion splash",
+    "NSAID ulcers in older adults may have no pain before they bleed or perforate"
+  ],
+  "workup": [
+    "H. pylori testing in every patient with an ulcer",
+    "Upper endoscopy for alarm features, with biopsy of gastric ulcers",
+    "Upright chest radiograph for free air; CT if the film is negative and suspicion remains",
+    "CBC, metabolic panel, lipase, lactate and type and screen if a complication is suspected"
+  ],
+  "management": [
+    "PPI for 4 to 8 weeks, stop NSAIDs, stop smoking",
+    "Treat H. pylori and confirm eradication",
+    "If an NSAID must continue: PPI co-therapy, and prefer a COX-2 selective drug when cardiovascular risk allows",
+    "Perforation: NPO, nasogastric tube, IV fluids, broad-spectrum antibiotics, IV PPI and urgent laparoscopic or open repair",
+    "Graham patch for most perforated duodenal ulcers; biopsy or resect a perforated gastric ulcer",
+    "Bleeding: endoscopic treatment, then embolization or surgery if it fails"
+  ],
+  "complications": [
+    "Bleeding (the most common complication)",
+    "Perforation with peritonitis and sepsis",
+    "Gastric outlet obstruction",
+    "Penetration into the pancreas",
+    "Dumping syndrome after gastric surgery"
+  ],
+  "pimpQuestions": [
+    { "q": "Which artery bleeds behind a posterior duodenal ulcer?", "a": "The gastroduodenal artery." },
+    { "q": "What is a Graham patch?", "a": "A tongue of omentum sutured over a perforated ulcer to seal it." },
+    { "q": "Why do you biopsy a gastric ulcer but usually not a duodenal one?", "a": "Gastric ulcers may be malignant; duodenal ulcers rarely are." },
+    { "q": "How do NSAIDs cause ulcers?", "a": "They block COX-1, which lowers the prostaglandins that maintain mucus, bicarbonate and mucosal blood flow." },
+    { "q": "What acid-base disorder does gastric outlet obstruction cause?", "a": "Hypochloremic, hypokalemic metabolic alkalosis." },
+    { "q": "What is a Cushing ulcer?", "a": "A stress ulcer related to head injury; a Curling ulcer follows severe burns." },
+    { "q": "What does a vagotomy do?", "a": "It lowers acid secretion by removing vagal stimulation of parietal cells, usually at the cost of slower gastric emptying." }
+  ],
+  "pearls": [
+    "The patient with a perforated ulcer lies completely still.",
+    "Free air may be missing on the first film; CT finds smaller amounts.",
+    "Every patient with a perforated or bleeding ulcer needs H. pylori testing, because treating it prevents recurrence."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "peptic ulcer disease treatment and secondary prevention",
+    "guidelineRefs": ["ACG guideline on Helicobacter pylori 2024", "WSES guidelines for perforated and bleeding peptic ulcer 2020"],
+    "highRisk": true,
+    "notes": "Check the first-line H. pylori regimen and length, the PPI washout before testing, and the age cutoff for endoscopy in new dyspepsia."
+  }
+}

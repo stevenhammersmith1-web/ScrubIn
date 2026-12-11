@@ -1,0 +1,71 @@
+{
+  "id": "gi-bleeding",
+  "title": "Upper and lower GI bleeding",
+  "week": 2,
+  "days": [10],
+  "blueprintTopicIds": ["gi-gastrointestinal-bleeding", "gi-varices", "gi-mallory-weiss-tear"],
+  "setting": ["ED", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "Bleeding above the ligament of Treitz is upper; below it is lower. Hematemesis and melena point to an upper source, and hematochezia to a lower one, but a brisk upper bleed can also cause red blood per rectum. Resuscitation comes before diagnosis: two large-bore IVs, crystalloid, type and crossmatch, and blood when hemoglobin is below about 7 g/dL or sooner with instability or heart disease. Upper endoscopy within 24 hours of presentation finds and treats most upper sources. Varices need octreotide and antibiotics too. Lower bleeding usually stops by itself; colonoscopy finds the source, and CT angiography comes first when the patient is unstable. Surgery is for bleeding that endoscopy and embolization cannot stop.",
+  "keyPoints": [
+    "Resuscitate first: two large-bore peripheral IVs, crystalloid, type and crossmatch.",
+    "Restrictive transfusion: transfuse below 7 g/dL for most stable patients; a higher threshold (about 8 g/dL) for cardiovascular disease.",
+    "The first hemoglobin can be normal in acute bleeding because dilution takes hours.",
+    "A raised BUN-to-creatinine ratio supports an upper source.",
+    "Glasgow-Blatchford score of 0 to 1 identifies very low-risk patients who can be managed as outpatients.",
+    "Upper endoscopy within 24 hours after resuscitation for upper bleeding.",
+    "Suspected varices: octreotide and ceftriaxone before endoscopy, then band ligation.",
+    "Unstable hematochezia: think upper source first; get CT angiography or upper endoscopy.",
+    "Diverticular bleeding is the most common cause of major lower bleeding in older adults; it is painless."
+  ],
+  "presentation": [
+    "Hematemesis or coffee-ground emesis: upper source",
+    "Melena: black, tarry stool, usually upper",
+    "Hematochezia: usually lower, or a brisk upper bleed with instability",
+    "Vomiting or retching before bleeding suggests a Mallory-Weiss tear",
+    "Cirrhosis stigmata suggest variceal bleeding",
+    "Ask about NSAIDs, anticoagulants, alcohol, aortic surgery and earlier bleeding"
+  ],
+  "workup": [
+    "CBC, metabolic panel, INR, liver tests, type and crossmatch; ECG and troponin in older patients",
+    "Rectal exam in every patient with suspected bleeding",
+    "Upper endoscopy (EGD) for suspected upper bleeding",
+    "Colonoscopy after bowel preparation for lower bleeding when stable",
+    "CT angiography for active bleeding with instability; it can guide embolization"
+  ],
+  "management": [
+    "Airway protection for massive hematemesis or altered mental status",
+    "IV proton pump inhibitor for suspected ulcer bleeding before endoscopy",
+    "Endoscopic treatment of high-risk ulcers with combination therapy (for example, epinephrine plus clips or thermal therapy)",
+    "Varices: octreotide, antibiotics, band ligation; TIPS or balloon tamponade if bleeding continues",
+    "Reverse anticoagulation for life-threatening bleeding; weigh the clotting risk",
+    "Transcatheter embolization, then surgery, when endoscopic control fails"
+  ],
+  "complications": [
+    "Hemorrhagic shock and myocardial infarction from poor oxygen delivery",
+    "Aspiration during hematemesis",
+    "Rebleeding, highest in the first 72 hours",
+    "Hepatic encephalopathy after bleeding in cirrhosis"
+  ],
+  "pimpQuestions": [
+    { "q": "What landmark divides upper from lower GI bleeding?", "a": "The ligament of Treitz, at the duodenojejunal flexure." },
+    { "q": "What is the most common cause of upper GI bleeding?", "a": "Peptic ulcer disease." },
+    { "q": "Why does BUN rise in an upper GI bleed?", "a": "Digested blood is absorbed as protein, and volume loss lowers renal blood flow." },
+    { "q": "Why are antibiotics given in variceal bleeding?", "a": "Patients with cirrhosis are prone to bacterial infection during a bleed; prophylaxis lowers infection, rebleeding and mortality." },
+    { "q": "How does octreotide help?", "a": "It narrows splanchnic vessels and lowers portal pressure." },
+    { "q": "What is an aortoenteric fistula?", "a": "A connection between an aortic graft and bowel, usually the duodenum; a small herald bleed comes before a massive one." },
+    { "q": "What is the Dieulafoy lesion?", "a": "A large submucosal artery that bleeds through a tiny mucosal defect, usually in the proximal stomach." }
+  ],
+  "pearls": [
+    "Any GI bleeding after aortic graft surgery is an aortoenteric fistula until proven otherwise.",
+    "Iron and bismuth make stool black but not tarry or sticky.",
+    "Two good 18-gauge or larger peripheral lines deliver fluid faster than a standard triple-lumen central line."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults",
+    "guidelineRefs": ["ACG guideline on upper gastrointestinal and ulcer bleeding 2021", "ACG guideline on lower gastrointestinal bleeding 2023", "Baveno VII 2022"],
+    "highRisk": true,
+    "notes": "Check transfusion thresholds, the 24-hour endoscopy window and the order of tests in unstable lower GI bleeding."
+  }
+}

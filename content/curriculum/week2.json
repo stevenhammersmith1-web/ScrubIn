@@ -32,7 +32,8 @@
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up the recommended timing of cholecystectomy for acute cholecystitis and the timing of biliary drainage for severe cholangitis, and log both."
     },
     {
       "day": 8,
@@ -47,27 +48,33 @@
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up the recommended type and rate of IV fluid in early acute pancreatitis, and log it."
     },
     {
       "day": 9,
       "title": "Hernias",
       "focus": "Inguinal, femoral, umbilical, ventral; incarcerated and strangulated",
       "topicIds": [
-        "groin-hernias"
+        "groin-hernias",
+        "abdominal-wall-hernias"
       ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up when watchful waiting is reasonable for an inguinal hernia, and log one reason femoral hernias are handled differently."
     },
     {
       "day": 10,
       "title": "GI bleeding & PUD",
       "focus": "Upper/lower GI bleeding; peptic ulcer disease and perforation",
-      "topicIds": [],
+      "topicIds": [
+        "gi-bleeding",
+        "peptic-ulcer-disease"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
@@ -78,7 +85,8 @@
         "id": "week2-exam",
         "title": "Week 2 exam",
         "questionCount": 50
-      }
+      },
+      "verifyTask": "Look up the hemoglobin level used to start transfusion in upper GI bleeding, with and without heart disease, and log it."
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "id": "abdominal-wall-hernias",
+  "title": "Umbilical, ventral and incisional hernias",
+  "week": 2,
+  "days": [9],
+  "blueprintTopicIds": ["gi-hernias"],
+  "setting": ["outpatient", "ED", "OR"],
+  "pediatric": true,
+  "summary": "Ventral hernias come through the front of the abdominal wall. They include umbilical, epigastric and incisional hernias. Incisional hernias follow a surgical wound that healed poorly; infection, obesity, smoking, diabetes and steroids raise the risk. Umbilical hernias in infants usually close on their own by about age 5, so most are watched. In adults they are acquired and tend to grow. Elective repair usually uses mesh, except for very small defects, and goes better when the patient has stopped smoking, lost weight and controlled diabetes first. Incarceration with obstruction or strangulation needs emergency surgery. Diastasis recti is a wide linea alba without a fascial defect; it is not a hernia and does not strangulate.",
+  "keyPoints": [
+    "Umbilical hernias in children: observe; consider repair if still open at about age 4 to 5, large, or symptomatic.",
+    "Adult umbilical hernias are acquired: obesity, pregnancy and ascites raise abdominal pressure.",
+    "Incisional hernia risk factors: wound infection, obesity, smoking, diabetes, malnutrition, steroids, emergency surgery.",
+    "Mesh lowers recurrence for most adult ventral hernia repairs, even many small ones.",
+    "Optimize first for elective repair: stop smoking, lose weight, control glucose.",
+    "A hernia in a patient with cirrhosis and ascites needs ascites control before elective repair.",
+    "Diastasis recti: midline bulge with sit-ups, no fascial defect, no strangulation risk.",
+    "Strangulated hernia: resuscitate, give antibiotics and operate without delay."
+  ],
+  "presentation": [
+    "Midline or scar bulge that grows with straining",
+    "Aching or cosmetic concern; skin thinning over large hernias",
+    "Incarceration: firm, tender, irreducible mass with or without vomiting",
+    "Infant with a soft, reducible umbilical bulge that grows with crying"
+  ],
+  "workup": [
+    "Exam lying and standing, with a head lift to separate hernia from diastasis",
+    "CT without or with IV contrast when the exam is limited by obesity, or to plan repair of large or recurrent hernias",
+    "Labs and CT for suspected strangulation or obstruction"
+  ],
+  "management": [
+    "Children: reassurance and observation; no taping or coins over the umbilicus",
+    "Adults with symptoms: elective open, laparoscopic or robotic repair, usually with mesh",
+    "Very small defects may be closed with suture alone, with a higher recurrence rate",
+    "Large defects: component separation to bring the rectus muscles back to the midline",
+    "Contaminated field: avoid permanent synthetic mesh when possible"
+  ],
+  "complications": [
+    "Incarceration, strangulation and bowel obstruction",
+    "Surgical site infection and mesh infection",
+    "Seroma",
+    "Recurrence",
+    "Skin rupture over an umbilical hernia in a patient with ascites"
+  ],
+  "pimpQuestions": [
+    { "q": "How long do you wait before repairing an umbilical hernia in a healthy child?", "a": "Usually until about age 4 to 5, because most close on their own." },
+    { "q": "What is a Spigelian hernia?", "a": "A defect along the edge of the rectus muscle (semilunar line), usually near the arcuate line; often hard to feel." },
+    { "q": "What is the largest risk factor for an incisional hernia that the surgical team can prevent?", "a": "Surgical site infection, along with poor fascial closure technique." },
+    { "q": "How do you tell diastasis recti from a ventral hernia?", "a": "Diastasis is a smooth midline ridge with intact fascia and no edge to feel; a hernia has a fascial defect." },
+    { "q": "What is an obturator hernia and how does it present?", "a": "Bowel through the obturator canal, classically in thin older women, with obstruction and inner thigh pain (Howship-Romberg sign)." },
+    { "q": "Where is mesh placed in a retromuscular (sublay) repair?", "a": "Behind the rectus muscle and in front of the posterior rectus sheath or peritoneum." }
+  ],
+  "pearls": [
+    "Ask about smoking at the first visit: stopping before repair is one of the best ways to lower complications.",
+    "A child who cries with a firm, tender umbilical hernia needs a surgeon the same day.",
+    "Every incision is a future hernia site; careful fascial closure is prevention."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "management of ventral hernias",
+    "guidelineRefs": ["EHS and AHS guidelines for umbilical and epigastric hernias 2020", "EHS guideline on closure of abdominal wall incisions"],
+    "notes": "Check the age used for repair of pediatric umbilical hernias and the advice on mesh for very small defects."
+  }
+}

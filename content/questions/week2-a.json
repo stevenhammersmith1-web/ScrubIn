@@ -1,0 +1,1270 @@
+[
+  {
+    "id": "w2-appy-001",
+    "stem": "A 31-year-old man comes to the emergency department because of 20 hours of abdominal pain. It began near the umbilicus and is now a dull ache in the right side and flank. He has no appetite. Temperature is 37.9°C (100.2°F) and pulse is 94/min. Abdominal examination shows only mild right lower quadrant tenderness without guarding. Urinalysis is normal. Which of the following examination maneuvers is most likely to reproduce his pain if the appendix lies behind the cecum?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Deep palpation of the left lower quadrant"
+      },
+      {
+        "key": "B",
+        "text": "Internal rotation of the flexed right hip"
+      },
+      {
+        "key": "C",
+        "text": "Deep inspiration during right subcostal palpation"
+      },
+      {
+        "key": "D",
+        "text": "Percussion over the right costovertebral angle"
+      },
+      {
+        "key": "E",
+        "text": "Passive extension of the right hip"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A retrocecal appendix rests on the psoas muscle. Stretching the muscle by extending the hip, or tensing it by flexing the hip against resistance, causes pain: the psoas sign. Anterior tenderness can be mild because the cecum lies between the appendix and the abdominal wall.",
+    "distractorRationale": {
+      "A": "This is Rovsing sign; it supports appendicitis but does not point to a retrocecal position.",
+      "B": "This is the obturator sign, which suggests a pelvic appendix.",
+      "C": "This is Murphy sign, which suggests acute cholecystitis.",
+      "D": "This suggests pyelonephritis or a ureteral stone, and his urinalysis is normal."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "hp",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "physical-exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute appendicitis in adults clinical manifestations",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-002",
+    "stem": "A 10-year-old boy is brought to the urgent care clinic because of abdominal pain, vomiting and one loose stool since last night. His sister had viral gastroenteritis last week. Temperature is 37.8°C (100.0°F). He has mild tenderness to the right of the umbilicus. Which of the following features of the history would most increase suspicion for appendicitis rather than gastroenteritis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Abdominal pain that began before the vomiting"
+      },
+      {
+        "key": "B",
+        "text": "Vomiting that began before the abdominal pain"
+      },
+      {
+        "key": "C",
+        "text": "Several large-volume watery stools"
+      },
+      {
+        "key": "D",
+        "text": "Cramping that eases after each bowel movement"
+      },
+      {
+        "key": "E",
+        "text": "A household contact with similar symptoms"
+      }
+    ],
+    "answer": "A",
+    "explanation": "In appendicitis, pain usually comes first and anorexia, nausea and vomiting follow. In gastroenteritis, vomiting and diarrhea usually dominate from the start. A loose stool does not exclude appendicitis, because an inflamed pelvic appendix can irritate the rectum.",
+    "distractorRationale": {
+      "B": "Vomiting first, then crampy pain, is the usual pattern in gastroenteritis.",
+      "C": "Frequent large watery stools favor gastroenteritis; stools in appendicitis are small if present.",
+      "D": "Relief with stooling suggests an intestinal, nonsurgical cause.",
+      "E": "A sick contact favors an infectious cause."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "hp",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "pediatric",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute appendicitis in children clinical manifestations and diagnosis",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-torsion-001",
+    "stem": "A 27-year-old woman comes to the emergency department because of sudden severe right lower quadrant pain that began 3 hours ago during an exercise class. She has vomited twice. Urine pregnancy test is negative. Temperature is 37.0°C (98.6°F) and pulse is 104/min. The right adnexa is tender. Which of the following findings in her history is the strongest risk factor for the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Use of a combined oral contraceptive"
+      },
+      {
+        "key": "B",
+        "text": "A prior chlamydial infection"
+      },
+      {
+        "key": "C",
+        "text": "A known 7-cm ovarian cyst"
+      },
+      {
+        "key": "D",
+        "text": "Menarche at age 10"
+      },
+      {
+        "key": "E",
+        "text": "A family history of endometriosis"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Sudden unilateral pelvic pain with vomiting, especially after activity, suggests ovarian torsion. An ovarian mass of 5 cm or larger, most often a benign cyst or teratoma, is the main risk factor because the added weight lets the ovary twist on its ligaments.",
+    "distractorRationale": {
+      "A": "Oral contraceptives suppress ovulation and functional cysts, so they lower the risk.",
+      "B": "Prior pelvic infection raises the risk of ectopic pregnancy; it is not a main risk factor for torsion.",
+      "D": "Early menarche is not a recognized risk factor for torsion.",
+      "E": "Endometriosis causes chronic pelvic pain and is not a main risk factor for torsion."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-ovarian-torsion",
+    "taskCategoryId": "hp",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ovarian-torsion",
+      "acute-abdomen"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "ovarian and fallopian tube torsion",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-isch-001",
+    "stem": "A 73-year-old woman is brought to the emergency department because of sudden, severe, diffuse abdominal pain that began 2 hours ago, followed by one loose stool. She is writhing on the stretcher. Blood pressure is 148/86 mm Hg. The abdomen is soft with minimal tenderness and no distension. Which of the following additional examination findings would best support the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A palpable nontender gallbladder"
+      },
+      {
+        "key": "B",
+        "text": "An irregularly irregular pulse"
+      },
+      {
+        "key": "C",
+        "text": "Ecchymosis of the flanks"
+      },
+      {
+        "key": "D",
+        "text": "A positive Murphy sign"
+      },
+      {
+        "key": "E",
+        "text": "Shifting dullness to percussion"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Severe pain with a nearly normal abdominal examination is the classic early picture of acute mesenteric ischemia. An embolus to the superior mesenteric artery, usually from atrial fibrillation, is the most common cause. Peritoneal signs appear late, once the bowel wall has infarcted.",
+    "distractorRationale": {
+      "A": "This suggests malignant biliary obstruction, which does not cause sudden severe pain.",
+      "C": "Flank bruising suggests retroperitoneal bleeding, as in hemorrhagic pancreatitis or a ruptured aneurysm.",
+      "D": "Murphy sign suggests cholecystitis, which causes localized tenderness.",
+      "E": "Ascites does not explain sudden pain out of proportion to the examination."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-ischemic-bowel-disease",
+    "taskCategoryId": "hp",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "mesenteric-ischemia",
+      "acute-abdomen"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute mesenteric arterial occlusion",
+      "guidelineRefs": [
+        "WSES guidelines for acute mesenteric ischemia 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-003",
+    "stem": "A 29-year-old woman at 18 weeks' gestation comes to the emergency department because of 1 day of right-sided abdominal pain, anorexia and nausea. Temperature is 37.9°C (100.2°F) and pulse is 100/min. There is tenderness in the right mid-abdomen. Leukocyte count is 15,800/mm³. Fetal heart tones are normal. Graded-compression ultrasonography does not visualize the appendix. Which of the following is the most appropriate next study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT with oral and IV contrast"
+      },
+      {
+        "key": "B",
+        "text": "Abdominal plain radiography"
+      },
+      {
+        "key": "C",
+        "text": "Repeat ultrasonography in 48 hours"
+      },
+      {
+        "key": "D",
+        "text": "MRI without gadolinium contrast"
+      },
+      {
+        "key": "E",
+        "text": "Technetium-labeled leukocyte scan"
+      }
+    ],
+    "answer": "D",
+    "explanation": "In pregnancy, ultrasound is the first study for suspected appendicitis. If it is nondiagnostic, MRI without gadolinium is accurate and avoids ionizing radiation. Mild leukocytosis can be normal in pregnancy, so imaging is important.",
+    "distractorRationale": {
+      "A": "CT exposes the fetus to ionizing radiation; it is reserved for when MRI is not available in time.",
+      "B": "Plain films rarely show appendicitis and would not settle the diagnosis.",
+      "C": "Waiting 2 days risks perforation, which sharply raises the risk of fetal loss.",
+      "E": "This is slow, involves radiation and is not used for this purpose."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "dx-studies",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "pregnancy",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute appendicitis in pregnancy",
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria: right lower quadrant pain"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-ectopic-001",
+    "stem": "A 25-year-old woman comes to the emergency department because of 2 days of mild left lower quadrant pain and light vaginal bleeding. Her last menstrual period was 7 weeks ago. Blood pressure is 118/74 mm Hg and pulse is 82/min. There is mild left adnexal tenderness without guarding. The serum quantitative β-hCG concentration is 4,800 mIU/mL. Which of the following is the most appropriate next diagnostic study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Serum progesterone concentration"
+      },
+      {
+        "key": "B",
+        "text": "CT of the abdomen and pelvis"
+      },
+      {
+        "key": "C",
+        "text": "Diagnostic laparoscopy"
+      },
+      {
+        "key": "D",
+        "text": "Transvaginal ultrasonography"
+      },
+      {
+        "key": "E",
+        "text": "Repeat β-hCG measurement in 48 hours"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pain and bleeding in early pregnancy are ectopic pregnancy until proven otherwise. Transvaginal ultrasonography looks for an intrauterine pregnancy or an adnexal mass. At a β-hCG above the discriminatory zone (about 3,500 mIU/mL), an empty uterus strongly suggests an abnormal pregnancy.",
+    "distractorRationale": {
+      "A": "Progesterone does not locate the pregnancy and does not change the next step.",
+      "B": "CT is not a good test for locating an early pregnancy and would expose an intrauterine pregnancy to radiation.",
+      "C": "Surgery is for unstable patients or when treatment is planned; she is stable and needs imaging first.",
+      "E": "Serial testing is used when ultrasound is nondiagnostic; at this level a gestational sac should be visible."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-ectopic-pregnancy",
+    "taskCategoryId": "dx-studies",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "ectopic-pregnancy",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "ectopic pregnancy clinical manifestations and diagnosis",
+      "guidelineRefs": [
+        "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
+      ],
+      "highRisk": true,
+      "notes": "Check the discriminatory zone value; references range from about 1,500 to 3,500 mIU/mL."
+    }
+  },
+  {
+    "id": "w2-isch-002",
+    "stem": "A 69-year-old man with atrial fibrillation who stopped taking apixaban 2 weeks ago has 4 hours of severe periumbilical pain and vomiting. Blood pressure is 138/80 mm Hg and pulse is 112/min and irregular. The abdomen is soft with mild diffuse tenderness. Leukocyte count is 16,900/mm³, serum creatinine is 1.5 mg/dL and lactate is 2.1 mmol/L. Which of the following studies is most likely to confirm the diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT angiography of the abdomen"
+      },
+      {
+        "key": "B",
+        "text": "Abdominal duplex ultrasonography"
+      },
+      {
+        "key": "C",
+        "text": "Upright abdominal radiography"
+      },
+      {
+        "key": "D",
+        "text": "Colonoscopy with biopsy"
+      },
+      {
+        "key": "E",
+        "text": "CT with oral contrast only"
+      }
+    ],
+    "answer": "A",
+    "explanation": "CT angiography is the test of choice for suspected acute mesenteric ischemia. It shows the arterial occlusion and the state of the bowel. Mild kidney impairment should not delay it, because a missed diagnosis is often fatal.",
+    "distractorRationale": {
+      "B": "Bowel gas and pain limit duplex in acute disease; it is more useful for chronic mesenteric ischemia.",
+      "C": "Plain films are often normal early and show only late signs such as pneumatosis.",
+      "D": "Colonoscopy evaluates colonic ischemia, not occlusion of the superior mesenteric artery.",
+      "E": "Without IV contrast the mesenteric vessels cannot be seen, and oral contrast delays the study."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-ischemic-bowel-disease",
+    "taskCategoryId": "dx-studies",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "mesenteric-ischemia",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute mesenteric arterial occlusion diagnosis",
+      "guidelineRefs": [
+        "WSES guidelines for acute mesenteric ischemia 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-torsion-002",
+    "stem": "A 15-year-old girl is brought to the emergency department because of 6 hours of severe left lower quadrant pain that comes in waves, with three episodes of vomiting. She had a similar, shorter episode last week. Her last menstrual period was 2 weeks ago and she is not sexually active. Temperature is 37.1°C (98.8°F). Urine pregnancy test is negative and urinalysis is normal. Pelvic ultrasonography shows an enlarged 6-cm left ovary with peripherally placed follicles and free fluid. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ruptured corpus luteum cyst"
+      },
+      {
+        "key": "B",
+        "text": "Ovarian torsion"
+      },
+      {
+        "key": "C",
+        "text": "Tubo-ovarian abscess"
+      },
+      {
+        "key": "D",
+        "text": "Ureteral calculus"
+      },
+      {
+        "key": "E",
+        "text": "Mittelschmerz"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Intermittent severe unilateral pain with vomiting and an enlarged, edematous ovary with follicles pushed to the edge is typical of torsion. Earlier brief episodes suggest partial twisting and untwisting. Normal Doppler flow would not exclude it.",
+    "distractorRationale": {
+      "A": "Rupture usually causes sudden pain with free fluid, but not an enlarged ovary with peripheral follicles.",
+      "C": "An abscess causes fever and a complex mass, usually in a sexually active patient.",
+      "D": "A stone causes colicky flank pain, usually with hematuria, and a normal ovary.",
+      "E": "Ovulation pain is mild and brief and does not enlarge the ovary."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-ovarian-torsion",
+    "taskCategoryId": "dx",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "ovarian-torsion",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "ovarian and fallopian tube torsion",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-ectopic-002",
+    "stem": "A 33-year-old woman is brought to the emergency department after fainting at work. She has had right-sided pelvic pain since the morning and now has pain in her right shoulder. She had pelvic inflammatory disease at age 22 and is unsure when her last period was. Blood pressure is 84/50 mm Hg and pulse is 128/min. The abdomen is distended with diffuse tenderness and guarding. Bedside ultrasonography shows fluid in the hepatorenal space and an empty uterus. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perforated appendicitis"
+      },
+      {
+        "key": "B",
+        "text": "Ruptured hepatic adenoma"
+      },
+      {
+        "key": "C",
+        "text": "Ovarian hyperstimulation syndrome"
+      },
+      {
+        "key": "D",
+        "text": "Placental abruption"
+      },
+      {
+        "key": "E",
+        "text": "Ruptured ectopic pregnancy"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Pelvic pain, syncope, shock and free intraperitoneal fluid in a patient who could be pregnant mean ruptured ectopic pregnancy until proven otherwise. Previous pelvic inflammatory disease scars the tube. Shoulder pain comes from blood irritating the diaphragm.",
+    "distractorRationale": {
+      "A": "Perforation causes fever and sepsis over a day or more; it does not cause large-volume hemoperitoneum.",
+      "B": "This causes hemoperitoneum but starts with right upper quadrant pain, usually with long-term estrogen use.",
+      "C": "This follows fertility treatment and causes ascites with bilateral enlarged ovaries.",
+      "D": "Abruption occurs in later pregnancy with a visible uterine pregnancy."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-ectopic-pregnancy",
+    "taskCategoryId": "dx",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ectopic-pregnancy",
+      "shock"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "ectopic pregnancy clinical manifestations and diagnosis",
+      "guidelineRefs": [
+        "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-004",
+    "stem": "A 46-year-old man comes to the emergency department because of 7 days of right lower quadrant pain. The pain was severe on the second day, eased suddenly, then slowly returned with fevers and chills. Temperature is 38.9°C (102.0°F), pulse is 106/min and blood pressure is 122/78 mm Hg. There is a tender, firm 6-cm mass in the right lower quadrant; the rest of the abdomen is soft. Leukocyte count is 19,300/mm³. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Crohn disease of the ileum"
+      },
+      {
+        "key": "B",
+        "text": "Carcinoma of the cecum"
+      },
+      {
+        "key": "C",
+        "text": "Periappendiceal abscess"
+      },
+      {
+        "key": "D",
+        "text": "Cecal volvulus"
+      },
+      {
+        "key": "E",
+        "text": "Psoas muscle hematoma"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pain that eases suddenly and then returns with fever suggests that the appendix perforated and the infection walled off. After several days, a tender mass with fever and marked leukocytosis is most likely a periappendiceal abscess. CT confirms it and guides drainage.",
+    "distractorRationale": {
+      "A": "Crohn disease can cause a right lower quadrant mass, but a months-long history of diarrhea and weight loss is expected.",
+      "B": "Cecal cancer causes anemia and weight loss over months, not a 1-week febrile illness.",
+      "D": "Volvulus causes acute obstruction with marked distension, not a tender inflammatory mass.",
+      "E": "A hematoma follows trauma or anticoagulation and does not cause high fever."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "dx",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "abscess"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute appendicitis in adults appendiceal abscess",
+      "guidelineRefs": [
+        "WSES Jerusalem guidelines 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-aaa-001",
+    "stem": "A 74-year-old man with a 50 pack-year smoking history is brought to the emergency department because of sudden severe left flank and back pain with lightheadedness. He has no history of kidney stones. Blood pressure is 88/54 mm Hg and pulse is 118/min. He is pale and diaphoretic. There is fullness and tenderness in the mid-abdomen. Urinalysis shows 3 to 5 red blood cells per high-power field. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Obstructing ureteral calculus"
+      },
+      {
+        "key": "B",
+        "text": "Acute pyelonephritis"
+      },
+      {
+        "key": "C",
+        "text": "Perforated duodenal ulcer"
+      },
+      {
+        "key": "D",
+        "text": "Acute mesenteric ischemia"
+      },
+      {
+        "key": "E",
+        "text": "Ruptured abdominal aortic aneurysm"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Sudden back or flank pain, hypotension and a pulsatile or tender abdominal mass form the classic triad of a ruptured aortic aneurysm, though many patients lack one part. Age, male sex and smoking are major risk factors. Microscopic hematuria can mislead clinicians into diagnosing a stone.",
+    "distractorRationale": {
+      "A": "Assuming a first stone at this age in a patient in shock is dangerous; stones do not cause hypotension unless infected.",
+      "B": "Pyelonephritis causes fever and pyuria and develops over hours to days.",
+      "C": "Perforation causes epigastric pain with a rigid abdomen rather than flank pain with early shock.",
+      "D": "Ischemia causes severe pain with a soft abdomen; early hemorrhagic shock is not expected."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-aortic-aneurysm-dissection",
+    "taskCategoryId": "dx",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "aaa",
+      "shock",
+      "acute-abdomen"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features and diagnosis of abdominal aortic aneurysm rupture",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-005",
+    "stem": "An 8-year-old boy is brought to the clinic because of 2 days of right lower quadrant pain. He had a sore throat and runny nose last week. He ate breakfast this morning. Temperature is 37.9°C (100.2°F). There is mild right lower quadrant tenderness that shifts when he turns on his side, without guarding. Leukocyte count is 9,800/mm³. Ultrasonography shows a normal compressible appendix and several enlarged mesenteric lymph nodes. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mesenteric lymphadenitis"
+      },
+      {
+        "key": "B",
+        "text": "Early acute appendicitis"
+      },
+      {
+        "key": "C",
+        "text": "Intussusception"
+      },
+      {
+        "key": "D",
+        "text": "Meckel diverticulitis"
+      },
+      {
+        "key": "E",
+        "text": "Intestinal lymphoma"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Mesenteric lymphadenitis often follows a viral upper respiratory or gastrointestinal infection and closely mimics appendicitis. Preserved appetite, tenderness that moves with position and a normal appendix with enlarged nodes support it. Treatment is supportive.",
+    "distractorRationale": {
+      "B": "A normal, compressible appendix on ultrasonography makes appendicitis very unlikely.",
+      "C": "This usually affects children under 3 years and shows a target sign on ultrasonography.",
+      "D": "This mimics appendicitis but causes persistent focal peritonitis and is not explained by enlarged nodes.",
+      "E": "Lymphoma causes weight loss, a mass or obstruction over weeks rather than a short illness after a cold."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "dx",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": false,
+    "tags": [
+      "appendicitis-mimic",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "causes of acute abdominal pain in children mesenteric adenitis",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-006",
+    "stem": "A 34-year-old woman has CT-confirmed uncomplicated appendicitis without an appendicolith. She would like to avoid surgery and asks about treatment with antibiotics alone. Which of the following is the most accurate statement to include in shared decision-making?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Antibiotics cure the disease for good in nearly every patient"
+      },
+      {
+        "key": "B",
+        "text": "About 3 or 4 in 10 patients need an appendectomy within several years"
+      },
+      {
+        "key": "C",
+        "text": "Surgery is mandatory because perforation is certain to follow"
+      },
+      {
+        "key": "D",
+        "text": "Antibiotic treatment requires several weeks in the hospital"
+      },
+      {
+        "key": "E",
+        "text": "An appendicolith would make antibiotics more likely to work"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Antibiotics alone are a reasonable option for selected adults with uncomplicated appendicitis and no appendicolith. In long-term follow-up of randomized trials, roughly 30% to 40% of patients had an appendectomy by about 5 years. Patients should also know when to return.",
+    "distractorRationale": {
+      "A": "Recurrence is common, so this statement would mislead her.",
+      "C": "Most uncomplicated cases respond to antibiotics at first; perforation is not certain.",
+      "D": "Most patients take a short IV course followed by oral antibiotics, often at home.",
+      "E": "An appendicolith raises the risk of failure and complications with antibiotics alone."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "health-maint",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "shared-decision-making"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute appendicitis in adults nonoperative antibiotics",
+      "guidelineRefs": [
+        "WSES Jerusalem guidelines 2020"
+      ],
+      "highRisk": true,
+      "notes": "Check the long-term recurrence figure against current trial follow-up (APPAC, CODA)."
+    }
+  },
+  {
+    "id": "w2-ectopic-003",
+    "stem": "A 28-year-old woman receives intramuscular methotrexate for an unruptured tubal ectopic pregnancy. She is stable and will return for repeat β-hCG measurements. Which of the following is the most appropriate instruction before she goes home?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Take ibuprofen every 6 hours for expected cramping"
+      },
+      {
+        "key": "B",
+        "text": "Try to conceive again in the next menstrual cycle"
+      },
+      {
+        "key": "C",
+        "text": "Stop her prenatal vitamin with folic acid until treatment is complete"
+      },
+      {
+        "key": "D",
+        "text": "Treat severe pain as a normal effect of the drug"
+      },
+      {
+        "key": "E",
+        "text": "Skip follow-up blood tests if the bleeding stops"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Methotrexate is a folate antagonist, so folic acid supplements make it less effective. Patients should also avoid alcohol, NSAIDs, strenuous activity and intercourse, keep every β-hCG visit, and seek care at once for severe pain, fainting or heavy bleeding.",
+    "distractorRationale": {
+      "A": "NSAIDs can slow methotrexate clearance and raise toxicity; acetaminophen is preferred.",
+      "B": "Conception should wait about 3 months because methotrexate harms a fetus.",
+      "D": "Mild cramping is common, but severe pain may mean rupture and needs emergency care.",
+      "E": "β-hCG must be followed until undetectable, because rupture can occur while levels are falling."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-ectopic-pregnancy",
+    "taskCategoryId": "health-maint",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "ectopic-pregnancy",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "ectopic pregnancy methotrexate therapy",
+      "guidelineRefs": [
+        "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-007",
+    "stem": "A 52-year-old woman has had right lower quadrant pain and fever for 8 days. Temperature is 38.6°C (101.5°F), blood pressure is 126/78 mm Hg and pulse is 98/min. The abdomen is soft except for a tender right lower quadrant mass. CT shows a 5-cm rim-enhancing fluid collection next to a thickened appendix. IV antibiotics are started. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Immediate open appendectomy"
+      },
+      {
+        "key": "B",
+        "text": "Right hemicolectomy"
+      },
+      {
+        "key": "C",
+        "text": "Discharge home on oral antibiotics"
+      },
+      {
+        "key": "D",
+        "text": "Image-guided percutaneous drainage"
+      },
+      {
+        "key": "E",
+        "text": "Colonoscopy during this admission"
+      }
+    ],
+    "answer": "D",
+    "explanation": "A stable patient with a mature, contained appendiceal abscess is usually treated with IV antibiotics and percutaneous drainage. Interval appendectomy can be considered later. Adults in this age group should also have a later colonoscopy because an appendiceal or cecal tumor can present this way.",
+    "distractorRationale": {
+      "A": "Operating in a dense inflammatory mass raises the risk of bowel injury and a larger resection.",
+      "B": "A major resection is not indicated for a contained abscess without evidence of cancer.",
+      "C": "A collection this large usually needs drainage to control the infection.",
+      "E": "Colonoscopy now risks perforation; it is done weeks later in adults over about 40 to look for cancer."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "clin-int",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "abscess",
+      "drainage"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute appendicitis in adults appendiceal abscess",
+      "guidelineRefs": [
+        "WSES Jerusalem guidelines 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-torsion-003",
+    "stem": "A 22-year-old woman who hopes to have children has 8 hours of severe right pelvic pain and vomiting. Pregnancy test is negative. Ultrasonography shows a 9-cm right ovary containing a simple cyst, with reduced venous flow. At laparoscopy the ovary is twisted twice and is dark blue and swollen. Which of the following is the most appropriate surgical management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Right salpingo-oophorectomy"
+      },
+      {
+        "key": "B",
+        "text": "Bilateral oophorectomy"
+      },
+      {
+        "key": "C",
+        "text": "Detorsion with preservation of the ovary"
+      },
+      {
+        "key": "D",
+        "text": "Closure and observation for 24 hours"
+      },
+      {
+        "key": "E",
+        "text": "Aspiration of the cyst without untwisting"
+      }
+    ],
+    "answer": "C",
+    "explanation": "In premenopausal patients, the ovary is untwisted and kept even if it looks dusky, because most regain function. Cystectomy may be done at the same time or later. Prompt surgery gives the best chance of saving the ovary.",
+    "distractorRationale": {
+      "A": "Color is a poor guide to viability; removal is reserved for clear necrosis, malignancy or postmenopausal patients.",
+      "B": "Removing the healthy ovary would cause infertility and menopause for no benefit.",
+      "D": "Leaving the ovary twisted guarantees further ischemia.",
+      "E": "Aspiration alone does not restore blood flow."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-ovarian-torsion",
+    "taskCategoryId": "clin-int",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ovarian-torsion",
+      "fertility"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "ovarian and fallopian tube torsion treatment",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-ectopic-004",
+    "stem": "A 30-year-old woman has sudden severe pelvic pain and dizziness. Blood pressure is 78/44 mm Hg and pulse is 134/min. Urine pregnancy test is positive. Bedside ultrasonography shows a large amount of free fluid and no intrauterine pregnancy. Two large-bore IV lines are placed, blood is sent for crossmatch and transfusion is started. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency surgery in the operating room"
+      },
+      {
+        "key": "B",
+        "text": "Intramuscular methotrexate"
+      },
+      {
+        "key": "C",
+        "text": "CT of the abdomen and pelvis"
+      },
+      {
+        "key": "D",
+        "text": "Serial β-hCG measurements every 48 hours"
+      },
+      {
+        "key": "E",
+        "text": "Uterine artery embolization"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Hemodynamic instability with a positive pregnancy test and free fluid means a ruptured ectopic pregnancy. She needs surgery to control the bleeding, usually salpingectomy, while resuscitation continues. Further testing costs time she does not have.",
+    "distractorRationale": {
+      "B": "Methotrexate is only for stable patients with an unruptured ectopic pregnancy.",
+      "C": "CT delays hemorrhage control, and the diagnosis is already clear.",
+      "D": "Serial levels are for stable patients with an uncertain diagnosis.",
+      "E": "The bleeding is from the fallopian tube, not the uterus."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-ectopic-pregnancy",
+    "taskCategoryId": "clin-int",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ectopic-pregnancy",
+      "shock"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "ectopic pregnancy surgical treatment",
+      "guidelineRefs": [
+        "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-isch-003",
+    "stem": "A 77-year-old woman with atrial fibrillation has 9 hours of severe abdominal pain. Blood pressure is 102/60 mm Hg and pulse is 124/min. The abdomen is now rigid with rebound tenderness. Lactate is 6.8 mmol/L. CT angiography shows an embolus in the proximal superior mesenteric artery and gas in the wall of the ileum. IV fluids, broad-spectrum antibiotics and heparin are started. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Catheter-directed thrombolysis"
+      },
+      {
+        "key": "B",
+        "text": "Exploratory laparotomy with embolectomy"
+      },
+      {
+        "key": "C",
+        "text": "Anticoagulation and serial examinations"
+      },
+      {
+        "key": "D",
+        "text": "Colonoscopic decompression"
+      },
+      {
+        "key": "E",
+        "text": "Mesenteric vasodilator infusion alone"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Peritonitis and gas in the bowel wall show that the bowel has infarcted. Emergency laparotomy allows restoration of flow, resection of dead bowel and a planned second look at bowel of uncertain viability. Endovascular treatment alone is an option only when there is no peritonitis.",
+    "distractorRationale": {
+      "A": "Thrombolysis is considered only without peritonitis; it cannot treat dead bowel.",
+      "C": "Peritonitis means the bowel is already infarcting; observation is unsafe.",
+      "D": "The colon is not the problem, and colonoscopy could perforate ischemic bowel.",
+      "E": "Vasodilators treat nonocclusive ischemia, not an embolus with infarction."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-ischemic-bowel-disease",
+    "taskCategoryId": "clin-int",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "mesenteric-ischemia",
+      "surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute mesenteric arterial occlusion treatment",
+      "guidelineRefs": [
+        "WSES guidelines for acute mesenteric ischemia 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-008",
+    "stem": "A 38-year-old man has CT-confirmed uncomplicated appendicitis and will have a laparoscopic appendectomy in 1 hour. He has no drug allergies and normal kidney function. Which of the following is the most appropriate preoperative antibiotic regimen?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vancomycin plus gentamicin"
+      },
+      {
+        "key": "B",
+        "text": "Nafcillin alone"
+      },
+      {
+        "key": "C",
+        "text": "Azithromycin alone"
+      },
+      {
+        "key": "D",
+        "text": "Fluconazole plus cefazolin"
+      },
+      {
+        "key": "E",
+        "text": "Ceftriaxone plus metronidazole"
+      }
+    ],
+    "answer": "E",
+    "explanation": "The appendix contains enteric gram-negative bacteria and anaerobes such as Bacteroides fragilis. Preoperative coverage with ceftriaxone plus metronidazole, or with a single agent such as cefoxitin, lowers the risk of wound infection and abscess. Antibiotics can stop after surgery for uncomplicated disease.",
+    "distractorRationale": {
+      "A": "Vancomycin covers gram-positive organisms, and this pairing does not cover gut anaerobes.",
+      "B": "Nafcillin treats staphylococci and does not cover enteric gram-negative or anaerobic bacteria.",
+      "C": "Azithromycin does not reliably cover Escherichia coli or Bacteroides.",
+      "D": "Antifungal coverage is not indicated, and cefazolin alone does not cover Bacteroides."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "pharm",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "antibiotics"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute appendicitis in adults preoperative antibiotics",
+      "guidelineRefs": [
+        "WSES Jerusalem guidelines 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-ectopic-005",
+    "stem": "A 26-year-old woman has an unruptured 2-cm left tubal ectopic pregnancy without fetal cardiac activity on transvaginal ultrasonography. The β-hCG concentration is 1,900 mIU/mL. She has minimal pain. Blood pressure is 120/76 mm Hg and pulse is 78/min. Complete blood count, creatinine and liver tests are normal, and she can return for follow-up. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Misoprostol"
+      },
+      {
+        "key": "B",
+        "text": "Mifepristone"
+      },
+      {
+        "key": "C",
+        "text": "Oxytocin"
+      },
+      {
+        "key": "D",
+        "text": "Methotrexate"
+      },
+      {
+        "key": "E",
+        "text": "Medroxyprogesterone"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Methotrexate stops dividing trophoblast cells and preserves the tube. Good candidates are stable, have a small unruptured ectopic pregnancy without cardiac activity, a low β-hCG, normal blood counts and liver and kidney function, and reliable follow-up.",
+    "distractorRationale": {
+      "A": "Misoprostol empties the uterus and does not treat a tubal pregnancy.",
+      "B": "Mifepristone is used for intrauterine pregnancy and is not standard treatment for an ectopic pregnancy.",
+      "C": "Oxytocin causes uterine contractions and has no effect on a tubal pregnancy.",
+      "E": "A progestin does not stop trophoblast growth."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-ectopic-pregnancy",
+    "taskCategoryId": "pharm",
+    "topicId": "acute-abdomen",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "ectopic-pregnancy",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "ectopic pregnancy methotrexate therapy",
+      "guidelineRefs": [
+        "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-009",
+    "stem": "A 23-year-old man has 6 hours of vague pain around the umbilicus with loss of appetite. The abdomen is soft without focal tenderness. CT shows early appendicitis with a dilated appendix. Which of the following best explains the location of his pain at this stage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Somatic fibers of the parietal peritoneum enter the cord at L1"
+      },
+      {
+        "key": "B",
+        "text": "Visceral afferent fibers from the appendix enter the spinal cord at T10"
+      },
+      {
+        "key": "C",
+        "text": "The phrenic nerve carries pain from the appendix to C3 through C5"
+      },
+      {
+        "key": "D",
+        "text": "The inflamed appendix directly irritates the skin at the umbilicus"
+      },
+      {
+        "key": "E",
+        "text": "The iliohypogastric nerve is compressed by the dilated cecum"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Early distension of the appendix stimulates visceral afferents that travel with sympathetic fibers to about T10, the dermatome at the umbilicus. The pain is dull and midline. When inflammation reaches the parietal peritoneum, somatic nerves localize it to the right lower quadrant.",
+    "distractorRationale": {
+      "A": "Somatic fibers produce the later, sharply localized right lower quadrant pain.",
+      "C": "The phrenic nerve explains shoulder pain from diaphragmatic irritation.",
+      "D": "The appendix does not contact the skin; the pain is referred.",
+      "E": "This nerve supplies lower abdominal wall skin and is not involved in early appendicitis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "sci",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "anatomy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute appendicitis in adults clinical manifestations pathogenesis",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-010",
+    "stem": "A 12-year-old girl has a laparoscopic appendectomy for acute appendicitis 1 week after a viral illness. The pathologist finds no fecalith or tumor. Which of the following is the most likely mechanism of her disease?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thrombosis of the appendiceal artery"
+      },
+      {
+        "key": "B",
+        "text": "Autoimmune inflammation of the appendiceal wall"
+      },
+      {
+        "key": "C",
+        "text": "Spread of infection from the fallopian tube"
+      },
+      {
+        "key": "D",
+        "text": "Lymphoid hyperplasia blocking the appendiceal lumen"
+      },
+      {
+        "key": "E",
+        "text": "Failure of ganglion cells to reach the appendix"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Appendicitis usually starts with blockage of the lumen. In children and adolescents the cause is often swollen lymphoid tissue after an infection; in adults it is more often a fecalith. Trapped mucus and bacteria raise the pressure, which leads to ischemia and perforation.",
+    "distractorRationale": {
+      "A": "Vessel thrombosis is a late result of rising pressure in the appendix, not the starting event.",
+      "B": "Transmural immune inflammation describes Crohn disease, not typical appendicitis.",
+      "C": "Appendicitis starts inside the appendix; tubal infection rarely occurs at this age.",
+      "E": "Missing ganglion cells cause Hirschsprung disease, which presents in infancy."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-appendicitis",
+    "taskCategoryId": "sci",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "appendicitis",
+      "pediatric",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute appendicitis in children pathogenesis"
+    }
+  },
+  {
+    "id": "w2-appy-prof-001",
+    "stem": "A 14-year-old boy on a school trip is brought to the emergency department with a rigid abdomen. Temperature is 39.4°C (102.9°F), pulse is 138/min and blood pressure is 86/48 mm Hg. CT shows perforated appendicitis with diffuse free fluid. The surgeon recommends immediate surgery. His teacher is present, but repeated calls to both parents go unanswered. Which of the following is the most appropriate action?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Wait to operate until one of the parents can be reached"
+      },
+      {
+        "key": "B",
+        "text": "Ask the teacher to sign the consent form for surgery"
+      },
+      {
+        "key": "C",
+        "text": "Request a court order before starting the operation"
+      },
+      {
+        "key": "D",
+        "text": "Have the patient sign the consent form as an adult"
+      },
+      {
+        "key": "E",
+        "text": "Proceed with surgery under the emergency exception to consent"
+      }
+    ],
+    "answer": "E",
+    "explanation": "When a minor has a life-threatening emergency and no parent or guardian can be reached, consent is presumed and treatment should go ahead. The team should keep trying to reach the parents and record the emergency, the attempts and the decision. The patient should still get an honest explanation suited to his age.",
+    "distractorRationale": {
+      "A": "Delay would endanger his life, and the law does not require it in an emergency.",
+      "B": "A teacher usually has no legal authority to consent to surgery for a student.",
+      "C": "A court order takes too long and is for disputes, not for emergencies when no one can be reached.",
+      "D": "A 14-year-old generally cannot legally consent to surgery, although he should be told what will happen."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-legal-medical-ethics",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "consent",
+      "ethics",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "informed procedural consent emergency exception minors",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-appy-prof-002",
+    "stem": "A 41-year-old woman who speaks mainly Vietnamese needs an appendectomy. She understands only simple English. Her 17-year-old son, who is fluent in both languages, offers to interpret. The surgical PA is about to discuss consent. Which of the following is the most appropriate way to continue?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Use a qualified medical interpreter by phone or video"
+      },
+      {
+        "key": "B",
+        "text": "Let the son interpret because he knows the family best"
+      },
+      {
+        "key": "C",
+        "text": "Speak slowly in English and ask if she understands"
+      },
+      {
+        "key": "D",
+        "text": "Give her a written English consent form to sign"
+      },
+      {
+        "key": "E",
+        "text": "Ask a bilingual visitor in the waiting room to help"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Patients with limited English proficiency have a right to a qualified interpreter, and consent is valid only if the patient understands. Phone or video interpreters are available quickly. Teach-back through the interpreter then confirms understanding.",
+    "distractorRationale": {
+      "B": "Family members, especially minors, can omit or change information and should not interpret for consent.",
+      "C": "A yes answer does not show understanding when language is limited.",
+      "D": "A form she cannot read does not provide informed consent.",
+      "E": "A stranger is untrained, and sharing her information would breach her privacy."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-patient-care-communication",
+    "topicId": "appendicitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "communication",
+      "consent",
+      "interpreter"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "informed procedural consent limited English proficiency interpreter"
+    }
+  }
+]

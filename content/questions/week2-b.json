@@ -1,0 +1,1312 @@
+[
+  {
+    "id": "w2-stone-001",
+    "stem": "A 42-year-old woman comes to the clinic because of three episodes of right upper quadrant pain over the past 2 months. She has gallstones seen on an earlier ultrasonogram. She is afebrile and has no abdominal tenderness today. Which of the following features of the history best supports biliary colic rather than acute cholecystitis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pain is worse with a deep breath during palpation"
+      },
+      {
+        "key": "B",
+        "text": "Pain is accompanied by shaking chills and fever"
+      },
+      {
+        "key": "C",
+        "text": "Pain has been continuous since the night before last"
+      },
+      {
+        "key": "D",
+        "text": "Pain began after a fall onto her right side"
+      },
+      {
+        "key": "E",
+        "text": "Pain resolves completely within a few hours"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Biliary colic occurs when a stone briefly blocks the cystic duct. The pain is steady, often follows a meal, peaks within an hour and is gone within about 6 hours. Fever, persistent pain and a positive Murphy sign point to acute cholecystitis.",
+    "distractorRationale": {
+      "A": "Inspiratory arrest during palpation is Murphy sign, a feature of acute cholecystitis.",
+      "B": "Fever and chills mean infection or inflammation, not simple colic.",
+      "C": "Pain lasting beyond about 6 hours suggests acute cholecystitis.",
+      "D": "Trauma suggests a rib or liver injury, not gallstone disease."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "hp",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gallstones",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features of gallstone disease biliary colic",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chole-001",
+    "stem": "A 51-year-old man comes to the emergency department because of 14 hours of constant right upper quadrant pain, nausea and fever. Temperature is 38.4°C (101.1°F) and pulse is 102/min. There is right upper quadrant tenderness. Which of the following findings on examination is most specific for the suspected diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "He feels right lower quadrant pain when the left lower quadrant is pressed"
+      },
+      {
+        "key": "B",
+        "text": "He has pain in the left shoulder when he lies flat with his legs raised"
+      },
+      {
+        "key": "C",
+        "text": "He stops inhaling when the area below the right costal margin is pressed"
+      },
+      {
+        "key": "D",
+        "text": "He has a palpable gallbladder that is not tender and he is jaundiced"
+      },
+      {
+        "key": "E",
+        "text": "He has bruising around the umbilicus and along both of his flanks"
+      }
+    ],
+    "answer": "C",
+    "explanation": "An inspiratory pause during palpation below the right costal margin is Murphy sign. The inflamed gallbladder moves down with the diaphragm and touches the examiner's hand. The sign is less reliable in older adults, so its absence does not exclude cholecystitis.",
+    "distractorRationale": {
+      "A": "This is Rovsing sign, which suggests appendicitis.",
+      "B": "This is Kehr sign, which suggests blood under the left diaphragm.",
+      "D": "This is Courvoisier sign, which suggests malignant biliary obstruction.",
+      "E": "These signs suggest retroperitoneal or intraperitoneal bleeding."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-cholecystitis",
+    "taskCategoryId": "hp",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholecystitis",
+      "physical-exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute calculous cholecystitis clinical features and diagnosis",
+      "guidelineRefs": [
+        "Tokyo Guidelines 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-cholang-001",
+    "stem": "A 68-year-old woman is admitted with fever, right upper quadrant pain and jaundice. Temperature is 39.0°C (102.2°F), pulse is 108/min and blood pressure is 124/72 mm Hg. Ultrasonography shows gallstones and a dilated common bile duct. Antibiotics are started. Two hours later, which of the following new findings would most strongly indicate severe disease that needs urgent biliary drainage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Itching over her arms and trunk"
+      },
+      {
+        "key": "B",
+        "text": "Dark urine in the urinal"
+      },
+      {
+        "key": "C",
+        "text": "Temperature of 38.6°C (101.5°F)"
+      },
+      {
+        "key": "D",
+        "text": "Confusion about where she is"
+      },
+      {
+        "key": "E",
+        "text": "Right upper quadrant tenderness"
+      }
+    ],
+    "answer": "D",
+    "explanation": "New confusion or hypotension in cholangitis means organ dysfunction, the last two parts of Reynolds pentad. Severe cholangitis needs resuscitation and biliary drainage as soon as the patient can tolerate it, because antibiotics penetrate an obstructed, infected duct poorly.",
+    "distractorRationale": {
+      "A": "Itching reflects bile salt retention and does not indicate severity.",
+      "B": "Dark urine is expected with conjugated hyperbilirubinemia.",
+      "C": "Continued fever this soon after antibiotics is expected and, alone, does not mark severe disease.",
+      "E": "Tenderness is part of the original presentation."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholangitis",
+    "taskCategoryId": "hp",
+    "topicId": "choledocholithiasis-cholangitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholangitis",
+      "sepsis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
+      "guidelineRefs": [
+        "Tokyo Guidelines 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chronic-001",
+    "stem": "A 57-year-old woman is referred for possible cholecystectomy. Ultrasonography shows several gallstones in a small gallbladder with a thickened wall and no surrounding fluid. She is afebrile and liver tests are normal. Which of the following histories is most consistent with chronic cholecystitis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Painless jaundice with a 10-kg weight loss over 3 months"
+      },
+      {
+        "key": "B",
+        "text": "Repeated attacks of steady pain after meals over 2 years"
+      },
+      {
+        "key": "C",
+        "text": "Burning chest pain that is worse when lying down at night"
+      },
+      {
+        "key": "D",
+        "text": "One day of severe pain with fever and repeated vomiting"
+      },
+      {
+        "key": "E",
+        "text": "Cramping relieved by bowel movements since her twenties"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Chronic cholecystitis follows repeated episodes of cystic duct obstruction, which scar and shrink the gallbladder. The history is of recurrent biliary colic, often after meals, with a normal examination between attacks. Elective laparoscopic cholecystectomy is the treatment.",
+    "distractorRationale": {
+      "A": "This suggests pancreatic or biliary cancer.",
+      "C": "This suggests gastroesophageal reflux disease.",
+      "D": "A single acute febrile illness suggests acute cholecystitis.",
+      "E": "This pattern suggests irritable bowel syndrome."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-chronic-cholecystitis",
+    "taskCategoryId": "hp",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "chronic-cholecystitis",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features of gallstone disease chronic cholecystitis"
+    }
+  },
+  {
+    "id": "w2-chole-002",
+    "stem": "A 63-year-old woman has 10 hours of right upper quadrant pain, nausea and low-grade fever. Temperature is 38.1°C (100.6°F). She has right upper quadrant tenderness. Leukocyte count is 13,900/mm³; liver tests and lipase are normal. Ultrasonography shows gallstones, but the gallbladder wall measures 3 mm, there is no pericholecystic fluid and the sonographic Murphy sign is indeterminate. Which of the following is the most appropriate next study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cholescintigraphy (HIDA scan)"
+      },
+      {
+        "key": "B",
+        "text": "Endoscopic retrograde cholangiopancreatography"
+      },
+      {
+        "key": "C",
+        "text": "Upper gastrointestinal barium series"
+      },
+      {
+        "key": "D",
+        "text": "Upright abdominal radiography"
+      },
+      {
+        "key": "E",
+        "text": "Percutaneous liver biopsy"
+      }
+    ],
+    "answer": "A",
+    "explanation": "When ultrasound is uncertain and suspicion remains, a HIDA scan is the next test. If the tracer fills the bile ducts and bowel but not the gallbladder, the cystic duct is blocked and acute cholecystitis is likely.",
+    "distractorRationale": {
+      "B": "ERCP is an invasive treatment for duct stones; nothing here suggests ductal obstruction.",
+      "C": "A barium study does not evaluate the gallbladder.",
+      "D": "Most gallstones are not visible on plain films, and films do not show cholecystitis.",
+      "E": "Liver tests are normal, and biopsy has no role in suspected cholecystitis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-cholecystitis",
+    "taskCategoryId": "dx-studies",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholecystitis",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute calculous cholecystitis diagnosis cholescintigraphy",
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria: right upper quadrant pain"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-stone-002",
+    "stem": "A 45-year-old woman has had intermittent right upper quadrant pain for 1 week. She is comfortable now. Temperature is 36.9°C (98.4°F). She has mild scleral icterus and no abdominal tenderness. Total bilirubin is 2.6 mg/dL, alkaline phosphatase 240 U/L, ALT 130 U/L and lipase 35 U/L. Ultrasonography shows gallstones and a 7-mm common bile duct; no duct stone is seen. Which of the following is the most appropriate next study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Magnetic resonance cholangiopancreatography"
+      },
+      {
+        "key": "B",
+        "text": "Endoscopic retrograde cholangiopancreatography"
+      },
+      {
+        "key": "C",
+        "text": "Percutaneous transhepatic cholangiography"
+      },
+      {
+        "key": "D",
+        "text": "Cholescintigraphy with gallbladder ejection fraction"
+      },
+      {
+        "key": "E",
+        "text": "Noncontrast CT of the abdomen and pelvis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Her liver tests and duct size give an intermediate probability of a common duct stone. MRCP or endoscopic ultrasound can confirm or exclude it without the risks of ERCP. Ultrasound sees duct dilation well but often misses the stone itself.",
+    "distractorRationale": {
+      "B": "ERCP carries a risk of pancreatitis and is used when a stone or cholangitis is already likely or proven.",
+      "C": "This invasive test is used mainly when ERCP is not possible.",
+      "D": "This evaluates gallbladder function, not duct stones.",
+      "E": "CT misses many duct stones and is less accurate than MRCP."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "dx-studies",
+    "topicId": "choledocholithiasis-cholangitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "choledocholithiasis",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "choledocholithiasis clinical manifestations diagnosis and management",
+      "guidelineRefs": [
+        "ASGE guideline on choledocholithiasis 2019"
+      ],
+      "highRisk": true,
+      "notes": "Check the ASGE risk categories (bilirubin and duct size cutoffs)."
+    }
+  },
+  {
+    "id": "w2-stone-003",
+    "stem": "A 13-year-old girl with sickle cell disease is brought to the clinic because of three episodes of right upper quadrant pain after meals in the past month. Each episode lasted about 2 hours. She has no fever. Examination shows mild scleral icterus, unchanged from earlier visits, and no abdominal tenderness. Which of the following is the most appropriate initial diagnostic study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT of the abdomen with IV contrast"
+      },
+      {
+        "key": "B",
+        "text": "Cholescintigraphy (HIDA scan)"
+      },
+      {
+        "key": "C",
+        "text": "Upper endoscopy with biopsy"
+      },
+      {
+        "key": "D",
+        "text": "Right upper quadrant ultrasonography"
+      },
+      {
+        "key": "E",
+        "text": "Magnetic resonance elastography"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Chronic hemolysis in sickle cell disease leads to pigment gallstones, often by adolescence. Episodes of pain after meals suggest biliary colic. Ultrasound is the first test at any age: it is sensitive for gallbladder stones and uses no radiation.",
+    "distractorRationale": {
+      "A": "CT uses radiation and misses many stones; ultrasound is better and safer in a child.",
+      "B": "HIDA is used when acute cholecystitis is suspected and ultrasound is uncertain.",
+      "C": "Endoscopy evaluates the esophagus, stomach and duodenum, not the gallbladder.",
+      "E": "Elastography measures liver stiffness and does not look for gallstones."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "dx-studies",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "gallstones",
+      "pediatric",
+      "sickle-cell"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "gallstones in children sickle cell disease",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chole-003",
+    "stem": "A 71-year-old man has been in the intensive care unit for 12 days after major burns. He is intubated and receives parenteral nutrition. He has a new fever of 38.9°C (102.0°F). He grimaces when the right upper quadrant is pressed. Leukocyte count is 21,000/mm³. Bedside ultrasonography shows a distended gallbladder with a 6-mm wall and pericholecystic fluid, without stones. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acute calculous cholecystitis"
+      },
+      {
+        "key": "B",
+        "text": "Ischemic hepatitis"
+      },
+      {
+        "key": "C",
+        "text": "Acute pancreatitis"
+      },
+      {
+        "key": "D",
+        "text": "Hepatic abscess"
+      },
+      {
+        "key": "E",
+        "text": "Acute acalculous cholecystitis"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Acalculous cholecystitis affects critically ill patients: burns, trauma, major surgery, sepsis and prolonged fasting lead to bile stasis and gallbladder ischemia. It progresses quickly to gangrene and perforation, so drainage or cholecystectomy should not be delayed.",
+    "distractorRationale": {
+      "A": "No stones are seen on ultrasonography.",
+      "B": "Ischemic hepatitis follows shock with very high aminotransferases and does not thicken the gallbladder wall this way.",
+      "C": "Pancreatitis would show raised lipase and epigastric findings.",
+      "D": "An abscess appears as a fluid collection within the liver."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-cholecystitis",
+    "taskCategoryId": "dx",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "acalculous-cholecystitis",
+      "critical-care"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acalculous cholecystitis clinical manifestations diagnosis and management",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-cholang-002",
+    "stem": "A 72-year-old man comes to the emergency department because of 1 day of shaking chills and right upper quadrant pain. Temperature is 39.3°C (102.7°F), blood pressure is 106/64 mm Hg and pulse is 112/min. He has scleral icterus and right upper quadrant tenderness. Leukocyte count is 18,200/mm³, total bilirubin 5.8 mg/dL, alkaline phosphatase 410 U/L and ALT 120 U/L. Ultrasonography shows gallstones and a 12-mm common bile duct. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acute cholecystitis"
+      },
+      {
+        "key": "B",
+        "text": "Acute cholangitis"
+      },
+      {
+        "key": "C",
+        "text": "Acute viral hepatitis"
+      },
+      {
+        "key": "D",
+        "text": "Gallstone pancreatitis"
+      },
+      {
+        "key": "E",
+        "text": "Primary sclerosing cholangitis"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fever, jaundice and right upper quadrant pain form Charcot triad. With cholestatic liver tests and a dilated common duct, the diagnosis is acute cholangitis, usually from a common duct stone. He needs fluids, antibiotics and biliary drainage.",
+    "distractorRationale": {
+      "A": "Cholecystitis alone does not usually cause this degree of jaundice or a dilated common duct.",
+      "C": "Hepatitis raises aminotransferases far more than alkaline phosphatase and does not dilate the duct.",
+      "D": "Pancreatitis causes epigastric pain radiating to the back with a raised lipase.",
+      "E": "This chronic disease usually causes fatigue and itching, often with ulcerative colitis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholangitis",
+    "taskCategoryId": "dx",
+    "topicId": "choledocholithiasis-cholangitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholangitis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
+      "guidelineRefs": [
+        "Tokyo Guidelines 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chole-004",
+    "stem": "A 69-year-old man with type 2 diabetes has 1 day of worsening right upper quadrant pain and vomiting. Temperature is 39.1°C (102.4°F), pulse is 118/min and blood pressure is 102/60 mm Hg. He looks ill, and there is crepitus over the right upper quadrant. CT shows gas within the wall and lumen of the gallbladder. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cholecystoenteric fistula"
+      },
+      {
+        "key": "B",
+        "text": "Porcelain gallbladder"
+      },
+      {
+        "key": "C",
+        "text": "Emphysematous cholecystitis"
+      },
+      {
+        "key": "D",
+        "text": "Perforated duodenal ulcer"
+      },
+      {
+        "key": "E",
+        "text": "Uncomplicated acute cholecystitis"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Emphysematous cholecystitis is infection of the gallbladder wall by gas-forming organisms such as Clostridium. It is more common in older men with diabetes and has a high risk of gangrene and perforation. Treatment is broad-spectrum antibiotics and urgent cholecystectomy.",
+    "distractorRationale": {
+      "A": "A fistula puts air in the biliary tree after chronic stones, often with bowel obstruction; it does not cause wall gas with sepsis.",
+      "B": "This is calcification of the wall, usually found by chance.",
+      "D": "Perforation causes free air under the diaphragm, not gas in the gallbladder wall.",
+      "E": "Gas in the wall indicates infection with gas-forming organisms, a serious complication."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-cholecystitis",
+    "taskCategoryId": "dx",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholecystitis",
+      "diabetes"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute calculous cholecystitis complications emphysematous",
+      "guidelineRefs": [
+        "WSES guidelines for acute calculous cholecystitis 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chronic-002",
+    "stem": "A 60-year-old woman has had attacks of right upper quadrant pain after meals for 3 years. She is pain-free today. She is afebrile, and the abdomen is soft and nontender. Leukocyte count, liver tests and lipase are normal. Ultrasonography shows a contracted gallbladder with a thick wall and multiple stones; there is no pericholecystic fluid, and the common duct is 4 mm wide. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acute cholecystitis"
+      },
+      {
+        "key": "B",
+        "text": "Choledocholithiasis"
+      },
+      {
+        "key": "C",
+        "text": "Sphincter of Oddi dysfunction"
+      },
+      {
+        "key": "D",
+        "text": "Gallbladder carcinoma"
+      },
+      {
+        "key": "E",
+        "text": "Chronic cholecystitis"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Repeated attacks with a small, thick-walled gallbladder full of stones are typical of chronic cholecystitis. The wall is scarred by earlier inflammation. Elective cholecystectomy relieves symptoms and prevents acute complications.",
+    "distractorRationale": {
+      "A": "She has no current pain, fever, tenderness or leukocytosis.",
+      "B": "Normal liver tests and a normal duct make a common duct stone unlikely.",
+      "C": "This diagnosis is considered after stones are excluded, usually after cholecystectomy.",
+      "D": "Cancer usually shows a mass or an irregular focal thickening rather than a shrunken gallbladder with stones."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-chronic-cholecystitis",
+    "taskCategoryId": "dx",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "chronic-cholecystitis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features of gallstone disease chronic cholecystitis",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-stone-004",
+    "stem": "A 48-year-old man has a CT scan after a car crash. It shows no injury, but several small gallstones are seen. He has never had abdominal pain. He has no other medical problems, and liver tests are normal. He asks if he needs surgery. Which of the following is the most appropriate recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Laparoscopic cholecystectomy within the next 2 weeks"
+      },
+      {
+        "key": "B",
+        "text": "Daily ursodiol for life to keep new stones from forming"
+      },
+      {
+        "key": "C",
+        "text": "No treatment now; seek care if right upper quadrant pain develops"
+      },
+      {
+        "key": "D",
+        "text": "Repeat ultrasonography every 3 months for the next 5 years"
+      },
+      {
+        "key": "E",
+        "text": "A strict fat-free diet to dissolve the stones that are present"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Only about 1% to 2% of people with silent gallstones develop symptoms each year. Observation is recommended, with exceptions for a few high-risk groups. He should know the warning signs: right upper quadrant pain after meals, fever and jaundice.",
+    "distractorRationale": {
+      "A": "Most silent stones never cause symptoms, so the risks of surgery outweigh the benefit.",
+      "B": "Ursodiol is not used for asymptomatic stones in people at average risk.",
+      "D": "Routine surveillance of silent gallstones does not improve outcomes.",
+      "E": "Diet does not dissolve stones, and a strict fat-free diet is not recommended."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "health-maint",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gallstones",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to the management of gallstones asymptomatic",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-stone-005",
+    "stem": "A 36-year-old woman with biliary colic is scheduled for laparoscopic cholecystectomy in 3 weeks. She asks what to do while she waits. Which of the following is the most appropriate advice?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Eat smaller, lower-fat meals and return at once for fever or jaundice"
+      },
+      {
+        "key": "B",
+        "text": "Fast for 24 hours every week to rest the gallbladder completely"
+      },
+      {
+        "key": "C",
+        "text": "Take an antibiotic whenever pain starts to prevent an infection"
+      },
+      {
+        "key": "D",
+        "text": "Stay home and wait if the pain lasts longer than a full day"
+      },
+      {
+        "key": "E",
+        "text": "Lose weight as fast as possible to make the operation easier"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Smaller, lower-fat meals reduce gallbladder contraction and may limit attacks before surgery. Patients must know the signs of complications: pain that does not go away, fever, vomiting, jaundice or dark urine.",
+    "distractorRationale": {
+      "B": "Prolonged fasting causes bile stasis and can promote stones.",
+      "C": "Antibiotics do not treat biliary colic and drive resistance.",
+      "D": "Pain beyond about 6 hours suggests cholecystitis and needs urgent evaluation.",
+      "E": "Rapid weight loss raises the risk of new stones and gallbladder attacks."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "health-maint",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gallstones",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to the management of gallstones symptomatic",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chronic-003",
+    "stem": "A 55-year-old man is being discharged 4 hours after elective laparoscopic cholecystectomy for chronic cholecystitis. He asks how life will change without a gallbladder. Which of the following is the most accurate information to give him?",
+    "options": [
+      {
+        "key": "A",
+        "text": "He must avoid all dietary fat permanently to prevent pain"
+      },
+      {
+        "key": "B",
+        "text": "He will need pancreatic enzyme capsules with every meal"
+      },
+      {
+        "key": "C",
+        "text": "He will become jaundiced when he eats a large meal"
+      },
+      {
+        "key": "D",
+        "text": "Most people eat normally; some have loose stools for a few weeks"
+      },
+      {
+        "key": "E",
+        "text": "He can no longer absorb vitamin B12 and needs injections"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Without a gallbladder, bile drips continuously into the duodenum. Most patients eat normally within weeks. A minority have loose stools, which usually improve. He should call for fever, worsening pain, vomiting or jaundice, which may mean a bile leak or a retained stone.",
+    "distractorRationale": {
+      "A": "Bile still flows to the bowel, so most patients return to a normal diet.",
+      "B": "The pancreas is unaffected; enzymes are for pancreatic insufficiency.",
+      "C": "Jaundice is not expected; it suggests a retained stone or a bile duct injury.",
+      "E": "B12 absorption depends on the stomach and ileum, not the gallbladder."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-chronic-cholecystitis",
+    "taskCategoryId": "health-maint",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholecystectomy",
+      "patient-education",
+      "postop"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "laparoscopic cholecystectomy postoperative care and complications",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chole-005",
+    "stem": "A 49-year-old woman is admitted with 20 hours of right upper quadrant pain and fever. Temperature is 38.3°C (100.9°F), pulse is 94/min and blood pressure is 128/80 mm Hg. Leukocyte count is 14,600/mm³, and liver tests and lipase are normal. Ultrasonography shows gallstones, a 5-mm gallbladder wall and a positive sonographic Murphy sign. She has no other medical problems. IV fluids, antibiotics and analgesia are started. Which of the following is the most appropriate definitive management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Discharge on antibiotics with surgery in 8 weeks"
+      },
+      {
+        "key": "B",
+        "text": "Laparoscopic cholecystectomy during this admission"
+      },
+      {
+        "key": "C",
+        "text": "Endoscopic retrograde cholangiopancreatography"
+      },
+      {
+        "key": "D",
+        "text": "Percutaneous cholecystostomy tube placement"
+      },
+      {
+        "key": "E",
+        "text": "Oral ursodiol for 6 months, then repeat imaging"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Early laparoscopic cholecystectomy in the same admission, ideally within about 72 hours and up to 7 to 10 days from the start of symptoms, is preferred for fit patients. It shortens the total hospital stay and avoids repeat attacks without increasing bile duct injury.",
+    "distractorRationale": {
+      "A": "Delaying surgery leads to repeat attacks and readmissions without making the operation safer.",
+      "C": "Normal liver tests and no duct dilation make a duct stone unlikely.",
+      "D": "Tube drainage is for patients too ill for surgery; she is healthy.",
+      "E": "Ursodiol works slowly, only on small cholesterol stones, and does not treat acute inflammation."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-cholecystitis",
+    "taskCategoryId": "clin-int",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholecystitis",
+      "surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute calculous cholecystitis management timing of cholecystectomy",
+      "guidelineRefs": [
+        "Tokyo Guidelines 2018",
+        "WSES guidelines for acute calculous cholecystitis 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chole-006",
+    "stem": "An 86-year-old man with severe heart failure and oxygen-dependent COPD has acute cholecystitis. After 48 hours of IV antibiotics and fluids he is still febrile at 38.8°C (101.8°F), with pulse 116/min and blood pressure 96/58 mm Hg. The anesthesiologist judges his operative risk to be prohibitive. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency open cholecystectomy"
+      },
+      {
+        "key": "B",
+        "text": "Continued antibiotics alone"
+      },
+      {
+        "key": "C",
+        "text": "Percutaneous cholecystostomy"
+      },
+      {
+        "key": "D",
+        "text": "Extracorporeal shock wave lithotripsy"
+      },
+      {
+        "key": "E",
+        "text": "Colonoscopic decompression"
+      }
+    ],
+    "answer": "C",
+    "explanation": "When acute cholecystitis does not respond to antibiotics and surgery is too dangerous, the gallbladder is drained. A percutaneous cholecystostomy tube is placed under imaging guidance with local anesthesia. Endoscopic drainage is an alternative in experienced centers.",
+    "distractorRationale": {
+      "A": "Open surgery carries an even higher risk than the laparoscopic operation he cannot tolerate.",
+      "B": "He is getting worse on antibiotics and needs source control.",
+      "D": "Lithotripsy does not drain an infected gallbladder.",
+      "E": "Colonoscopy has no role in gallbladder disease."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-cholecystitis",
+    "taskCategoryId": "clin-int",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholecystitis",
+      "drainage"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "treatment of acute calculous cholecystitis gallbladder drainage",
+      "guidelineRefs": [
+        "Tokyo Guidelines 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-cholang-003",
+    "stem": "A 75-year-old woman is admitted with fever, jaundice and confusion. Temperature is 39.5°C (103.1°F), blood pressure is 82/48 mm Hg and pulse is 126/min. Total bilirubin is 7.2 mg/dL. Ultrasonography shows a 14-mm common bile duct with a stone in its distal end. After IV fluids, piperacillin-tazobactam and norepinephrine, blood pressure is 104/60 mm Hg. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency laparoscopic cholecystectomy"
+      },
+      {
+        "key": "B",
+        "text": "Magnetic resonance cholangiopancreatography"
+      },
+      {
+        "key": "C",
+        "text": "ERCP in 5 days, after the full antibiotic course"
+      },
+      {
+        "key": "D",
+        "text": "Percutaneous drainage of the gallbladder only"
+      },
+      {
+        "key": "E",
+        "text": "Urgent endoscopic retrograde cholangiopancreatography"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Severe cholangitis with shock and confusion requires biliary drainage as soon as the patient has been resuscitated. ERCP with sphincterotomy and stone removal, or a stent, relieves the pressure. Antibiotics alone rarely control infection behind an obstruction.",
+    "distractorRationale": {
+      "A": "Removing the gallbladder does not drain the infected duct; it is done later.",
+      "B": "The stone has already been seen, and more imaging delays treatment.",
+      "C": "Delay in severe cholangitis raises mortality.",
+      "D": "Gallbladder drainage is less reliable than clearing the obstructed common duct."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholangitis",
+    "taskCategoryId": "clin-int",
+    "topicId": "choledocholithiasis-cholangitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholangitis",
+      "ercp",
+      "sepsis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute cholangitis management biliary drainage",
+      "guidelineRefs": [
+        "Tokyo Guidelines 2018",
+        "ASGE guideline on cholangitis 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-cholang-004",
+    "stem": "A 54-year-old woman who had a Roux-en-Y gastric bypass 4 years ago is admitted with acute cholangitis from a common duct stone. She is receiving fluids and IV antibiotics. Blood pressure is 98/56 mm Hg. Two attempts at endoscopic retrograde cholangiopancreatography fail because the ampulla cannot be reached. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Percutaneous transhepatic biliary drainage"
+      },
+      {
+        "key": "B",
+        "text": "A third attempt at standard ERCP in 3 days"
+      },
+      {
+        "key": "C",
+        "text": "Antibiotics alone until her fever resolves"
+      },
+      {
+        "key": "D",
+        "text": "Elective cholecystectomy in 6 weeks"
+      },
+      {
+        "key": "E",
+        "text": "Oral ursodiol to dissolve the duct stone"
+      }
+    ],
+    "answer": "A",
+    "explanation": "When ERCP fails or surgery has changed the anatomy, the duct is drained through the liver under imaging guidance. Endoscopic ultrasound-guided or laparoscopy-assisted drainage are other options in specialist centers. The goal is the same: relieve the pressure quickly.",
+    "distractorRationale": {
+      "B": "The altered anatomy will not change, and she needs drainage now.",
+      "C": "Infection behind an obstructed duct does not clear reliably without drainage.",
+      "D": "Her duct is infected and obstructed now; waiting is unsafe.",
+      "E": "Ursodiol works over months and does not treat cholangitis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholangitis",
+    "taskCategoryId": "clin-int",
+    "topicId": "choledocholithiasis-cholangitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholangitis",
+      "bariatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute cholangitis management percutaneous transhepatic drainage",
+      "guidelineRefs": [
+        "Tokyo Guidelines 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-stone-006",
+    "stem": "A 39-year-old woman comes to the emergency department because of 2 hours of severe right upper quadrant pain after dinner. She has known gallstones. She is afebrile, and the abdomen is soft with mild right upper quadrant tenderness and no Murphy sign. Leukocyte count, liver tests, lipase and creatinine are normal. She is not pregnant. Which of the following is the most appropriate initial pharmacotherapy for her pain?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Piperacillin-tazobactam"
+      },
+      {
+        "key": "B",
+        "text": "Pantoprazole"
+      },
+      {
+        "key": "C",
+        "text": "Cyclobenzaprine"
+      },
+      {
+        "key": "D",
+        "text": "Ketorolac"
+      },
+      {
+        "key": "E",
+        "text": "Lactulose"
+      }
+    ],
+    "answer": "D",
+    "explanation": "NSAIDs relieve biliary colic well and may lower the risk of progression to acute cholecystitis by blocking prostaglandins. Opioids are added if NSAIDs fail or are contraindicated. She should be referred for elective cholecystectomy.",
+    "distractorRationale": {
+      "A": "There is no sign of infection, so antibiotics are not indicated.",
+      "B": "Acid suppression does not relieve biliary pain.",
+      "C": "Muscle relaxants do not treat biliary colic.",
+      "E": "Lactulose is a laxative and has no analgesic effect."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "pharm",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gallstones",
+      "analgesia"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to the management of gallstones biliary colic analgesia",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-cholang-005",
+    "stem": "A 70-year-old man is admitted with acute cholangitis. Temperature is 39.2°C (102.6°F) and blood pressure is 92/54 mm Hg. He was in the hospital 2 weeks ago, when a biliary stent was placed. He has no drug allergies. Blood cultures have been drawn. Which of the following is the most appropriate initial antibiotic?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral amoxicillin"
+      },
+      {
+        "key": "B",
+        "text": "Piperacillin-tazobactam"
+      },
+      {
+        "key": "C",
+        "text": "Vancomycin alone"
+      },
+      {
+        "key": "D",
+        "text": "Azithromycin"
+      },
+      {
+        "key": "E",
+        "text": "Nitrofurantoin"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Cholangitis is usually caused by enteric organisms such as Escherichia coli, Klebsiella and Enterococcus, with anaerobes when there is a stent or earlier biliary surgery. Severe or healthcare-associated disease needs broad coverage, such as piperacillin-tazobactam. Therapy is narrowed once cultures return.",
+    "distractorRationale": {
+      "A": "He is hypotensive and needs broad IV coverage; many enteric gram-negative organisms resist amoxicillin.",
+      "C": "Vancomycin alone misses the gram-negative organisms that cause most cholangitis.",
+      "D": "Azithromycin does not adequately cover biliary pathogens.",
+      "E": "Nitrofurantoin works only in urine and does not reach useful levels in bile or blood."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholangitis",
+    "taskCategoryId": "pharm",
+    "topicId": "choledocholithiasis-cholangitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholangitis",
+      "antibiotics"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute cholangitis management antibiotics",
+      "guidelineRefs": [
+        "Tokyo Guidelines 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-stone-007",
+    "stem": "A 41-year-old woman had a sleeve gastrectomy 2 weeks ago and has already lost 9 kg. She has a gallbladder and no gallstones on preoperative ultrasonography. She has no abdominal pain. Which of the following medications is most appropriate to lower her risk of gallstones during the next 6 months?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cholestyramine"
+      },
+      {
+        "key": "B",
+        "text": "Gemfibrozil"
+      },
+      {
+        "key": "C",
+        "text": "Conjugated estrogens"
+      },
+      {
+        "key": "D",
+        "text": "Ursodiol"
+      },
+      {
+        "key": "E",
+        "text": "Omeprazole"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Rapid weight loss moves cholesterol into bile and slows gallbladder emptying, so gallstones are common after bariatric surgery. Ursodiol for about 6 months lowers the cholesterol content of bile and reduces stone formation.",
+    "distractorRationale": {
+      "A": "Bile acid binders do not prevent gallstones.",
+      "B": "Fibrates increase cholesterol in bile and raise the risk of gallstones.",
+      "C": "Estrogens increase cholesterol in bile and raise the risk of gallstones.",
+      "E": "Acid suppression does not affect stone formation."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "pharm",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gallstones",
+      "bariatric",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "bariatric surgery postoperative management gallstone prophylaxis ursodiol",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-chronic-004",
+    "stem": "A 47-year-old woman has had four to six watery stools daily, mostly after meals, since a laparoscopic cholecystectomy for chronic cholecystitis 3 months ago. She has no fever, blood in the stool or weight loss. Stool tests for infection are negative, and a trial of loperamide has helped only a little. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral vancomycin"
+      },
+      {
+        "key": "B",
+        "text": "Cholestyramine"
+      },
+      {
+        "key": "C",
+        "text": "Ursodiol"
+      },
+      {
+        "key": "D",
+        "text": "Prednisone"
+      },
+      {
+        "key": "E",
+        "text": "Metoclopramide"
+      }
+    ],
+    "answer": "B",
+    "explanation": "After cholecystectomy, bile flows continuously into the bowel. In some patients, excess bile acids reach the colon and cause watery diarrhea. A bile acid binder such as cholestyramine is effective. Other medicines should be taken at least 1 hour before or 4 hours after it.",
+    "distractorRationale": {
+      "A": "Vancomycin treats Clostridioides difficile infection, which testing has excluded.",
+      "C": "Ursodiol is itself a bile acid and can worsen diarrhea.",
+      "D": "There is no evidence of inflammatory bowel disease.",
+      "E": "A prokinetic drug would make diarrhea worse."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-chronic-cholecystitis",
+    "taskCategoryId": "pharm",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cholecystectomy",
+      "diarrhea",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "laparoscopic cholecystectomy postcholecystectomy diarrhea bile acid",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-stone-008",
+    "stem": "An 11-year-old boy with hereditary spherocytosis has an elective cholecystectomy for symptomatic gallstones. The stones are small, hard and black. Which of the following is the underlying mechanism of their formation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Excess cholesterol in bile from high estrogen concentrations"
+      },
+      {
+        "key": "B",
+        "text": "Bacterial breakdown of bilirubin in an infected common duct"
+      },
+      {
+        "key": "C",
+        "text": "Precipitation of calcium from primary hyperparathyroidism"
+      },
+      {
+        "key": "D",
+        "text": "Increased absorption of bile acids in the terminal ileum"
+      },
+      {
+        "key": "E",
+        "text": "Excess unconjugated bilirubin from breakdown of red blood cells"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Chronic hemolysis raises the load of bilirubin excreted in bile. Unconjugated bilirubin combines with calcium to form black pigment stones. Hereditary spherocytosis, sickle cell disease and thalassemia are the typical causes in children.",
+    "distractorRationale": {
+      "A": "Estrogen promotes cholesterol stones, which are yellow and not caused by hemolysis.",
+      "B": "Infection produces soft brown stones, usually inside the ducts.",
+      "C": "High calcium causes kidney stones and pancreatitis more than black gallstones.",
+      "D": "Ileal disease reduces, rather than increases, bile acid absorption."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cholelithiasis",
+    "taskCategoryId": "sci",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "gallstones",
+      "pediatric",
+      "hemolysis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "gallstones epidemiology risk factors pigment stones hemolysis"
+    }
+  },
+  {
+    "id": "w2-chole-007",
+    "stem": "A 44-year-old man has a laparoscopic cholecystectomy for acute cholecystitis. Before clipping any structure, the surgeon clears the hepatocystic triangle and asks the PA student to name the vessel running through it to the gallbladder. From which of the following arteries does this vessel most commonly arise?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gastroduodenal artery"
+      },
+      {
+        "key": "B",
+        "text": "Superior mesenteric artery"
+      },
+      {
+        "key": "C",
+        "text": "Right hepatic artery"
+      },
+      {
+        "key": "D",
+        "text": "Left gastric artery"
+      },
+      {
+        "key": "E",
+        "text": "Right gastroepiploic artery"
+      }
+    ],
+    "answer": "C",
+    "explanation": "The cystic artery usually branches from the right hepatic artery and crosses the hepatocystic triangle, bounded by the cystic duct, the common hepatic duct and the liver edge. Variants are common, so the surgeon confirms that only two structures enter the gallbladder before clipping.",
+    "distractorRationale": {
+      "A": "The gastroduodenal artery runs behind the first part of the duodenum and supplies the stomach, duodenum and pancreas.",
+      "B": "This artery supplies the midgut; it gives rise to the right hepatic artery only as a variant.",
+      "D": "The left gastric artery supplies the lesser curve of the stomach.",
+      "E": "This artery supplies the greater curve of the stomach."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-acute-cholecystitis",
+    "taskCategoryId": "sci",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "anatomy",
+      "cholecystectomy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "laparoscopic cholecystectomy anatomy critical view of safety"
+    }
+  },
+  {
+    "id": "w2-bil-prof-001",
+    "stem": "A 29-year-old PA has worked on a surgical service for 2 months. A surgeon calls from the operating room and asks the PA to place a percutaneous cholecystostomy tube in a patient alone. The PA has watched the procedure once and has no privileges for it. Which of the following is the most appropriate response?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Decline to do it alone and arrange for a credentialed clinician"
+      },
+      {
+        "key": "B",
+        "text": "Place the tube because the surgeon has given a direct order"
+      },
+      {
+        "key": "C",
+        "text": "Watch a training video first, then place the tube unsupervised"
+      },
+      {
+        "key": "D",
+        "text": "Ask the nurse to place the tube while the PA gives directions"
+      },
+      {
+        "key": "E",
+        "text": "Place the tube and leave the lack of privileges out of the note"
+      }
+    ],
+    "answer": "A",
+    "explanation": "PAs practice within their training, experience, state law and the privileges granted by the hospital. The safe response is to speak up, decline to do the procedure alone and make sure the patient gets timely care from someone qualified, such as interventional radiology.",
+    "distractorRationale": {
+      "B": "An order does not give the PA competence or hospital privileges.",
+      "C": "A video is not a substitute for supervised training and credentialing.",
+      "D": "This is outside the nurse's scope and puts the patient at risk.",
+      "E": "Hiding the facts is dishonest and adds legal and ethical harm."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-pa-role",
+    "topicId": "gallstones-cholecystitis",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pa-role",
+      "patient-safety"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "physician assistant scope of practice privileging"
+    }
+  }
+]

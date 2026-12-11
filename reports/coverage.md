@@ -1,6 +1,6 @@
 # General-surgery blueprint coverage
 
-Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
+Generated 2026-12-11 · 183 questions · 111 in-scope blueprint topics
 
 **Targets enforced:** no (report only until Phase 6)
 
@@ -8,28 +8,28 @@ Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 
 | Category | History Taking and Performing Physical Examination | Using Diagnostic and Laboratory Studies | Formulating the Most Likely Diagnosis | Health Maintenance, Patient Education, and Preventive Measures | Clinical Intervention | Pharmaceutical Therapeutics | Applying Foundational Scientific Concepts | No task (Prof. Practice) | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Cardiovascular System | 4 | 1 | · | 1 | 2 | 1 | 1 | · | 10 |
+| Cardiovascular System | 4 | 1 | 1 | 1 | 2 | 1 | 1 | · | 11 |
 | Dermatologic System | 1 | · | 2 | · | 4 | 1 | 2 | · | 10 |
 | Endocrine System | · | · | 1 | · | · | 2 | · | · | 3 |
-| Gastrointestinal System/Nutrition | 1 | 3 | 1 | 4 | 1 | 2 | · | · | 12 |
-| Genitourinary System | 1 | · | 1 | · | · | · | · | · | 2 |
-| Hematologic System | 1 | 1 | · | · | · | 1 | · | · | 3 |
+| Gastrointestinal System/Nutrition | 18 | 14 | 19 | 16 | 19 | 19 | 9 | · | 114 |
+| Genitourinary System | 2 | · | 2 | · | · | · | · | · | 4 |
+| Hematologic System | 1 | 2 | · | · | · | 1 | · | · | 4 |
 | Infectious Diseases | · | 1 | 1 | 1 | 1 | · | · | · | 4 |
 | Musculoskeletal System | · | · | · | · | · | · | · | · | 0 |
 | Neurologic System | 1 | · | · | · | · | · | · | · | 1 |
 | Pulmonary System | · | · | 2 | · | · | · | · | · | 2 |
 | Renal System | 1 | · | 2 | · | 2 | 2 | 2 | · | 9 |
-| Reproductive System | · | · | · | · | · | · | · | · | 0 |
-| Professional Practice | · | · | · | · | · | · | · | 7 | 7 |
+| Reproductive System | 1 | 1 | 2 | 1 | 2 | 1 | · | · | 8 |
+| Professional Practice | · | · | · | · | · | · | · | 13 | 13 |
 
 ## Mix
 
-- Pediatric: **14.3%** (target 12–15%)
-- Surgical: **66.7%** (target ≥ 60%)
-- Answer key: A 19% · B 20.6% · C 20.6% · D 20.6% · E 19% (target 16–24% each)
-- Task mix: History Taking and Performing Physical Examination 17.9% (target 17%) · Using Diagnostic and Laboratory Studies 10.7% (target 10.6%) · Formulating the Most Likely Diagnosis 17.9% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 10.7% (target 11.7%) · Clinical Intervention 17.9% (target 17%) · Pharmaceutical Therapeutics 16.1% (target 16%) · Applying Foundational Scientific Concepts 8.9% (target 8.5%)
+- Pediatric: **14.2%** (target 12–15%)
+- Surgical: **77%** (target ≥ 60%)
+- Answer key: A 20.2% · B 20.2% · C 19.1% · D 20.2% · E 20.2% (target 16–24% each)
+- Task mix: History Taking and Performing Physical Examination 17.1% (target 17%) · Using Diagnostic and Laboratory Studies 11.2% (target 10.6%) · Formulating the Most Likely Diagnosis 18.8% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 11.2% (target 11.7%) · Clinical Intervention 17.6% (target 17%) · Pharmaceutical Therapeutics 15.9% (target 16%) · Applying Foundational Scientific Concepts 8.2% (target 8.5%)
 
-## In-scope topics under 4 questions (105 of 111)
+## In-scope topics under 4 questions (93 of 111)
 
 **Cardiovascular System**
 
@@ -39,7 +39,7 @@ Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 - Shock › Hypovolemic — 2 (`cv-shock-hypovolemic`, PDF p. 2)
 - ⚠️ Shock › Obstructive — 0 (`cv-shock-obstructive`, PDF p. 2)
 - ⚠️ Traumatic, infectious, and inflammatory heart conditions › Cardiac tamponade — 0 (`cv-cardiac-tamponade`, PDF p. 2)
-- ⚠️ Vascular disease › Aortic aneurysm/dissection — 0 (`cv-aortic-aneurysm-dissection`, PDF p. 2)
+- Vascular disease › Aortic aneurysm/dissection — 1 (`cv-aortic-aneurysm-dissection`, PDF p. 2)
 - ⚠️ Vascular disease › Arterial embolism/thrombosis — 0 (`cv-arterial-embolism-thrombosis`, PDF p. 2)
 - ⚠️ Vascular disease › Peripheral artery disease — 0 (`cv-peripheral-artery-disease`, PDF p. 2)
 - ⚠️ Vascular disease › Phlebitis/thrombophlebitis — 0 (`cv-phlebitis-thrombophlebitis`, PDF p. 2)
@@ -71,41 +71,31 @@ Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 
 **Gastrointestinal System/Nutrition**
 
-- ⚠️ Biliary disorders › Acute cholecystitis — 0 (`gi-acute-cholecystitis`, PDF p. 7)
-- ⚠️ Biliary disorders › Chronic cholecystitis — 0 (`gi-chronic-cholecystitis`, PDF p. 7)
-- ⚠️ Biliary disorders › Cholangitis — 0 (`gi-cholangitis`, PDF p. 7)
-- Biliary disorders › Cholelithiasis — 1 (`gi-cholelithiasis`, PDF p. 7)
 - ⚠️ Colorectal disorders › Abscess/fistula — 0 (`gi-abscess-fistula`, PDF p. 7)
 - ⚠️ Colorectal disorders › Anal fissure — 0 (`gi-anal-fissure`, PDF p. 7)
 - ⚠️ Colorectal disorders › Diverticular disease — 0 (`gi-diverticular-disease`, PDF p. 7)
 - ⚠️ Colorectal disorders › Hemorrhoids — 0 (`gi-hemorrhoids`, PDF p. 7)
-- Colorectal disorders › Ileus — 2 (`gi-ileus`, PDF p. 7)
+- Colorectal disorders › Ileus — 3 (`gi-ileus`, PDF p. 7)
 - ⚠️ Colorectal disorders › Inflammatory bowel disease — 0 (`gi-inflammatory-bowel-disease`, PDF p. 7)
-- ⚠️ Colorectal disorders › Ischemic bowel disease — 0 (`gi-ischemic-bowel-disease`, PDF p. 7)
+- Colorectal disorders › Ischemic bowel disease — 3 (`gi-ischemic-bowel-disease`, PDF p. 7)
 - ⚠️ Colorectal disorders › Obstruction — 0 (`gi-colorectal-obstruction`, PDF p. 7)
 - ⚠️ Colorectal disorders › Polyps — 0 (`gi-colorectal-polyps`, PDF p. 7)
 - ⚠️ Colorectal disorders › Rectal prolapse — 0 (`gi-rectal-prolapse`, PDF p. 7)
 - ⚠️ Colorectal disorders › Toxic megacolon — 0 (`gi-toxic-megacolon`, PDF p. 7)
 - ⚠️ Esophageal disorders › Gastroesophageal reflux disease — 0 (`gi-gastroesophageal-reflux-disease`, PDF p. 7)
-- ⚠️ Esophageal disorders › Mallory-Weiss tear — 0 (`gi-mallory-weiss-tear`, PDF p. 7)
+- Esophageal disorders › Mallory-Weiss tear — 1 (`gi-mallory-weiss-tear`, PDF p. 7)
 - ⚠️ Esophageal disorders › Motility disorders — 0 (`gi-motility-disorders`, PDF p. 7)
 - ⚠️ Esophageal disorders › Strictures — 0 (`gi-esophageal-strictures`, PDF p. 7)
-- ⚠️ Esophageal disorders › Varices — 0 (`gi-varices`, PDF p. 7)
+- Esophageal disorders › Varices — 3 (`gi-varices`, PDF p. 7)
 - ⚠️ Esophageal disorders › Zenker diverticulum — 0 (`gi-zenker-diverticulum`, PDF p. 7)
-- Gastric disorders › Peptic ulcer disease — 1 (`gi-peptic-ulcer-disease`, PDF p. 7)
 - ⚠️ Gastric disorders › Pyloric stenosis — 0 (`gi-pyloric-stenosis`, PDF p. 7)
-- ⚠️ Gastrointestinal bleeding — 0 (`gi-gastrointestinal-bleeding`, PDF p. 7)
 - ⚠️ Hepatic disorders › Cirrhosis — 0 (`gi-cirrhosis`, PDF p. 7)
 - ⚠️ Hepatic disorders › Portal hypertension — 0 (`gi-portal-hypertension`, PDF p. 7)
 - ⚠️ Neoplasms › Benign — 0 (`gi-neoplasms-benign`, PDF p. 7)
 - Neoplasms › Malignant — 1 (`gi-neoplasms-malignant`, PDF p. 7)
 - ⚠️ Nutrition › Refeeding syndrome — 0 (`gi-refeeding-syndrome`, PDF p. 7)
 - ⚠️ Obesity — 0 (`gi-obesity`, PDF p. 7)
-- ⚠️ Pancreatic disorders › Acute pancreatitis — 0 (`gi-acute-pancreatitis`, PDF p. 7)
-- ⚠️ Pancreatic disorders › Chronic pancreatitis — 0 (`gi-chronic-pancreatitis`, PDF p. 7)
-- Small intestine disorders › Appendicitis — 3 (`gi-appendicitis`, PDF p. 7)
 - ⚠️ Small intestine disorders › Intussusception — 0 (`gi-intussusception`, PDF p. 7)
-- ⚠️ Small intestine disorders › Obstruction — 0 (`gi-small-intestine-obstruction`, PDF p. 7)
 - ⚠️ Small intestine disorders › Polyps — 0 (`gi-small-intestine-polyps`, PDF p. 7)
 
 **Genitourinary System**
@@ -114,14 +104,14 @@ Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 - ⚠️ Congenital and acquired abnormalities › Cryptorchidism — 0 (`gu-cryptorchidism`, PDF p. 8)
 - Infectious disorders › Cystitis — 1 (`gu-cystitis`, PDF p. 8)
 - ⚠️ Infectious disorders › Fournier gangrene — 0 (`gu-fournier-gangrene`, PDF p. 8)
-- ⚠️ Testicular disorders › Hydrocele/varicocele — 0 (`gu-hydrocele-varicocele`, PDF p. 8)
+- Testicular disorders › Hydrocele/varicocele — 2 (`gu-hydrocele-varicocele`, PDF p. 8)
 - ⚠️ Testicular disorders › Testicular torsion — 0 (`gu-testicular-torsion`, PDF p. 8)
 
 **Hematologic System**
 
 - Coagulation disorders › Clotting factor disorders — 1 (`heme-clotting-factor-disorders`, PDF p. 9)
 - Coagulation disorders › Thrombocytopenias — 2 (`heme-thrombocytopenias`, PDF p. 9)
-- ⚠️ Cytopenias › Anemia — 0 (`heme-anemia`, PDF p. 9)
+- Cytopenias › Anemia — 1 (`heme-anemia`, PDF p. 9)
 - ⚠️ Transfusion reaction — 0 (`heme-transfusion-reaction`, PDF p. 9)
 
 **Infectious Diseases**
@@ -166,18 +156,16 @@ Generated 2026-12-10 · 63 questions · 111 in-scope blueprint topics
 - ⚠️ Breast disorders › Mastitis — 0 (`repro-mastitis`, PDF p. 16)
 - ⚠️ Neoplasms of the breast and reproductive tract › Benign — 0 (`repro-neoplasms-breast-benign`, PDF p. 16)
 - ⚠️ Neoplasms of the breast and reproductive tract › Malignant — 0 (`repro-neoplasms-breast-malignant`, PDF p. 16)
-- ⚠️ Ovarian disorders › Torsion — 0 (`repro-ovarian-torsion`, PDF p. 16)
-- ⚠️ Pregnancy › Ectopic pregnancy — 0 (`repro-ectopic-pregnancy`, PDF p. 16)
+- Ovarian disorders › Torsion — 3 (`repro-ovarian-torsion`, PDF p. 16)
 
 **Professional Practice**
 
-- Legal/medical ethics — 2 (`prof-legal-medical-ethics`, PDF p. 20)
-- Patient care and communication (individual patients) — 1 (`prof-patient-care-communication`, PDF p. 20)
-- ⚠️ PA role in professional practice — 0 (`prof-pa-role`, PDF p. 20)
+- Patient care and communication (individual patients) — 3 (`prof-patient-care-communication`, PDF p. 20)
+- PA role in professional practice — 1 (`prof-pa-role`, PDF p. 20)
 
 ## Failed targets
 
-- bank has 63 questions; target ≥ 500
-- 105 of 111 in-scope topics have < 4 questions (81 have none)
+- bank has 183 questions; target ≥ 500
+- 93 of 111 in-scope topics have < 4 questions (65 have none)
 
 _The final exam's task mix (± 2%) is checked by the exam generator tests (Phase 7)._

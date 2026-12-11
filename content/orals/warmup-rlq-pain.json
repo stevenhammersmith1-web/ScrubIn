@@ -1,6 +1,6 @@
 {
-  "id": "sample-rlq-pain",
-  "title": "SAMPLE: Young adult with right lower quadrant pain",
+  "id": "warmup-rlq-pain",
+  "title": "Warm-up: Young adult with right lower quadrant pain",
   "difficulty": 1,
   "durationMin": 10,
   "blueprintTopicIds": ["gi-appendicitis"],
@@ -62,6 +62,6 @@
     "uptodateQuery": "acute appendicitis in adults diagnosis",
     "guidelineRefs": ["WSES Jerusalem guidelines 2020"],
     "highRisk": true,
-    "notes": "Phase 0 sample case to exercise the oral runner. Real Mock Oral #1 comes in Phase 3."
+    "notes": "Short warm-up case for day 6. Check the pregnancy-test and antibiotic timing items."
   }
 }

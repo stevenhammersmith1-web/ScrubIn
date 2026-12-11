@@ -17,7 +17,9 @@
       },
       "pimpCount": 5,
       "verifyTask": "Look up the recommended first imaging test for suspected appendicitis in children and in pregnancy, and log what you found.",
-      "oralIds": []
+      "oralIds": [
+        "warmup-rlq-pain"
+      ]
     },
     {
       "day": 7,
@@ -138,7 +140,10 @@
           "w2-mw-001"
         ]
       },
-      "verifyTask": "Look up the hemoglobin level used to start transfusion in upper GI bleeding, with and without heart disease, and log it."
+      "verifyTask": "Look up the hemoglobin level used to start transfusion in upper GI bleeding, with and without heart disease, and log it.",
+      "oralIds": [
+        "oral-1-ruq-pain"
+      ]
     }
   ]
 }

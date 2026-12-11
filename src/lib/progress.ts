@@ -1,5 +1,6 @@
 // Builds the plain-text progress summary a student emails to the preceptor. Pure, so it can be unit tested.
 import type { AnswerLog, QuizSession } from './records';
+import type { OralResult } from './orals';
 
 export interface ProgressInput {
   studentName: string;
@@ -7,6 +8,7 @@ export interface ProgressInput {
   rotationDay: number; // 0 = not started, > 20 = finished
   answers: AnswerLog;
   sessions: QuizSession[];
+  orals?: OralResult[];
   categoryName: (id: string) => string;
   appName: string;
   now: Date;
@@ -68,6 +70,10 @@ export function progressEmail(
           .slice(-15)
           .map((s) => `  ${s.at.slice(0, 10)}  ${s.title}: ${s.correct}/${s.total} (${pct(s.correct, s.total)}%)${s.finished ? '' : ' (unfinished)'}`)
       : ['  none yet']),
+    ...(input.orals?.length
+      ? ['', 'Mock orals:', ...input.orals.slice(-8).map((o) =>
+          `  ${o.at.slice(0, 10)}  ${o.title}: ${o.points}/${o.maxPoints}${o.missedCritical.length || o.dangerous.length ? ' (critical fail)' : ''}, ${o.mode === 'preceptor' ? 'scored by preceptor' : 'self-scored'}`)]
+      : []),
     '',
     'Sent from the student\'s own email app. Contains no patient information.',
   ];

@@ -1,7 +1,7 @@
 import { Page, Card } from '../components/ui';
 import { useSettings, updateSettings } from '../app/settings';
 import { parseLocalDate, rotationDay, TOTAL_DAYS, toIsoDate } from '../lib/rotation';
-import { dayByNumber, topicById } from '../app/content';
+import { dayByNumber, topicById, oralById } from '../app/content';
 import { href } from '../app/router';
 import { EmailProgressButton } from '../components/EmailProgress';
 import { CHECKPOINTS } from '../lib/progress';
@@ -111,6 +111,13 @@ export function Today() {
               )}
             </Card>
           )}
+          {day.oralIds?.map((id) => (
+            <Card>
+              <h3>Mock oral</h3>
+              <p>{oralById.get(id)?.title}</p>
+              <a class="btn btn-secondary" href={href('oral', id)}>Open case</a>
+            </Card>
+          ))}
           {day.verifyTask && (
             <Card>
               <h3>Verify one fact in UpToDate</h3>

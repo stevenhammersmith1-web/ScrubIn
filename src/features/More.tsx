@@ -62,7 +62,7 @@ export function More() {
 
       <Card>
         <h2>Send progress</h2>
-        <p class="muted">Emails your name, quiz and exam scores, and % correct by system. The app also reminds you at the end of each week.</p>
+        <p class="muted">Emails your name, quiz, exam and mock oral scores, and % correct by system. The app also reminds you at the end of each week.</p>
         <EmailProgressButton />
       </Card>
 

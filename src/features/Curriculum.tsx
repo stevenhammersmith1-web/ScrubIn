@@ -1,5 +1,5 @@
 import { Page, Card, ReviewBadge, UpToDateButton, List } from '../components/ui';
-import { curriculum, dayByNumber, topicById } from '../app/content';
+import { curriculum, dayByNumber, topicById, oralById } from '../app/content';
 import { href } from '../app/router';
 import { useState } from 'preact/hooks';
 
@@ -48,6 +48,13 @@ export function DayPage({ n }: { n: number }) {
         <Card>
           <h3>Study tools for today</h3>
           {d.tools.map((t) => <a class="btn btn-secondary tool-btn" href={href(t)}>{TOOL_LABELS[t]}</a>)}
+        </Card>
+      )}
+      {(d.exam?.questionIds || d.oralIds?.length) && (
+        <Card>
+          <h3>Test yourself</h3>
+          {d.exam?.questionIds && <a class="btn" href={href('exam', d.exam.id)}>{d.exam.title}</a>}
+          {d.oralIds?.map((id) => <a class="btn btn-secondary" href={href('oral', id)}>{oralById.get(id)?.title ?? id}</a>)}
         </Card>
       )}
       {d.verifyTask && <Card><h3>Verify one fact in UpToDate</h3><p>{d.verifyTask}</p></Card>}

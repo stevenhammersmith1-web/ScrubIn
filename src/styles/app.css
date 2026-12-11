@@ -167,3 +167,13 @@ p { margin: 0.4rem 0; }
 .jump-btn { min-height: 44px; border-radius: 8px; border: 2px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
 .jump-btn.done { background: var(--accent-soft); border-color: var(--accent); }
 .jump-btn.here { outline: 3px solid var(--text); outline-offset: 1px; }
+
+/* Mock orals */
+.checks { border: 0; margin: 0 0 0.75rem; padding: 0; min-width: 0; }
+.checks legend { font-weight: 700; padding: 0; margin-bottom: 0.2rem; }
+.checks-critical legend { color: var(--good); }
+.checks-dangerous legend { color: var(--bad); }
+.check { display: flex; align-items: flex-start; gap: 0.7rem; min-height: 44px; padding: 0.55rem 0; border-top: 1px solid var(--border); cursor: pointer; }
+.check input { width: 24px; height: 24px; flex: none; margin: 0; accent-color: var(--accent); }
+.reveal { border-top: 1px solid var(--border); padding: 0.5rem 0; }
+.chip-btn { min-width: 44px; }

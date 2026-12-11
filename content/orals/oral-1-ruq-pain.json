@@ -1,0 +1,189 @@
+{
+  "id": "oral-1-ruq-pain",
+  "title": "Mock Oral #1: Right upper quadrant pain and fever",
+  "difficulty": 2,
+  "durationMin": 15,
+  "blueprintTopicIds": ["gi-cholangitis", "gi-cholelithiasis", "gi-acute-cholecystitis", "gi-acute-pancreatitis"],
+  "topicIds": ["choledocholithiasis-cholangitis", "gallstones-cholecystitis", "pancreatitis"],
+  "stages": [
+    {
+      "id": "presentation",
+      "examinerPrompt": "The ED calls you at 6 PM about a 67-year-old woman with a day of upper abdominal pain, and now a fever. You are the surgical PA on call. Walk me through what you want to know, and what you are worried about.",
+      "revealOnRequest": [
+        { "label": "History of the pain", "content": "Steady right upper quadrant pain that began last night after dinner and has not gone away. It goes to the right shoulder blade. Nausea, one episode of vomiting. Two shaking chills this afternoon." },
+        { "label": "Associated symptoms", "content": "Dark urine since this morning. No chest pain, shortness of breath or diarrhea. No weight loss. Three similar but shorter attacks over the past 6 months, each gone within 2 hours." },
+        { "label": "Past history, medications and allergies", "content": "Hypertension and high cholesterol. Takes amlodipine and atorvastatin. No anticoagulants. No drug allergies. Hysterectomy at age 45. No alcohol." },
+        { "label": "Vital signs", "content": "Temperature 39.1°C (102.4°F), pulse 112/min, blood pressure 108/64 mm Hg, respirations 20/min, SpO2 96% on room air." },
+        { "label": "Examination", "content": "Looks unwell but is alert and oriented. Scleral icterus. Tender right upper quadrant without generalized peritonitis. Lungs clear. No surgical scars except a low transverse one." }
+      ],
+      "expectedElements": [
+        "Onset, duration and character of the pain, and earlier similar attacks",
+        "Asks about jaundice, dark urine, pale stools, fever and chills",
+        "Asks about medications, anticoagulants, allergies and earlier surgery",
+        "Asks for vital signs early and recognizes possible sepsis",
+        "Focused exam: sclerae, Murphy sign, peritoneal signs",
+        "Names Charcot triad and puts acute cholangitis at the top of the list",
+        "Gives a differential: cholecystitis, pancreatitis, hepatitis, perforated ulcer, pneumonia, myocardial infarction"
+      ],
+      "criticalActions": ["Recognizes that the patient may be septic and needs to be seen now"],
+      "dangerousActions": ["Plans to discharge her with pain medicine and clinic follow-up"],
+      "followUpPimps": [
+        { "q": "What is Charcot triad, and how often are all three parts present?", "a": "Fever, right upper quadrant pain and jaundice. Many patients lack at least one, so its absence does not exclude cholangitis." },
+        { "q": "How does the pain of biliary colic differ from what she has now?", "a": "Colic is steady pain that resolves within about 6 hours, without fever or jaundice. Her pain has persisted and she is febrile and jaundiced." }
+      ]
+    },
+    {
+      "id": "workup",
+      "examinerPrompt": "You are at the bedside. What do you order, and what do you start before the results come back?",
+      "revealOnRequest": [
+        { "label": "CBC and metabolic panel", "content": "WBC 18,900/mm³ with left shift, hemoglobin 13.1 g/dL, platelets 168,000/mm³. Sodium 137 mEq/L, potassium 3.8 mEq/L, creatinine 1.3 mg/dL (baseline 0.8)." },
+        { "label": "Liver tests and lipase", "content": "Total bilirubin 5.4 mg/dL, direct 4.1 mg/dL, alkaline phosphatase 420 U/L, AST 160 U/L, ALT 190 U/L. Lipase 48 U/L." },
+        { "label": "INR and lactate", "content": "INR 1.3. Lactate 2.6 mmol/L." },
+        { "label": "Right upper quadrant ultrasound", "content": "Multiple gallstones. Gallbladder wall 3 mm, no pericholecystic fluid. Common bile duct 12 mm. The distal duct is hidden by bowel gas." },
+        { "label": "ECG and chest radiograph", "content": "Sinus tachycardia without ischemic changes. Clear lungs, no free air." }
+      ],
+      "expectedElements": [
+        "CBC, metabolic panel, liver tests with direct bilirubin, lipase, INR and lactate",
+        "Two sets of blood cultures before antibiotics, without delaying antibiotics",
+        "Right upper quadrant ultrasound as the first imaging test",
+        "IV crystalloid, NPO, analgesia and antiemetic",
+        "Interprets a cholestatic pattern and a dilated duct as obstruction",
+        "Explains that ultrasound often misses the duct stone itself",
+        "Calls the attending surgeon and gastroenterology early"
+      ],
+      "criticalActions": [
+        "Starts broad-spectrum IV antibiotics promptly",
+        "States that the biliary tree needs to be drained"
+      ],
+      "dangerousActions": ["Takes her for cholecystectomy as the first treatment, without draining the duct"],
+      "branches": [
+        { "ifStudent": "Starts fluids and antibiotics and arranges biliary drainage", "goTo": "drainage" },
+        { "ifStudent": "Delays antibiotics, or waits on drainage (for example, MRCP in the morning)", "goTo": "deterioration" }
+      ],
+      "followUpPimps": [
+        { "q": "Which organisms are you covering?", "a": "Enteric gram-negative organisms such as Escherichia coli and Klebsiella, plus Enterococcus and anaerobes in severe or healthcare-associated disease. Piperacillin-tazobactam is one common choice." },
+        { "q": "Why not get an MRCP first?", "a": "She already has cholangitis with a dilated duct, so the probability of obstruction is high. ERCP both confirms and treats; MRCP would add delay." }
+      ]
+    },
+    {
+      "id": "deterioration",
+      "examinerPrompt": "It is now 2 AM. The nurse calls: \"She's confused and her pressure is dropping.\" What has happened, and what do you do?",
+      "revealOnRequest": [
+        { "label": "Vital signs", "content": "Temperature 39.6°C (103.3°F), pulse 128/min, blood pressure 82/46 mm Hg, respirations 26/min, SpO2 93% on room air." },
+        { "label": "Examination", "content": "Knows her name but not the place or date. Warm skin. Right upper quadrant still tender. Urine output 15 mL in the last hour." },
+        { "label": "Repeat laboratory studies", "content": "Lactate 5.1 mmol/L, creatinine 2.0 mg/dL, platelets 96,000/mm³, INR 1.6." },
+        { "label": "Response to 30 mL/kg of crystalloid", "content": "Blood pressure 86/50 mm Hg after the bolus." }
+      ],
+      "expectedElements": [
+        "Names Reynolds pentad and septic shock from severe cholangitis",
+        "Goes to the bedside and checks airway, breathing and circulation",
+        "Gives crystalloid and reassesses volume status and response",
+        "Starts norepinephrine for hypotension that persists after fluids",
+        "Gives or broadens IV antibiotics now",
+        "Moves her to the ICU and calls the attending",
+        "Arranges urgent biliary drainage as source control"
+      ],
+      "criticalActions": [
+        "Recognizes septic shock and goes to the bedside",
+        "Arranges urgent biliary drainage tonight"
+      ],
+      "dangerousActions": ["Gives a sedative for confusion and rechecks her in the morning"],
+      "branches": [{ "ifStudent": "Resuscitates her and arranges urgent drainage", "goTo": "drainage" }],
+      "followUpPimps": [
+        { "q": "What does Reynolds pentad add to Charcot triad?", "a": "Hypotension and altered mental status." },
+        { "q": "Which vasopressor is first choice in septic shock, and what is the usual target?", "a": "Norepinephrine, aiming for a mean arterial pressure of about 65 mm Hg." }
+      ]
+    },
+    {
+      "id": "drainage",
+      "examinerPrompt": "The gastroenterologist can do an ERCP tonight and asks you to get her ready. Her daughter is at the bedside and wants to know what is going on. What do you tell them, and how do you prepare her?",
+      "revealOnRequest": [
+        { "label": "Patient's questions", "content": "\"Why can't you just take my gallbladder out? And what could go wrong with this scope?\"" },
+        { "label": "ERCP result", "content": "Pus drains from the ampulla. Two stones are removed after a sphincterotomy, and a plastic stent is placed." },
+        { "label": "If asked: what if ERCP fails?", "content": "Interventional radiology is available for percutaneous transhepatic drainage." }
+      ],
+      "expectedElements": [
+        "Explains the problem in plain words: a stone is blocking the bile duct and the bile is infected",
+        "Explains why the duct is drained first and the gallbladder comes out later",
+        "Names the main ERCP risks: pancreatitis, bleeding, perforation, infection and sedation problems",
+        "Asks the patient's permission before sharing details with her daughter",
+        "Confirms capacity; if she cannot consent, uses a surrogate or the emergency exception",
+        "Checks INR, platelets, medications and NPO status before the procedure",
+        "Has a backup plan: percutaneous transhepatic drainage"
+      ],
+      "criticalActions": ["Confirms who can give consent, and includes the risk of pancreatitis"],
+      "dangerousActions": ["Cancels the ERCP because her fever came down after one dose of antibiotics"],
+      "followUpPimps": [
+        { "q": "Why don't antibiotics alone work here?", "a": "High pressure in an obstructed duct limits antibiotic entry into bile and pushes bacteria into the blood." },
+        { "q": "What lowers the risk of pancreatitis after ERCP?", "a": "Rectal indomethacin or diclofenac around the procedure, and a pancreatic duct stent in selected high-risk patients." }
+      ]
+    },
+    {
+      "id": "post-ercp",
+      "examinerPrompt": "Next morning her fever is down and she is clear-headed, but she has new, severe epigastric pain going to her back. What are you thinking, and what do you do?",
+      "revealOnRequest": [
+        { "label": "Vital signs", "content": "Temperature 37.6°C (99.7°F), pulse 102/min, blood pressure 124/70 mm Hg, SpO2 97% on room air." },
+        { "label": "Examination", "content": "Epigastric tenderness with mild guarding. No rigidity. No crepitus in the neck or chest wall. No melena." },
+        { "label": "Laboratory studies", "content": "Lipase 1,900 U/L, bilirubin 3.1 mg/dL (falling), WBC 13,200/mm³, hemoglobin 12.6 g/dL, calcium 8.7 mg/dL." },
+        { "label": "CT of the abdomen, if requested", "content": "Mild swelling around the pancreas. No free air, no retroperitoneal air and no fluid collection." }
+      ],
+      "expectedElements": [
+        "Puts post-ERCP pancreatitis first on the list",
+        "Actively considers perforation and bleeding",
+        "Orders lipase, CBC and metabolic panel",
+        "Gets a CT when the exam or course raises concern for perforation",
+        "Treats with moderate goal-directed lactated Ringer solution, analgesia and early feeding as tolerated",
+        "Continues antibiotics for the cholangitis, not for the pancreatitis",
+        "Plans reassessment: vital signs, urine output, BUN and hematocrit"
+      ],
+      "criticalActions": ["Considers duodenal perforation, not only pancreatitis"],
+      "dangerousActions": ["Puts the pain down to normal post-procedure discomfort without examining her"],
+      "followUpPimps": [
+        { "q": "Which two of three criteria diagnose acute pancreatitis here?", "a": "Typical pain and a lipase at least 3 times the upper limit of normal. Imaging is the third." },
+        { "q": "What on CT would make you call the surgeon immediately?", "a": "Free air or retroperitoneal air or fluid, which suggests a duodenal perforation." }
+      ]
+    },
+    {
+      "id": "definitive",
+      "examinerPrompt": "Three days later she has no pain, is eating, and her bilirubin is 1.4. She says, \"I feel great. Can I go home and think about surgery later?\" What do you recommend, and what does she need to know?",
+      "revealOnRequest": [
+        { "label": "Current status", "content": "Afebrile for 48 hours. Abdomen soft and nontender. WBC 8,700/mm³, lipase 90 U/L, creatinine 0.9 mg/dL. Blood cultures grew Escherichia coli sensitive to ceftriaxone." },
+        { "label": "Cardiac and functional history", "content": "Climbs two flights of stairs without symptoms. No heart disease or diabetes." },
+        { "label": "Findings at surgery, if asked", "content": "Laparoscopic cholecystectomy with a clear critical view of safety. No complications." }
+      ],
+      "expectedElements": [
+        "Recommends laparoscopic cholecystectomy during this admission",
+        "Explains the risk of recurrence if the gallbladder stays in",
+        "Discusses risks: bile duct injury, bile leak, bleeding, infection and conversion to open surgery",
+        "Respects that the decision is hers and checks understanding with teach-back",
+        "Narrows antibiotics to culture results and sets a stop date",
+        "Arranges removal of the biliary stent and tells her why it matters",
+        "Gives return precautions: fever, jaundice, worsening pain, vomiting"
+      ],
+      "criticalActions": [
+        "Recommends cholecystectomy before discharge",
+        "Arranges follow-up to remove the biliary stent"
+      ],
+      "dangerousActions": ["Discharges her with no plan for the gallbladder or the stent"],
+      "followUpPimps": [
+        { "q": "What is the critical view of safety?", "a": "The hepatocystic triangle is cleared, the lower part of the gallbladder is off the liver bed, and only two structures enter the gallbladder." },
+        { "q": "Three days after surgery she has fever, pain and bile in her drain. What is wrong, and how is it treated?", "a": "A bile leak, often from the cystic duct stump. It is treated with drainage of any collection and ERCP with a stent." }
+      ]
+    }
+  ],
+  "rubric": [
+    { "domain": "Data gathering", "maxPoints": 5 },
+    { "domain": "Diagnosis", "maxPoints": 5 },
+    { "domain": "Management", "maxPoints": 6 },
+    { "domain": "Complications", "maxPoints": 4 },
+    { "domain": "Communication", "maxPoints": 5 }
+  ],
+  "debrief": "This is acute cholangitis from a common duct stone. The three moves that matter are recognizing sepsis in a jaundiced, febrile patient, starting antibiotics and fluids before every result is back, and draining the duct. Cholecystectomy is the last step, not the first. Strong candidates say why ERCP comes before MRCP here, name a backup if ERCP fails, and think of perforation as well as pancreatitis when pain follows ERCP. They also finish the job: cholecystectomy before discharge and a plan to remove the stent. If you took the delayed path, look back at what you were waiting for, because that is the usual way these patients get sicker.",
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
+    "guidelineRefs": ["Tokyo Guidelines 2018", "ASGE guideline on cholangitis 2021", "Surviving Sepsis Campaign 2021", "ACG guideline on acute pancreatitis 2024"],
+    "highRisk": true,
+    "notes": "Check the vasopressor target, the fluid bolus, the rectal NSAID advice, and the timing of cholecystectomy after cholangitis complicated by mild post-ERCP pancreatitis."
+  }
+}

@@ -4,6 +4,7 @@ import { loadContent } from '../scripts/lib/load-content';
 
 const { bundle } = loadContent();
 const byId = new Map(bundle.questions.map((q) => [q.id, q]));
+const week2 = bundle.curriculum.flatMap((w) => w.days).find((d) => d.exam?.id === 'week2-exam')!.exam!;
 const week1 = bundle.curriculum.flatMap((w) => w.days).find((d) => d.exam?.id === 'week1-exam')!.exam!;
 const qs = week1.questionIds!.map((id) => byId.get(id)!);
 
@@ -22,6 +23,22 @@ describe('Week 1 exam', () => {
   });
   it('is timed at the PANCE pace of 60 s per question', () => {
     expect(timeLimitSec({ questionIds: week1.questionIds! })).toBe(40 * 60);
+  });
+});
+
+describe('Week 2 exam', () => {
+  const q2 = week2.questionIds!.map((id) => byId.get(id)!);
+  it('has 50 distinct questions, mostly Week 2 with Week 1 review not seen on the Week 1 exam', () => {
+    expect(new Set(week2.questionIds).size).toBe(50);
+    expect(q2.filter((q) => q.week === 2)).toHaveLength(42);
+    for (const q of q2.filter((x) => x.week === 1)) expect(week1.questionIds).not.toContain(q.id);
+  });
+  it('spreads correct answers across A–E (16–24% each)', () => {
+    for (const L of 'ABCDE') {
+      const share = (100 * q2.filter((q) => q.answer === L).length) / q2.length;
+      expect(share, L).toBeGreaterThanOrEqual(16);
+      expect(share, L).toBeLessThanOrEqual(24);
+    }
   });
 });
 

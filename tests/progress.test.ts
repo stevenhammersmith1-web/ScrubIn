@@ -34,6 +34,17 @@ describe('progress summary', () => {
     expect(body).toContain('Correct on first try: 1 (50%)');
   });
 
+  it('lists mock oral scores and flags critical fails', () => {
+    const { body } = progressEmail(
+      {
+        studentName: 'Pat Lee', startDate: null, rotationDay: 10, answers, sessions: [], categoryName: names, appName: 'Scrub In', now: new Date(),
+        orals: [{ id: 'o1', caseId: 'c', title: 'Mock Oral #1', at: '2027-01-15T10:00:00Z', mode: 'preceptor', points: 20, maxPoints: 25, elements: 30, elementsTotal: 35, missedCritical: ['Starts antibiotics'], dangerous: [] }],
+      },
+      summarize(answers, cat, names),
+    );
+    expect(body).toContain('Mock Oral #1: 20/25 (critical fail), scored by preceptor');
+  });
+
   it('encodes subject and body in the mailto link', () => {
     const url = mailtoUrl('preceptor@example.com', 'A & B', 'line 1\nline 2');
     expect(url).toBe('mailto:preceptor@example.com?subject=A%20%26%20B&body=line%201%0Aline%202');

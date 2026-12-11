@@ -3,6 +3,7 @@ import { useSettings, updateSettings } from '../app/settings';
 import { APP_NAME } from '../app/config';
 import { categoryName, questionById } from '../app/content';
 import { getAnswers, getSessions, markCheckpointSent } from '../lib/records';
+import { getOralResults } from '../lib/orals';
 import { progressEmail, summarize, mailtoUrl } from '../lib/progress';
 import { parseLocalDate, rotationDay } from '../lib/rotation';
 
@@ -40,7 +41,7 @@ export function EmailProgressButton({ checkpoint, checkpointId, label = 'Email p
     const { subject, body } = progressEmail(
       {
         studentName: s.studentName, startDate: s.startDate, rotationDay: start ? rotationDay(start, new Date()) : 0,
-        answers, sessions: getSessions(), categoryName: (id) => categoryName.get(id) ?? id, appName: APP_NAME, now: new Date(),
+        answers, sessions: getSessions(), orals: getOralResults(), categoryName: (id) => categoryName.get(id) ?? id, appName: APP_NAME, now: new Date(),
       },
       summary,
       checkpoint,

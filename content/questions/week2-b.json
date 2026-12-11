@@ -599,7 +599,7 @@
       },
       {
         "key": "E",
-        "text": "A strict fat-free diet to dissolve the stones that are present"
+        "text": "A strict fat-free diet to dissolve the stones that are already present"
       }
     ],
     "answer": "C",
@@ -642,7 +642,7 @@
       },
       {
         "key": "C",
-        "text": "Take an antibiotic whenever pain starts to prevent an infection"
+        "text": "Take a leftover antibiotic whenever pain starts to prevent an infection"
       },
       {
         "key": "D",
@@ -693,7 +693,7 @@
       },
       {
         "key": "C",
-        "text": "He will become jaundiced when he eats a large meal"
+        "text": "He will become jaundiced for a day or two whenever he eats a large meal"
       },
       {
         "key": "D",
@@ -753,7 +753,7 @@
       },
       {
         "key": "E",
-        "text": "Oral ursodiol for 6 months, then repeat imaging"
+        "text": "Oral ursodiol for 6 months, then repeat ultrasonography"
       }
     ],
     "answer": "B",
@@ -858,7 +858,7 @@
       },
       {
         "key": "D",
-        "text": "Percutaneous drainage of the gallbladder only"
+        "text": "Percutaneous drainage of the gallbladder without ERCP"
       },
       {
         "key": "E",
@@ -1015,7 +1015,7 @@
       },
       {
         "key": "C",
-        "text": "Vancomycin alone"
+        "text": "Vancomycin without other drugs"
       },
       {
         "key": "D",
@@ -1173,7 +1173,7 @@
       },
       {
         "key": "C",
-        "text": "Precipitation of calcium from primary hyperparathyroidism"
+        "text": "Precipitation of calcium because of primary hyperparathyroidism"
       },
       {
         "key": "D",

@@ -544,7 +544,7 @@
       },
       {
         "key": "C",
-        "text": "Perforated duodenal ulcer"
+        "text": "Perforated ulcer of the posterior duodenum"
       },
       {
         "key": "D",
@@ -651,7 +651,7 @@
       },
       {
         "key": "D",
-        "text": "Antibiotic treatment requires several weeks in the hospital"
+        "text": "Antibiotic treatment requires several weeks of IV therapy in the hospital"
       },
       {
         "key": "E",
@@ -710,7 +710,7 @@
       },
       {
         "key": "E",
-        "text": "Skip follow-up blood tests if the bleeding stops"
+        "text": "Skip the follow-up β-hCG blood tests if the vaginal bleeding stops early"
       }
     ],
     "answer": "C",
@@ -962,7 +962,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vancomycin plus gentamicin"
+        "text": "Vancomycin plus gentamicin infusion"
       },
       {
         "key": "B",
@@ -1082,7 +1082,7 @@
       },
       {
         "key": "D",
-        "text": "The inflamed appendix directly irritates the skin at the umbilicus"
+        "text": "The inflamed appendix directly irritates the skin around the umbilicus itself"
       },
       {
         "key": "E",
@@ -1137,7 +1137,7 @@
       },
       {
         "key": "E",
-        "text": "Failure of ganglion cells to reach the appendix"
+        "text": "Failure of ganglion cells to migrate to the appendix"
       }
     ],
     "answer": "D",
@@ -1176,7 +1176,7 @@
       },
       {
         "key": "B",
-        "text": "Ask the teacher to sign the consent form for surgery"
+        "text": "Ask the teacher to sign the consent form on behalf of the parents"
       },
       {
         "key": "C",

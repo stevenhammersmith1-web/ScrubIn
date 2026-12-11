@@ -1,0 +1,1289 @@
+[
+  {
+    "id": "w2-gib-001",
+    "stem": "A 73-year-old man comes to the emergency department after vomiting about a cup of bright red blood. The bleeding has stopped. Blood pressure is 126/74 mm Hg and pulse is 92/min. The abdomen is soft, with a well-healed midline scar. Which of the following items in his history would most urgently change the evaluation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Removal of the appendix through an open incision at age 20"
+      },
+      {
+        "key": "B",
+        "text": "Repair of an aortic aneurysm with a graft 5 years ago"
+      },
+      {
+        "key": "C",
+        "text": "Treatment of heartburn with calcium carbonate twice a month"
+      },
+      {
+        "key": "D",
+        "text": "A colonoscopy 3 years ago that showed a few diverticula"
+      },
+      {
+        "key": "E",
+        "text": "A brother with gallstones who had a recent cholecystectomy"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bleeding in a patient with an aortic graft is an aortoenteric fistula until proven otherwise. A small herald bleed often stops, then is followed by fatal hemorrhage. He needs immediate CT angiography and a vascular surgeon, even though he looks stable.",
+    "distractorRationale": {
+      "A": "An old appendectomy does not cause upper gastrointestinal bleeding.",
+      "C": "Occasional heartburn does not change the urgency of the evaluation.",
+      "D": "Diverticula cause lower, not upper, gastrointestinal bleeding.",
+      "E": "Gallstones in a relative are not related to this bleeding."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastrointestinal-bleeding",
+    "taskCategoryId": "hp",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "history",
+      "aortoenteric-fistula"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "aortoenteric fistula recognition and management",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-001",
+    "stem": "A 37-year-old man comes to the clinic because of 6 weeks of burning epigastric pain. He takes no medications. Vital signs are normal, and there is mild epigastric tenderness. Which of the following descriptions of the pain is most typical of a duodenal ulcer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Wakes him at 2 AM and eases after a snack"
+      },
+      {
+        "key": "B",
+        "text": "Starts within minutes of eating and limits his meals"
+      },
+      {
+        "key": "C",
+        "text": "Comes on when he climbs stairs and stops when he rests"
+      },
+      {
+        "key": "D",
+        "text": "Follows fatty meals and spreads to the right shoulder blade"
+      },
+      {
+        "key": "E",
+        "text": "Is constant, goes through to the back and eases leaning forward"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Duodenal ulcer pain often comes 2 to 5 hours after meals or at night, when acid is secreted without food to buffer it, and improves with food or antacids. Symptoms overlap with other causes, so testing for Helicobacter pylori and a review of NSAID use are still needed.",
+    "distractorRationale": {
+      "B": "Pain soon after eating is more typical of a gastric ulcer.",
+      "C": "Exertional pain suggests angina.",
+      "D": "This pattern suggests biliary colic.",
+      "E": "This pattern suggests pancreatitis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "hp",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pud",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "peptic ulcer disease clinical manifestations and diagnosis",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-varix-001",
+    "stem": "A 55-year-old man is brought to the emergency department because of vomiting large amounts of blood. He is awake. Blood pressure is 92/58 mm Hg and pulse is 122/min. Resuscitation is started. Which of the following examination findings would most strongly suggest esophageal varices as the source?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Epigastric tenderness without guarding"
+      },
+      {
+        "key": "B",
+        "text": "Subcutaneous crepitus in the neck"
+      },
+      {
+        "key": "C",
+        "text": "Dark freckles on the lips and gums"
+      },
+      {
+        "key": "D",
+        "text": "Ascites with an enlarged spleen"
+      },
+      {
+        "key": "E",
+        "text": "Red patches on the nose and lips"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Ascites and splenomegaly are signs of portal hypertension. Spider angiomas, jaundice, palmar erythema and dilated abdominal wall veins also support cirrhosis. Recognizing likely variceal bleeding early matters, because octreotide and antibiotics are started before endoscopy.",
+    "distractorRationale": {
+      "A": "Epigastric tenderness is nonspecific and is more common with ulcer disease.",
+      "B": "Crepitus suggests esophageal perforation.",
+      "C": "These suggest Peutz-Jeghers syndrome, which causes intestinal polyps.",
+      "E": "Mucosal telangiectasias suggest hereditary hemorrhagic telangiectasia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-varices",
+    "taskCategoryId": "hp",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "varices",
+      "physical-exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of the management of patients with variceal bleeding",
+      "guidelineRefs": [
+        "Baveno VII 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-gib-002",
+    "stem": "A 61-year-old woman has had three black, sticky, foul-smelling stools since yesterday. She takes naproxen for back pain. Blood pressure is 118/70 mm Hg and pulse is 96/min after 1 L of crystalloid. Hemoglobin is 9.4 g/dL and BUN is 42 mg/dL. An IV proton pump inhibitor has been started. Which of the following is the most appropriate diagnostic study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Colonoscopy after bowel preparation"
+      },
+      {
+        "key": "B",
+        "text": "Upper gastrointestinal barium series"
+      },
+      {
+        "key": "C",
+        "text": "Upper endoscopy within 24 hours"
+      },
+      {
+        "key": "D",
+        "text": "Technetium-labeled red blood cell scan"
+      },
+      {
+        "key": "E",
+        "text": "Capsule endoscopy of the small bowel"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Melena, NSAID use and a raised BUN suggest bleeding from a peptic ulcer. After resuscitation, upper endoscopy within 24 hours finds the source, predicts the risk of rebleeding and allows treatment in the same session.",
+    "distractorRationale": {
+      "A": "Melena and a high BUN point to an upper source, so the upper tract is examined first.",
+      "B": "Barium does not allow treatment and obscures later endoscopy or angiography.",
+      "D": "A tagged scan localizes poorly and is considered only when other tests fail.",
+      "E": "Capsule endoscopy is for bleeding that upper and lower endoscopy cannot explain."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastrointestinal-bleeding",
+    "taskCategoryId": "dx-studies",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "endoscopy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults",
+      "guidelineRefs": [
+        "ACG guideline on upper gastrointestinal and ulcer bleeding 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-002",
+    "stem": "A 34-year-old woman has had mild epigastric discomfort for 2 months. She has no weight loss, vomiting, trouble swallowing or bleeding and takes no NSAIDs. She has taken omeprazole daily for 3 weeks. Examination and hemoglobin are normal. Which of the following is the most appropriate way to test for Helicobacter pylori?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stool antigen test today while she still takes omeprazole"
+      },
+      {
+        "key": "B",
+        "text": "Serum IgG antibody test now, with treatment if positive"
+      },
+      {
+        "key": "C",
+        "text": "Upper endoscopy with biopsy as soon as it can be scheduled"
+      },
+      {
+        "key": "D",
+        "text": "Urease test on gastric fluid collected by nasogastric tube"
+      },
+      {
+        "key": "E",
+        "text": "Stool antigen test 2 weeks after stopping omeprazole"
+      }
+    ],
+    "answer": "E",
+    "explanation": "For patients under 60 with dyspepsia and no alarm features, a noninvasive test for active infection is recommended: a urea breath test or stool antigen test. Proton pump inhibitors are stopped for 2 weeks, and antibiotics and bismuth for 4 weeks, before testing.",
+    "distractorRationale": {
+      "A": "Proton pump inhibitors reduce the number of bacteria and cause false-negative results.",
+      "B": "Antibodies stay positive after past infection, so serology does not show active infection.",
+      "C": "She is under 60 without alarm features, so a noninvasive test comes first.",
+      "D": "This is not a standard test for H. pylori."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "dx-studies",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pud",
+      "h-pylori"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "indications and diagnostic tests for Helicobacter pylori infection in adults",
+      "guidelineRefs": [
+        "ACG guideline on Helicobacter pylori 2024"
+      ]
+    }
+  },
+  {
+    "id": "w2-anemia-001",
+    "stem": "A 66-year-old man is found to have anemia during preoperative testing for a ventral hernia repair. He feels tired but has seen no blood in his stool. Hemoglobin is 9.1 g/dL, mean corpuscular volume is 72 µm³ and ferritin is 8 ng/mL. He has never had a colonoscopy. Which of the following is the most appropriate next step in evaluation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral iron, with surgery as planned"
+      },
+      {
+        "key": "B",
+        "text": "Bone marrow aspiration and biopsy"
+      },
+      {
+        "key": "C",
+        "text": "Hemoglobin electrophoresis"
+      },
+      {
+        "key": "D",
+        "text": "Fecal occult blood testing alone"
+      },
+      {
+        "key": "E",
+        "text": "Colonoscopy and upper endoscopy"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Iron deficiency anemia in a man or a postmenopausal woman is gastrointestinal blood loss until proven otherwise. Both upper and lower endoscopy are recommended, because colorectal and gastric cancers can bleed slowly without symptoms. Elective surgery should wait.",
+    "distractorRationale": {
+      "A": "Iron treats the deficiency but ignores the cause, which may be cancer.",
+      "B": "A very low ferritin already proves iron deficiency.",
+      "C": "Thalassemia does not cause a low ferritin.",
+      "D": "A negative stool test does not exclude a gastrointestinal source and would not change the plan."
+    },
+    "contentCategoryId": "heme",
+    "blueprintTopicId": "heme-anemia",
+    "taskCategoryId": "dx-studies",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "anemia",
+      "iron-deficiency",
+      "preop"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "causes and diagnosis of iron deficiency anemia in adults gastrointestinal evaluation",
+      "guidelineRefs": [
+        "AGA guideline on gastrointestinal evaluation of iron deficiency anemia 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-gib-003",
+    "stem": "A 76-year-old woman comes to the emergency department after passing large amounts of maroon blood and clots from the rectum twice this morning. She has no abdominal pain, fever or weight loss. Colonoscopy 4 years ago showed no polyps. Blood pressure is 112/66 mm Hg and pulse is 98/min. The abdomen is soft and nontender, and there are no hemorrhoids. Hemoglobin is 10.1 g/dL, BUN is 15 mg/dL and creatinine is 0.9 mg/dL. Which of the following is the most likely cause?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acute diverticulitis"
+      },
+      {
+        "key": "B",
+        "text": "Diverticular bleeding"
+      },
+      {
+        "key": "C",
+        "text": "Ischemic colitis"
+      },
+      {
+        "key": "D",
+        "text": "Colorectal cancer"
+      },
+      {
+        "key": "E",
+        "text": "Bleeding duodenal ulcer"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Painless, large-volume bleeding from the rectum in an older adult is most often from a colonic diverticulum, where an artery ruptures at the neck or dome. Most episodes stop on their own. Colonoscopy identifies the source and can treat it.",
+    "distractorRationale": {
+      "A": "Diverticulitis causes pain and fever and rarely bleeds heavily.",
+      "C": "Ischemic colitis causes crampy pain followed by smaller amounts of bloody stool.",
+      "D": "Cancer usually causes slow, occult bleeding and is less likely after a clear recent colonoscopy.",
+      "E": "A normal BUN and stable vital signs make a brisk upper bleed less likely."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastrointestinal-bleeding",
+    "taskCategoryId": "dx",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "diverticular"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "colonic diverticular bleeding",
+      "guidelineRefs": [
+        "ACG guideline on lower gastrointestinal bleeding 2023"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-003",
+    "stem": "A 62-year-old man with rheumatoid arthritis who takes ibuprofen and prednisone is brought to the emergency department because of sudden severe upper abdominal pain that began 3 hours ago and is now felt throughout the abdomen. He lies still and takes shallow breaths. Temperature is 37.9°C (100.2°F), pulse is 118/min and blood pressure is 104/62 mm Hg. The abdomen is rigid. Upright chest radiography shows a crescent of air under the right hemidiaphragm. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acute pancreatitis"
+      },
+      {
+        "key": "B",
+        "text": "Ruptured aortic aneurysm"
+      },
+      {
+        "key": "C",
+        "text": "Acute mesenteric ischemia"
+      },
+      {
+        "key": "D",
+        "text": "Perforated peptic ulcer"
+      },
+      {
+        "key": "E",
+        "text": "Acute cholecystitis"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Sudden pain, a rigid abdomen and free air in a patient taking an NSAID and a corticosteroid mean a perforated ulcer. He needs fluids, broad-spectrum antibiotics, an IV proton pump inhibitor, a nasogastric tube and urgent surgery. Steroids can also hide the signs of peritonitis.",
+    "distractorRationale": {
+      "A": "Pancreatitis does not cause free air under the diaphragm.",
+      "B": "Rupture causes back pain and shock without free air.",
+      "C": "Early ischemia causes severe pain with a soft abdomen.",
+      "E": "Cholecystitis causes localized right upper quadrant pain without free air."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "dx",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pud",
+      "perforation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of complications of peptic ulcer disease perforation",
+      "guidelineRefs": [
+        "WSES guidelines for perforated and bleeding peptic ulcer 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-mw-001",
+    "stem": "A 26-year-old woman comes to the emergency department after vomiting a small amount of bright red blood. She drank heavily last night and vomited food several times, with forceful retching, before the blood appeared. She has no chest or abdominal pain. Blood pressure is 122/76 mm Hg and pulse is 88/min. Examination is normal. Hemoglobin is 13.4 g/dL. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Esophageal rupture"
+      },
+      {
+        "key": "B",
+        "text": "Esophageal varices"
+      },
+      {
+        "key": "C",
+        "text": "Mallory-Weiss tear"
+      },
+      {
+        "key": "D",
+        "text": "Dieulafoy lesion"
+      },
+      {
+        "key": "E",
+        "text": "Erosive esophagitis"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A Mallory-Weiss tear is a mucosal tear near the gastroesophageal junction caused by retching. Blood appears after vomiting that at first was not bloody. Most tears stop bleeding and heal without treatment; endoscopic therapy is used for active bleeding.",
+    "distractorRationale": {
+      "A": "Boerhaave syndrome causes severe chest pain, fever and mediastinal air.",
+      "B": "Varices cause large-volume bleeding in patients with portal hypertension.",
+      "D": "This lesion causes sudden, heavy, painless bleeding without earlier retching.",
+      "E": "Esophagitis causes heartburn and slow bleeding, not bleeding after retching."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-mallory-weiss-tear",
+    "taskCategoryId": "dx",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "mallory-weiss"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Mallory-Weiss syndrome",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-gib-004",
+    "stem": "A 2-year-old boy is brought to the emergency department because of two large maroon stools today. He has had no pain, vomiting, fever or diarrhea and has been playing normally. Pulse is 138/min and blood pressure is 88/54 mm Hg. He is pale. The abdomen is soft and nontender, and there is no anal fissure. Hemoglobin is 7.9 g/dL. Which of the following is the most likely cause of the bleeding?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meckel diverticulum"
+      },
+      {
+        "key": "B",
+        "text": "Intussusception"
+      },
+      {
+        "key": "C",
+        "text": "Juvenile rectal polyp"
+      },
+      {
+        "key": "D",
+        "text": "Milk protein colitis"
+      },
+      {
+        "key": "E",
+        "text": "Infectious enterocolitis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Painless, large-volume rectal bleeding in a toddler suggests a Meckel diverticulum. Gastric tissue inside it secretes acid and ulcerates the nearby ileum. A technetium-99m pertechnetate (Meckel) scan finds the gastric tissue, and treatment is transfusion as needed and surgical resection.",
+    "distractorRationale": {
+      "B": "Intussusception causes episodes of severe pain and vomiting, with stool mixed with blood and mucus later.",
+      "C": "A juvenile polyp causes small amounts of bright red blood, rarely significant anemia.",
+      "D": "This affects young infants and causes small streaks of blood and mucus.",
+      "E": "Infection causes fever, cramping and diarrhea."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastrointestinal-bleeding",
+    "taskCategoryId": "dx",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "pediatric",
+      "meckel"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Meckel diverticulum",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-004",
+    "stem": "A 43-year-old man has finished 14 days of treatment for Helicobacter pylori after a duodenal ulcer. His pain is gone, and he asks if he can skip further testing. Which of the following is the most appropriate recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No more testing is needed, because his symptoms have completely resolved"
+      },
+      {
+        "key": "B",
+        "text": "Repeat the blood antibody test next week to confirm that he is cured"
+      },
+      {
+        "key": "C",
+        "text": "Take a second full course of the same antibiotics as a precaution"
+      },
+      {
+        "key": "D",
+        "text": "Have the stool antigen test on the last day of his antibiotic course"
+      },
+      {
+        "key": "E",
+        "text": "Test for cure with a breath or stool test at least 4 weeks after treatment"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Everyone treated for H. pylori should have a test of cure, because treatment failure is common and leads to recurrent ulcers and cancer risk. A urea breath test or stool antigen test is done at least 4 weeks after antibiotics and 2 weeks after stopping the proton pump inhibitor.",
+    "distractorRationale": {
+      "A": "Symptoms do not reliably show whether the infection has cleared.",
+      "B": "Antibodies can stay positive for years after successful treatment.",
+      "C": "Retreatment without proof of failure adds side effects and resistance.",
+      "D": "Testing during or just after treatment gives false-negative results."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "health-maint",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pud",
+      "h-pylori",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "treatment of Helicobacter pylori infection in adults confirm eradication",
+      "guidelineRefs": [
+        "ACG guideline on Helicobacter pylori 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-005",
+    "stem": "A 70-year-old woman recovers from a bleeding gastric ulcer caused by ibuprofen, which she took for knee osteoarthritis. H. pylori testing is negative. She has coronary artery disease. She asks how to treat her knee pain safely from now on. Which of the following is the most appropriate recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acetaminophen and topical diclofenac with exercise therapy"
+      },
+      {
+        "key": "B",
+        "text": "Ibuprofen again, but only at a lower dose with food"
+      },
+      {
+        "key": "C",
+        "text": "Ketorolac by mouth for flares, for up to 4 weeks"
+      },
+      {
+        "key": "D",
+        "text": "Celecoxib at full dose each day without other drugs"
+      },
+      {
+        "key": "E",
+        "text": "Prednisone daily, because it does not affect the stomach"
+      }
+    ],
+    "answer": "A",
+    "explanation": "After an NSAID ulcer with bleeding, the safest plan is to avoid oral NSAIDs. Acetaminophen, topical NSAIDs, exercise, weight loss and joint injections are options for knee osteoarthritis. Topical NSAIDs have very low blood levels.",
+    "distractorRationale": {
+      "B": "Food and lower doses do not prevent NSAID ulcers; rebleeding risk is high.",
+      "C": "Ketorolac has one of the highest ulcer risks and is limited to 5 days.",
+      "D": "COX-2 inhibitors raise cardiovascular risk, and she has coronary disease and no ulcer protection.",
+      "E": "Long-term steroids have serious harms and do not treat osteoarthritis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "health-maint",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pud",
+      "nsaids",
+      "prevention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "NSAIDs secondary prevention of gastroduodenal toxicity",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-006",
+    "stem": "A 54-year-old man has sudden severe epigastric pain and a rigid abdomen. Pulse is 114/min and blood pressure is 110/68 mm Hg. CT shows free air and fluid near the first part of the duodenum. He receives IV fluids, piperacillin-tazobactam, an IV proton pump inhibitor and a nasogastric tube. At laparoscopy there is a 6-mm perforation of the anterior duodenal bulb. Which of the following is the most appropriate surgical treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Truncal vagotomy with antrectomy"
+      },
+      {
+        "key": "B",
+        "text": "Pancreaticoduodenectomy"
+      },
+      {
+        "key": "C",
+        "text": "Total gastrectomy with reconstruction"
+      },
+      {
+        "key": "D",
+        "text": "Closure with an omental (Graham) patch"
+      },
+      {
+        "key": "E",
+        "text": "Drain placement without closure of the hole"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Small perforated duodenal ulcers are repaired with a tongue of omentum sutured over the hole, along with washout of the abdomen. Afterward he needs a proton pump inhibitor, H. pylori testing and treatment, and no NSAIDs. A perforated gastric ulcer would also be biopsied.",
+    "distractorRationale": {
+      "A": "Acid-reducing operations are rarely needed now that proton pump inhibitors and H. pylori treatment exist.",
+      "B": "The Whipple procedure is for tumors and some severe injuries, not a small ulcer perforation.",
+      "C": "A major resection is not indicated for a small duodenal perforation.",
+      "E": "Drainage alone leaves an ongoing leak."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "clin-int",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pud",
+      "perforation",
+      "surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "surgical management of peptic ulcer disease perforation omental patch",
+      "guidelineRefs": [
+        "WSES guidelines for perforated and bleeding peptic ulcer 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-gib-005",
+    "stem": "A 67-year-old man is brought to the emergency department after vomiting blood. He is pale but talking. Blood pressure is 86/52 mm Hg and pulse is 130/min. He has one 22-gauge IV line in his hand. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Send him to the endoscopy suite for immediate upper endoscopy"
+      },
+      {
+        "key": "B",
+        "text": "Place two large-bore IV lines and start resuscitation"
+      },
+      {
+        "key": "C",
+        "text": "Insert a nasogastric tube and lavage the stomach with iced saline"
+      },
+      {
+        "key": "D",
+        "text": "Order CT of the abdomen with oral contrast to find the source"
+      },
+      {
+        "key": "E",
+        "text": "Wait for the hemoglobin result before giving fluids or blood"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Resuscitation comes first in a bleeding patient. Short, wide peripheral lines (18 gauge or larger) allow rapid fluid and blood. Blood is sent for type and crossmatch, and massive transfusion is started if needed. Endoscopy follows once he is more stable.",
+    "distractorRationale": {
+      "A": "Endoscopy comes after resuscitation; sedating a patient in shock is dangerous.",
+      "C": "Iced lavage does not stop bleeding and causes hypothermia.",
+      "D": "Leaving for CT before resuscitation is unsafe, and oral contrast hides bleeding.",
+      "E": "The first hemoglobin can be normal in acute bleeding; treat the shock now."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastrointestinal-bleeding",
+    "taskCategoryId": "clin-int",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "shock",
+      "resuscitation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults initial resuscitation",
+      "guidelineRefs": [
+        "ACG guideline on upper gastrointestinal and ulcer bleeding 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-gib-006",
+    "stem": "A 78-year-old woman with severe COPD has a bleeding posterior duodenal ulcer. Endoscopic treatment with epinephrine and clips stopped the bleeding yesterday. Today she vomits blood again. A second endoscopy cannot control the bleeding. Blood pressure is 100/60 mm Hg with transfusion running. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A third attempt at endoscopic clipping tomorrow"
+      },
+      {
+        "key": "B",
+        "text": "Higher-dose IV proton pump inhibitor alone"
+      },
+      {
+        "key": "C",
+        "text": "Transcatheter arterial embolization"
+      },
+      {
+        "key": "D",
+        "text": "Placement of a transjugular portosystemic shunt"
+      },
+      {
+        "key": "E",
+        "text": "Oral sucralfate every 6 hours for the next 2 weeks"
+      }
+    ],
+    "answer": "C",
+    "explanation": "When two endoscopic attempts fail, the next step is embolization of the gastroduodenal artery or surgery. Embolization is favored in older, high-risk patients where interventional radiology is available. Surgery is used if embolization fails or is unavailable, or if she becomes too unstable.",
+    "distractorRationale": {
+      "A": "Two attempts have failed, and she is actively bleeding now.",
+      "B": "Acid suppression does not stop active arterial bleeding.",
+      "D": "TIPS treats variceal bleeding from portal hypertension.",
+      "E": "Sucralfate does not treat active bleeding."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastrointestinal-bleeding",
+    "taskCategoryId": "clin-int",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "embolization"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of the treatment of bleeding peptic ulcers rebleeding embolization",
+      "guidelineRefs": [
+        "ACG guideline on upper gastrointestinal and ulcer bleeding 2021",
+        "WSES guidelines for perforated and bleeding peptic ulcer 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-varix-002",
+    "stem": "A 51-year-old woman with alcohol-related cirrhosis and ascites is brought to the emergency department because of vomiting blood for 1 hour. Blood pressure is 94/60 mm Hg and pulse is 116/min. She is being resuscitated, and endoscopy is planned within 12 hours. She has no drug allergies. Which of the following is the most appropriate pharmacotherapy to start now?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Propranolol and spironolactone"
+      },
+      {
+        "key": "B",
+        "text": "Metoclopramide and sucralfate"
+      },
+      {
+        "key": "C",
+        "text": "Tranexamic acid and famotidine"
+      },
+      {
+        "key": "D",
+        "text": "Octreotide and ceftriaxone"
+      },
+      {
+        "key": "E",
+        "text": "Nitroglycerin and furosemide"
+      }
+    ],
+    "answer": "D",
+    "explanation": "In suspected variceal bleeding, a vasoactive drug such as octreotide lowers portal blood flow, and ceftriaxone lowers infection, rebleeding and mortality. Both start before endoscopy, which then allows band ligation. Transfusion is restrictive, to a hemoglobin of about 7 to 8 g/dL.",
+    "distractorRationale": {
+      "A": "Beta-blockers and diuretics worsen hypotension during active bleeding; they are used later.",
+      "B": "Neither drug lowers portal pressure or prevents infection.",
+      "C": "Tranexamic acid showed no benefit in gastrointestinal bleeding and raised clotting risk, and acid suppression does not treat varices.",
+      "E": "Both lower blood pressure and are dangerous in a patient in shock."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-varices",
+    "taskCategoryId": "pharm",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "varices",
+      "cirrhosis",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of the management of patients with variceal bleeding octreotide antibiotics",
+      "guidelineRefs": [
+        "Baveno VII 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-varix-003",
+    "stem": "A 58-year-old man with compensated cirrhosis has large esophageal varices on screening endoscopy. They have never bled. Blood pressure is 128/78 mm Hg and pulse is 76/min. He has no asthma, heart block or ascites. Which of the following is the most appropriate medication to lower his risk of a first variceal bleed?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Metoprolol"
+      },
+      {
+        "key": "B",
+        "text": "Amlodipine"
+      },
+      {
+        "key": "C",
+        "text": "Pantoprazole"
+      },
+      {
+        "key": "D",
+        "text": "Octreotide"
+      },
+      {
+        "key": "E",
+        "text": "Carvedilol"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Nonselective beta-blockers lower portal pressure by reducing cardiac output and narrowing splanchnic vessels. Carvedilol also blocks alpha-1 receptors, which lowers resistance in the liver, and is preferred in compensated cirrhosis. Endoscopic band ligation is the alternative if beta-blockers cannot be used.",
+    "distractorRationale": {
+      "A": "Metoprolol blocks mainly beta-1 receptors and does not narrow splanchnic vessels enough.",
+      "B": "Calcium channel blockers do not lower portal pressure.",
+      "C": "Acid suppression does not prevent variceal bleeding and may increase infections in cirrhosis.",
+      "D": "Octreotide is given by injection or infusion for acute bleeding, not long-term prevention."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-varices",
+    "taskCategoryId": "pharm",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "varices",
+      "cirrhosis",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "primary prevention of bleeding from esophageal varices in patients with cirrhosis",
+      "guidelineRefs": [
+        "Baveno VII 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-007",
+    "stem": "A 40-year-old woman has a duodenal ulcer. Biopsies show Helicobacter pylori; susceptibility testing is not available. She has never been treated for it. She has no drug allergies, and a pregnancy test is negative. Which of the following is the most appropriate first-line regimen?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Omeprazole, clarithromycin and amoxicillin for 7 days"
+      },
+      {
+        "key": "B",
+        "text": "Famotidine, amoxicillin and nitrofurantoin for 14 days"
+      },
+      {
+        "key": "C",
+        "text": "Omeprazole, bismuth, tetracycline and metronidazole for 14 days"
+      },
+      {
+        "key": "D",
+        "text": "Omeprazole alone for 8 weeks, then a repeat biopsy"
+      },
+      {
+        "key": "E",
+        "text": "Bismuth subsalicylate and loperamide for 14 days"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Bismuth quadruple therapy for 14 days is the recommended first-line treatment when susceptibility is unknown, because clarithromycin resistance has made older triple therapy unreliable. She should avoid alcohol while taking metronidazole and have a test of cure afterward.",
+    "distractorRationale": {
+      "A": "Clarithromycin resistance is common in the US, so this regimen should not be used without susceptibility results.",
+      "B": "Nitrofurantoin is not used for H. pylori, and an H2 blocker is not strong enough.",
+      "D": "Acid suppression alone heals the ulcer but does not clear the infection.",
+      "E": "This treats diarrhea, not H. pylori."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "pharm",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pud",
+      "h-pylori",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "treatment of Helicobacter pylori infection in adults initial regimen",
+      "guidelineRefs": [
+        "ACG guideline on Helicobacter pylori 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-gib-007",
+    "stem": "A 74-year-old man who takes warfarin for atrial fibrillation is brought to the emergency department because of heavy bleeding from the rectum. Blood pressure is 78/46 mm Hg and pulse is 134/min. INR is 5.8. He is receiving red blood cells. Which of the following is the most appropriate way to reverse his anticoagulation now?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Four-factor prothrombin complex concentrate and IV vitamin K"
+      },
+      {
+        "key": "B",
+        "text": "Oral vitamin K, with a repeat INR measured tomorrow"
+      },
+      {
+        "key": "C",
+        "text": "IV protamine sulfate followed by a platelet transfusion"
+      },
+      {
+        "key": "D",
+        "text": "IV idarucizumab followed by fresh frozen plasma"
+      },
+      {
+        "key": "E",
+        "text": "Stopping warfarin and observing without any reversal"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Four-factor prothrombin complex concentrate replaces factors II, VII, IX and X within minutes and in a small volume. IV vitamin K, given slowly, keeps the INR down as the concentrate wears off. Plasma is a slower, larger-volume alternative when the concentrate is not available.",
+    "distractorRationale": {
+      "B": "Oral vitamin K takes about a day to work, too slow for life-threatening bleeding.",
+      "C": "Protamine reverses heparin, not warfarin.",
+      "D": "Idarucizumab reverses dabigatran only.",
+      "E": "He has life-threatening bleeding and needs immediate reversal."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastrointestinal-bleeding",
+    "taskCategoryId": "pharm",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "anticoagulation",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of warfarin-associated bleeding or supratherapeutic INR",
+      "guidelineRefs": [
+        "ACG-CAG guideline on anticoagulants and antiplatelets in GI bleeding 2022"
+      ],
+      "highRisk": true,
+      "notes": "The 2022 ACG-CAG guideline suggests against routine vitamin K in GI bleeding; other guidelines (ACC) give it with PCC for life-threatening bleeding. Reviewer to confirm the preferred wording."
+    }
+  },
+  {
+    "id": "w2-pud-008",
+    "stem": "A 59-year-old man has upper endoscopy for melena. It shows a duodenal ulcer with a visible vessel, which is treated with epinephrine injection and clips. He is hemodynamically stable. Which of the following is the most appropriate pharmacotherapy for the next 3 days?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral famotidine at bedtime"
+      },
+      {
+        "key": "B",
+        "text": "High-dose proton pump inhibitor"
+      },
+      {
+        "key": "C",
+        "text": "Octreotide by continuous infusion"
+      },
+      {
+        "key": "D",
+        "text": "Sucralfate before each meal"
+      },
+      {
+        "key": "E",
+        "text": "Misoprostol four times daily"
+      }
+    ],
+    "answer": "B",
+    "explanation": "After endoscopic treatment of a high-risk ulcer, high-dose proton pump inhibitor therapy for 3 days, continuous or intermittent, raises gastric pH and keeps the clot stable. This is when rebleeding risk is highest. Twice-daily therapy then continues to 2 weeks, followed by once-daily dosing.",
+    "distractorRationale": {
+      "A": "H2 blockers suppress acid less than needed to keep the clot stable.",
+      "C": "Octreotide is for variceal bleeding, not routine use after ulcer treatment.",
+      "D": "Sucralfate does not prevent early ulcer rebleeding.",
+      "E": "Misoprostol helps prevent NSAID ulcers but does not treat a bleeding ulcer."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "pharm",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pud",
+      "gi-bleeding",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of the treatment of bleeding peptic ulcers proton pump inhibitor",
+      "guidelineRefs": [
+        "ACG guideline on upper gastrointestinal and ulcer bleeding 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-009",
+    "stem": "A 15-year-old girl has had epigastric pain for 3 weeks. She has taken naproxen several times a week for a year for sports injuries. Upper endoscopy shows a 5-mm duodenal ulcer with a clean base. Biopsies are negative for Helicobacter pylori. Naproxen is stopped. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Omeprazole"
+      },
+      {
+        "key": "B",
+        "text": "Bismuth quadruple therapy"
+      },
+      {
+        "key": "C",
+        "text": "Misoprostol"
+      },
+      {
+        "key": "D",
+        "text": "Prednisone"
+      },
+      {
+        "key": "E",
+        "text": "Metoclopramide"
+      }
+    ],
+    "answer": "A",
+    "explanation": "An NSAID ulcer heals when the drug is stopped and acid is suppressed. A proton pump inhibitor for about 4 to 8 weeks is the most effective treatment at any age. She should use acetaminophen instead and avoid NSAIDs.",
+    "distractorRationale": {
+      "B": "Biopsies show no H. pylori, so eradication therapy is not indicated.",
+      "C": "Misoprostol can prevent NSAID ulcers but causes cramps and diarrhea and is dangerous in pregnancy.",
+      "D": "Steroids do not heal ulcers and may delay healing.",
+      "E": "A prokinetic drug does not heal ulcers and can cause movement disorders."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "pharm",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": false,
+    "tags": [
+      "pud",
+      "pediatric",
+      "nsaids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "peptic ulcer disease in children management"
+    }
+  },
+  {
+    "id": "w2-gib-008",
+    "stem": "A 64-year-old woman has had black, tarry stools for 1 day. Hemoglobin is 9.8 g/dL, BUN is 48 mg/dL and serum creatinine is 1.0 mg/dL. A year ago, BUN was 14 mg/dL and creatinine was 1.0 mg/dL. Which of the following best explains the rise in BUN?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acute tubular necrosis caused by the loss of red blood cells"
+      },
+      {
+        "key": "B",
+        "text": "Reduced urea production by a liver that is short of oxygen"
+      },
+      {
+        "key": "C",
+        "text": "Back-diffusion of urea from an obstructed urinary bladder"
+      },
+      {
+        "key": "D",
+        "text": "Release of urea from red blood cells destroyed in the spleen"
+      },
+      {
+        "key": "E",
+        "text": "Digestion and absorption of blood proteins in the small bowel"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Blood in the upper tract is digested like a protein meal. The liver turns the absorbed amino acids into urea, which raises BUN more than creatinine. Reduced kidney blood flow from volume loss adds to the effect. A BUN-to-creatinine ratio above 30 supports an upper source.",
+    "distractorRationale": {
+      "A": "Tubular necrosis would raise creatinine as well.",
+      "B": "Less urea production would lower BUN.",
+      "C": "Obstruction raises creatinine too and is not suggested here.",
+      "D": "Hemolysis raises bilirubin and LDH, not BUN."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastrointestinal-bleeding",
+    "taskCategoryId": "sci",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "gi-bleeding",
+      "physiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults BUN creatinine ratio",
+      "guidelineRefs": [
+        "ACG guideline on upper gastrointestinal and ulcer bleeding 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-pud-010",
+    "stem": "A 66-year-old man with a long history of NSAID use has massive hematemesis. Emergency endoscopy shows a deep ulcer in the posterior wall of the duodenal bulb with pulsatile bleeding. Erosion into which of the following arteries is the most likely cause?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Left gastric artery"
+      },
+      {
+        "key": "B",
+        "text": "Splenic artery"
+      },
+      {
+        "key": "C",
+        "text": "Right colic artery"
+      },
+      {
+        "key": "D",
+        "text": "Gastroduodenal artery"
+      },
+      {
+        "key": "E",
+        "text": "Inferior mesenteric artery"
+      }
+    ],
+    "answer": "D",
+    "explanation": "The gastroduodenal artery passes directly behind the first part of the duodenum. Posterior ulcers erode into it and bleed heavily; anterior ulcers more often perforate into the peritoneal cavity. This anatomy guides embolization and surgery.",
+    "distractorRationale": {
+      "A": "The left gastric artery runs along the lesser curve and bleeds with gastric ulcers there.",
+      "B": "The splenic artery runs behind the stomach along the pancreas and is involved in posterior gastric ulcers.",
+      "C": "This artery supplies the ascending colon and is not near the duodenal bulb.",
+      "E": "This artery supplies the left colon and rectum."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-peptic-ulcer-disease",
+    "taskCategoryId": "sci",
+    "topicId": "peptic-ulcer-disease",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pud",
+      "anatomy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of the treatment of bleeding peptic ulcers gastroduodenal artery anatomy",
+      "guidelineRefs": [
+        "WSES guidelines for perforated and bleeding peptic ulcer 2020"
+      ]
+    }
+  },
+  {
+    "id": "w2-gib-prof-001",
+    "stem": "A 48-year-old woman is admitted with a bleeding ulcer. Hemoglobin is 6.1 g/dL and pulse is 112/min. She is a Jehovah's Witness. She is alert, understands that she could die without a transfusion, and calmly refuses red blood cells. She accepts IV iron, medications and endoscopy. Her husband asks the team to transfuse her anyway. Which of the following is the most appropriate response?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Transfuse her, because her husband has given his consent"
+      },
+      {
+        "key": "B",
+        "text": "Respect her refusal and use the treatments she accepts"
+      },
+      {
+        "key": "C",
+        "text": "Transfuse her once she becomes too drowsy to object"
+      },
+      {
+        "key": "D",
+        "text": "Ask a judge for an order to transfuse her over her refusal"
+      },
+      {
+        "key": "E",
+        "text": "Tell her that no other care will be given unless she agrees"
+      }
+    ],
+    "answer": "B",
+    "explanation": "An adult with capacity may refuse any treatment, even a lifesaving one. The team should speak with her privately to make sure the choice is her own, ask which blood products she accepts, record the refusal and give every acceptable treatment, including early endoscopy.",
+    "distractorRationale": {
+      "A": "A spouse cannot overrule a patient who has capacity.",
+      "C": "Her informed refusal still applies after she loses capacity.",
+      "D": "Courts uphold the right of adults with capacity to refuse treatment.",
+      "E": "Threatening to withdraw care is coercive and unethical."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-legal-medical-ethics",
+    "topicId": "gi-bleeding",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ethics",
+      "autonomy",
+      "transfusion"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to the patient who declines blood transfusion",
+      "highRisk": true
+    }
+  }
+]

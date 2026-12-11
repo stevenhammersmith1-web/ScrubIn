@@ -649,7 +649,7 @@
       },
       {
         "key": "B",
-        "text": "Surgery to cut the adhesions is needed before he can travel again"
+        "text": "Surgery to cut the adhesions is needed before he can safely travel again"
       },
       {
         "key": "C",
@@ -768,7 +768,7 @@
       },
       {
         "key": "E",
-        "text": "Total pancreatectomy with islet transplantation"
+        "text": "Total pancreatectomy with islet cell transplantation"
       }
     ],
     "answer": "B",
@@ -873,7 +873,7 @@
       },
       {
         "key": "D",
-        "text": "Discharge home with clear liquids by mouth"
+        "text": "Discharge home with clear liquids and a visit tomorrow"
       },
       {
         "key": "E",
@@ -920,7 +920,7 @@
       },
       {
         "key": "C",
-        "text": "Fluid restriction to prevent pancreatic edema from worsening"
+        "text": "Strict fluid restriction to prevent pancreatic edema from worsening"
       },
       {
         "key": "D",
@@ -984,7 +984,7 @@
       },
       {
         "key": "E",
-        "text": "Subcutaneous octreotide"
+        "text": "Subcutaneous octreotide injections"
       }
     ],
     "answer": "D",
@@ -1077,7 +1077,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Loperamide by nasogastric tube"
+        "text": "Loperamide by nasogastric tube every 6 hours"
       },
       {
         "key": "B",

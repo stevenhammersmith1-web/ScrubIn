@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "w2-hern-001",
+    "stem": "A 72-year-old woman comes to the clinic because of a small lump in her right groin for 3 months. It is larger when she stands and disappears when she lies down. Which of the following examination findings would best support a femoral rather than an inguinal hernia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The bulge lies above the inguinal ligament and medial to the pubic tubercle"
+      },
+      {
+        "key": "B",
+        "text": "The bulge extends down along the round ligament into the labium majus"
+      },
+      {
+        "key": "C",
+        "text": "The bulge lies below the inguinal ligament and lateral to the pubic tubercle"
+      },
+      {
+        "key": "D",
+        "text": "The bulge lies at the outer edge of the rectus muscle below the umbilicus"
+      },
+      {
+        "key": "E",
+        "text": "The bulge lies in the midline between the umbilicus and the pubic symphysis"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A femoral hernia passes through the femoral ring, medial to the femoral vein, and appears below the inguinal ligament, lateral and inferior to the pubic tubercle. The distinction matters because the tight ring makes strangulation common, so femoral hernias are repaired even without symptoms.",
+    "distractorRationale": {
+      "A": "This position is typical of an inguinal hernia at the external ring.",
+      "B": "An indirect inguinal hernia follows the canal into the labium.",
+      "D": "This is the location of a Spigelian hernia.",
+      "E": "A midline bulge suggests a ventral or incisional hernia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "hp",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "femoral-hernia",
+      "physical-exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults",
+      "guidelineRefs": [
+        "HerniaSurge international guidelines for groin hernia management 2018"
+      ]
+    }
+  },
+  {
+    "id": "w2-hern-002",
+    "stem": "A 59-year-old man has a bulge in the upper part of a midline scar from an open colectomy 18 months ago. The bulge is soft and reducible. Which of the following features of his history most likely contributed to this problem?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Use of acetaminophen for pain in the first week"
+      },
+      {
+        "key": "B",
+        "text": "Walking in the hallway on the first day after surgery"
+      },
+      {
+        "key": "C",
+        "text": "A regular diet started on the second postoperative day"
+      },
+      {
+        "key": "D",
+        "text": "A wound infection 1 week after the operation"
+      },
+      {
+        "key": "E",
+        "text": "Compression devices on the legs during the operation"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Surgical site infection is one of the strongest risk factors for an incisional hernia because it weakens the healing fascia. Other risks are obesity, smoking, diabetes, malnutrition, corticosteroids, emergency surgery and poor closure technique.",
+    "distractorRationale": {
+      "A": "Acetaminophen does not impair wound healing.",
+      "B": "Early walking is safe and does not cause hernias.",
+      "C": "Early feeding does not affect fascial healing.",
+      "E": "These prevent clots and have no effect on the abdominal wall."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "hp",
+    "topicId": "abdominal-wall-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "incisional",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of abdominal wall hernias in adults incisional hernia risk factors"
+    }
+  },
+  {
+    "id": "w2-hern-003",
+    "stem": "A 33-year-old woman is worried about a hernia. She delivered twins 5 months ago and notices a long ridge down the middle of her abdomen when she sits up. She has no pain. Which of the following examination findings would best distinguish a true ventral hernia from diastasis recti?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A defect with a firm edge felt in the linea alba"
+      },
+      {
+        "key": "B",
+        "text": "A midline ridge that appears when she lifts her head"
+      },
+      {
+        "key": "C",
+        "text": "A gap wider than 2 cm between the rectus muscles"
+      },
+      {
+        "key": "D",
+        "text": "Silvery stretch marks on both sides of the umbilicus"
+      },
+      {
+        "key": "E",
+        "text": "Loose skin that folds over when she bends forward"
+      }
+    ],
+    "answer": "A",
+    "explanation": "In diastasis recti the linea alba is stretched and thin but intact, so nothing can be trapped and there is no strangulation risk. A hernia has a hole in the fascia with an edge that the examiner can feel. Diastasis is treated with exercise, and surgery is optional.",
+    "distractorRationale": {
+      "B": "This is the typical finding of diastasis recti.",
+      "C": "A wide gap with intact fascia defines diastasis recti.",
+      "D": "Stretch marks reflect skin stretching and do not diagnose a hernia.",
+      "E": "Loose skin is common after pregnancy and does not indicate a hernia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "hp",
+    "topicId": "abdominal-wall-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "diastasis-recti",
+      "physical-exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "rectus abdominis diastasis",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hydro-001",
+    "stem": "A 5-month-old boy has had swelling of the right side of the scrotum since birth. His parents say the size changes little during the day. He is feeding well and is comfortable. The swelling is smooth, soft and nontender. Which of the following findings would best support a hydrocele rather than an inguinal hernia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The swelling extends up through the external inguinal ring"
+      },
+      {
+        "key": "B",
+        "text": "A normal spermatic cord can be felt above the swelling"
+      },
+      {
+        "key": "C",
+        "text": "The swelling gurgles and shrinks when gently pressed"
+      },
+      {
+        "key": "D",
+        "text": "The swelling appears suddenly whenever he cries hard"
+      },
+      {
+        "key": "E",
+        "text": "The swelling is firm, red and painful when touched"
+      }
+    ],
+    "answer": "B",
+    "explanation": "If the examiner can get above a scrotal swelling and feel a normal cord, the swelling arises in the scrotum, as a hydrocele does. Hydroceles also transilluminate, but an infant's bowel can too, so that sign is not reliable alone. Most simple hydroceles in infants resolve by age 1 to 2 years.",
+    "distractorRationale": {
+      "A": "Swelling that continues into the inguinal canal suggests a hernia.",
+      "C": "Gurgling with reduction means that bowel is in the sac.",
+      "D": "Sudden appearance with straining suggests a hernia.",
+      "E": "These signs suggest incarceration, torsion or infection."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-hydrocele-varicocele",
+    "taskCategoryId": "hp",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "hydrocele",
+      "pediatric",
+      "physical-exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "causes of painless scrotal swelling in children and adolescents hydrocele"
+    }
+  },
+  {
+    "id": "w2-hern-004",
+    "stem": "A 38-year-old man has had aching in his right groin for 2 months, worse after lifting at work. He thinks he has felt a bulge twice. Examination while standing and straining shows mild tenderness over the inguinal canal but no definite bulge. The hips and testes are normal. Which of the following is the most appropriate initial imaging study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Plain radiographs of the pelvis and both hip joints"
+      },
+      {
+        "key": "B",
+        "text": "Upper gastrointestinal series with small bowel follow-through"
+      },
+      {
+        "key": "C",
+        "text": "Diagnostic laparoscopy under general anesthesia"
+      },
+      {
+        "key": "D",
+        "text": "CT angiography of the abdominal aorta and iliac arteries"
+      },
+      {
+        "key": "E",
+        "text": "Groin ultrasonography during a Valsalva maneuver"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Most groin hernias are diagnosed by examination alone. When the history suggests a hernia but the examination is uncertain, dynamic ultrasonography is the usual first study. MRI or CT may follow if ultrasound is negative and symptoms continue.",
+    "distractorRationale": {
+      "A": "Plain films do not show groin hernias, and his hips are normal.",
+      "B": "This study does not evaluate the groin.",
+      "C": "An operation is not the first test for an uncertain groin examination.",
+      "D": "Nothing suggests arterial disease."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "dx-studies",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults imaging",
+      "guidelineRefs": [
+        "HerniaSurge international guidelines for groin hernia management 2018"
+      ]
+    }
+  },
+  {
+    "id": "w2-hern-005",
+    "stem": "A 54-year-old woman with a BMI of 47 kg/m² has 12 hours of crampy abdominal pain and vomiting. She had an open hysterectomy 7 years ago. Temperature is 37.3°C (99.1°F), pulse is 104/min and blood pressure is 138/84 mm Hg. The abdomen is tender around the lower midline scar, but no mass can be felt through the thick abdominal wall. Which of the following is the most appropriate next diagnostic study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Upper endoscopy with biopsies of the duodenum"
+      },
+      {
+        "key": "B",
+        "text": "Abdominal radiographs repeated every 12 hours"
+      },
+      {
+        "key": "C",
+        "text": "Ultrasonography of the right upper quadrant"
+      },
+      {
+        "key": "D",
+        "text": "Hydrogen breath testing after a lactulose load"
+      },
+      {
+        "key": "E",
+        "text": "CT of the abdomen and pelvis with IV contrast"
+      }
+    ],
+    "answer": "E",
+    "explanation": "An incisional hernia can be impossible to feel in a patient with obesity. CT shows the fascial defect, its contents, any obstruction and signs of ischemia, and it helps plan surgery.",
+    "distractorRationale": {
+      "A": "Endoscopy does not evaluate the abdominal wall or small bowel obstruction.",
+      "B": "Serial plain films would delay the diagnosis of an incarcerated hernia.",
+      "C": "Her pain is around the lower scar and suggests bowel obstruction, not gallstones.",
+      "D": "Breath testing is for suspected bacterial overgrowth in a stable outpatient."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "dx-studies",
+    "topicId": "abdominal-wall-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "imaging",
+      "obesity"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features diagnosis of abdominal wall hernias in adults CT",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-006",
+    "stem": "An 84-year-old woman has had crampy abdominal pain and vomiting for 1 day. She has not had abdominal surgery. Temperature is 37.4°C (99.3°F) and pulse is 106/min. The abdomen is distended. There is a firm, tender, irreducible 3-cm mass in the upper medial thigh, just below the inguinal ligament. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Incarcerated inguinal hernia"
+      },
+      {
+        "key": "B",
+        "text": "Incarcerated femoral hernia"
+      },
+      {
+        "key": "C",
+        "text": "Reactive inguinal lymphadenitis"
+      },
+      {
+        "key": "D",
+        "text": "Femoral artery pseudoaneurysm"
+      },
+      {
+        "key": "E",
+        "text": "Saphenous varix of the groin"
+      }
+    ],
+    "answer": "B",
+    "explanation": "An older woman with a small bowel obstruction, no earlier surgery and a tender mass below the inguinal ligament has an incarcerated femoral hernia. The femoral ring is narrow and rigid, so the risk of strangulation is high. She needs resuscitation and urgent surgery.",
+    "distractorRationale": {
+      "A": "An inguinal hernia lies above the inguinal ligament.",
+      "C": "Enlarged nodes do not cause bowel obstruction.",
+      "D": "A pseudoaneurysm is pulsatile and usually follows arterial puncture.",
+      "E": "A varix is soft, disappears when lying down and does not obstruct the bowel."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "dx",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "femoral-hernia",
+      "sbo"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults",
+      "guidelineRefs": [
+        "HerniaSurge international guidelines for groin hernia management 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-007",
+    "stem": "A 67-year-old man has had a painful lump in his left groin for 18 hours. He has passed gas and stool today and has not vomited. Temperature is 38.2°C (100.8°F) and pulse is 102/min. There is a tense, very tender, irreducible mass above the inguinal ligament with redness of the skin over it. The abdomen is not distended. CT shows a knuckle of one side of the bowel wall trapped in the hernia sac. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Strangulated Richter hernia"
+      },
+      {
+        "key": "B",
+        "text": "Reducible direct hernia"
+      },
+      {
+        "key": "C",
+        "text": "Uncomplicated sliding hernia"
+      },
+      {
+        "key": "D",
+        "text": "Inguinal lymph node abscess"
+      },
+      {
+        "key": "E",
+        "text": "Torsion of an undescended testis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "In a Richter hernia only part of the bowel wall is trapped. The bowel can strangulate and perforate while gas and stool still pass, which delays the diagnosis. Fever, skin redness and severe tenderness call for emergency surgery.",
+    "distractorRationale": {
+      "B": "This hernia cannot be reduced and shows signs of ischemia.",
+      "C": "A sliding hernia has an organ as part of the sac wall; redness and fever show a complication.",
+      "D": "CT shows bowel wall in the sac, not a suppurating node.",
+      "E": "CT shows bowel, and torsion does not trap the bowel wall."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "dx",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "strangulation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of abdominal wall and groin hernias Richter hernia",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-008",
+    "stem": "An 87-year-old woman who weighs 39 kg has 2 days of vomiting and abdominal distension. She has had four brief episodes of similar symptoms this year. She has never had surgery. Pain shoots down the inner side of her right thigh when the hip is extended and rotated inward. No groin mass is felt. Radiographs show a small bowel obstruction. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Spigelian hernia"
+      },
+      {
+        "key": "B",
+        "text": "Hip osteoarthritis"
+      },
+      {
+        "key": "C",
+        "text": "Direct inguinal hernia"
+      },
+      {
+        "key": "D",
+        "text": "Obturator hernia"
+      },
+      {
+        "key": "E",
+        "text": "Lumbar radiculopathy"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Obturator hernias occur mainly in thin, older women. Bowel in the obturator canal presses on the obturator nerve and causes inner thigh pain with hip movement (the Howship-Romberg sign). A mass is rarely felt, so CT makes the diagnosis and surgery is urgent.",
+    "distractorRationale": {
+      "A": "A Spigelian hernia lies beside the rectus muscle and does not cause inner thigh pain.",
+      "B": "Hip disease does not cause a bowel obstruction.",
+      "C": "A direct hernia causes a visible groin bulge and rarely obstructs.",
+      "E": "Nerve root pain does not explain vomiting and bowel obstruction."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "dx",
+    "topicId": "abdominal-wall-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "obturator",
+      "sbo"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of abdominal wall and pelvic hernias obturator hernia",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-varico-001",
+    "stem": "A 16-year-old boy is referred for a possible inguinal hernia because of a painless fullness above his left testis noted during a sports physical. While he stands, a soft, irregular mass that feels like a bag of worms is palpated along the left spermatic cord. It becomes larger when he strains and disappears when he lies down. Both testes are the same size and nontender. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Spermatocele"
+      },
+      {
+        "key": "B",
+        "text": "Indirect inguinal hernia"
+      },
+      {
+        "key": "C",
+        "text": "Varicocele"
+      },
+      {
+        "key": "D",
+        "text": "Communicating hydrocele"
+      },
+      {
+        "key": "E",
+        "text": "Testicular germ cell tumor"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A varicocele is a dilated pampiniform plexus. It is more common on the left because the left gonadal vein joins the left renal vein at a right angle. A right-sided varicocele, or one that does not drain when lying down, needs imaging for a retroperitoneal mass.",
+    "distractorRationale": {
+      "A": "A spermatocele is a smooth, round cyst at the top of the testis that does not change with position.",
+      "B": "A hernia feels like a smooth bulge through the external ring and may contain gurgling bowel.",
+      "D": "A hydrocele is a smooth fluid collection that transilluminates.",
+      "E": "A tumor is a firm mass within the testis itself."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-hydrocele-varicocele",
+    "taskCategoryId": "dx",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "varicocele",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "causes of painless scrotal swelling in children and adolescents varicocele"
+    }
+  },
+  {
+    "id": "w2-hern-009",
+    "stem": "A 2-month-old boy who was born at 33 weeks' gestation is brought to the emergency department because of 5 hours of crying and two episodes of green vomiting. Temperature is 37.2°C (99.0°F) and pulse is 172/min. There is a firm, tender swelling in the right groin that extends into the scrotum and does not go back with gentle pressure. The overlying skin is normal. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Incarcerated inguinal hernia"
+      },
+      {
+        "key": "B",
+        "text": "Noncommunicating hydrocele"
+      },
+      {
+        "key": "C",
+        "text": "Testicular torsion"
+      },
+      {
+        "key": "D",
+        "text": "Undescended right testis"
+      },
+      {
+        "key": "E",
+        "text": "Suppurative lymphadenitis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Preterm boys have a high rate of inguinal hernia because the processus vaginalis stays open. A tender, irreducible groin mass with bilious vomiting means the bowel is trapped. With no signs of strangulation, the hernia is reduced gently with sedation and repaired soon after.",
+    "distractorRationale": {
+      "B": "A hydrocele is painless and does not cause vomiting.",
+      "C": "Torsion causes a tender, high-riding testis without bilious vomiting or groin swelling.",
+      "D": "An undescended testis is a small, painless groin mass with an empty scrotum.",
+      "E": "Lymphadenitis causes red, warm nodes and does not block the bowel."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "dx",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "pediatric",
+      "incarceration"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "inguinal hernia in children",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-010",
+    "stem": "A 2-year-old girl is brought to the clinic because her parents are worried about a bulge at her umbilicus. It has been present since birth and grows when she cries. She is healthy. Examination shows a soft, easily reducible umbilical hernia with a 1-cm fascial opening. Which of the following is the most appropriate advice to her parents?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tape a coin over the bulge each day until the opening has closed"
+      },
+      {
+        "key": "B",
+        "text": "Schedule surgical repair this month to prevent strangulation"
+      },
+      {
+        "key": "C",
+        "text": "Keep her from crying and from running to avoid making it larger"
+      },
+      {
+        "key": "D",
+        "text": "Most close by about age 5; watch it and report pain or a hard bulge"
+      },
+      {
+        "key": "E",
+        "text": "Arrange a CT scan every year to measure the size of the opening"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Umbilical hernias are common in infants, and most small ones close by age 4 to 5. Repair is considered if the hernia persists beyond that age, is large or causes symptoms. A hard, painful or discolored bulge, or vomiting, needs urgent evaluation.",
+    "distractorRationale": {
+      "A": "Taping does not help and can damage the skin or hide a problem.",
+      "B": "Strangulation is rare at this age, and most small hernias close on their own.",
+      "C": "Activity and crying do not prevent closure, and this advice is not practical.",
+      "E": "Imaging is unnecessary and would expose her to radiation."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "health-maint",
+    "topicId": "abdominal-wall-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "umbilical",
+      "pediatric",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "care of the umbilicus and management of umbilical disorders in children umbilical hernia"
+    }
+  },
+  {
+    "id": "w2-hern-011",
+    "stem": "A 52-year-old man wants elective repair of a large, reducible incisional hernia. He smokes one pack of cigarettes a day. BMI is 31 kg/m² and hemoglobin A1c is 6.2%. He has mild discomfort and no signs of obstruction. Which of the following is the most important step to lower his risk of wound complications and recurrence?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Wear an abdominal binder at night until the operation"
+      },
+      {
+        "key": "B",
+        "text": "Stop smoking at least 4 weeks before the operation"
+      },
+      {
+        "key": "C",
+        "text": "Take prophylactic oral antibiotics for 2 weeks beforehand"
+      },
+      {
+        "key": "D",
+        "text": "Begin a high-dose vitamin E supplement before the operation"
+      },
+      {
+        "key": "E",
+        "text": "Avoid all physical activity during the month before surgery"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Smoking reduces oxygen delivery to the wound and collagen formation, which raises the risk of infection and hernia recurrence. Many surgeons require at least 4 weeks without tobacco before elective ventral hernia repair. Weight loss and glucose control also help.",
+    "distractorRationale": {
+      "A": "A binder may ease discomfort but does not lower surgical risk.",
+      "C": "Prolonged preoperative antibiotics do not prevent infection and breed resistance.",
+      "D": "Vitamin E has no proven benefit here and may increase bleeding.",
+      "E": "Staying active improves recovery; inactivity weakens him."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "health-maint",
+    "topicId": "abdominal-wall-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "smoking",
+      "prevention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of ventral hernias preoperative optimization smoking",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-012",
+    "stem": "A 63-year-old man has a reducible right inguinal hernia found during a routine examination. He has no pain and can do all his usual activities, including golf. He would rather avoid surgery. Which of the following is the most appropriate counseling?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Surgery within a week is needed because strangulation is likely"
+      },
+      {
+        "key": "B",
+        "text": "The hernia will close on its own if he avoids heavy lifting"
+      },
+      {
+        "key": "C",
+        "text": "A truss worn every day will cure the hernia within 1 year"
+      },
+      {
+        "key": "D",
+        "text": "He must stop golf and all exercise until the hernia is fixed"
+      },
+      {
+        "key": "E",
+        "text": "Watchful waiting is safe, though many men later choose repair"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Trials show that watchful waiting is safe in men with minimal or no symptoms. Over several years, most cross over to surgery because of increasing discomfort. He should seek emergency care for a painful bulge that will not go back, or for vomiting.",
+    "distractorRationale": {
+      "A": "The yearly risk of strangulation in men with minimal symptoms is well under 1%.",
+      "B": "Inguinal hernias in adults do not close on their own.",
+      "C": "A truss may control the bulge but does not cure the defect.",
+      "D": "Usual activities are allowed if they do not cause pain."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "health-maint",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "patient-education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of treatment for inguinal and femoral hernia in adults watchful waiting",
+      "guidelineRefs": [
+        "HerniaSurge international guidelines for groin hernia management 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-013",
+    "stem": "A 69-year-old woman has a small, painless left groin bulge below the inguinal ligament. It reduces easily. Ultrasonography confirms a femoral hernia. She has well-controlled hypertension and walks 3 miles a day. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Watchful waiting with yearly examinations"
+      },
+      {
+        "key": "B",
+        "text": "Use of a truss when she is out of bed"
+      },
+      {
+        "key": "C",
+        "text": "Elective surgical repair soon"
+      },
+      {
+        "key": "D",
+        "text": "Repair only if the hernia becomes painful"
+      },
+      {
+        "key": "E",
+        "text": "Injection of a sclerosant into the hernia sac"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Femoral hernias strangulate far more often than inguinal hernias, and emergency repair carries a much higher risk of bowel resection and death. Repair is therefore recommended soon after diagnosis, even without symptoms. A laparoscopic mesh repair is often preferred.",
+    "distractorRationale": {
+      "A": "Watchful waiting is for men with minimally symptomatic inguinal hernias, not femoral hernias.",
+      "B": "A truss does not prevent strangulation of a femoral hernia.",
+      "D": "Pain may be the first sign of strangulation, which often needs bowel resection.",
+      "E": "Sclerosant injection is not a treatment for hernias and may injure the femoral vessels."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "clin-int",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "femoral-hernia",
+      "surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of treatment for inguinal and femoral hernia in adults",
+      "guidelineRefs": [
+        "HerniaSurge international guidelines for groin hernia management 2018"
+      ]
+    }
+  },
+  {
+    "id": "w2-hern-014",
+    "stem": "A 58-year-old man has had an irreducible, increasingly painful right inguinal bulge for 14 hours, with vomiting. Temperature is 38.5°C (101.3°F), pulse is 122/min and blood pressure is 106/62 mm Hg. The mass is tense and very tender, and the skin over it is dusky. Leukocyte count is 18,900/mm³. IV fluids and broad-spectrum antibiotics are started. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Firm manual reduction after IV morphine and an ice pack"
+      },
+      {
+        "key": "B",
+        "text": "Nasogastric decompression and observation for 24 hours"
+      },
+      {
+        "key": "C",
+        "text": "Emergency operation without trying to reduce the hernia"
+      },
+      {
+        "key": "D",
+        "text": "Needle aspiration of the mass to relieve the pressure"
+      },
+      {
+        "key": "E",
+        "text": "Elective mesh repair after 2 weeks of oral antibiotics"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Dusky skin, fever, severe tenderness and leukocytosis mean that the hernia is strangulated. The sac is opened in the operating room so the bowel can be inspected and resected if it is not viable. Manual reduction is only for recent incarceration without these signs.",
+    "distractorRationale": {
+      "A": "Reduction could return dead bowel to the abdomen and hide a perforation.",
+      "B": "Observation lets the bowel infarct and perforate.",
+      "D": "Aspiration may puncture trapped bowel.",
+      "E": "Strangulation is a surgical emergency and cannot wait."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "clin-int",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "strangulation",
+      "surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of treatment for inguinal and femoral hernia in adults strangulated",
+      "guidelineRefs": [
+        "HerniaSurge international guidelines for groin hernia management 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-015",
+    "stem": "A 9-month-old girl is brought to the emergency department because of a groin bulge and fussiness for 2 hours. She has not vomited. Temperature is 36.9°C (98.4°F). There is a firm, mildly tender swelling in the left groin. The overlying skin looks normal, and the abdomen is soft. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency laparotomy with resection of the trapped contents"
+      },
+      {
+        "key": "B",
+        "text": "Needle aspiration of the swelling for culture and drainage"
+      },
+      {
+        "key": "C",
+        "text": "Discharge with repair planned when she is 5 years old"
+      },
+      {
+        "key": "D",
+        "text": "Gentle manual reduction with analgesia, then repair within days"
+      },
+      {
+        "key": "E",
+        "text": "Oral antibiotics with follow-up in the clinic in 2 weeks"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Most incarcerated hernias in infants can be reduced with sedation or analgesia and steady, gentle pressure. Because early re-incarceration is common, repair follows soon, often during the same admission after swelling settles. In girls the sac may contain an ovary, which can also become ischemic.",
+    "distractorRationale": {
+      "A": "There are no signs of strangulation, so reduction should be tried first.",
+      "B": "Aspiration could injure the bowel or the ovary in the sac.",
+      "C": "Inguinal hernias do not close on their own, and incarceration recurs often in infants.",
+      "E": "This is a trapped hernia, not an infection."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "clin-int",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "pediatric",
+      "incarceration"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "inguinal hernia in children incarcerated reduction",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-016",
+    "stem": "A 49-year-old man has bulges in both groins that ache at the end of the day. He had an open repair with mesh on the right side 6 years ago. Examination shows a recurrent right inguinal hernia and a new left inguinal hernia, both reducible. He is healthy and wants both fixed. Which of the following is the most appropriate operation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Open anterior repair of both sides without mesh"
+      },
+      {
+        "key": "B",
+        "text": "Laparoscopic repair of both sides with mesh"
+      },
+      {
+        "key": "C",
+        "text": "Open repair of the left side, observing the right"
+      },
+      {
+        "key": "D",
+        "text": "Midline laparotomy with sutures across each defect"
+      },
+      {
+        "key": "E",
+        "text": "High ligation of both hernia sacs without mesh"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Laparoscopic repair reaches both groins through the same small incisions, and after a failed open repair it avoids the scarred front plane. Mesh lowers recurrence. Recovery is faster and chronic pain is less common than after open repair.",
+    "distractorRationale": {
+      "A": "Tissue repair has a higher recurrence rate, and the right side has scarring from the earlier anterior repair.",
+      "C": "Both sides cause symptoms, and one operation can treat both.",
+      "D": "A laparotomy adds risk and creates a new incision that could herniate.",
+      "E": "Simple high ligation is used in children; adults need the floor reinforced."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "clin-int",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "laparoscopic",
+      "surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "laparoscopic inguinal and femoral hernia repair in adults indications",
+      "guidelineRefs": [
+        "HerniaSurge international guidelines for groin hernia management 2018"
+      ]
+    }
+  },
+  {
+    "id": "w2-hern-017",
+    "stem": "A 56-year-old man with cirrhosis has an umbilical hernia that bulges more as his abdomen swells. He has tense ascites and drinks no alcohol. The hernia is soft and reducible, the skin over it is intact, and he has no pain. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Control the ascites before planning elective repair"
+      },
+      {
+        "key": "B",
+        "text": "Same-day open repair with mesh in the operating room"
+      },
+      {
+        "key": "C",
+        "text": "A tight abdominal binder with no other treatment"
+      },
+      {
+        "key": "D",
+        "text": "Incision of the hernia sac to drain the ascites fluid"
+      },
+      {
+        "key": "E",
+        "text": "Reassurance that the hernia will not need repair"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Ascites raises abdominal pressure and makes a repair fail. Sodium restriction, diuretics, paracentesis or TIPS come first, with hepatology and surgery planning together. Emergency repair is needed if the hernia strangulates or the skin breaks and leaks.",
+    "distractorRationale": {
+      "B": "Repair under tense ascites has high rates of leak, infection and recurrence.",
+      "C": "A binder does not treat ascites and may injure thin skin.",
+      "D": "Opening the sac would cause a leak of ascites and peritonitis.",
+      "E": "Hernias in patients with ascites often enlarge and can rupture or strangulate."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "clin-int",
+    "topicId": "abdominal-wall-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "cirrhosis",
+      "ascites"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "umbilical hernia in patients with cirrhosis and ascites management"
+    }
+  },
+  {
+    "id": "w2-hern-018",
+    "stem": "A 64-year-old man is having an open inguinal hernia repair under local anesthesia with sedation. Two minutes after injection of bupivacaine, he reports a metallic taste and ringing in his ears. He then has a seizure, followed by a wide-complex rhythm and hypotension. The airway is secured and advanced cardiac life support is started. Which of the following is the most appropriate specific treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV flumazenil bolus"
+      },
+      {
+        "key": "B",
+        "text": "IV naloxone infusion"
+      },
+      {
+        "key": "C",
+        "text": "IV lidocaine bolus"
+      },
+      {
+        "key": "D",
+        "text": "IV dantrolene"
+      },
+      {
+        "key": "E",
+        "text": "IV 20% lipid emulsion"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Metallic taste, tinnitus, seizure and arrhythmia shortly after injection of a local anesthetic mean systemic toxicity. Lipid emulsion binds the drug and restores cardiac function. Benzodiazepines treat the seizure, and smaller doses of epinephrine than usual are used during resuscitation.",
+    "distractorRationale": {
+      "A": "Flumazenil reverses benzodiazepines and can trigger seizures.",
+      "B": "Naloxone reverses opioids, which do not cause this picture.",
+      "C": "Lidocaine is another local anesthetic and would add to the toxicity.",
+      "D": "Dantrolene treats malignant hyperthermia, not local anesthetic toxicity."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "pharm",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "local-anesthetic",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "local anesthetic systemic toxicity treatment lipid emulsion",
+      "guidelineRefs": [
+        "ASRA checklist for local anesthetic systemic toxicity 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w2-hern-019",
+    "stem": "A 45-year-old man has numbness of the skin over the upper inner thigh and the base of the penis after an open left inguinal hernia repair. Strength in his legs is normal. Which of the following nerves, which lies on the spermatic cord within the inguinal canal, was most likely injured?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ilioinguinal nerve"
+      },
+      {
+        "key": "B",
+        "text": "Obturator nerve"
+      },
+      {
+        "key": "C",
+        "text": "Femoral nerve"
+      },
+      {
+        "key": "D",
+        "text": "Pudendal nerve"
+      },
+      {
+        "key": "E",
+        "text": "Lateral femoral cutaneous nerve"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The ilioinguinal nerve runs along the spermatic cord and exits through the external ring. It supplies the upper inner thigh, the base of the penis and the front of the scrotum or the labium majus. The iliohypogastric nerve and the genital branch of the genitofemoral nerve are also at risk in open repair.",
+    "distractorRationale": {
+      "B": "The obturator nerve supplies the hip adductors and the middle of the inner thigh and is not in the inguinal canal.",
+      "C": "The femoral nerve supplies the quadriceps and the front of the thigh and lies lateral to the femoral artery.",
+      "D": "The pudendal nerve supplies the perineum through the pelvis, not the inguinal canal.",
+      "E": "This nerve supplies the outer thigh and is at risk mainly in laparoscopic repair."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hernias",
+    "taskCategoryId": "sci",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hernia",
+      "anatomy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "post-herniorrhaphy groin pain nerve anatomy"
+    }
+  },
+  {
+    "id": "w2-hern-prof-001",
+    "stem": "A 57-year-old man is in the preoperative area for an inguinal hernia repair. The consent form and the operating room schedule both say \"left.\" When the PA asks him to point to the hernia, he points to his right groin, and a bulge is seen there. The surgeon is running behind schedule. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mark the left side because the consent and schedule agree"
+      },
+      {
+        "key": "B",
+        "text": "Mark the right side and correct the consent form yourself"
+      },
+      {
+        "key": "C",
+        "text": "Mark both sides and let the surgeon decide after incision"
+      },
+      {
+        "key": "D",
+        "text": "Continue, since the time-out in the room will catch errors"
+      },
+      {
+        "key": "E",
+        "text": "Stop until the surgeon confirms the side with the patient"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Any mismatch among the patient, the examination, the consent form and the schedule must be resolved before the patient goes to the operating room. The surgeon confirms the side with the awake patient and the records, a corrected consent is signed, and the site is marked. Time pressure is a common cause of wrong-site surgery.",
+    "distractorRationale": {
+      "A": "Two documents can repeat the same error; the patient and the examination disagree with them.",
+      "B": "The PA should not alter a signed consent; the surgeon must resolve the conflict with the patient.",
+      "C": "Marking both sides defeats the purpose of site marking.",
+      "D": "The time-out is the last barrier, not a reason to ignore a known conflict."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-risk-management",
+    "topicId": "groin-hernias",
+    "week": 2,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "patient-safety",
+      "wrong-site",
+      "universal-protocol"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "operating room safety wrong-site surgery universal protocol",
+      "guidelineRefs": [
+        "Joint Commission Universal Protocol"
+      ]
+    }
+  }
+]

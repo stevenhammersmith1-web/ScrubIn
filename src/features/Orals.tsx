@@ -10,6 +10,7 @@ import {
 import type { OralCase } from '../../schemas/index.ts';
 
 const MODE_LABEL: Record<OralMode, string> = { self: 'Self-scored', preceptor: 'Preceptor-scored' };
+type Update = (edit: (p: OralProgress) => OralProgress) => void;
 const ordered = [...orals].sort((a, b) => a.difficulty - b.difficulty || a.id.localeCompare(b.id));
 
 export function Orals() {
@@ -45,15 +46,21 @@ export function OralRunner({ id }: { id: string }) {
   const [result, setResult] = useState<OralResult | null>(null);
   if (!c) return <Page title="Not found" back={href('orals')}><Card>No such case.</Card></Page>;
 
-  const update = (p: OralProgress) => {
-    setProgress(p);
-    saveOralProgress(p);
-  };
+  // Edits apply to the latest state, not the last render, so quick taps in a row are all kept.
+  const update: Update = (edit) =>
+    setProgress((prev) => {
+      if (!prev) return prev;
+      const next = edit(prev);
+      saveOralProgress(next);
+      return next;
+    });
   const begin = (mode: OralMode) => {
     const other = getOralProgress();
     if (other && other.caseId !== c.id && !confirm('You have another case in progress. Start this one and lose that progress?')) return;
     setResult(null);
-    update(startOral(c, mode));
+    const p = startOral(c, mode);
+    setProgress(p);
+    saveOralProgress(p);
     scrollTo(0, 0);
   };
 
@@ -115,7 +122,7 @@ function CheckList({ title, kind, items, checks, onToggle }: {
   );
 }
 
-function StageView({ c, p, onChange, onQuit }: { c: OralCase; p: OralProgress; onChange: (p: OralProgress) => void; onQuit: () => void }) {
+function StageView({ c, p, onChange, onQuit }: { c: OralCase; p: OralProgress; onChange: Update; onQuit: () => void }) {
   const s = c.stages.find((x) => x.id === p.path.at(-1)) ?? c.stages[0];
   const preceptor = p.mode === 'preceptor';
   const checks = p.checks[s.id] ?? emptyChecks();
@@ -124,8 +131,9 @@ function StageView({ c, p, onChange, onQuit }: { c: OralCase; p: OralProgress; o
   const [showKey, setShowKey] = useState(preceptor || ticked);
   const steps = nextSteps(c, s.id);
 
+  const toggle = (k: keyof StageChecks, i: number) => onChange((q) => toggleCheck(q, s.id, k, i));
   const move = (goTo: string | null) => {
-    onChange(goTo === null ? { ...p, scoring: true } : { ...p, path: [...p.path, goTo] });
+    onChange((q) => (goTo === null ? { ...q, scoring: true } : { ...q, path: [...q.path, goTo] }));
     scrollTo(0, 0);
   };
 
@@ -158,9 +166,9 @@ function StageView({ c, p, onChange, onQuit }: { c: OralCase; p: OralProgress; o
       ) : (
         <>
           <Card>
-            <CheckList title="Critical actions (must do)" kind="critical" items={s.criticalActions} checks={checks} onToggle={(k, i) => onChange(toggleCheck(p, s.id, k, i))} />
-            <CheckList title="Expected in a strong answer" kind="expected" items={s.expectedElements} checks={checks} onToggle={(k, i) => onChange(toggleCheck(p, s.id, k, i))} />
-            <CheckList title="Dangerous actions (tick only if said)" kind="dangerous" items={s.dangerousActions} checks={checks} onToggle={(k, i) => onChange(toggleCheck(p, s.id, k, i))} />
+            <CheckList title="Critical actions (must do)" kind="critical" items={s.criticalActions} checks={checks} onToggle={toggle} />
+            <CheckList title="Expected in a strong answer" kind="expected" items={s.expectedElements} checks={checks} onToggle={toggle} />
+            <CheckList title="Dangerous actions (tick only if said)" kind="dangerous" items={s.dangerousActions} checks={checks} onToggle={toggle} />
           </Card>
           {s.followUpPimps.length > 0 && (
             <Card>
@@ -179,14 +187,14 @@ function StageView({ c, p, onChange, onQuit }: { c: OralCase; p: OralProgress; o
         </>
       )}
       <div class="row">
-        {p.path.length > 1 && <button class="btn btn-secondary" onClick={() => { onChange({ ...p, path: p.path.slice(0, -1) }); scrollTo(0, 0); }}>Back one stage</button>}
+        {p.path.length > 1 && <button class="btn btn-secondary" onClick={() => { onChange((q) => ({ ...q, path: q.path.slice(0, -1) })); scrollTo(0, 0); }}>Back one stage</button>}
         <button class="btn btn-danger" onClick={() => { if (confirm('End this case without a score?')) onQuit(); }}>End case</button>
       </div>
     </Page>
   );
 }
 
-function Rubric({ c, p, onChange, onDone }: { c: OralCase; p: OralProgress; onChange: (p: OralProgress) => void; onDone: () => void }) {
+function Rubric({ c, p, onChange, onDone }: { c: OralCase; p: OralProgress; onChange: Update; onDone: () => void }) {
   const complete = c.rubric.every((r) => p.rubric[r.domain] !== undefined);
   const preview = scoreOral(c, p);
   return (
@@ -202,7 +210,7 @@ function Rubric({ c, p, onChange, onDone }: { c: OralCase; p: OralProgress; onCh
               <button
                 class={`chip-btn ${p.rubric[r.domain] === n ? 'on' : ''}`}
                 aria-pressed={p.rubric[r.domain] === n}
-                onClick={() => onChange({ ...p, rubric: { ...p.rubric, [r.domain]: n } })}
+                onClick={() => onChange((q) => ({ ...q, rubric: { ...q.rubric, [r.domain]: n } }))}
               >
                 {n}
               </button>
@@ -211,7 +219,7 @@ function Rubric({ c, p, onChange, onDone }: { c: OralCase; p: OralProgress; onCh
         </Card>
       ))}
       <button class="btn" disabled={!complete} onClick={onDone}>{complete ? 'See the result' : 'Rate every area to finish'}</button>
-      <button class="btn btn-secondary" onClick={() => onChange({ ...p, scoring: false })}>Back to the last stage</button>
+      <button class="btn btn-secondary" onClick={() => onChange((q) => ({ ...q, scoring: false }))}>Back to the last stage</button>
     </Page>
   );
 }

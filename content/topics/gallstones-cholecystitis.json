@@ -1,0 +1,70 @@
+{
+  "id": "gallstones-cholecystitis",
+  "title": "Gallstones, biliary colic and cholecystitis",
+  "week": 2,
+  "days": [7],
+  "blueprintTopicIds": ["gi-cholelithiasis", "gi-acute-cholecystitis", "gi-chronic-cholecystitis"],
+  "setting": ["ED", "OR", "inpatient", "outpatient"],
+  "pediatric": false,
+  "summary": "Most gallstones never cause symptoms and need no treatment. Biliary colic is steady right upper quadrant or epigastric pain, often after a fatty meal, that resolves within hours as the stone falls back from the cystic duct. If the stone stays stuck, the gallbladder becomes inflamed: acute cholecystitis, with pain lasting longer than about 6 hours, fever, a positive Murphy sign and leukocytosis. Repeated attacks scar the gallbladder and cause chronic cholecystitis. Ultrasound is the first test; a HIDA scan helps when ultrasound is uncertain. Laparoscopic cholecystectomy treats symptomatic stones, and in acute cholecystitis it is done early in the same admission when the patient is fit.",
+  "keyPoints": [
+    "Asymptomatic gallstones are usually observed, not removed.",
+    "Biliary colic: steady pain lasting 30 minutes to about 6 hours, normal labs, no fever.",
+    "Acute cholecystitis: pain beyond about 6 hours, fever, positive Murphy sign, leukocytosis.",
+    "Right upper quadrant ultrasound is the first imaging test: look for stones, wall thickening over 3 mm, pericholecystic fluid and a sonographic Murphy sign.",
+    "HIDA scan is the next test if ultrasound is equivocal; nonfilling of the gallbladder means cystic duct obstruction.",
+    "Marked jaundice or a dilated common duct is not simple cholecystitis; look for a common duct stone.",
+    "Early laparoscopic cholecystectomy in the same admission is preferred for patients fit for surgery.",
+    "Percutaneous cholecystostomy drains the gallbladder in patients too ill for an operation.",
+    "Acalculous cholecystitis affects critically ill patients without stones and has high mortality."
+  ],
+  "presentation": [
+    "Right upper quadrant or epigastric pain that may radiate to the right scapula or shoulder",
+    "Nausea and vomiting, often after a fatty meal",
+    "Murphy sign: the patient stops inhaling when the examiner presses under the right costal margin",
+    "Risk factors: female sex, pregnancy, estrogen therapy, obesity, rapid weight loss, hemolytic disease, increasing age",
+    "Older or diabetic patients may have few symptoms despite gangrene or perforation"
+  ],
+  "workup": [
+    "CBC, liver tests, lipase and a pregnancy test when applicable",
+    "Right upper quadrant ultrasound first",
+    "HIDA (cholescintigraphy) if ultrasound is nondiagnostic and suspicion remains",
+    "CT when a complication such as perforation, emphysematous cholecystitis or another diagnosis is suspected",
+    "MRCP or endoscopic ultrasound if liver tests or duct size suggest a common duct stone"
+  ],
+  "management": [
+    "Biliary colic: analgesia (NSAIDs work well) and elective laparoscopic cholecystectomy",
+    "Acute cholecystitis: NPO, IV fluids, analgesia, IV antibiotics and early laparoscopic cholecystectomy",
+    "Too ill for surgery: antibiotics plus percutaneous or endoscopic gallbladder drainage",
+    "Emphysematous, gangrenous or perforated gallbladder: urgent surgery or drainage",
+    "Pregnancy: laparoscopic cholecystectomy is safe in any trimester when indicated"
+  ],
+  "complications": [
+    "Gangrene and perforation of the gallbladder",
+    "Emphysematous cholecystitis, more common in patients with diabetes",
+    "Choledocholithiasis, cholangitis and gallstone pancreatitis",
+    "Gallstone ileus from a cholecystoenteric fistula",
+    "Bile duct injury or bile leak after cholecystectomy"
+  ],
+  "pimpQuestions": [
+    { "q": "What are the borders of the hepatocystic triangle?", "a": "The cystic duct, the common hepatic duct and the inferior edge of the liver. The cystic artery usually runs through it." },
+    { "q": "What is the critical view of safety?", "a": "The hepatocystic triangle is cleared, the lower part of the gallbladder is off the liver bed, and only two structures enter the gallbladder." },
+    { "q": "What does a HIDA scan show in acute cholecystitis?", "a": "The gallbladder does not fill because the cystic duct is blocked." },
+    { "q": "What is Mirizzi syndrome?", "a": "A stone in the cystic duct or gallbladder neck compresses the common hepatic duct and causes jaundice." },
+    { "q": "Which artery usually gives rise to the cystic artery?", "a": "The right hepatic artery." },
+    { "q": "What is Boas sign?", "a": "Increased skin sensitivity below the right scapula in acute cholecystitis." },
+    { "q": "Why do patients with sickle cell disease get gallstones?", "a": "Chronic hemolysis raises bilirubin and produces black pigment stones." }
+  ],
+  "pearls": [
+    "Colic is a misnomer: biliary pain is steady, not crampy.",
+    "A critically ill ICU patient with unexplained fever and right upper quadrant tenderness may have acalculous cholecystitis.",
+    "Air in the biliary tree plus a small bowel obstruction means gallstone ileus."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute calculous cholecystitis clinical features and diagnosis",
+    "guidelineRefs": ["Tokyo Guidelines 2018", "WSES guidelines for acute calculous cholecystitis 2020"],
+    "highRisk": true,
+    "notes": "Check the 3 mm wall threshold, the 6-hour pain cutoff and the preferred timing of early cholecystectomy."
+  }
+}

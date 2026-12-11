@@ -1,0 +1,68 @@
+{
+  "id": "choledocholithiasis-cholangitis",
+  "title": "Common duct stones and acute cholangitis",
+  "week": 2,
+  "days": [7],
+  "blueprintTopicIds": ["gi-cholangitis", "gi-cholelithiasis"],
+  "setting": ["ED", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "Choledocholithiasis means a stone in the common bile duct. It causes biliary pain with a cholestatic pattern of liver tests: direct bilirubin and alkaline phosphatase rise out of proportion to the aminotransferases. When an obstructed duct becomes infected, the result is acute cholangitis, a biliary emergency. Charcot triad is fever, right upper quadrant pain and jaundice; adding hypotension and confusion gives Reynolds pentad. Treatment is resuscitation, early broad-spectrum antibiotics and drainage of the duct, usually by ERCP. Antibiotics alone do not work well against pus under pressure. After the duct is cleared, the gallbladder is removed to prevent another episode.",
+  "keyPoints": [
+    "Cholestatic pattern: direct bilirubin and alkaline phosphatase or GGT are raised more than AST and ALT.",
+    "Charcot triad: fever, right upper quadrant pain, jaundice. Many patients lack one of the three.",
+    "Reynolds pentad adds hypotension and altered mental status and signals severe disease.",
+    "Ultrasound shows duct dilation well but often misses the stone itself.",
+    "MRCP or endoscopic ultrasound finds duct stones when the probability is intermediate.",
+    "ERCP treats; use it when a stone or cholangitis is already likely, not as a screening test.",
+    "Cholangitis needs antibiotics and biliary drainage; severe disease needs drainage urgently after resuscitation.",
+    "Cholecystectomy in the same admission, after duct clearance, lowers the risk of recurrence."
+  ],
+  "presentation": [
+    "Right upper quadrant or epigastric pain with jaundice, dark urine, pale stools or itching",
+    "Fever and rigors suggest cholangitis",
+    "Hypotension or confusion suggests severe cholangitis",
+    "Painless jaundice with weight loss suggests malignant obstruction instead"
+  ],
+  "workup": [
+    "CBC, liver tests with direct bilirubin, lipase, metabolic panel, coagulation tests and lactate",
+    "Blood cultures when cholangitis is suspected",
+    "Right upper quadrant ultrasound: stones, duct dilation (common duct over about 6 mm, wider with age or after cholecystectomy)",
+    "MRCP or endoscopic ultrasound for intermediate probability of a duct stone",
+    "ERCP for confirmed stones, or for cholangitis with obstruction"
+  ],
+  "management": [
+    "Cholangitis: IV fluids, blood cultures, IV antibiotics covering enteric gram-negative organisms and anaerobes when indicated",
+    "ERCP with sphincterotomy and stone extraction or stent placement",
+    "Percutaneous transhepatic drainage when ERCP fails or the anatomy prevents it",
+    "Vasopressors and ICU care for septic shock, with urgent drainage",
+    "Laparoscopic cholecystectomy after the duct is cleared; intraoperative cholangiogram with duct exploration is an alternative"
+  ],
+  "complications": [
+    "Septic shock and organ failure",
+    "Liver abscess",
+    "Gallstone pancreatitis",
+    "Post-ERCP pancreatitis, bleeding or perforation",
+    "Secondary biliary cirrhosis from long-standing obstruction"
+  ],
+  "pimpQuestions": [
+    { "q": "What is Charcot triad?", "a": "Fever, right upper quadrant pain and jaundice." },
+    { "q": "What does Reynolds pentad add?", "a": "Hypotension and altered mental status." },
+    { "q": "What is the definitive step in severe cholangitis?", "a": "Biliary decompression, usually by ERCP." },
+    { "q": "What is the most common complication of ERCP?", "a": "Acute pancreatitis." },
+    { "q": "Which organisms most often cause cholangitis?", "a": "Enteric organisms such as Escherichia coli, Klebsiella and Enterococcus." },
+    { "q": "What is Courvoisier sign?", "a": "A palpable, nontender gallbladder with jaundice, which suggests malignant rather than stone obstruction." },
+    { "q": "Where do the common bile duct and pancreatic duct usually join?", "a": "At the ampulla of Vater, which opens into the second part of the duodenum." }
+  ],
+  "pearls": [
+    "Gallbladder wall disease gives you a Murphy sign; duct disease gives you jaundice.",
+    "Liver tests that fall quickly suggest that the stone has passed.",
+    "Check coagulation tests before ERCP: cholestasis and sepsis both prolong the INR."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
+    "guidelineRefs": ["Tokyo Guidelines 2018", "ASGE guideline on choledocholithiasis 2019", "ASGE guideline on cholangitis 2021"],
+    "highRisk": true,
+    "notes": "Check the 6 mm duct threshold and the recommended timing of ERCP by severity (Tokyo grade)."
+  }
+}

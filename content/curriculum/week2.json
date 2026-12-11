@@ -7,6 +7,7 @@
       "title": "Acute abdomen & appendicitis",
       "focus": "Approach to the acute abdomen; appendicitis in adults and children",
       "topicIds": [
+        "acute-abdomen",
         "appendicitis"
       ],
       "readingMinutes": 10,
@@ -22,7 +23,10 @@
       "day": 7,
       "title": "Biliary disease",
       "focus": "Cholelithiasis, acute/chronic cholecystitis, choledocholithiasis, cholangitis",
-      "topicIds": [],
+      "topicIds": [
+        "gallstones-cholecystitis",
+        "choledocholithiasis-cholangitis"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,

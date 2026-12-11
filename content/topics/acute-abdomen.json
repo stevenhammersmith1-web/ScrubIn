@@ -1,0 +1,70 @@
+{
+  "id": "acute-abdomen",
+  "title": "Approach to the acute abdomen",
+  "week": 2,
+  "days": [6],
+  "blueprintTopicIds": ["gi-ischemic-bowel-disease", "repro-ectopic-pregnancy", "repro-ovarian-torsion"],
+  "setting": ["ED", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "An acute abdomen is sudden, severe abdominal pain that may need an urgent operation. The first question is not the exact diagnosis; it is whether the patient is sick enough to need resuscitation and a surgeon now. Location, onset, timing and associated symptoms narrow the list, and the exam looks for peritonitis. Every patient who could be pregnant needs a pregnancy test. Free air, generalized peritonitis or shock from bleeding usually means the operating room, not more tests. Pain far worse than the exam suggests mesenteric ischemia until proven otherwise. Older, immunosuppressed and steroid-treated patients can have serious disease with a quiet abdomen.",
+  "keyPoints": [
+    "Assess stability first: airway, breathing, circulation, IV access, then the diagnosis.",
+    "Visceral pain is dull, midline and poorly localized; parietal pain is sharp and localized over the inflamed area.",
+    "Rigidity, percussion tenderness and pain with coughing or a bumped stretcher point to peritonitis.",
+    "Order a pregnancy test in every patient who could be pregnant before choosing imaging.",
+    "Sudden, maximal-at-onset pain suggests perforation, rupture, torsion or a vascular cause.",
+    "Severe pain with a soft abdomen in a patient with atrial fibrillation is acute mesenteric ischemia until CT angiography says otherwise.",
+    "Upright chest radiograph can show free air under the diaphragm; CT is more sensitive.",
+    "Giving analgesia early is humane and does not hide the diagnosis.",
+    "Older adults and patients on steroids may have little fever, leukocytosis or guarding despite a surgical emergency."
+  ],
+  "presentation": [
+    "Right upper quadrant: biliary disease, hepatitis, right lower lobe pneumonia",
+    "Epigastric: pancreatitis, peptic ulcer disease or perforation, myocardial infarction",
+    "Right lower quadrant: appendicitis, ectopic pregnancy, ovarian torsion, terminal ileitis, ureteral stone",
+    "Left lower quadrant: diverticulitis, ectopic pregnancy, ovarian torsion, ureteral stone",
+    "Diffuse: bowel obstruction, perforation, mesenteric ischemia, ruptured aortic aneurysm",
+    "Always examine for hernias, surgical scars and, when relevant, the pelvis and testes"
+  ],
+  "workup": [
+    "CBC, metabolic panel, liver tests, lipase, urinalysis and a pregnancy test when applicable",
+    "Lactate when ischemia, sepsis or shock is a concern; a normal value does not exclude early ischemia",
+    "ECG in older patients or anyone with upper abdominal pain and cardiac risk",
+    "Type and screen if bleeding or an operation is likely",
+    "Ultrasound first for right upper quadrant pain, suspected gynecologic causes, children and pregnancy",
+    "CT with IV contrast for most other adults; CT angiography for suspected mesenteric ischemia",
+    "Bedside ultrasound for free fluid or aortic aneurysm in an unstable patient"
+  ],
+  "management": [
+    "NPO, IV fluids, analgesia, antiemetic; nasogastric tube if vomiting with distension",
+    "Early broad-spectrum IV antibiotics for peritonitis, perforation or sepsis",
+    "Call surgery early; do not delay an unstable patient for CT",
+    "Emergency operation for generalized peritonitis, free perforation, or hemorrhage with instability",
+    "Serial exams by the same examiner when the diagnosis is uncertain"
+  ],
+  "complications": [
+    "Sepsis and septic shock",
+    "Bowel necrosis and perforation from delayed diagnosis",
+    "Hemorrhagic shock from ruptured aneurysm or ectopic pregnancy",
+    "Loss of an ovary or testis from delayed treatment of torsion"
+  ],
+  "pimpQuestions": [
+    { "q": "What is the first test in a patient of childbearing potential with abdominal pain?", "a": "A pregnancy test." },
+    { "q": "What does pain out of proportion to the exam suggest?", "a": "Acute mesenteric ischemia." },
+    { "q": "What is Kehr sign?", "a": "Left shoulder pain from blood or irritation under the left diaphragm, classically from splenic rupture." },
+    { "q": "Name three non-surgical causes of an acute abdomen.", "a": "Diabetic ketoacidosis, inferior myocardial infarction and lower-lobe pneumonia. Others include sickle cell crisis and acute porphyria." },
+    { "q": "Why does diaphragmatic irritation cause shoulder pain?", "a": "The phrenic nerve (C3 to C5) shares cord levels with the skin over the shoulder." },
+    { "q": "Which patients can have a perforation with a nearly normal exam?", "a": "Older adults and patients on corticosteroids or other immunosuppressants." }
+  ],
+  "pearls": [
+    "The patient with peritonitis lies still; the patient with renal colic cannot get comfortable.",
+    "Pain before vomiting favors a surgical cause; vomiting before pain favors gastroenteritis.",
+    "Look in the groin of every patient with abdominal pain or obstruction."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "evaluation of the adult with abdominal pain in the emergency department",
+    "guidelineRefs": ["ACR Appropriateness Criteria: acute nonlocalized abdominal pain", "WSES guidelines for acute mesenteric ischemia 2022"],
+    "notes": "Check the imaging sequence by location and the statement that a normal lactate does not exclude early mesenteric ischemia."
+  }
+}

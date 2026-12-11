@@ -1,0 +1,69 @@
+{
+  "id": "small-bowel-obstruction",
+  "title": "Small bowel obstruction and ileus",
+  "week": 2,
+  "days": [8],
+  "blueprintTopicIds": ["gi-small-intestine-obstruction", "gi-ileus"],
+  "setting": ["ED", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "Small bowel obstruction is most often caused by adhesions from earlier surgery, followed by hernias and tumors. Patients have crampy pain, vomiting, distension and obstipation. The urgent question is whether the bowel is strangulated. Fever, tachycardia, constant pain, peritonitis, acidosis or CT signs of ischemia mean an operation now. Without those signs, adhesive obstruction usually resolves with nasogastric decompression, fluids and time, and a water-soluble contrast study helps predict who will recover. A patient with no earlier surgery and no hernia needs a search for another cause, such as cancer. Ileus is slowed motility without a blockage; it is common after abdominal surgery and improves with supportive care.",
+  "keyPoints": [
+    "Most common cause in adults: adhesions, then hernias and tumors.",
+    "Proximal obstruction: early vomiting, little distension. Distal obstruction: more distension, later feculent vomiting.",
+    "Strangulation signs: constant severe pain, fever, tachycardia, peritonitis, leukocytosis, rising lactate.",
+    "No single sign or lab test excludes strangulation.",
+    "CT with IV contrast confirms the diagnosis, finds the transition point and looks for ischemia.",
+    "Closed-loop obstruction is a surgical emergency: two points blocked, with nowhere to decompress.",
+    "Uncomplicated adhesive obstruction: NPO, nasogastric tube, fluids, electrolytes and serial exams.",
+    "Water-soluble contrast that reaches the colon within 24 hours predicts success without surgery.",
+    "Ileus: diffuse dilation of small bowel and colon with no transition point."
+  ],
+  "presentation": [
+    "Crampy, intermittent abdominal pain",
+    "Nausea and bilious or feculent vomiting",
+    "Distension; failure to pass gas or stool (may be absent early or in partial obstruction)",
+    "High-pitched bowel sounds early, quiet late",
+    "Surgical scars or a groin or abdominal wall mass"
+  ],
+  "workup": [
+    "CBC, metabolic panel and lactate: look for hypokalemia, metabolic alkalosis from vomiting, and prerenal injury",
+    "Abdominal radiographs: dilated small bowel over 3 cm with air-fluid levels",
+    "CT of the abdomen and pelvis with IV contrast: transition point, cause, closed loop, ischemia",
+    "Water-soluble contrast challenge in stable adhesive obstruction"
+  ],
+  "management": [
+    "NPO, nasogastric decompression, isotonic IV fluids, potassium replacement, urine output monitoring",
+    "Immediate surgery for peritonitis, strangulation, closed loop or ischemia on CT",
+    "Trial of nonoperative care for up to about 72 hours in stable adhesive obstruction",
+    "Surgery for failure to resolve, and for most irreducible hernias causing obstruction",
+    "Ileus: limit opioids, correct electrolytes, walk, and treat any underlying infection"
+  ],
+  "complications": [
+    "Strangulation, necrosis and perforation",
+    "Dehydration, acute kidney injury and electrolyte disorders",
+    "Aspiration pneumonia",
+    "Short bowel syndrome after large resections",
+    "Recurrent adhesive obstruction"
+  ],
+  "pimpQuestions": [
+    { "q": "What is the most common cause of small bowel obstruction in adults?", "a": "Postoperative adhesions." },
+    { "q": "What is the most common cause in a patient who has never had surgery?", "a": "Hernia, with malignancy also high on the list." },
+    { "q": "What is the 3-6-9 rule?", "a": "Upper limits of normal bowel diameter: small bowel 3 cm, colon 6 cm, cecum 9 cm." },
+    { "q": "Which acid-base disorder follows prolonged vomiting of gastric contents?", "a": "Hypochloremic, hypokalemic metabolic alkalosis." },
+    { "q": "How do you tell small bowel from colon on a radiograph?", "a": "Small bowel folds (valvulae conniventes) cross the whole width of the lumen; colonic haustra do not." },
+    { "q": "What is a closed-loop obstruction?", "a": "A segment blocked at two points, so it cannot decompress and quickly becomes ischemic." },
+    { "q": "In the operating room, how do you judge bowel viability?", "a": "Color, peristalsis and mesenteric pulsation after warming, with Doppler or fluorescein or indocyanine green imaging if unsure." }
+  ],
+  "pearls": [
+    "Never let the sun rise or set on a complete obstruction: an old teaching that still applies when strangulation is possible.",
+    "Passing stool does not rule out obstruction; the distal bowel may still be emptying.",
+    "Check that the nasogastric tube works: a tube that is clogged or too high does not decompress anything."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "management of small bowel obstruction in adults",
+    "guidelineRefs": ["WSES Bologna guidelines for adhesive small bowel obstruction 2017", "EAST guideline on small bowel obstruction 2012"],
+    "highRisk": true,
+    "notes": "Check the length of a safe nonoperative trial (72 hours) and the water-soluble contrast timing (24 hours)."
+  }
+}

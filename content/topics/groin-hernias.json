@@ -1,0 +1,67 @@
+{
+  "id": "groin-hernias",
+  "title": "Groin hernias: inguinal and femoral",
+  "week": 2,
+  "days": [9],
+  "blueprintTopicIds": ["gi-hernias"],
+  "setting": ["outpatient", "ED", "OR"],
+  "pediatric": true,
+  "summary": "A groin hernia is a bulge of abdominal contents through a weak spot in the lower abdominal wall. Indirect inguinal hernias pass through the internal ring, lateral to the inferior epigastric vessels, and are the most common type in every age group and both sexes. Direct hernias push through Hesselbach triangle, medial to those vessels. Femoral hernias lie below the inguinal ligament, are more common in women and strangulate often. Diagnosis is usually by exam with the patient standing and coughing. Men with minimal symptoms may choose watchful waiting; symptomatic and femoral hernias are repaired, usually with mesh. A tender, irreducible hernia with skin changes or systemic illness is a surgical emergency.",
+  "keyPoints": [
+    "Indirect: lateral to the inferior epigastric vessels, through the internal ring; due to a patent processus vaginalis.",
+    "Direct: medial to the inferior epigastric vessels, through Hesselbach triangle; due to acquired weakness of the floor.",
+    "Femoral: below the inguinal ligament, medial to the femoral vein; high strangulation risk, so repair it.",
+    "Reducible goes back; incarcerated is stuck; strangulated has lost its blood supply.",
+    "Skin redness, fever, severe tenderness or leukocytosis mean strangulation: do not reduce it; operate.",
+    "Watchful waiting is reasonable for men with minimal or no symptoms; many eventually choose repair.",
+    "Mesh repair (open or laparoscopic) lowers recurrence compared with most tissue repairs in adults.",
+    "Inguinal hernias in infants are indirect and are repaired soon after diagnosis because they incarcerate easily."
+  ],
+  "presentation": [
+    "Groin bulge that grows with standing, coughing or lifting and shrinks when lying down",
+    "Heaviness or aching by the end of the day",
+    "Incarceration: firm, tender, irreducible mass, sometimes with bowel obstruction",
+    "Strangulation: severe constant pain, red or dusky skin, fever, peritonitis",
+    "Infants: intermittent groin or scrotal bulge when crying"
+  ],
+  "workup": [
+    "Exam standing and lying down, with cough or Valsalva, in both groins",
+    "No imaging needed when the exam is clear",
+    "Ultrasound if the exam is uncertain; MRI for occult hernia or sports injury",
+    "CT when bowel obstruction or strangulation is a concern, or in patients with obesity"
+  ],
+  "management": [
+    "Elective mesh repair for symptomatic hernias: open (Lichtenstein) or laparoscopic (TEP or TAPP)",
+    "Laparoscopic repair is favored for bilateral or recurrent hernias after open repair, and often for women",
+    "Gentle reduction (taxis) with analgesia for a recent incarceration without signs of strangulation, then early repair",
+    "Emergency surgery for strangulation, with bowel resection if it is not viable",
+    "Infants: repair soon after diagnosis (high ligation of the sac, no mesh)"
+  ],
+  "complications": [
+    "Chronic postoperative groin pain, often from nerve injury or entrapment",
+    "Recurrence",
+    "Seroma, hematoma, urinary retention",
+    "Testicular ischemia or injury to the vas deferens",
+    "Mesh infection (rare)"
+  ],
+  "pimpQuestions": [
+    { "q": "What are the borders of Hesselbach triangle?", "a": "The lateral edge of the rectus sheath medially, the inferior epigastric vessels laterally and the inguinal ligament inferiorly." },
+    { "q": "What is the most common groin hernia in women?", "a": "Indirect inguinal, although femoral hernias are relatively more common in women than in men." },
+    { "q": "Which nerves are at risk in open inguinal hernia repair?", "a": "The ilioinguinal, the iliohypogastric and the genital branch of the genitofemoral nerve." },
+    { "q": "What does the spermatic cord contain?", "a": "The vas deferens, testicular artery, pampiniform plexus, cremasteric vessels, genital branch of the genitofemoral nerve, lymphatics and, if present, the processus vaginalis." },
+    { "q": "What is a Richter hernia?", "a": "Only part of the bowel wall is trapped, so it can strangulate without obstructing." },
+    { "q": "What is a pantaloon hernia?", "a": "Direct and indirect hernias on the same side, straddling the inferior epigastric vessels." },
+    { "q": "What is the triangle of doom in laparoscopic repair?", "a": "The area between the vas deferens and the gonadal vessels that contains the external iliac vessels; no tacks go there." }
+  ],
+  "pearls": [
+    "In any patient with bowel obstruction, check the groins; small femoral hernias in older women are easily missed.",
+    "Reducing a hernia that contains dead bowel hides the problem inside the abdomen.",
+    "A scrotal swelling that you cannot get above is a hernia, not a hydrocele."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults",
+    "guidelineRefs": ["HerniaSurge international guidelines for groin hernia management 2018"],
+    "notes": "Check the watchful waiting advice and the recommended timing of repair in infants, especially those born preterm."
+  }
+}

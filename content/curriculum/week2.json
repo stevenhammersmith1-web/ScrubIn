@@ -38,7 +38,10 @@
       "day": 8,
       "title": "Pancreatitis & bowel obstruction",
       "focus": "Acute/chronic pancreatitis; small bowel obstruction and ileus",
-      "topicIds": [],
+      "topicIds": [
+        "pancreatitis",
+        "small-bowel-obstruction"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
@@ -50,7 +53,9 @@
       "day": 9,
       "title": "Hernias",
       "focus": "Inguinal, femoral, umbilical, ventral; incarcerated and strangulated",
-      "topicIds": [],
+      "topicIds": [
+        "groin-hernias"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,

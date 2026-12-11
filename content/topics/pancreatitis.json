@@ -1,0 +1,74 @@
+{
+  "id": "pancreatitis",
+  "title": "Acute and chronic pancreatitis",
+  "week": 2,
+  "days": [8],
+  "blueprintTopicIds": ["gi-acute-pancreatitis", "gi-chronic-pancreatitis"],
+  "setting": ["ED", "inpatient", "outpatient"],
+  "pediatric": false,
+  "summary": "Acute pancreatitis is sudden inflammation of the pancreas, most often from gallstones or alcohol. Two of three findings make the diagnosis: typical epigastric pain, lipase or amylase at least three times the upper limit of normal, and characteristic imaging. Most cases are mild and settle with fluids, analgesia and early feeding. A minority develop necrosis or organ failure. Every patient needs an ultrasound to look for gallstones, because gallstone pancreatitis calls for cholecystectomy before discharge when mild. Chronic pancreatitis is permanent scarring, usually from alcohol and smoking, that causes recurrent pain, fat malabsorption and diabetes. Its treatment is abstinence, analgesia, enzyme replacement and, for selected patients, endoscopic or surgical drainage.",
+  "keyPoints": [
+    "Diagnosis needs two of three: typical pain, lipase or amylase at least 3 times the upper limit of normal, characteristic imaging.",
+    "Gallstones and alcohol cause most cases; hypertriglyceridemia over 1,000 mg/dL, drugs, ERCP and hypercalcemia cause others.",
+    "Do not repeat lipase daily: the level does not track severity or recovery.",
+    "Ultrasound of the right upper quadrant for every first episode.",
+    "Early CT is not needed when the diagnosis is clear; use it for doubt or for failure to improve after 48 to 72 hours.",
+    "Moderate goal-directed fluid, preferably lactated Ringer solution, and reassess often to avoid fluid overload.",
+    "Feed early by mouth as tolerated; if that fails, use tube feeding rather than parenteral nutrition.",
+    "No prophylactic antibiotics for sterile necrosis.",
+    "Mild gallstone pancreatitis: cholecystectomy during the same admission.",
+    "Chronic pancreatitis triad: calcifications, steatorrhea and diabetes, usually late findings."
+  ],
+  "presentation": [
+    "Severe, steady epigastric pain that radiates to the back, eased by leaning forward",
+    "Nausea and vomiting",
+    "Epigastric tenderness with few bowel sounds",
+    "Flank bruising (Grey Turner sign) or periumbilical bruising (Cullen sign): rare, suggest retroperitoneal bleeding",
+    "Chronic disease: recurrent pain, weight loss, oily stools, new diabetes"
+  ],
+  "workup": [
+    "Lipase (more specific and longer lasting than amylase)",
+    "CBC, metabolic panel with BUN, calcium, liver tests and triglycerides",
+    "ALT over 3 times normal supports a gallstone cause",
+    "Right upper quadrant ultrasound",
+    "Contrast CT if the diagnosis is uncertain or the patient fails to improve",
+    "Chronic: CT or MRCP for calcifications and duct changes; fecal elastase for exocrine insufficiency"
+  ],
+  "management": [
+    "IV lactated Ringer solution, opioid analgesia as needed, antiemetics",
+    "Early oral low-fat diet in mild disease; nasogastric or nasojejunal feeding if oral intake fails",
+    "ERCP urgently for gallstone pancreatitis with cholangitis",
+    "Same-admission cholecystectomy for mild gallstone pancreatitis; delay it in necrotizing disease",
+    "Infected necrosis: antibiotics and a step-up approach, with drainage first and later minimally invasive necrosectomy",
+    "Chronic: stop alcohol and tobacco, analgesia, pancreatic enzymes with meals, treat diabetes"
+  ],
+  "complications": [
+    "Peripancreatic fluid collections and pseudocysts (walled off after about 4 weeks)",
+    "Pancreatic necrosis, sterile or infected",
+    "ARDS, acute kidney injury and shock",
+    "Hypocalcemia",
+    "Splenic vein thrombosis with gastric varices",
+    "Chronic disease: pancreatic cancer risk, fat-soluble vitamin deficiency, bile duct stricture"
+  ],
+  "pimpQuestions": [
+    { "q": "What are the two most common causes of acute pancreatitis?", "a": "Gallstones and alcohol." },
+    { "q": "Which lab changes over 48 hours suggest worsening disease?", "a": "A rising BUN, a rising hematocrit (hemoconcentration) and rising creatinine." },
+    { "q": "Why does calcium fall in severe pancreatitis?", "a": "Partly because free fatty acids released by fat necrosis bind calcium; low albumin and hormonal changes also contribute." },
+    { "q": "When do you operate on a pseudocyst?", "a": "Drain it only if it causes symptoms, infection, bleeding or obstruction, usually by endoscopy; size alone is not an indication." },
+    { "q": "Name drugs that can cause pancreatitis.", "a": "Azathioprine, valproic acid, thiazides, furosemide and didanosine, among others." },
+    { "q": "Which vein runs behind the pancreas and can clot in pancreatitis?", "a": "The splenic vein, causing isolated gastric varices." },
+    { "q": "What does gas within pancreatic necrosis on CT suggest?", "a": "Infected necrosis." }
+  ],
+  "pearls": [
+    "Fever in the first few days is usually inflammation, not infection.",
+    "Triglycerides above 1,000 mg/dL can make sodium look falsely low and can interfere with amylase measurement.",
+    "Painless jaundice plus a pancreatic head mass is cancer until proven otherwise."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "management of acute pancreatitis",
+    "guidelineRefs": ["ACG guideline on acute pancreatitis 2024", "AGA guideline on initial management of acute pancreatitis 2018", "ACG guideline on chronic pancreatitis 2020"],
+    "highRisk": true,
+    "notes": "Check fluid strategy (moderate rather than aggressive after the 2022 WATERFALL trial), the triglyceride threshold, and timing of cholecystectomy."
+  }
+}

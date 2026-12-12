@@ -1,0 +1,71 @@
+{
+  "id": "thyroid-parathyroid",
+  "title": "Thyroid nodules, thyroid surgery and hyperparathyroidism",
+  "week": 3,
+  "days": [13],
+  "blueprintTopicIds": ["endo-thyroid-nodules", "endo-primary-endocrine-malignancy", "endo-goiter", "endo-hyperthyroidism", "endo-hyperparathyroidism", "endo-hypoparathyroidism"],
+  "setting": ["outpatient", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "A thyroid nodule is worked up with a TSH first. A low TSH means a radionuclide scan, because a hot nodule is rarely cancer. A normal or high TSH means ultrasound, and fine-needle aspiration is chosen by size and ultrasound pattern. Papillary cancer is the most common and has an excellent outlook; medullary cancer comes from C cells, makes calcitonin and is linked to MEN2. After thyroidectomy, watch for neck hematoma, recurrent laryngeal nerve injury and hypocalcemia. Primary hyperparathyroidism causes high calcium with a high or inappropriately normal PTH, usually from a single adenoma. Parathyroidectomy cures it and is advised for symptoms or for set criteria in patients without symptoms. Localization imaging guides surgery but does not make the diagnosis.",
+  "keyPoints": [
+    "Thyroid nodule: TSH first. Low TSH → radionuclide uptake scan; normal or high TSH → ultrasound, then FNA by size and pattern.",
+    "Highly suspicious ultrasound features: solid, hypoechoic, irregular margins, microcalcifications, taller than wide.",
+    "FNA results are reported in six Bethesda categories that guide repeat FNA, molecular testing or surgery.",
+    "Papillary: most common, spreads to lymph nodes; follicular: spreads by blood, needs histology to show invasion; medullary: calcitonin, RET, MEN2; anaplastic: older patients, rapid growth, poor prognosis.",
+    "Graves disease before surgery: make euthyroid with methimazole; potassium iodide for about 10 days to reduce gland vascularity; beta blocker for symptoms.",
+    "Expanding neck hematoma with airway compromise: open the incision at the bedside and evacuate.",
+    "Hypocalcemia after thyroidectomy: perioral and fingertip tingling, Chvostek and Trousseau signs; give calcium (IV if severe).",
+    "Primary hyperparathyroidism: high calcium with high or inappropriately normal PTH; about 85% single adenoma.",
+    "Surgery for asymptomatic disease: calcium more than 1 mg/dL above normal, age under 50, osteoporosis or vertebral fracture, eGFR under 60, kidney stones or nephrocalcinosis, or hypercalciuria.",
+    "Familial hypocalciuric hypercalcemia mimics it but has low urine calcium; surgery does not help."
+  ],
+  "presentation": [
+    "Nodule found on exam or on imaging done for other reasons",
+    "Hoarseness, dysphagia or a fixed hard nodule suggest cancer",
+    "Compressive goiter: dyspnea lying flat, dysphagia, Pemberton sign",
+    "Hypercalcemia: kidney stones, bone pain, abdominal pain, constipation, depression ('stones, bones, groans and moans')",
+    "Most hyperparathyroidism is found on routine labs without symptoms"
+  ],
+  "workup": [
+    "TSH; thyroid ultrasound of the nodule and cervical nodes",
+    "FNA of qualifying nodules; calcitonin if medullary cancer is suspected",
+    "Calcium, albumin (or ionized calcium), PTH, 25-hydroxyvitamin D, creatinine, 24-hour urine calcium",
+    "DEXA scan including the distal radius; renal imaging for stones",
+    "Sestamibi scan, neck ultrasound or 4D CT to localize a parathyroid adenoma once the diagnosis is made"
+  ],
+  "management": [
+    "Benign nodules: ultrasound follow-up",
+    "Thyroid cancer: lobectomy or total thyroidectomy depending on size and risk; radioactive iodine for selected higher-risk differentiated cancers",
+    "Toxic adenoma or multinodular goiter: radioactive iodine or surgery",
+    "Parathyroid adenoma: focused parathyroidectomy with intraoperative PTH (a drop of more than 50% suggests cure)",
+    "Severe hypercalcemia: IV normal saline, calcitonin, then a bisphosphonate"
+  ],
+  "complications": [
+    "Recurrent laryngeal nerve injury: hoarseness; bilateral injury causes stridor and airway obstruction",
+    "External branch of the superior laryngeal nerve injury: loss of high pitch and voice fatigue",
+    "Hypoparathyroidism and hypocalcemia",
+    "Neck hematoma",
+    "Hungry bone syndrome after parathyroidectomy"
+  ],
+  "pimpQuestions": [
+    { "q": "What is the first test for a thyroid nodule?", "a": "TSH." },
+    { "q": "Why can't FNA diagnose follicular carcinoma?", "a": "It requires capsular or vascular invasion, which only histology of the whole nodule shows." },
+    { "q": "What tumor marker follows medullary thyroid cancer?", "a": "Calcitonin (and CEA)." },
+    { "q": "Which nerve runs close to the inferior thyroid artery and is at risk in thyroidectomy?", "a": "The recurrent laryngeal nerve." },
+    { "q": "What does a positive Chvostek sign look like?", "a": "Tapping the facial nerve in front of the ear causes twitching of the corner of the mouth." },
+    { "q": "What is hungry bone syndrome?", "a": "Severe, prolonged hypocalcemia after parathyroidectomy as demineralized bone takes up calcium quickly." },
+    { "q": "Why give potassium iodide before surgery for Graves disease?", "a": "It reduces thyroid hormone release and the gland's blood supply (Wolff-Chaikoff effect)." }
+  ],
+  "pearls": [
+    "A neck hematoma after thyroid surgery is an airway problem first: open the wound, then call for help.",
+    "Ask every patient before thyroid surgery about voice changes, and document vocal cord function in those with hoarseness or prior neck surgery.",
+    "Calcium must be corrected for albumin, or measured as ionized calcium, before calling it high or low."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "diagnostic approach to and treatment of thyroid nodules",
+    "guidelineRefs": ["ATA guidelines for adult thyroid nodules and differentiated thyroid cancer 2015", "ACR TI-RADS 2017", "Bethesda System for Reporting Thyroid Cytopathology 2023", "Fifth International Workshop on asymptomatic primary hyperparathyroidism 2022"],
+    "highRisk": true,
+    "notes": "Check the asymptomatic parathyroidectomy criteria, the potassium iodide duration and the intraoperative PTH rule. The ATA thyroid cancer guideline was being updated; confirm the current version."
+  }
+}

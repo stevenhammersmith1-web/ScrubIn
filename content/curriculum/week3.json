@@ -40,13 +40,18 @@
       "day": 13,
       "title": "Breast & endocrine surgery",
       "focus": "Breast masses, abscess, mastitis, cancer workup; thyroid nodule, hyperparathyroidism, adrenal incidentaloma, pheochromocytoma",
-      "topicIds": [],
+      "topicIds": [
+        "breast-disorders",
+        "thyroid-parathyroid",
+        "adrenal-disorders"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up the criteria for parathyroidectomy in asymptomatic primary hyperparathyroidism, and log them."
     },
     {
       "day": 14,

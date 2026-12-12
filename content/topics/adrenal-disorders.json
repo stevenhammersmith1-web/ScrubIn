@@ -1,0 +1,69 @@
+{
+  "id": "adrenal-disorders",
+  "title": "Adrenal incidentaloma, pheochromocytoma, Cushing syndrome and MEN",
+  "week": 3,
+  "days": [13],
+  "blueprintTopicIds": ["endo-pheochromocytoma", "endo-cushing-syndrome", "endo-multiple-endocrine-neoplasia", "endo-primary-adrenal-insufficiency"],
+  "setting": ["outpatient", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "An adrenal mass found on imaging raises two questions: does it make hormones, and could it be cancer? Every incidentaloma gets a 1 mg overnight dexamethasone suppression test and plasma or urine metanephrines; patients with hypertension or low potassium also get an aldosterone-to-renin ratio. A mass under 10 Hounsfield units on unenhanced CT is a benign adenoma. Large or suspicious masses and functioning tumors are removed. Pheochromocytoma causes episodes of headache, sweating and palpitations with high blood pressure. Before surgery it needs alpha blockade for 1 to 2 weeks, then a beta blocker if needed, never the beta blocker first. Removing a cortisol-secreting adenoma needs steroid cover. MEN syndromes link these tumors to parathyroid, pituitary, pancreatic and thyroid tumors.",
+  "keyPoints": [
+    "Every adrenal incidentaloma: 1 mg overnight dexamethasone suppression test and metanephrines; aldosterone-to-renin ratio if hypertensive or hypokalemic.",
+    "Unenhanced CT attenuation of 10 Hounsfield units or less means a lipid-rich benign adenoma.",
+    "Consider adrenalectomy for functioning tumors, masses larger than about 4 cm, or suspicious imaging.",
+    "Do not biopsy an adrenal mass until pheochromocytoma has been excluded.",
+    "Pheochromocytoma: plasma free or urine fractionated metanephrines; then CT or MRI.",
+    "Before pheochromocytoma surgery: alpha blocker (phenoxybenzamine or doxazosin) for 7 to 14 days, liberal salt and fluids, then a beta blocker for tachycardia.",
+    "A beta blocker started first leaves alpha stimulation unopposed and can cause a hypertensive crisis.",
+    "Cushing screening: 1 mg dexamethasone suppression test, late-night salivary cortisol or 24-hour urine free cortisol; then ACTH to find the source.",
+    "After removing a cortisol-producing adenoma, the other adrenal is suppressed: give stress-dose steroids and taper.",
+    "MEN1: parathyroid, pituitary, pancreas. MEN2A: medullary thyroid cancer, pheochromocytoma, hyperparathyroidism. MEN2B: medullary thyroid cancer, pheochromocytoma, mucosal neuromas, marfanoid habitus."
+  ],
+  "presentation": [
+    "Incidental adrenal mass on CT done for abdominal pain or trauma",
+    "Pheochromocytoma: paroxysmal headache, sweating and palpitations; hypertension that is episodic or resistant",
+    "Cushing syndrome: central obesity, purple striae, proximal weakness, easy bruising, new diabetes and hypertension",
+    "Primary aldosteronism: hypertension with low potassium",
+    "Adrenal crisis: hypotension that does not respond to fluids and pressors, especially after surgery in a steroid-dependent patient"
+  ],
+  "workup": [
+    "Unenhanced adrenal-protocol CT (or MRI) to characterize the mass",
+    "Hormone testing as above for every incidentaloma",
+    "Genetic testing for every patient with pheochromocytoma, given the high hereditary rate",
+    "Calcitonin and RET testing in suspected MEN2; calcium and PTH in MEN syndromes"
+  ],
+  "management": [
+    "Nonfunctioning benign adenoma: no surgery; the need for repeat imaging depends on size and appearance",
+    "Laparoscopic adrenalectomy for most functioning or suspicious tumors under about 6 cm without invasion",
+    "Pheochromocytoma: alpha blockade, volume expansion, adrenalectomy; watch for hypotension and hypoglycemia afterward",
+    "Cortisol-secreting adenoma: adrenalectomy with perioperative glucocorticoid cover",
+    "MEN2 RET carriers: prophylactic thyroidectomy at an age set by the specific mutation; exclude pheochromocytoma first"
+  ],
+  "complications": [
+    "Intraoperative hypertensive crisis and arrhythmia during pheochromocytoma resection",
+    "Postoperative hypotension after the catecholamine source is removed",
+    "Postoperative hypoglycemia from rebound insulin release",
+    "Adrenal insufficiency after cortisol-producing adenoma removal"
+  ],
+  "pimpQuestions": [
+    { "q": "What two questions must you answer for every adrenal incidentaloma?", "a": "Is it functioning, and is it malignant?" },
+    { "q": "Why give the alpha blocker before the beta blocker in pheochromocytoma?", "a": "Blocking beta-2 vasodilation first leaves alpha vasoconstriction unopposed, raising blood pressure further." },
+    { "q": "What is the most common cause of Cushing syndrome overall?", "a": "Exogenous glucocorticoids." },
+    { "q": "What does a CT attenuation of 10 Hounsfield units or less mean?", "a": "A lipid-rich, benign adrenal adenoma." },
+    { "q": "Name the tumors of MEN1.", "a": "Parathyroid hyperplasia, pituitary tumors and pancreatic neuroendocrine tumors (such as gastrinoma)." },
+    { "q": "Why do you test for pheochromocytoma before operating on a MEN2 patient's thyroid?", "a": "An unrecognized pheochromocytoma can cause a fatal hypertensive crisis under anesthesia; it is removed first." },
+    { "q": "What happens to blood glucose after pheochromocytoma removal?", "a": "It can fall, because insulin secretion suppressed by catecholamines rebounds." }
+  ],
+  "pearls": [
+    "Unexplained wild swings in blood pressure during an unrelated operation can be an undiagnosed pheochromocytoma.",
+    "A patient on long-term steroids who becomes hypotensive after surgery may need stress-dose hydrocortisone, not just more fluid.",
+    "Hypertension in a young patient deserves a search for a secondary cause, including the adrenals."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "evaluation and management of the adrenal incidentaloma",
+    "guidelineRefs": ["ESE/ENSAT guideline on adrenal incidentalomas 2023", "Endocrine Society guideline on pheochromocytoma and paraganglioma 2014", "Endocrine Society guideline on the diagnosis of Cushing syndrome 2008", "ATA guidelines for medullary thyroid carcinoma 2015"],
+    "highRisk": true,
+    "notes": "Check the size threshold for adrenalectomy, the Hounsfield cutoff and the length of alpha blockade."
+  }
+}

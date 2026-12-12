@@ -1,0 +1,71 @@
+{
+  "id": "breast-disorders",
+  "title": "Breast masses, infection and cancer workup",
+  "week": 3,
+  "days": [13],
+  "blueprintTopicIds": ["repro-fibroadenoma", "repro-fibrocystic-changes", "repro-mastitis", "repro-breast-abscess", "repro-neoplasms-breast-benign", "repro-neoplasms-breast-malignant"],
+  "setting": ["outpatient", "OR"],
+  "pediatric": false,
+  "summary": "Every breast mass gets triple assessment: exam, imaging and, unless imaging is clearly benign, a core needle biopsy. Ultrasound comes first under age 30; diagnostic mammography with ultrasound from 30 on. A fibroadenoma is a smooth, rubbery, mobile mass in a young woman. Fibrocystic change causes cyclic, bilateral tenderness and lumpiness. Spontaneous bloody discharge from one duct is usually an intraductal papilloma but needs imaging. Lactational mastitis is treated with continued milk removal and an antistaphylococcal antibiotic; an abscess is drained by needle or incision. Redness that does not respond to antibiotics may be inflammatory breast cancer. Breast cancer is treated with surgery of the breast and axilla, guided by receptor status, plus radiation and systemic therapy as needed.",
+  "keyPoints": [
+    "Triple assessment: exam, imaging, and core needle biopsy for anything suspicious (BI-RADS 4 or 5).",
+    "Under 30: ultrasound first. Age 30 and over: diagnostic mammogram plus ultrasound.",
+    "Fibroadenoma: young woman, smooth, rubbery, very mobile; observe if imaging and biopsy are benign; excise if large or growing.",
+    "A large, rapidly growing 'fibroadenoma' may be a phyllodes tumor, which needs excision with clear margins.",
+    "Simple cyst: aspirate only if painful; bloody fluid or a mass that remains after aspiration needs further workup.",
+    "Pathologic nipple discharge: spontaneous, one breast, one duct, bloody or clear; physiologic discharge is bilateral, multiductal and expressed.",
+    "Lactational mastitis: keep breastfeeding or pumping; dicloxacillin or cephalexin; cover MRSA if risk factors or no response.",
+    "Breast abscess: ultrasound to confirm, then needle aspiration (repeated if needed) or incision and drainage.",
+    "Inflammatory breast cancer: redness, swelling and peau d'orange over a third or more of the breast; skin punch biopsy.",
+    "Average-risk screening mammography every 2 years from 40 to 74 (USPSTF 2024)."
+  ],
+  "presentation": [
+    "Painless lump found by the patient or on screening",
+    "Cyclic bilateral pain and nodularity before menses",
+    "Nipple discharge, retraction or skin dimpling",
+    "Red, hot, tender wedge of breast with fever in a nursing mother",
+    "Scaly, eczema-like nipple that does not heal: Paget disease of the nipple"
+  ],
+  "workup": [
+    "History: age, menstrual timing, family history, hormone use, prior biopsies, BRCA status",
+    "Exam of both breasts, axillae and supraclavicular nodes",
+    "Ultrasound and/or diagnostic mammography by age; MRI for selected high-risk patients",
+    "Image-guided core needle biopsy; ER, PR and HER2 testing on any cancer",
+    "Genetic counseling for strong family history, young age at diagnosis or triple-negative cancer"
+  ],
+  "management": [
+    "Benign concordant biopsy: imaging follow-up",
+    "Discordant results (benign biopsy, suspicious imaging): excisional biopsy",
+    "Early breast cancer: breast-conserving surgery plus radiation, or mastectomy; sentinel lymph node biopsy for clinically negative axilla",
+    "Hormone receptor–positive: endocrine therapy (tamoxifen, or an aromatase inhibitor after menopause)",
+    "HER2-positive: trastuzumab-based therapy; triple-negative: chemotherapy",
+    "Mastitis: milk removal, analgesia, antibiotics for 10 to 14 days"
+  ],
+  "complications": [
+    "Lymphedema after axillary surgery",
+    "Seroma and wound infection after breast surgery",
+    "Recurrent subareolar abscess and fistula, especially in smokers",
+    "Missed cancer when a mass is attributed to 'fibrocystic change' without imaging"
+  ],
+  "pimpQuestions": [
+    { "q": "What are the three parts of triple assessment?", "a": "Clinical exam, imaging and tissue sampling." },
+    { "q": "What is the most common cause of bloody nipple discharge?", "a": "Intraductal papilloma." },
+    { "q": "What organism causes most lactational mastitis?", "a": "Staphylococcus aureus." },
+    { "q": "Should a mother with mastitis stop breastfeeding?", "a": "No. Continued milk removal helps it resolve and the milk is safe for the baby." },
+    { "q": "What does a sentinel lymph node biopsy find?", "a": "The first node or nodes draining the tumor; if negative, a full axillary dissection can usually be avoided." },
+    { "q": "Which drug treats HER2-positive breast cancer?", "a": "Trastuzumab, a monoclonal antibody against HER2; it can cause cardiomyopathy, so heart function is monitored." },
+    { "q": "What is Paget disease of the nipple?", "a": "Eczema-like change of the nipple caused by cancer cells in the epidermis, usually with an underlying cancer." }
+  ],
+  "pearls": [
+    "A negative mammogram does not rule out cancer in a palpable mass; the mass still needs ultrasound and, if suspicious, biopsy.",
+    "Mastitis that recurs in the same spot or does not respond to antibiotics needs imaging for abscess or cancer.",
+    "Men get breast cancer too: an eccentric, hard, painless mass in a man needs the same workup."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "clinical manifestations differential diagnosis and evaluation of a palpable breast mass",
+    "guidelineRefs": ["ACR Appropriateness Criteria for palpable breast masses", "USPSTF breast cancer screening recommendation 2024", "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022", "NCCN guidelines for breast cancer"],
+    "highRisk": true,
+    "notes": "Check the imaging age cutoff, the mastitis antibiotic duration and the screening ages."
+  }
+}

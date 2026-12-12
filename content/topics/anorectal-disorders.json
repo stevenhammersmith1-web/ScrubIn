@@ -2,11 +2,22 @@
   "id": "anorectal-disorders",
   "title": "Anorectal disorders: hemorrhoids, fissure, abscess and fistula",
   "week": 3,
-  "days": [12],
-  "blueprintTopicIds": ["gi-hemorrhoids", "gi-anal-fissure", "gi-abscess-fistula", "gi-rectal-prolapse"],
-  "setting": ["outpatient", "ED", "OR"],
+  "days": [
+    12
+  ],
+  "blueprintTopicIds": [
+    "gi-hemorrhoids",
+    "gi-anal-fissure",
+    "gi-abscess-fistula",
+    "gi-rectal-prolapse"
+  ],
+  "setting": [
+    "outpatient",
+    "ED",
+    "OR"
+  ],
   "pediatric": false,
-  "summary": "The dentate line divides the anal canal: above it the lining has visceral nerves and lesions are painless; below it there is somatic sensation and lesions hurt. Internal hemorrhoids bleed bright red blood without pain and are graded by prolapse. A thrombosed external hemorrhoid is a painful bluish lump; excision helps most in the first 72 hours. A fissure causes tearing pain with bowel movements, usually in the posterior midline, and heals with fiber, sitz baths and topical sphincter relaxants. A perianal abscess needs incision and drainage, not antibiotics alone, and up to half go on to form a fistula. Off-midline fissures and complex fistulas suggest Crohn disease. Bleeding blamed on hemorrhoids still needs colon evaluation when risk factors are present.",
+  "summary": "The dentate line divides the anal canal: lesions above it are painless, and lesions below it hurt. Internal hemorrhoids bleed bright red blood without pain and are graded by prolapse. A thrombosed external hemorrhoid is a painful bluish lump; excision helps most in the first 72 hours. A fissure causes tearing pain with bowel movements, usually in the posterior midline, and heals with fiber, sitz baths and topical sphincter relaxants. A perianal abscess needs incision and drainage, not antibiotics alone, and many go on to form a fistula. Off-midline fissures and complex fistulas suggest Crohn disease. Bleeding blamed on hemorrhoids still needs colon evaluation when risk factors are present.",
   "keyPoints": [
     "Internal hemorrhoids: painless bright red bleeding; grade I none, II prolapse that reduces itself, III reduced by hand, IV cannot be reduced.",
     "First-line for all hemorrhoids: fiber, fluids, avoid straining and long sitting on the toilet.",
@@ -48,13 +59,34 @@
     "Pelvic sepsis after banding: pain, fever and retention need urgent review"
   ],
   "pimpQuestions": [
-    { "q": "Why are internal hemorrhoids painless?", "a": "They arise above the dentate line, where the lining has visceral rather than somatic sensory nerves." },
-    { "q": "Where are most anal fissures, and why?", "a": "The posterior midline, where blood flow to the anoderm is poorest." },
-    { "q": "What is the sentinel pile?", "a": "A skin tag at the outer end of a chronic fissure." },
-    { "q": "How do topical nitroglycerin and nifedipine help a fissure?", "a": "They relax the internal sphincter, lowering pressure and improving blood flow so the fissure heals." },
-    { "q": "What does Goodsall rule predict?", "a": "The path of a fistula: an external opening behind a line across the anus usually curves to a posterior midline internal opening; one in front usually runs straight in." },
-    { "q": "Why are antibiotics alone wrong for a perianal abscess?", "a": "Pus in a closed space needs drainage; antibiotics do not reach it well and delay leads to spread." },
-    { "q": "What is a seton?", "a": "A loop of suture or silicone through a fistula tract that keeps it draining and can slowly cut through or prepare for repair." }
+    {
+      "q": "Why are internal hemorrhoids painless?",
+      "a": "They arise above the dentate line, where the lining has visceral rather than somatic sensory nerves."
+    },
+    {
+      "q": "Where are most anal fissures, and why?",
+      "a": "The posterior midline, where blood flow to the anoderm is poorest."
+    },
+    {
+      "q": "What is the sentinel pile?",
+      "a": "A skin tag at the outer end of a chronic fissure."
+    },
+    {
+      "q": "How do topical nitroglycerin and nifedipine help a fissure?",
+      "a": "They relax the internal sphincter, lowering pressure and improving blood flow so the fissure heals."
+    },
+    {
+      "q": "What does Goodsall rule predict?",
+      "a": "The path of a fistula: an external opening behind a line across the anus usually curves to a posterior midline internal opening; one in front usually runs straight in."
+    },
+    {
+      "q": "Why are antibiotics alone wrong for a perianal abscess?",
+      "a": "Pus in a closed space needs drainage; antibiotics do not reach it well and delay leads to spread."
+    },
+    {
+      "q": "What is a seton?",
+      "a": "A loop of suture or silicone through a fistula tract that keeps it draining and can slowly cut through or prepare for repair."
+    }
   ],
   "pearls": [
     "If an anal lesion does not behave like a fissure or hemorrhoid, biopsy it: anal squamous cell carcinoma can look ordinary.",
@@ -64,7 +96,11 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "hemorrhoids clinical manifestations and diagnosis",
-    "guidelineRefs": ["ASCRS clinical practice guideline for the management of hemorrhoids 2024", "ASCRS clinical practice guideline for anal fissures 2023", "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"],
+    "guidelineRefs": [
+      "ASCRS clinical practice guideline for the management of hemorrhoids 2024",
+      "ASCRS clinical practice guideline for anal fissures 2023",
+      "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
+    ],
     "highRisk": true,
     "notes": "Check the 72-hour window for excising a thrombosed external hemorrhoid, the fissure chronicity cutoff and the antibiotic indications after abscess drainage. Confirm the ASCRS guideline years."
   }

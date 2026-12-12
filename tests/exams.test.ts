@@ -42,6 +42,27 @@ describe('Week 2 exam', () => {
   });
 });
 
+describe('Week 3 exam', () => {
+  const week3 = bundle.curriculum.flatMap((w) => w.days).find((d) => d.exam?.id === 'week3-exam')!.exam!;
+  const q3 = week3.questionIds!.map((id) => byId.get(id)!);
+  it('has 50 distinct questions: 42 from Week 3 and review not seen on earlier exams', () => {
+    expect(q3.every(Boolean)).toBe(true);
+    expect(new Set(week3.questionIds).size).toBe(50);
+    expect(q3.filter((q) => q.week === 3)).toHaveLength(42);
+    for (const q of q3.filter((x) => x.week < 3)) {
+      expect(week1.questionIds).not.toContain(q.id);
+      expect(week2.questionIds).not.toContain(q.id);
+    }
+  });
+  it('spreads correct answers across A–E (16–24% each)', () => {
+    for (const L of 'ABCDE') {
+      const share = (100 * q3.filter((q) => q.answer === L).length) / q3.length;
+      expect(share, L).toBeGreaterThanOrEqual(16);
+      expect(share, L).toBeLessThanOrEqual(24);
+    }
+  });
+});
+
 describe('exam scoring and clock', () => {
   it('counts unanswered questions as wrong and scores by category', () => {
     const [a, b, c] = qs;

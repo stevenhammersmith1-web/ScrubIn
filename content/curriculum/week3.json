@@ -57,13 +57,18 @@
       "day": 14,
       "title": "Vascular",
       "focus": "AAA, aortic dissection, PAD/acute limb ischemia, DVT/PE, venous disease, compartment syndrome",
-      "topicIds": [],
+      "topicIds": [
+        "aortic-disease",
+        "arterial-disease-compartment",
+        "venous-disease"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up the AAA diameters at which elective repair is advised for men and for women, and log them."
     },
     {
       "day": 15,

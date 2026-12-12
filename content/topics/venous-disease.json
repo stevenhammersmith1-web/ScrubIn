@@ -1,0 +1,73 @@
+{
+  "id": "venous-disease",
+  "title": "DVT, pulmonary embolism, thrombophlebitis and venous insufficiency",
+  "week": 3,
+  "days": [14],
+  "blueprintTopicIds": ["cv-deep-venous-thrombosis", "pulm-pulmonary-embolism", "cv-phlebitis-thrombophlebitis", "cv-varicose-veins", "cv-venous-insufficiency"],
+  "setting": ["inpatient", "ED", "outpatient"],
+  "pediatric": false,
+  "summary": "Surgical patients are at high risk of venous thromboembolism. Use clinical probability to pick tests: low probability and a negative D-dimer rule out DVT or PE; high probability goes straight to compression ultrasound or CT pulmonary angiography. A direct oral anticoagulant is first-line for most patients, for at least 3 months; a clot provoked by surgery usually needs no more. PE with hypotension is high risk and is treated with thrombolysis or embolectomy unless that is contraindicated. Superficial thrombophlebitis is a tender cord; a long segment, or one near the deep system, needs anticoagulation. Chronic venous insufficiency causes swelling, brown skin staining and ulcers above the medial ankle; compression is the mainstay, and ablation treats saphenous reflux.",
+  "keyPoints": [
+    "Use the Wells score: low probability → D-dimer; high probability → imaging without D-dimer.",
+    "Compression ultrasound diagnoses DVT; CT pulmonary angiography diagnoses PE.",
+    "Start anticoagulation while waiting for imaging when suspicion is high and bleeding risk is low.",
+    "DOACs (apixaban, rivaroxaban) are first-line for most; LMWH or a DOAC for cancer-associated clots.",
+    "Provoked by surgery: 3 months. Unprovoked: at least 3 months, then consider extended therapy.",
+    "High-risk (massive) PE with hypotension: systemic thrombolysis (alteplase) if no contraindication; otherwise catheter or surgical embolectomy.",
+    "IVC filter only when anticoagulation is contraindicated in acute proximal DVT or PE.",
+    "Superficial thrombophlebitis of 5 cm or longer: prophylactic-dose fondaparinux for about 45 days; within 3 cm of the saphenofemoral junction: treat as a DVT.",
+    "Venous ulcer: gaiter area above the medial malleolus, shallow, moderately painful; check an ABI before strong compression.",
+    "Endovenous thermal ablation treats symptomatic great saphenous vein reflux."
+  ],
+  "presentation": [
+    "DVT: unilateral leg swelling, calf pain, warmth; often silent after surgery",
+    "PE: sudden dyspnea, pleuritic chest pain, tachycardia, hypoxemia; syncope or shock in massive PE",
+    "Phlegmasia cerulea dolens: massively swollen, blue, painful leg from iliofemoral DVT",
+    "Thrombophlebitis: tender, red, firm cord along a superficial vein or IV site",
+    "Varicose veins: aching, heaviness and itching that worsen with standing",
+    "Venous insufficiency: edema, hemosiderin staining, lipodermatosclerosis, ulcers"
+  ],
+  "workup": [
+    "Wells score; PERC rule for low-probability PE in the ED",
+    "D-dimer (often raised after surgery, so less useful there)",
+    "Compression duplex ultrasound for DVT; ultrasound of superficial clots to check extent and distance from the deep system",
+    "CT pulmonary angiography; V/Q scan when contrast is contraindicated",
+    "Troponin, BNP and echocardiography or CT for right ventricular strain to stratify PE",
+    "Venous duplex for reflux before varicose vein treatment"
+  ],
+  "management": [
+    "Anticoagulation: DOAC, LMWH, or unfractionated heparin when procedures or thrombolysis are likely",
+    "Massive PE: thrombolysis, catheter-directed therapy or surgical embolectomy",
+    "Thrombophlebitis: warm compresses, NSAIDs, remove an involved catheter; anticoagulate as above",
+    "Venous insufficiency: compression, leg elevation, exercise, wound care; ablation of refluxing veins to speed ulcer healing",
+    "VTE prevention after surgery: early walking plus mechanical and/or drug prophylaxis based on risk"
+  ],
+  "complications": [
+    "Post-thrombotic syndrome",
+    "Chronic thromboembolic pulmonary hypertension",
+    "Bleeding on anticoagulation",
+    "Heparin-induced thrombocytopenia",
+    "Recurrent ulceration without ongoing compression"
+  ],
+  "pimpQuestions": [
+    { "q": "What is Virchow triad?", "a": "Venous stasis, endothelial injury and hypercoagulability." },
+    { "q": "Why is D-dimer less useful after surgery?", "a": "Surgery raises D-dimer, so a positive result is expected and does not help." },
+    { "q": "What defines high-risk (massive) PE?", "a": "PE causing sustained hypotension or shock." },
+    { "q": "When is an IVC filter indicated?", "a": "Acute proximal DVT or PE when anticoagulation is contraindicated or has had to stop." },
+    { "q": "Where do venous ulcers typically form?", "a": "The gaiter area, especially above the medial malleolus." },
+    { "q": "Why check an ABI before compression therapy?", "a": "Strong compression on a leg with significant arterial disease can cause ischemia." },
+    { "q": "How long is anticoagulation for a DVT provoked by surgery?", "a": "Usually 3 months." }
+  ],
+  "pearls": [
+    "Unexplained tachycardia or new oxygen need after surgery: think PE before blaming anxiety or pain.",
+    "Swelling of both legs is rarely DVT; swelling of one leg is DVT until ultrasound says otherwise.",
+    "A superficial clot close to the groin is managed like a deep one."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "overview of the treatment of lower extremity deep vein thrombosis",
+    "guidelineRefs": ["CHEST guideline on antithrombotic therapy for VTE disease 2021", "ASH guidelines for management of venous thromboembolism 2020", "ESC guidelines on acute pulmonary embolism 2019", "SVS/AVF guideline on varicose veins 2023"],
+    "highRisk": true,
+    "notes": "Check the durations of anticoagulation, the superficial thrombophlebitis length and distance cutoffs, and the fondaparinux dose and duration. Confirm the year of the SVS/AVF varicose vein guideline."
+  }
+}

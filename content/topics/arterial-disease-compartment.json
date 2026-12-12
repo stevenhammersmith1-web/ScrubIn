@@ -1,0 +1,71 @@
+{
+  "id": "arterial-disease-compartment",
+  "title": "Peripheral artery disease, acute limb ischemia and compartment syndrome",
+  "week": 3,
+  "days": [14],
+  "blueprintTopicIds": ["cv-peripheral-artery-disease", "cv-arterial-embolism-thrombosis", "msk-compartment-syndrome", "renal-rhabdomyolysis"],
+  "setting": ["outpatient", "ED", "OR", "inpatient"],
+  "pediatric": false,
+  "summary": "Peripheral artery disease causes cramping calf or buttock pain with walking that goes away with rest. An ankle-brachial index of 0.90 or lower confirms it. Treatment is smoking cessation, supervised exercise, a high-intensity statin and antiplatelet therapy; revascularization is for disabling claudication or chronic limb-threatening ischemia (rest pain or tissue loss). Acute limb ischemia is an emergency: pain, pallor, pulselessness, paresthesia, paralysis and poikilothermia. Give IV heparin at once and get the vascular surgeon; sensory or motor loss means the limb needs revascularization within hours. Compartment syndrome follows fractures, crush injury and reperfusion. Pain out of proportion and pain with passive stretch are early signs; pulses are lost late. The treatment is fasciotomy.",
+  "keyPoints": [
+    "ABI 0.90 or lower confirms PAD; above 1.40 means stiff vessels (diabetes, CKD), so use a toe-brachial index.",
+    "PAD medical therapy: stop smoking, supervised exercise, high-intensity statin, aspirin or clopidogrel; low-dose rivaroxaban plus aspirin in selected patients.",
+    "Cilostazol improves walking distance but is contraindicated in heart failure.",
+    "Chronic limb-threatening ischemia (rest pain, ulcers, gangrene) needs revascularization assessment.",
+    "Acute limb ischemia: the 6 Ps; atrial fibrillation suggests embolism; known PAD suggests thrombosis.",
+    "Give an IV heparin bolus and infusion immediately unless contraindicated.",
+    "Rutherford IIb (sensory loss beyond the toes, some weakness): emergency revascularization. Class III (paralysis, insensate, no Doppler signals): usually amputation.",
+    "After revascularization, watch for reperfusion compartment syndrome, hyperkalemia and myoglobinuria.",
+    "Compartment syndrome: pain out of proportion and pain on passive stretch come first; a palpable pulse does not exclude it.",
+    "Compartment syndrome treatment: remove casts and tight dressings, keep the limb at heart level, emergency fasciotomy."
+  ],
+  "presentation": [
+    "Claudication: reproducible exertional calf pain relieved by rest within minutes",
+    "Leriche syndrome: buttock and thigh claudication, erectile dysfunction, weak femoral pulses",
+    "Rest pain in the forefoot at night, relieved by hanging the foot down",
+    "Arterial ulcers: painful, punched-out, on the toes or lateral ankle",
+    "Acute limb ischemia: sudden cold, pale, painful limb",
+    "Compartment syndrome: tense swollen compartment, severe pain after a tibial fracture, crush injury or reperfusion"
+  ],
+  "workup": [
+    "Pulse exam and ankle-brachial index; exercise ABI if resting ABI is normal but symptoms are typical",
+    "Arterial duplex ultrasound, CT angiography or catheter angiography for planning",
+    "Acute limb ischemia: handheld Doppler at the bedside, ECG for atrial fibrillation, CK, potassium, coagulation tests",
+    "Compartment syndrome: clinical diagnosis; compartment pressures when the exam is unreliable (for example, sedated patients); difference between diastolic and compartment pressure of 30 mm Hg or less supports it",
+    "CK, potassium, creatinine and urinalysis for rhabdomyolysis"
+  ],
+  "management": [
+    "Claudication: risk-factor control and exercise first; endovascular or surgical revascularization for lifestyle-limiting symptoms",
+    "Acute embolism: embolectomy; thrombosis: catheter-directed thrombolysis, endovascular therapy or bypass",
+    "Fasciotomy at the time of revascularization when ischemia was prolonged",
+    "Four-compartment fasciotomy of the leg through two incisions",
+    "Rhabdomyolysis: aggressive IV fluids to keep urine output high; treat hyperkalemia"
+  ],
+  "complications": [
+    "Limb loss",
+    "Reperfusion injury: compartment syndrome, hyperkalemia, acidosis, arrhythmia",
+    "Rhabdomyolysis and acute kidney injury",
+    "Volkmann ischemic contracture after missed forearm compartment syndrome"
+  ],
+  "pimpQuestions": [
+    { "q": "What ABI value confirms PAD?", "a": "0.90 or lower." },
+    { "q": "What are the 6 Ps of acute limb ischemia?", "a": "Pain, pallor, pulselessness, paresthesia, paralysis and poikilothermia." },
+    { "q": "What is the earliest sign of compartment syndrome?", "a": "Pain out of proportion to the injury, especially with passive stretch of the muscles in the compartment." },
+    { "q": "Which fracture most often causes compartment syndrome?", "a": "Tibial shaft fracture." },
+    { "q": "Why keep a limb with suspected compartment syndrome at heart level rather than elevated?", "a": "Elevation lowers arterial inflow pressure and can worsen perfusion of the compartment." },
+    { "q": "What drug improves claudication distance, and when is it contraindicated?", "a": "Cilostazol; it is contraindicated in heart failure." },
+    { "q": "Name the four compartments of the lower leg.", "a": "Anterior, lateral, superficial posterior and deep posterior." }
+  ],
+  "pearls": [
+    "Escalating analgesic needs after a tibial fracture should trigger a compartment check, not just more opioid.",
+    "An embolus to the leg comes from somewhere: look for atrial fibrillation, recent MI or an aneurysm.",
+    "A diabetic with a normal ABI can still have severe PAD because calcified arteries do not compress."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "clinical features and diagnosis of acute lower extremity ischemia",
+    "guidelineRefs": ["ACC/AHA multisociety guideline for lower extremity peripheral artery disease 2024", "ESVS guidelines on acute limb ischaemia 2020", "Global vascular guidelines on chronic limb-threatening ischemia 2019"],
+    "highRisk": true,
+    "notes": "Check the ABI cutoffs, the Rutherford class definitions, the compartment pressure threshold and the rivaroxaban plus aspirin recommendation."
+  }
+}

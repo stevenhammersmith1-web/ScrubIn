@@ -1,0 +1,107 @@
+{
+  "id": "aortic-disease",
+  "title": "Abdominal aortic aneurysm and aortic dissection",
+  "week": 3,
+  "days": [
+    14
+  ],
+  "blueprintTopicIds": [
+    "cv-aortic-aneurysm-dissection",
+    "cv-shock-hypovolemic"
+  ],
+  "setting": [
+    "outpatient",
+    "ED",
+    "OR",
+    "inpatient"
+  ],
+  "pediatric": false,
+  "summary": "An abdominal aortic aneurysm is an aorta 3 cm or wider. Most cause no symptoms. Men aged 65 to 75 who have ever smoked get a one-time ultrasound. Small aneurysms are followed with imaging; repair is advised at about 5.5 cm in men and 5.0 cm in women, with fast growth, or with symptoms. Rupture causes pain, hypotension and a pulsatile mass: an unstable patient goes straight to the operating room, with permissive hypotension on the way. Aortic dissection causes sudden tearing chest or back pain. Type A involves the ascending aorta and needs emergency surgery. Type B is treated with IV beta blockade to lower heart rate and blood pressure, with endovascular repair for complications.",
+  "keyPoints": [
+    "AAA screening: one-time abdominal ultrasound for men aged 65 to 75 who have ever smoked.",
+    "Surveillance: about every 3 years for 3.0–3.9 cm, yearly for 4.0–4.9 cm, every 6 months for 5.0–5.4 cm.",
+    "Elective repair: 5.5 cm or more in men, 5.0 cm or more in women, growth over about 1 cm per year, or symptoms.",
+    "Smoking cessation is the most important way to slow growth.",
+    "Ruptured AAA triad: pain, hypotension, pulsatile mass. Unstable patients go straight to the OR without CT.",
+    "Permissive hypotension before control: aim for a systolic of about 70 to 90 mm Hg with preserved mentation.",
+    "EVAR has lower early mortality than open repair but needs lifelong imaging for endoleak.",
+    "Dissection: tearing chest or back pain, pulse or blood pressure difference between arms, new aortic regurgitation murmur.",
+    "Dissection medical therapy: IV beta blocker first (esmolol or labetalol) to a heart rate below 60, then a vasodilator if blood pressure stays high.",
+    "Stanford type A (ascending aorta): emergency surgery. Type B: medical therapy, with TEVAR for malperfusion, rupture or uncontrolled pain."
+  ],
+  "presentation": [
+    "Pulsatile abdominal mass; often no symptoms",
+    "Symptomatic AAA: new abdominal, flank or back pain with a tender aneurysm",
+    "Rupture: sudden pain, syncope, hypotension; often mistaken for renal colic in older men",
+    "Dissection: abrupt, severe, tearing or ripping pain; syncope; stroke, limb or mesenteric ischemia from branch involvement",
+    "Risk factors: smoking, older age, male sex, hypertension, family history; Marfan syndrome and bicuspid aortic valve for dissection"
+  ],
+  "workup": [
+    "Abdominal ultrasound for screening and surveillance; bedside ultrasound in unstable patients",
+    "CT angiography for stable symptomatic AAA and for repair planning",
+    "Dissection: CT angiography of the chest, abdomen and pelvis; TEE when the patient is too unstable for CT",
+    "Chest radiograph may show a widened mediastinum; ECG to look for coronary involvement",
+    "Type and crossmatch with massive transfusion activation for rupture"
+  ],
+  "management": [
+    "Small AAA: smoking cessation, blood pressure control, statin, surveillance",
+    "Elective repair by EVAR or open repair, chosen by anatomy and fitness",
+    "Rupture: two large-bore IVs, blood products, permissive hypotension, immediate vascular surgery",
+    "Type A dissection: emergency surgical repair",
+    "Type B dissection: IV beta blocker, pain control, ICU monitoring; TEVAR for complications",
+    "Never give thrombolytics when dissection has not been excluded in chest pain with features of it"
+  ],
+  "complications": [
+    "Endoleak after EVAR (type II from lumbar or inferior mesenteric arteries is most common)",
+    "Ischemic colitis after repair from loss of inferior mesenteric flow",
+    "Acute kidney injury and spinal cord ischemia",
+    "Aortoenteric fistula after graft repair",
+    "Dissection: tamponade, aortic regurgitation, stroke, mesenteric or limb malperfusion"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What diameter defines an abdominal aortic aneurysm?",
+      "a": "3 cm or more."
+    },
+    {
+      "q": "Who should be screened for AAA?",
+      "a": "Men aged 65 to 75 who have ever smoked, with a one-time ultrasound."
+    },
+    {
+      "q": "Why is permissive hypotension used in rupture?",
+      "a": "Raising blood pressure before the bleeding is controlled can disrupt clot and worsen bleeding."
+    },
+    {
+      "q": "What is the most common endoleak after EVAR?",
+      "a": "Type II, from back-bleeding lumbar arteries or the inferior mesenteric artery into the sac."
+    },
+    {
+      "q": "In dissection, why is the beta blocker given before a vasodilator?",
+      "a": "A vasodilator alone causes reflex tachycardia, which increases shear stress on the aortic wall."
+    },
+    {
+      "q": "What separates Stanford type A from type B?",
+      "a": "Type A involves the ascending aorta; type B does not."
+    },
+    {
+      "q": "What colon complication follows AAA repair, and what is the first sign?",
+      "a": "Ischemic colitis, often first seen as diarrhea, especially bloody, in the first days."
+    }
+  ],
+  "pearls": [
+    "'Renal colic' in a man over 60 with no prior stones: look at the aorta with bedside ultrasound.",
+    "A known aneurysm plus hypotension plus pain is a ruptured aneurysm; call the vascular surgeon before the CT.",
+    "Check pulses and blood pressure in both arms in every patient with acute chest pain."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "management of symptomatic including ruptured abdominal aortic aneurysm",
+    "guidelineRefs": [
+      "SVS practice guidelines on the care of patients with an abdominal aortic aneurysm 2018",
+      "USPSTF abdominal aortic aneurysm screening recommendation 2019",
+      "ACC/AHA guideline for the diagnosis and management of aortic disease 2022"
+    ],
+    "highRisk": true,
+    "notes": "Check the surveillance intervals, the repair thresholds for women, the permissive hypotension target and the heart rate target in dissection."
+  }
+}

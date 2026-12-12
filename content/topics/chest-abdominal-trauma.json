@@ -1,0 +1,110 @@
+{
+  "id": "chest-abdominal-trauma",
+  "title": "Chest and abdominal trauma",
+  "week": 3,
+  "days": [
+    15
+  ],
+  "blueprintTopicIds": [
+    "pulm-pleural",
+    "cv-cardiac-tamponade",
+    "cv-shock-obstructive",
+    "msk-chest-rib-fractures",
+    "cv-shock-hypovolemic"
+  ],
+  "setting": [
+    "ED",
+    "OR",
+    "inpatient"
+  ],
+  "pediatric": false,
+  "summary": "Chest injuries that kill in minutes are found in the primary survey. Tension pneumothorax causes shock, absent breath sounds and distended neck veins; decompress it at once without waiting for a radiograph. Massive hemothorax needs a chest tube and, if bleeding continues, thoracotomy. Cardiac tamponade causes hypotension, distended neck veins and muffled heart sounds, and FAST shows the fluid. Rib fractures in older patients lead to pneumonia, so pain control and lung expansion matter. In the abdomen, an unstable patient with a positive FAST goes to the operating room. A stable patient gets a contrast CT, and most solid organ injuries are managed without surgery. An unstable pelvic fracture gets a binder, then angioembolization or packing.",
+  "keyPoints": [
+    "Tension pneumothorax is a clinical diagnosis: needle decompression (4th–5th intercostal space, anterior to the midaxillary line in adults), then a chest tube.",
+    "Open pneumothorax: a dressing taped on three sides, then a chest tube away from the wound.",
+    "Massive hemothorax: 1500 mL on chest tube placement, or more than 200 mL/h for 2 to 4 hours, suggests the need for thoracotomy.",
+    "Beck triad of tamponade: hypotension, distended neck veins, muffled heart sounds; pericardiocentesis is a bridge to surgery.",
+    "Flail chest: two or more adjacent ribs broken in two or more places; the underlying pulmonary contusion causes the hypoxia.",
+    "Rib fractures in older adults: multimodal analgesia (including regional blocks), incentive spirometry, early mobilization.",
+    "Unstable with a positive FAST: laparotomy. Stable: CT with IV contrast.",
+    "Stable splenic and liver injuries: nonoperative management with serial exams, with angioembolization for contrast blush.",
+    "After splenectomy: vaccines against pneumococcus, meningococcus and Haemophilus influenzae type b.",
+    "Seat-belt sign: look for hollow viscus and mesenteric injury and a Chance fracture of the lumbar spine."
+  ],
+  "presentation": [
+    "Tension pneumothorax: respiratory distress, hypotension, absent breath sounds, tracheal deviation (late), distended neck veins",
+    "Hemothorax: dullness to percussion, decreased breath sounds, shock",
+    "Tamponade: penetrating wound near the heart, hypotension, pulsus paradoxus",
+    "Splenic injury: left upper quadrant pain, left shoulder pain (Kehr sign), left lower rib fractures",
+    "Pelvic fracture: pain, instability, leg length discrepancy, blood at the urethral meatus"
+  ],
+  "workup": [
+    "Chest radiograph and eFAST (lungs and pericardium) in the bay",
+    "CT chest, abdomen and pelvis with IV contrast in stable patients",
+    "Widened mediastinum: CT angiography for blunt aortic injury",
+    "ECG and troponin for suspected blunt cardiac injury",
+    "Pelvic radiograph in unstable blunt trauma; retrograde urethrogram if urethral injury is suspected"
+  ],
+  "management": [
+    "Chest tube (thoracostomy) for pneumothorax or hemothorax in trauma",
+    "ED thoracotomy for penetrating chest trauma with recent loss of signs of life",
+    "Laparotomy for unstable patients, peritonitis, evisceration or most gunshot wounds to the abdomen",
+    "Selective nonoperative management of stab wounds in stable patients without peritonitis",
+    "Pelvic binder centered over the greater trochanters; angioembolization or preperitoneal packing",
+    "Abdominal compartment syndrome (bladder pressure above 20 mm Hg with new organ failure): decompressive laparotomy"
+  ],
+  "complications": [
+    "Retained hemothorax and empyema",
+    "Pneumonia and respiratory failure after rib fractures",
+    "Delayed splenic rupture",
+    "Overwhelming post-splenectomy infection",
+    "Missed hollow viscus injury causing peritonitis a day later"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "Why should you not wait for a chest radiograph in suspected tension pneumothorax?",
+      "a": "It is a clinical diagnosis that kills quickly; decompression comes first."
+    },
+    {
+      "q": "What is Beck triad?",
+      "a": "Hypotension, distended neck veins and muffled heart sounds, seen in cardiac tamponade."
+    },
+    {
+      "q": "What is pulsus paradoxus?",
+      "a": "A fall in systolic pressure of more than 10 mm Hg during inspiration."
+    },
+    {
+      "q": "What defines flail chest?",
+      "a": "Two or more adjacent ribs fractured in two or more places, giving a segment that moves paradoxically."
+    },
+    {
+      "q": "What does the FAST exam look at?",
+      "a": "The pericardium, the hepatorenal space (Morison pouch), the splenorenal space and the pelvis; eFAST adds both lungs for pneumothorax."
+    },
+    {
+      "q": "What is the Kehr sign?",
+      "a": "Left shoulder pain from blood irritating the diaphragm, suggesting splenic injury."
+    },
+    {
+      "q": "Which vaccines are given after splenectomy?",
+      "a": "Pneumococcal, meningococcal and Haemophilus influenzae type b vaccines."
+    }
+  ],
+  "pearls": [
+    "A negative FAST does not exclude bowel, pancreatic or retroperitoneal injury.",
+    "Older patients with three or more rib fractures do badly; admit them, often to a monitored bed.",
+    "A pelvic binder goes over the greater trochanters, not the iliac crests."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "initial evaluation and management of blunt thoracic trauma in adults",
+    "guidelineRefs": [
+      "ATLS 10th edition",
+      "EAST practice management guideline for nonoperative management of blunt splenic injury 2012",
+      "WSES guidelines on splenic trauma 2017",
+      "EAST guideline on pain management in blunt thoracic trauma 2016"
+    ],
+    "highRisk": true,
+    "notes": "Check the needle decompression site, the hemothorax volume thresholds and the bladder pressure cutoff for abdominal compartment syndrome."
+  }
+}

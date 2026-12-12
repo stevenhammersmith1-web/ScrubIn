@@ -74,7 +74,11 @@
       "day": 15,
       "title": "Trauma",
       "focus": "ATLS primary/secondary survey, shock classes, chest/abdominal trauma, burns",
-      "topicIds": [],
+      "topicIds": [
+        "trauma-initial-assessment",
+        "chest-abdominal-trauma",
+        "burns"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
@@ -85,7 +89,8 @@
         "id": "week3-exam",
         "title": "Week 3 exam",
         "questionCount": 50
-      }
+      },
+      "verifyTask": "Look up the dose and time window for tranexamic acid in trauma hemorrhage, and log them."
     }
   ]
 }

@@ -1,0 +1,104 @@
+{
+  "id": "burns",
+  "title": "Burns",
+  "week": 3,
+  "days": [
+    15
+  ],
+  "blueprintTopicIds": [
+    "derm-burns",
+    "renal-rhabdomyolysis",
+    "renal-fluid-imbalances"
+  ],
+  "setting": [
+    "ED",
+    "inpatient",
+    "OR"
+  ],
+  "pediatric": true,
+  "summary": "Start with the airway: facial burns, singed nasal hair, soot in the mouth, hoarseness or stridor mean inhalation injury, and early intubation is safer than late. Estimate the size of partial- and full-thickness burns with the rule of nines (the patient's palm is about 1%); superficial burns are not counted. Adults with burns over about 20% of the body need IV fluid by a formula such as Parkland: 4 mL/kg per percent burned of lactated Ringer solution over 24 hours, half in the first 8 hours from injury. Then titrate to urine output. Full-thickness burns are leathery and painless; circumferential ones may need escharotomy. Treat carbon monoxide with 100% oxygen. Refer major burns to a burn center.",
+  "keyPoints": [
+    "Inhalation injury signs: facial burns, singed nasal hair, carbonaceous sputum, hoarseness, stridor; intubate early.",
+    "Pulse oximetry reads falsely normal in carbon monoxide poisoning; check carboxyhemoglobin and give 100% oxygen.",
+    "Rule of nines (adult): head 9, each arm 9, front of trunk 18, back of trunk 18, each leg 18, perineum 1.",
+    "Children have relatively larger heads and smaller legs; use a Lund-Browder chart.",
+    "Count only partial- and full-thickness burns in the total body surface area.",
+    "Parkland formula: 4 mL × kg × %TBSA of lactated Ringer solution in 24 hours; half in the first 8 hours from injury.",
+    "Titrate fluid to urine output: about 0.5 mL/kg/h in adults and 1 mL/kg/h in small children.",
+    "Circumferential full-thickness burns of the chest or limbs: escharotomy for restricted breathing or perfusion.",
+    "Electrical injury: cardiac monitoring, look for deep muscle injury, rhabdomyolysis and compartment syndrome.",
+    "Chemical burns: remove clothing and irrigate with large volumes of water; do not try to neutralize."
+  ],
+  "presentation": [
+    "Superficial: red, painful, no blisters (sunburn)",
+    "Superficial partial thickness: blisters, moist, very painful, blanches",
+    "Deep partial thickness: mottled or white, less painful, slow blanching",
+    "Full thickness: leathery, white, brown or charred, painless and insensate",
+    "Inhalation injury: hoarseness, stridor, wheeze, soot in the airway",
+    "Abuse: immersion scalds with sharp borders, stocking or glove pattern, or burns that do not match the story"
+  ],
+  "workup": [
+    "Primary survey first; look for associated trauma",
+    "Carboxyhemoglobin, blood gas, lactate (cyanide toxicity in enclosed-space fires)",
+    "CBC, metabolic panel, CK and urinalysis for myoglobin",
+    "ECG and monitoring after electrical injury",
+    "Bronchoscopy to grade inhalation injury"
+  ],
+  "management": [
+    "Stop the burning, remove jewelry and clothing, cool with tepid water (not ice), then keep the patient warm",
+    "Two large-bore IVs (through burned skin if needed) and fluid by formula for large burns",
+    "Children: add maintenance fluid with dextrose to the burn formula",
+    "Hydroxocobalamin for suspected cyanide toxicity; hyperbaric oxygen for selected carbon monoxide poisoning",
+    "Wound care: clean, debride blisters as appropriate, topical antimicrobials or dressings; early excision and grafting of deep burns",
+    "Tetanus immunization; pain control; no routine systemic antibiotics"
+  ],
+  "complications": [
+    "Burn shock from capillary leak; under- or over-resuscitation",
+    "Airway obstruction from progressive edema",
+    "Compartment syndrome of limbs and abdomen",
+    "Wound infection and sepsis",
+    "Hypermetabolism, contractures and hypertrophic scarring"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What is the Parkland formula?",
+      "a": "4 mL × body weight in kg × %TBSA of lactated Ringer solution over 24 hours, half in the first 8 hours from the time of the burn."
+    },
+    {
+      "q": "What does the palm method estimate?",
+      "a": "The patient's palm with fingers is about 1% of their body surface area, useful for scattered burns."
+    },
+    {
+      "q": "Why is a full-thickness burn painless?",
+      "a": "The nerve endings in the dermis are destroyed."
+    },
+    {
+      "q": "Why might pulse oximetry be normal in carbon monoxide poisoning?",
+      "a": "Standard oximeters cannot tell carboxyhemoglobin from oxyhemoglobin."
+    },
+    {
+      "q": "What is an escharotomy?",
+      "a": "An incision through a full-thickness burn eschar to release constriction of the chest or a limb."
+    },
+    {
+      "q": "Name four criteria for burn center referral.",
+      "a": "Partial-thickness burns over 10% TBSA, any full-thickness burn, burns of the face, hands, feet, genitals or major joints, and electrical, chemical or inhalation injuries."
+    }
+  ],
+  "pearls": [
+    "The fluid clock starts at the time of the burn, not the time of arrival.",
+    "Urine output, not the formula, decides the fluid rate after the first hour.",
+    "Hoarseness after a house fire means the airway needs to be secured before swelling makes it impossible."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "emergency care of moderate and severe thermal burns in adults",
+    "guidelineRefs": [
+      "American Burn Association guidelines for burn shock resuscitation 2023",
+      "ABA burn center referral criteria",
+      "ATLS 10th edition"
+    ],
+    "highRisk": true,
+    "notes": "Check the TBSA threshold for formula resuscitation, the formula itself (the ABA allows 2 to 4 mL/kg/%TBSA) and the urine output targets. Pediatric thresholds differ."
+  }
+}

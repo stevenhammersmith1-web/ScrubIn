@@ -1,0 +1,111 @@
+{
+  "id": "colitis-ischemia-volvulus",
+  "title": "Bowel ischemia, volvulus, toxic megacolon and IBD surgery",
+  "week": 3,
+  "days": [
+    11
+  ],
+  "blueprintTopicIds": [
+    "gi-ischemic-bowel-disease",
+    "gi-colorectal-obstruction",
+    "gi-toxic-megacolon",
+    "gi-inflammatory-bowel-disease",
+    "gi-rectal-prolapse"
+  ],
+  "setting": [
+    "ED",
+    "inpatient",
+    "OR"
+  ],
+  "pediatric": false,
+  "summary": "These are the colon emergencies. Acute mesenteric ischemia causes pain out of proportion to the exam, usually from an embolus to the superior mesenteric artery; CT angiography, heparin and fast revascularization save bowel. Ischemic colitis is milder and more common: crampy pain then bloody diarrhea in an older patient, and most recover with supportive care. Sigmoid volvulus is untwisted with a scope, then resected in the same admission. Cecal volvulus needs surgery. Toxic megacolon is a dilated, toxic colon from ulcerative colitis or C. difficile; failure to improve within about 72 hours, or perforation, means colectomy. Proctocolectomy cures ulcerative colitis; Crohn disease recurs, so surgery spares bowel.",
+  "keyPoints": [
+    "Acute mesenteric ischemia: severe pain with a soft abdomen; atrial fibrillation suggests an SMA embolus.",
+    "CT angiography is the first test for suspected mesenteric ischemia; a normal lactate does not exclude it.",
+    "Ischemic colitis: watershed areas (splenic flexure, rectosigmoid junction); crampy pain followed within a day by bloody diarrhea.",
+    "Sigmoid volvulus: endoscopic detorsion first unless there is gangrene or peritonitis, then sigmoid resection in the same admission because recurrence is high.",
+    "Cecal volvulus: right hemicolectomy; endoscopic detorsion rarely works.",
+    "Acute colonic pseudo-obstruction (Ogilvie): treat the cause; neostigmine with cardiac monitoring if the cecum is very dilated and conservative care fails.",
+    "Toxic megacolon: colon over 6 cm with fever, tachycardia, leukocytosis or hypotension; stop opioids and antimotility drugs.",
+    "Ulcerative colitis surgery: total proctocolectomy, often with an ileal pouch–anal anastomosis, is curative.",
+    "Crohn disease surgery: for complications only; limited resection or strictureplasty, because disease recurs.",
+    "Rectal prolapse: full-thickness protrusion with concentric folds; repair is surgical."
+  ],
+  "presentation": [
+    "Mesenteric ischemia: sudden severe pain, vomiting, an urge to defecate; peritonitis appears late",
+    "Chronic mesenteric ischemia: pain 15 to 60 minutes after meals, fear of eating, weight loss",
+    "Ischemic colitis: left-sided crampy pain, then bloody diarrhea; often after hypotension or aortic surgery",
+    "Volvulus: distension, pain, obstipation; sigmoid in older institutionalized patients, cecal in younger adults",
+    "Toxic megacolon: bloody diarrhea that slows as distension and toxicity increase",
+    "Rectal prolapse: a mass after straining, mucus, incontinence"
+  ],
+  "workup": [
+    "CBC, metabolic panel, lactate, lipase, type and crossmatch",
+    "CT angiography for suspected acute mesenteric ischemia",
+    "CT with IV contrast for ischemic colitis, volvulus and toxic megacolon",
+    "Abdominal radiograph: bent inner tube (coffee bean) sign of sigmoid volvulus",
+    "Stool C. difficile testing in toxic megacolon; flexible sigmoidoscopy with care",
+    "Colonoscopy, once stable, to confirm ischemic colitis"
+  ],
+  "management": [
+    "Acute mesenteric ischemia: fluids, broad-spectrum antibiotics, IV heparin, embolectomy or endovascular revascularization, resection of dead bowel, second-look operation",
+    "Ischemic colitis: bowel rest, fluids, stop vasoconstrictors; antibiotics for moderate or severe disease; surgery for gangrene or peritonitis",
+    "Sigmoid volvulus: endoscopic detorsion and a rectal tube, then elective sigmoid colectomy; emergency resection if gangrenous",
+    "Toxic megacolon: IV fluids, bowel rest, IV corticosteroids for ulcerative colitis, treatment of C. difficile, serial exams and films; subtotal colectomy with end ileostomy if not improving or perforated",
+    "Crohn strictures: strictureplasty or limited resection; abscess drainage before resection"
+  ],
+  "complications": [
+    "Bowel gangrene and perforation",
+    "Short bowel syndrome after extensive resection",
+    "Stricture after ischemic colitis",
+    "Pouchitis after ileal pouch–anal anastomosis",
+    "Enterocutaneous fistula in Crohn disease"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What are the four causes of acute mesenteric ischemia?",
+      "a": "Arterial embolus (most common), arterial thrombosis, nonocclusive ischemia from low flow, and mesenteric venous thrombosis."
+    },
+    {
+      "q": "Why are the splenic flexure and rectosigmoid at risk in ischemic colitis?",
+      "a": "They are watershed areas between two arterial supplies (Griffiths point and Sudeck point)."
+    },
+    {
+      "q": "What is the radiographic sign of sigmoid volvulus?",
+      "a": "A bent inner tube or coffee bean sign pointing to the right upper quadrant."
+    },
+    {
+      "q": "What colon diameter defines toxic megacolon?",
+      "a": "Over 6 cm, together with signs of systemic toxicity."
+    },
+    {
+      "q": "Why is surgery for Crohn disease conservative with bowel?",
+      "a": "Crohn disease recurs anywhere in the gut, so repeated resections risk short bowel syndrome."
+    },
+    {
+      "q": "Name three indications for colectomy in ulcerative colitis.",
+      "a": "Disease refractory to medicine, dysplasia or cancer, and toxic megacolon, perforation or massive bleeding."
+    },
+    {
+      "q": "What drug treats Ogilvie syndrome, and what must be ready?",
+      "a": "Neostigmine, with cardiac monitoring and atropine at the bedside for bradycardia."
+    }
+  ],
+  "pearls": [
+    "Pain out of proportion to the exam in a patient with atrial fibrillation is mesenteric ischemia until proven otherwise.",
+    "Bloody diarrhea after aortic aneurysm repair suggests ischemic colitis from loss of the inferior mesenteric artery.",
+    "A shrinking stool count in a patient with severe colitis can mean worsening, not improvement."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "overview of intestinal ischemia in adults",
+    "guidelineRefs": [
+      "ACG clinical guideline on colon ischemia 2015",
+      "ESVS guidelines on diseases of the mesenteric arteries and veins 2017",
+      "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2016",
+      "ACG clinical guideline on ulcerative colitis in adults 2019"
+    ],
+    "highRisk": true,
+    "notes": "Check the toxic megacolon diameter and the time frame before colectomy, the neostigmine advice, and the antibiotic advice for ischemic colitis."
+  }
+}

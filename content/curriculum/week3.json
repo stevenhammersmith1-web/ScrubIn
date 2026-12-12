@@ -6,13 +6,18 @@
       "day": 11,
       "title": "Colorectal",
       "focus": "Diverticular disease, colorectal cancer and polyps, IBD surgery, ischemic bowel, volvulus, toxic megacolon",
-      "topicIds": [],
+      "topicIds": [
+        "diverticular-disease",
+        "colorectal-cancer-polyps",
+        "colitis-ischemia-volvulus"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up the abscess size at which diverticular abscesses are usually drained through the skin, and log it."
     },
     {
       "day": 12,

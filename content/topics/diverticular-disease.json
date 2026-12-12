@@ -1,0 +1,72 @@
+{
+  "id": "diverticular-disease",
+  "title": "Diverticular disease",
+  "week": 3,
+  "days": [11],
+  "blueprintTopicIds": ["gi-diverticular-disease", "gi-gastrointestinal-bleeding"],
+  "setting": ["outpatient", "ED", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "Diverticula are outpouchings of mucosa through weak points in the colon wall where vessels enter, most often in the sigmoid in Western patients. Most people with diverticulosis never have symptoms. Diverticulitis is inflammation from a small perforation: left lower quadrant pain, fever and leukocytosis. CT with IV contrast confirms it and finds complications. Uncomplicated disease in a healthy patient can be treated at home, and antibiotics may be used selectively. An abscess large enough to reach is drained through the skin. Free perforation with peritonitis needs emergency surgery. Diverticular bleeding is a separate problem: sudden, painless and usually self-limited. Elective resection is decided case by case, not by counting attacks.",
+  "keyPoints": [
+    "Classic diverticulitis: left lower quadrant pain, fever, leukocytosis; Asian patients more often have right-sided disease.",
+    "CT of the abdomen and pelvis with IV contrast is the test of choice when the diagnosis is unclear or complications are possible.",
+    "Uncomplicated diverticulitis in an immunocompetent patient who can drink: outpatient care, with antibiotics used selectively.",
+    "Admit for inability to tolerate fluids, sepsis, immunosuppression, significant comorbidity or failed outpatient treatment.",
+    "Abscess about 3 to 4 cm or larger: percutaneous drainage plus antibiotics; smaller abscesses usually settle with antibiotics.",
+    "Purulent or feculent peritonitis (Hinchey III–IV) needs emergency surgery.",
+    "Colonoscopy about 6 to 8 weeks after an episode, especially a complicated one, if no recent good-quality study, to exclude cancer.",
+    "Elective sigmoid colectomy is individualized: persistent symptoms, complicated disease, fistula, stricture or immunosuppression.",
+    "Diverticular bleeding is painless, often brisk, and stops by itself in most patients.",
+    "There is no need to avoid nuts, seeds or popcorn."
+  ],
+  "presentation": [
+    "Left lower quadrant pain over hours to days, often with a tender mass",
+    "Fever, anorexia, nausea, change in bowel habit",
+    "Dysuria or urinary frequency from inflammation next to the bladder",
+    "Pneumaturia, fecaluria or recurrent UTIs suggest a colovesical fistula",
+    "Generalized peritonitis and shock suggest free perforation",
+    "Painless hematochezia in an older adult suggests diverticular bleeding"
+  ],
+  "workup": [
+    "CBC, metabolic panel, urinalysis; pregnancy test in women of reproductive age",
+    "CT abdomen and pelvis with IV contrast: wall thickening, fat stranding, abscess, free air",
+    "Avoid colonoscopy during acute diverticulitis because of the risk of perforation",
+    "Colonoscopy after recovery to exclude cancer when indicated",
+    "For bleeding: resuscitation, then colonoscopy, or CT angiography when the patient is unstable"
+  ],
+  "management": [
+    "Uncomplicated: clear liquids, advance as tolerated, analgesia; oral antibiotics (for example, amoxicillin-clavulanate, or ciprofloxacin with metronidazole) for selected patients",
+    "Complicated or inpatient: IV antibiotics covering gram-negative and anaerobic bacteria, bowel rest, fluids",
+    "Abscess: CT-guided percutaneous drainage when large enough to reach",
+    "Peritonitis: emergency resection; Hartmann procedure (end colostomy) or resection with primary anastomosis, with or without a diverting ileostomy",
+    "Fistula or stricture: elective resection once inflammation settles"
+  ],
+  "complications": [
+    "Abscess",
+    "Free perforation with purulent or feculent peritonitis",
+    "Fistula: colovesical is most common, then colovaginal",
+    "Stricture and large bowel obstruction",
+    "Recurrence"
+  ],
+  "pimpQuestions": [
+    { "q": "Why are colonic diverticula called false diverticula?", "a": "They contain only mucosa and submucosa pushed through the muscle layer, not every layer of the wall." },
+    { "q": "Where do diverticula form in the colon wall?", "a": "Where the vasa recta pierce the muscle, between the mesenteric and antimesenteric taeniae." },
+    { "q": "What does the Hinchey classification describe?", "a": "Perforated diverticulitis: I pericolic abscess, II distant (pelvic) abscess, III purulent peritonitis, IV feculent peritonitis." },
+    { "q": "What symptom points to a colovesical fistula?", "a": "Pneumaturia, often with fecaluria and recurrent urinary tract infections." },
+    { "q": "Why avoid colonoscopy during an acute attack?", "a": "Insufflation can turn a sealed perforation into a free one." },
+    { "q": "What is a Hartmann procedure?", "a": "Resection of the sigmoid with an end colostomy and a closed rectal stump; continuity can be restored later." },
+    { "q": "Is diverticular bleeding more common from the right or the left colon?", "a": "Diverticula are more numerous on the left, but right-sided diverticula bleed out of proportion to their number." }
+  ],
+  "pearls": [
+    "Diverticulitis and diverticular bleeding rarely occur together; a patient with pain and bleeding needs another explanation, such as ischemic colitis.",
+    "A new 'diverticulitis' in a patient with weight loss or anemia is cancer until colonoscopy says otherwise.",
+    "In an immunosuppressed patient, signs can be muted; a low threshold for CT and admission saves lives."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute colonic diverticulitis medical management",
+    "guidelineRefs": ["ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020", "AGA clinical practice update on diverticulitis 2021", "WSES guidelines for left colon acute diverticulitis 2020"],
+    "highRisk": true,
+    "notes": "Check the abscess size cutoff for drainage, the selective-antibiotic advice and the colonoscopy timing. Guidelines differ slightly on routine colonoscopy after uncomplicated CT-confirmed disease."
+  }
+}

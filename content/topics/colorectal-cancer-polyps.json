@@ -1,0 +1,72 @@
+{
+  "id": "colorectal-cancer-polyps",
+  "title": "Colorectal polyps and cancer",
+  "week": 3,
+  "days": [11],
+  "blueprintTopicIds": ["gi-colorectal-polyps", "gi-neoplasms-malignant", "gi-small-intestine-polyps", "gi-neoplasms-benign"],
+  "setting": ["outpatient", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "Most colorectal cancers grow from adenomatous or sessile serrated polyps over years, which is why screening works. Average-risk adults start screening at 45. A family history of colorectal cancer, inflammatory bowel disease or a hereditary syndrome moves screening earlier. Right-sided cancers bleed slowly and present with iron deficiency anemia; left-sided cancers narrow the bowel and cause obstruction or a change in stool; rectal cancers cause bleeding and tenesmus. Workup is colonoscopy with biopsy, CT of the chest, abdomen and pelvis, and a baseline CEA; rectal cancer also needs pelvic MRI. Colon cancer is treated by resection of the segment with its lymph nodes, plus chemotherapy for node-positive disease. Locally advanced rectal cancer gets treatment before surgery.",
+  "keyPoints": [
+    "Average risk: start screening at 45. Options include colonoscopy every 10 years and annual FIT.",
+    "A first-degree relative diagnosed before 60 (or two first-degree relatives): colonoscopy at 40 or 10 years before the youngest diagnosis, then every 5 years.",
+    "Iron deficiency anemia in a man or a postmenopausal woman needs colonoscopy and upper endoscopy.",
+    "Adenomas: villous histology, size of 1 cm or more and high-grade dysplasia raise cancer risk.",
+    "Small distal hyperplastic polyps carry little risk; sessile serrated lesions are cancer precursors, often on the right.",
+    "FAP (APC gene): hundreds to thousands of adenomas; prophylactic colectomy.",
+    "Lynch syndrome (mismatch repair genes): early colorectal, endometrial and other cancers; colonoscopy every 1 to 2 years from age 20 to 25.",
+    "Staging: CT chest, abdomen and pelvis plus CEA; pelvic MRI for rectal cancer.",
+    "Stage III (node-positive) colon cancer: adjuvant chemotherapy after resection.",
+    "Streptococcus gallolyticus (bovis) bacteremia or endocarditis calls for colonoscopy."
+  ],
+  "presentation": [
+    "Often no symptoms; found by screening",
+    "Right colon: fatigue and iron deficiency anemia from occult bleeding",
+    "Left colon: change in bowel habits, narrow stools, obstruction",
+    "Rectum: hematochezia, tenesmus, incomplete evacuation",
+    "Weight loss, abdominal mass, hepatomegaly from metastases",
+    "Peutz-Jeghers: freckles on the lips and mouth with hamartomatous polyps that can cause intussusception"
+  ],
+  "workup": [
+    "Colonoscopy with biopsy and tattooing of the lesion; examine the whole colon for synchronous lesions",
+    "CBC, iron studies, liver tests, baseline CEA",
+    "CT of the chest, abdomen and pelvis for staging",
+    "Pelvic MRI (or endorectal ultrasound) for local staging of rectal cancer",
+    "Mismatch repair or microsatellite instability testing of every tumor"
+  ],
+  "management": [
+    "Polyps: complete endoscopic removal; surgery if they cannot be removed endoscopically",
+    "Colon cancer: segmental colectomy with regional lymph nodes (at least 12 nodes examined)",
+    "Adjuvant chemotherapy (for example, oxaliplatin-based) for stage III disease and selected stage II",
+    "Locally advanced rectal cancer: chemoradiation and chemotherapy before surgery, then total mesorectal excision",
+    "Obstructing left-sided cancer: resection, a stent as a bridge, or a diverting stoma",
+    "Surveillance: CEA, CT and colonoscopy at set intervals after treatment"
+  ],
+  "complications": [
+    "Obstruction and perforation",
+    "Anastomotic leak after resection",
+    "Liver and lung metastases",
+    "Bleeding and perforation after polypectomy"
+  ],
+  "pimpQuestions": [
+    { "q": "At what age does average-risk screening start?", "a": "45 years." },
+    { "q": "Which adenoma histology carries the highest cancer risk?", "a": "Villous." },
+    { "q": "What gene is mutated in familial adenomatous polyposis?", "a": "APC, a tumor suppressor gene; inheritance is autosomal dominant." },
+    { "q": "Why is CEA measured before surgery?", "a": "As a baseline to follow for recurrence. It is not a screening test." },
+    { "q": "Where does colorectal cancer most often spread first by blood?", "a": "The liver, through the portal venous system." },
+    { "q": "What are the Amsterdam criteria for Lynch syndrome, roughly?", "a": "Three relatives with Lynch-associated cancers, across two generations, one diagnosed before 50 (the 3-2-1 rule)." },
+    { "q": "What is the most common site of colorectal cancer?", "a": "The rectum and sigmoid together, though right-sided cancers are becoming more common." }
+  ],
+  "pearls": [
+    "Do not explain iron deficiency anemia in an older adult by diet or hemorrhoids until the colon has been examined.",
+    "A colon cancer in a patient under 50 should prompt questions about family history and genetic testing.",
+    "Rectal bleeding blamed on hemorrhoids needs scope evaluation if the patient is older, has risk factors or the bleeding does not settle."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "screening for colorectal cancer strategies in patients at average risk",
+    "guidelineRefs": ["USPSTF colorectal cancer screening recommendation 2021", "US Multi-Society Task Force on colorectal cancer screening 2022", "NCCN guidelines for colon and rectal cancer"],
+    "highRisk": true,
+    "notes": "Check screening ages and intervals, the family-history rule, the Lynch surveillance interval and the 12-node standard."
+  }
+}

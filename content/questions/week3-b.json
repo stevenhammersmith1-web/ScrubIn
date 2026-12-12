@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "w3-hem-001",
+    "stem": "A 45-year-old man comes to the clinic because of bright red blood on the toilet paper after bowel movements for 3 months. He also feels tissue come out of his anus when he strains, and it goes back in on its own a few minutes later. He has no pain. Vital signs are normal. Hemoglobin is 14.8 g/dL. Anoscopy shows enlarged vascular cushions above the dentate line. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Grade I internal hemorrhoids"
+      },
+      {
+        "key": "B",
+        "text": "Grade III internal hemorrhoids"
+      },
+      {
+        "key": "C",
+        "text": "Grade II internal hemorrhoids"
+      },
+      {
+        "key": "D",
+        "text": "Thrombosed external hemorrhoid"
+      },
+      {
+        "key": "E",
+        "text": "Chronic posterior anal fissure"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Internal hemorrhoids are graded by prolapse: grade I bleeds without prolapse, grade II prolapses and reduces by itself, grade III needs manual reduction, and grade IV cannot be reduced. Grade I to III disease that does not settle with fiber is usually treated with rubber band ligation in the office.",
+    "distractorRationale": {
+      "A": "Grade I hemorrhoids bleed but do not prolapse.",
+      "B": "Grade III hemorrhoids prolapse and must be pushed back in by hand.",
+      "D": "A thrombosed external hemorrhoid is a painful lump below the dentate line.",
+      "E": "A fissure causes pain with defecation and does not prolapse."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hemorrhoids",
+    "taskCategoryId": "dx",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hemorrhoids",
+      "grading"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hemorrhoids clinical manifestations and diagnosis",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for the management of hemorrhoids 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-hem-002",
+    "stem": "A 36-year-old woman comes to the clinic because of a very painful lump at her anus that appeared 36 hours ago after a long drive. Vital signs are normal. Examination shows a tense, tender, 2-cm bluish swelling at the anal verge, below the dentate line. There is no fluctuance or surrounding redness. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rubber band ligation of the swelling in the office"
+      },
+      {
+        "key": "B",
+        "text": "Excision of the clot and overlying skin under local anesthesia"
+      },
+      {
+        "key": "C",
+        "text": "Oral amoxicillin-clavulanate for 7 days with sitz baths"
+      },
+      {
+        "key": "D",
+        "text": "Hemorrhoidectomy of all three cushions under general anesthesia"
+      },
+      {
+        "key": "E",
+        "text": "Reassurance, because surgery only helps after 72 hours"
+      }
+    ],
+    "answer": "B",
+    "explanation": "A thrombosed external hemorrhoid seen within about 72 hours is best treated by excision under local anesthesia, which relieves pain quickly and lowers recurrence. After 72 hours the pain is usually easing, and fiber, sitz baths and analgesics are preferred. Simple incision of the clot is avoided because it often rebleeds and recurs.",
+    "distractorRationale": {
+      "A": "Banding below the dentate line, where there are pain fibers, causes severe pain and is contraindicated.",
+      "C": "This is a clot, not an infection; antibiotics do not help.",
+      "D": "Formal hemorrhoidectomy of all cushions is far more than this needs.",
+      "E": "The reverse is true: excision gives the most benefit within about 72 hours of onset."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hemorrhoids",
+    "taskCategoryId": "clin-int",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hemorrhoids",
+      "thrombosed",
+      "procedure"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "thrombosed external hemorrhoids",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for the management of hemorrhoids 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-hem-003",
+    "stem": "A 52-year-old woman comes to the clinic because of occasional bright red blood on the toilet paper. She has hard stools every 2 to 3 days and strains, and she often reads on the toilet. A colonoscopy 1 year ago was normal apart from internal hemorrhoids. Vital signs are normal. Anoscopy shows small nonprolapsing internal hemorrhoids. Which of the following is the most appropriate first recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Apply hydrocortisone cream twice a day for the next 6 months"
+      },
+      {
+        "key": "B",
+        "text": "Take a stimulant laxative such as senna every night"
+      },
+      {
+        "key": "C",
+        "text": "Increase dietary fiber and fluids and limit time on the toilet"
+      },
+      {
+        "key": "D",
+        "text": "Stop all dairy products until the bleeding has stopped"
+      },
+      {
+        "key": "E",
+        "text": "Schedule an excisional hemorrhoidectomy for small hemorrhoids"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Fiber supplements and more fluid soften stools and reduce straining, which improves bleeding from hemorrhoids. Sitting on the toilet for long periods raises pressure in the anal cushions, so patients are told to go when they feel the urge and not to read there. Banding is the next step if bleeding continues.",
+    "distractorRationale": {
+      "A": "Long-term topical steroids thin the perianal skin and do not fix the cause.",
+      "B": "Daily stimulant laxatives are not first-line and do not treat the straining habit.",
+      "D": "Avoiding dairy has no proven effect on hemorrhoids.",
+      "E": "Surgery is for grade III–IV disease or failure of other treatment."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hemorrhoids",
+    "taskCategoryId": "health-maint",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "hemorrhoids",
+      "fiber",
+      "education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "home and office treatment of symptomatic hemorrhoids",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for the management of hemorrhoids 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-hem-004",
+    "stem": "A 40-year-old man has rubber band ligation of internal hemorrhoids in the clinic. He asks why the procedure does not need anesthesia, when a small lump at the edge of his anus last year was extremely painful. Vital signs are normal. Which of the following best explains why internal hemorrhoids can be banded without pain?",
+    "options": [
+      {
+        "key": "A",
+        "text": "They lie above the dentate line, where sensation is visceral"
+      },
+      {
+        "key": "B",
+        "text": "They are covered by squamous skin with somatic nerve endings"
+      },
+      {
+        "key": "C",
+        "text": "They drain through the inferior rectal veins into the vena cava"
+      },
+      {
+        "key": "D",
+        "text": "They are supplied by the pudendal nerve, which carries motor fibers"
+      },
+      {
+        "key": "E",
+        "text": "They consist mostly of lymphatic tissue and contain no nerves"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The dentate line marks a change in embryologic origin. Above it, columnar mucosa has autonomic visceral innervation that does not sense cutting or pinching, so internal hemorrhoids can be banded painlessly. Below it, squamous anoderm has somatic innervation from the pudendal nerve, so external hemorrhoids, fissures and bands placed too low are painful.",
+    "distractorRationale": {
+      "B": "Squamous anoderm with somatic nerves lies below the dentate line, which is why external hemorrhoids hurt.",
+      "C": "Venous drainage does not explain the absence of pain.",
+      "D": "The pudendal nerve carries sensation below the dentate line; it is why low lesions hurt.",
+      "E": "Hemorrhoids are vascular cushions, not lymphatic tissue."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-hemorrhoids",
+    "taskCategoryId": "sci",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hemorrhoids",
+      "anatomy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "anatomy of the anal canal and hemorrhoids"
+    }
+  },
+  {
+    "id": "w3-fis-001",
+    "stem": "A 29-year-old woman comes to the clinic because of 3 weeks of sharp, tearing pain during bowel movements that lasts for an hour afterward, with a streak of bright red blood on the toilet paper. She has had hard stools since starting an iron supplement. Vital signs are normal. Which of the following is the most likely finding on gentle examination of the anus?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A linear tear on the side wall of the anal canal, off the midline"
+      },
+      {
+        "key": "B",
+        "text": "A tender bluish lump at the anal verge with clot inside"
+      },
+      {
+        "key": "C",
+        "text": "A fluctuant, red, tender swelling next to the anus"
+      },
+      {
+        "key": "D",
+        "text": "A linear tear in the posterior midline of the anal canal"
+      },
+      {
+        "key": "E",
+        "text": "A protruding ring of rectal mucosa with concentric folds"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Anal fissures cause tearing pain with bowel movements and a little bright red blood. About 90% are in the posterior midline, where blood flow to the anoderm is poorest; a smaller share of women have anterior midline fissures. Digital examination is often deferred because it is too painful.",
+    "distractorRationale": {
+      "A": "Lateral fissures are uncommon and suggest Crohn disease, infection or cancer.",
+      "B": "This describes a thrombosed external hemorrhoid.",
+      "C": "This describes a perianal abscess.",
+      "E": "This describes rectal prolapse."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-anal-fissure",
+    "taskCategoryId": "hp",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "fissure",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "anal fissure clinical manifestations diagnosis and prevention",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for anal fissures 2023"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-fis-002",
+    "stem": "A 34-year-old man comes to the clinic with a 3-week history of painful defecation and blood on the toilet paper. He started a fiber supplement and sitz baths 10 days ago with some improvement. Vital signs are normal. Examination shows a posterior midline anal fissure without a skin tag or exposed sphincter fibers. Which of the following is the most appropriate pharmacotherapy to add?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral metronidazole tablets"
+      },
+      {
+        "key": "B",
+        "text": "Topical hydrocortisone cream"
+      },
+      {
+        "key": "C",
+        "text": "Oral oxycodone tablets"
+      },
+      {
+        "key": "D",
+        "text": "Topical clotrimazole cream"
+      },
+      {
+        "key": "E",
+        "text": "Topical nifedipine ointment"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Topical calcium channel blockers such as nifedipine or diltiazem, or topical nitroglycerin, relax the internal anal sphincter, lower resting pressure and improve blood flow so the fissure heals. Calcium channel blockers cause fewer headaches than nitroglycerin. Fissures that persist despite this are treated with botulinum toxin or lateral internal sphincterotomy.",
+    "distractorRationale": {
+      "A": "A fissure is not an infection, and antibiotics do not help it heal.",
+      "B": "Steroid creams do not relax the sphincter or heal fissures.",
+      "C": "Opioids cause constipation, which worsens fissures.",
+      "D": "Antifungal creams treat candidal dermatitis, not fissures."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-anal-fissure",
+    "taskCategoryId": "pharm",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "fissure",
+      "nifedipine"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "anal fissure medical management",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for anal fissures 2023"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-fis-003",
+    "stem": "A 31-year-old man comes to the clinic because of anal pain for 2 months. He also reports intermittent diarrhea, crampy right lower quadrant pain and a 6-kg weight loss over 4 months. Temperature is 37.6°C (99.7°F) and pulse is 88/min. Examination shows two painless, deep fissures on the lateral walls of the anal canal and a swollen skin tag. Hemoglobin is 11.2 g/dL and C-reactive protein is 38 mg/L. Which of the following is the most likely underlying condition?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chronic constipation"
+      },
+      {
+        "key": "B",
+        "text": "Internal hemorrhoids"
+      },
+      {
+        "key": "C",
+        "text": "Crohn disease"
+      },
+      {
+        "key": "D",
+        "text": "Irritable bowel syndrome"
+      },
+      {
+        "key": "E",
+        "text": "Pinworm infection"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Fissures off the midline, multiple, deep or relatively painless should prompt a search for Crohn disease, HIV, syphilis, tuberculosis or cancer. His diarrhea, weight loss, anemia and raised C-reactive protein point to Crohn disease, which is confirmed with colonoscopy and biopsy.",
+    "distractorRationale": {
+      "A": "Constipation causes posterior midline fissures, not lateral ones with weight loss and diarrhea.",
+      "B": "Hemorrhoids do not cause fissures, diarrhea or weight loss.",
+      "D": "IBS does not cause weight loss, anemia, inflammation or atypical fissures.",
+      "E": "Pinworms cause nighttime itching, not deep fissures or systemic symptoms."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-anal-fissure",
+    "taskCategoryId": "dx",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "fissure",
+      "crohn",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "perianal Crohn disease",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-abs-001",
+    "stem": "A 38-year-old man comes to the emergency department because of 3 days of constant, throbbing pain next to his anus that is worse when he sits. He has no medical problems. Temperature is 37.9°C (100.2°F), blood pressure is 128/80 mm Hg and pulse is 92/min. Examination shows a 3-cm red, tender, fluctuant swelling 2 cm from the anal verge with no spreading redness. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral antibiotics and warm sitz baths for 1 week"
+      },
+      {
+        "key": "B",
+        "text": "Fistulotomy at the same time as an MRI of the pelvis"
+      },
+      {
+        "key": "C",
+        "text": "MRI of the pelvis before any treatment is planned"
+      },
+      {
+        "key": "D",
+        "text": "Warm compresses and a review in the clinic in 1 week"
+      },
+      {
+        "key": "E",
+        "text": "Incision and drainage of the abscess"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A perianal abscess is treated by prompt incision and drainage, through an incision close to the anal verge to keep any later fistula tract short. Antibiotics are added for surrounding cellulitis, systemic infection, diabetes, immunosuppression or certain heart valve conditions.",
+    "distractorRationale": {
+      "A": "Antibiotics alone do not treat a collection of pus and delay lets it spread.",
+      "B": "Fistulas are dealt with later; a search for one is not done during the acute abscess.",
+      "C": "A superficial perianal abscess is a clinical diagnosis and needs prompt drainage.",
+      "D": "Waiting allows the abscess to enlarge and can lead to more serious infection."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "clin-int",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "abscess",
+      "anorectal",
+      "drainage"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "perianal abscess",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-abs-002",
+    "stem": "A 50-year-old man with type 2 diabetes comes to the emergency department because of 4 days of deep rectal pain, fever and difficulty passing urine. Temperature is 38.7°C (101.7°F), blood pressure is 118/72 mm Hg and pulse is 108/min. The perianal skin looks normal. Digital rectal examination shows an exquisitely tender, boggy swelling high in the left rectal wall. Leukocyte count is 19,400/mm³ and glucose is 286 mg/dL. Which of the following is the most appropriate study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anoscopy in the emergency department"
+      },
+      {
+        "key": "B",
+        "text": "CT of the pelvis with IV contrast"
+      },
+      {
+        "key": "C",
+        "text": "Colonoscopy after a bowel preparation"
+      },
+      {
+        "key": "D",
+        "text": "Upright plain radiograph of the abdomen"
+      },
+      {
+        "key": "E",
+        "text": "Barium enema with views of the rectum"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Severe rectal pain, fever and urinary retention with a normal-looking perianal area suggest a deep intersphincteric or supralevator abscess. CT or MRI defines the collection, or examination under anesthesia can diagnose and drain it at once. Diabetes raises the risk of rapid spread and necrotizing infection.",
+    "distractorRationale": {
+      "A": "Anoscopy shows the lining of the canal but cannot define a deep collection.",
+      "C": "Colonoscopy does not image a collection outside the bowel wall and delays treatment.",
+      "D": "Plain films cannot show a deep pelvic abscess.",
+      "E": "Barium studies do not show abscesses outside the bowel and risk leakage."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "dx-studies",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "abscess",
+      "supralevator",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "perianal abscess",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-abs-003",
+    "stem": "A 41-year-old man comes to the clinic because of a small opening next to his anus that has leaked pus and stained his underwear for 2 months. Three months ago he had a perianal abscess drained in the emergency department. Vital signs are normal. Examination shows a small opening in the skin 2 cm behind the anus, from which pus can be expressed. A firm cord can be felt running toward the anal canal. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pilonidal sinus"
+      },
+      {
+        "key": "B",
+        "text": "Hidradenitis suppurativa"
+      },
+      {
+        "key": "C",
+        "text": "Anal fissure"
+      },
+      {
+        "key": "D",
+        "text": "Fistula-in-ano"
+      },
+      {
+        "key": "E",
+        "text": "Anal squamous cell carcinoma"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Many perianal abscesses leave a fistula, a tract from an anal gland in the canal to the skin. Persistent drainage from an opening after drainage is typical. Goodsall rule predicts that an opening behind the anus usually leads to a posterior midline internal opening. Treatment depends on how much sphincter the tract crosses.",
+    "distractorRationale": {
+      "A": "Pilonidal sinuses are in the natal cleft over the sacrum and do not connect to the anal canal.",
+      "B": "Hidradenitis causes many nodules and tracts in skin folds, not a single tract to the canal.",
+      "C": "A fissure is a tear in the anoderm and does not drain pus from an external opening.",
+      "E": "Cancer usually presents as a mass or ulcer; a drainage tract after an abscess is typical of a fistula."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "dx",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "fistula",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "anorectal fistula clinical manifestations diagnosis and management",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-abs-004",
+    "stem": "A 33-year-old woman is about to be discharged from the emergency department after incision and drainage of a perianal abscess. She feels much better. Vital signs are normal, and there is no surrounding cellulitis. She asks what she should watch for after she goes home. Which of the following is the most appropriate counseling?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ongoing drainage from the wound may mean a fistula has formed"
+      },
+      {
+        "key": "B",
+        "text": "Antibiotics must be taken for 6 weeks to prevent a fistula"
+      },
+      {
+        "key": "C",
+        "text": "A drained abscess cannot come back in the same area"
+      },
+      {
+        "key": "D",
+        "text": "Sitting in warm water should be avoided until it heals"
+      },
+      {
+        "key": "E",
+        "text": "Bowel movements should be put off for the first 3 days after drainage"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Up to about a third to a half of patients develop a fistula after a perianal abscess. Persistent drainage, or recurrent abscesses in the same place, should prompt a surgical review. Sitz baths, stool softeners and analgesia help healing, and returning fever or worsening pain needs urgent review.",
+    "distractorRationale": {
+      "B": "Antibiotics are not routinely needed after simple drainage, and long courses are not used.",
+      "C": "Abscesses can recur, often because of an underlying fistula.",
+      "D": "Sitz baths are encouraged after drainage to keep the area clean and comfortable.",
+      "E": "Patients should keep stools soft and regular, not avoid them."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "health-maint",
+    "topicId": "anorectal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "abscess",
+      "fistula",
+      "education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "perianal abscess",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pil-001",
+    "stem": "A 17-year-old boy is brought to the clinic because of 4 days of increasing pain and swelling at the top of the cleft between his buttocks. He plays video games for long hours and has thick body hair. Temperature is 37.8°C (100.0°F) and pulse is 90/min. There is a 3-cm tender, fluctuant, red swelling just off the midline over the sacrum, with two small pits in the midline of the cleft. The anus appears normal. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perianal abscess"
+      },
+      {
+        "key": "B",
+        "text": "Hidradenitis suppurativa"
+      },
+      {
+        "key": "C",
+        "text": "Epidermal inclusion cyst"
+      },
+      {
+        "key": "D",
+        "text": "Pilonidal abscess"
+      },
+      {
+        "key": "E",
+        "text": "Ischiorectal abscess"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pilonidal disease is a hair-driven sinus at the top of the natal cleft, most common in young, hairy men who sit for long periods. Midline pits are typical. An acute abscess is drained, and chronic disease is excised.",
+    "distractorRationale": {
+      "A": "Perianal abscesses lie next to the anus, not over the sacrum.",
+      "B": "Hidradenitis affects the armpits, groin and buttocks with many nodules and tracts, without midline pits.",
+      "C": "An inclusion cyst has a single central punctum, not midline pits in the cleft.",
+      "E": "Ischiorectal abscesses are beside the anus and rectum, not at the top of the cleft."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-pilonidal-disease",
+    "taskCategoryId": "dx",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "pilonidal",
+      "pediatric",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "pilonidal disease",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for pilonidal disease 2019"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pil-002",
+    "stem": "A 22-year-old man comes to the emergency department because of 3 days of pain and swelling over his sacrum. This is his first episode. Temperature is 37.7°C (99.9°F), blood pressure is 126/78 mm Hg and pulse is 88/min. There is a 4-cm fluctuant, tender swelling beside the top of the natal cleft with midline pits and little surrounding redness. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Incision and drainage, then outpatient follow-up"
+      },
+      {
+        "key": "B",
+        "text": "Oral antibiotics alone for 10 days"
+      },
+      {
+        "key": "C",
+        "text": "Wide excision with midline closure tonight"
+      },
+      {
+        "key": "D",
+        "text": "Warm compresses with no other treatment"
+      },
+      {
+        "key": "E",
+        "text": "Laser hair removal of the area this week"
+      }
+    ],
+    "answer": "A",
+    "explanation": "An acute pilonidal abscess is treated by incision and drainage, ideally through an incision just off the midline. Antibiotics are added only for significant cellulitis, immunosuppression or systemic signs. If symptoms persist, the chronic sinus is excised later.",
+    "distractorRationale": {
+      "B": "Antibiotics alone do not treat a collection of pus.",
+      "C": "Definitive excision is not done during acute infection, and midline closures heal poorly.",
+      "D": "A fluctuant abscess needs drainage.",
+      "E": "Hair removal helps prevent recurrence but does not treat an abscess."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-pilonidal-disease",
+    "taskCategoryId": "clin-int",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pilonidal",
+      "drainage"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "pilonidal disease",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for pilonidal disease 2019"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pil-003",
+    "stem": "A 20-year-old man comes to the clinic 4 weeks after drainage of a pilonidal abscess. The wound has healed. He asks how to lower his chance of another episode. Vital signs are normal. There are two small healed pits in the natal cleft and coarse hair in the area. Which of the following is the most appropriate recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Daily oral doxycycline for the next 6 months to suppress bacteria"
+      },
+      {
+        "key": "B",
+        "text": "Topical triamcinolone cream applied to the cleft each night"
+      },
+      {
+        "key": "C",
+        "text": "Avoiding showers and keeping the area completely dry"
+      },
+      {
+        "key": "D",
+        "text": "Sleeping only on his stomach for the next year"
+      },
+      {
+        "key": "E",
+        "text": "Regular hair removal from the cleft, such as laser treatment"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Loose hair working into the skin of the cleft drives pilonidal disease. Hair removal, by shaving, depilatory cream or laser, together with good hygiene, lowers recurrence after drainage or excision. Laser hair removal has the best evidence.",
+    "distractorRationale": {
+      "A": "Long-term antibiotics do not prevent pilonidal recurrence.",
+      "B": "Topical steroids do not prevent recurrence.",
+      "C": "Hygiene, including washing, is encouraged.",
+      "D": "Sleeping position has no effect on recurrence."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-pilonidal-disease",
+    "taskCategoryId": "health-maint",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pilonidal",
+      "prevention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "pilonidal disease",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for pilonidal disease 2019"
+      ]
+    }
+  },
+  {
+    "id": "w3-hs-001",
+    "stem": "A 16-year-old girl is brought to the clinic because of recurrent painful lumps in both armpits for 2 years. Several have been drained in the emergency department, and they keep coming back in the same places. Vital signs are normal. Examination shows tender nodules, double-ended comedones, draining sinus tracts and rope-like scars in both axillae and the left groin. Which of the following factors in her history is most strongly associated with this condition?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Daily use of an antiperspirant"
+      },
+      {
+        "key": "B",
+        "text": "Cigarette smoking"
+      },
+      {
+        "key": "C",
+        "text": "Shaving the armpits with a razor"
+      },
+      {
+        "key": "D",
+        "text": "Infrequent washing of the skin"
+      },
+      {
+        "key": "E",
+        "text": "Recent use of a public hot tub"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Hidradenitis suppurativa is a chronic inflammatory disease of hair follicles in skin folds. Smoking and obesity are the strongest modifiable associations, and stopping smoking and losing weight are part of treatment. Recurrent 'abscesses' in the same folds should suggest the diagnosis.",
+    "distractorRationale": {
+      "A": "Antiperspirants have not been shown to cause hidradenitis.",
+      "C": "Shaving does not cause hidradenitis.",
+      "D": "Hidradenitis is not caused by poor hygiene, a myth that adds stigma.",
+      "E": "Hot tubs cause Pseudomonas folliculitis, not chronic tunnels and scars."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-hidradenitis-suppurativa",
+    "taskCategoryId": "hp",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "hidradenitis",
+      "risk-factors",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hidradenitis suppurativa pathogenesis clinical features and diagnosis",
+      "guidelineRefs": [
+        "North American hidradenitis suppurativa clinical management guidelines 2019"
+      ]
+    }
+  },
+  {
+    "id": "w3-hs-002",
+    "stem": "A 28-year-old woman comes to the clinic because of painful draining tunnels in her groin and under her breasts for 5 years. She has used topical clindamycin and took doxycycline for 3 months without improvement. She stopped smoking last year. Vital signs are normal, and BMI is 33 kg/m². Examination shows several connected sinus tracts with scarring in both groins. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Long-term oral prednisone"
+      },
+      {
+        "key": "B",
+        "text": "Oral isotretinoin"
+      },
+      {
+        "key": "C",
+        "text": "Adalimumab"
+      },
+      {
+        "key": "D",
+        "text": "Topical mupirocin"
+      },
+      {
+        "key": "E",
+        "text": "Oral fluconazole"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Moderate to severe hidradenitis that does not respond to topical and oral antibiotics is treated with a biologic. Adalimumab, a TNF inhibitor, was the first approved; other biologics have since been added. Surgery such as deroofing or excision of chronic tunnels is often combined with medical therapy.",
+    "distractorRationale": {
+      "A": "Long-term systemic steroids have major side effects and are not maintenance therapy.",
+      "B": "Isotretinoin works poorly in hidradenitis, unlike in acne.",
+      "D": "Mupirocin treats impetigo and nasal colonization, not hidradenitis.",
+      "E": "Hidradenitis is not a fungal infection."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-hidradenitis-suppurativa",
+    "taskCategoryId": "pharm",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hidradenitis",
+      "biologic"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hidradenitis suppurativa management",
+      "guidelineRefs": [
+        "North American hidradenitis suppurativa clinical management guidelines 2019"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-lip-001",
+    "stem": "A 52-year-old man comes to the clinic because of a painless lump on his thigh that he first noticed 6 months ago and that has grown. Vital signs are normal. Examination shows a 7-cm firm mass in the anterior thigh that does not move with the skin and seems fixed to deeper tissue. There are no enlarged lymph nodes. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Excision in the clinic under local anesthesia"
+      },
+      {
+        "key": "B",
+        "text": "MRI of the thigh"
+      },
+      {
+        "key": "C",
+        "text": "Reassurance that this is a benign lipoma"
+      },
+      {
+        "key": "D",
+        "text": "Plain radiograph of the femur"
+      },
+      {
+        "key": "E",
+        "text": "Liposuction of the mass"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Lipomas are soft, mobile and superficial. A soft-tissue mass larger than about 5 cm, deep to fascia, firm, fixed or growing may be a sarcoma such as liposarcoma. MRI comes first, then a core biopsy planned with a sarcoma surgeon so that the biopsy tract can be removed with the tumor.",
+    "distractorRationale": {
+      "A": "Removing a possible sarcoma without imaging and planning can ruin the chance of a curative operation.",
+      "C": "Size over 5 cm, growth, firmness and deep location are warning signs that need imaging.",
+      "D": "Radiographs show bone but do not characterize soft-tissue masses.",
+      "E": "Liposuction is not used for a mass of uncertain nature."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-lipomas-epidermal-inclusion-cysts",
+    "taskCategoryId": "dx-studies",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "lipoma",
+      "sarcoma",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to the patient with a soft tissue mass",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-lip-002",
+    "stem": "A 38-year-old woman comes to the clinic because of a 2-cm lump on her upper back that has been there for a year. Once, when squeezed, it released foul-smelling, cheesy white material. Vital signs are normal. The lump is firm, mobile, and attached to the overlying skin. Which of the following findings best supports an epidermal inclusion cyst rather than a lipoma?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A soft, doughy feel that slips easily under the finger"
+      },
+      {
+        "key": "B",
+        "text": "A bluish color with pulsation under the skin surface"
+      },
+      {
+        "key": "C",
+        "text": "A dimple that forms when the lesion is pinched together"
+      },
+      {
+        "key": "D",
+        "text": "A central dark punctum on the skin over the lump"
+      },
+      {
+        "key": "E",
+        "text": "Many similar lumps on the forearms and trunk"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Epidermal inclusion cysts are firm, attached to the skin, and often have a central punctum; they contain keratin that is cheesy and foul when released. Lipomas are soft, mobile and sit below the skin without a punctum. A cyst is removed with its whole wall once any inflammation has settled.",
+    "distractorRationale": {
+      "A": "A soft, doughy, slippery mass is typical of a lipoma.",
+      "B": "A pulsatile bluish mass suggests a vascular lesion.",
+      "C": "Dimpling on lateral pressure is the sign of a dermatofibroma.",
+      "E": "Many soft lumps suggest multiple lipomas or lipomatosis."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-lipomas-epidermal-inclusion-cysts",
+    "taskCategoryId": "hp",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "cyst",
+      "lipoma",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of benign lesions of the skin epidermoid cyst"
+    }
+  },
+  {
+    "id": "w3-nsti-001",
+    "stem": "A 54-year-old man with type 2 diabetes comes to the emergency department because of severe pain in his right thigh that began 18 hours ago after a minor scrape. The pain has worsened despite oxycodone. Temperature is 38.9°C (102.0°F), blood pressure is 92/56 mm Hg and pulse is 118/min. The thigh has an area of dusky redness with swelling that extends beyond it. Which of the following examination findings most strongly suggests a necrotizing soft-tissue infection?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Numbness of the skin over the reddened area"
+      },
+      {
+        "key": "B",
+        "text": "A raised, sharply demarcated border at the edge of the redness"
+      },
+      {
+        "key": "C",
+        "text": "A soft, fluctuant center within the red area of the thigh"
+      },
+      {
+        "key": "D",
+        "text": "Thin red streaks running from the area toward the groin"
+      },
+      {
+        "key": "E",
+        "text": "Warmth that is confined to the area of redness itself"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Skin anesthesia means that nerves in the subcutaneous tissue have died, a late and specific sign of necrotizing infection. Other warning signs are pain out of proportion, swelling beyond the redness, bullae, crepitus, gray skin and septic shock. The diagnosis is clinical and needs a surgeon at once.",
+    "distractorRationale": {
+      "B": "A sharp, raised edge is typical of erysipelas.",
+      "C": "Fluctuance suggests an abscess that can be drained.",
+      "D": "Red streaks suggest lymphangitis.",
+      "E": "Warmth limited to the red skin is typical of simple cellulitis."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-infectious-bacterial",
+    "taskCategoryId": "hp",
+    "topicId": "soft-tissue-infections",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "nsti",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "necrotizing soft tissue infections",
+      "guidelineRefs": [
+        "IDSA practice guidelines for skin and soft tissue infections 2014",
+        "WSES/SIS-E guidelines for skin and soft-tissue infections 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-nsti-002",
+    "stem": "A 61-year-old woman with cirrhosis is brought to the emergency department because of rapidly spreading pain and swelling of her left leg that began the day after she cut her shin while wading in the ocean. Temperature is 39.2°C (102.6°F), blood pressure is 84/50 mm Hg and pulse is 126/min. The leg is swollen with hemorrhagic bullae and gray skin. IV fluids and blood cultures have been started. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "MRI of the leg before any decision about surgery"
+      },
+      {
+        "key": "B",
+        "text": "IV vancomycin alone and reassessment of the leg in 24 hours"
+      },
+      {
+        "key": "C",
+        "text": "Broad-spectrum IV antibiotics and emergency surgical debridement"
+      },
+      {
+        "key": "D",
+        "text": "Hyperbaric oxygen therapy as the first treatment"
+      },
+      {
+        "key": "E",
+        "text": "Needle aspiration of a bulla for Gram stain and culture"
+      }
+    ],
+    "answer": "C",
+    "explanation": "This is a necrotizing soft-tissue infection, likely from Vibrio vulnificus in a patient with liver disease after seawater exposure. Treatment is resuscitation, broad IV antibiotics (including coverage for Vibrio, such as doxycycline plus a third-generation cephalosporin) and emergency debridement, with a planned return to the operating room.",
+    "distractorRationale": {
+      "A": "Imaging should not delay surgery when the clinical picture is clear.",
+      "B": "Antibiotics alone fail in necrotizing infection, and waiting raises mortality.",
+      "D": "Hyperbaric oxygen is not a substitute for, and must not delay, debridement.",
+      "E": "Aspiration may help identify bacteria but does not treat the infection."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-infectious-bacterial",
+    "taskCategoryId": "clin-int",
+    "topicId": "soft-tissue-infections",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "nsti",
+      "vibrio",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "necrotizing soft tissue infections",
+      "guidelineRefs": [
+        "IDSA practice guidelines for skin and soft tissue infections 2014",
+        "WSES/SIS-E guidelines for skin and soft-tissue infections 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-mrsa-001",
+    "stem": "A 9-year-old boy is brought to the emergency department because of a painful lump on his thigh for 3 days. Two classmates on his wrestling team had similar boils. Temperature is 38.4°C (101.1°F) and pulse is 104/min. There is a 4-cm fluctuant abscess with 3 cm of surrounding redness. The abscess is incised and drained, and pus is sent for culture. Which of the following is the most appropriate antibiotic?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amoxicillin-clavulanate"
+      },
+      {
+        "key": "B",
+        "text": "Cephalexin"
+      },
+      {
+        "key": "C",
+        "text": "Penicillin V potassium"
+      },
+      {
+        "key": "D",
+        "text": "Erythromycin ethylsuccinate"
+      },
+      {
+        "key": "E",
+        "text": "Trimethoprim-sulfamethoxazole"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Community-acquired MRSA is the most common cause of purulent skin infections, and close-contact sports spread it. After drainage, an abscess with fever and surrounding cellulitis warrants an oral antibiotic active against MRSA, such as trimethoprim-sulfamethoxazole, doxycycline (in children 8 years and older) or clindamycin, depending on local resistance.",
+    "distractorRationale": {
+      "A": "Amoxicillin-clavulanate does not cover methicillin-resistant Staphylococcus aureus.",
+      "B": "Cephalexin does not cover MRSA; it is for nonpurulent cellulitis.",
+      "C": "Penicillin does not cover Staphylococcus aureus.",
+      "D": "Erythromycin has poor activity against community MRSA."
+    },
+    "contentCategoryId": "id",
+    "blueprintTopicId": "id-methicillin-resistant-staphylococcus-aureus-infections",
+    "taskCategoryId": "pharm",
+    "topicId": "soft-tissue-infections",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "mrsa",
+      "abscess",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "methicillin-resistant Staphylococcus aureus infections in children",
+      "guidelineRefs": [
+        "IDSA practice guidelines for skin and soft tissue infections 2014",
+        "WSES/SIS-E guidelines for skin and soft-tissue infections 2018"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pi-001",
+    "stem": "An 80-year-old woman who has been bedbound since a stroke 3 months ago is seen for a wound over her sacrum. Temperature is 37.1°C (98.8°F), blood pressure is 128/74 mm Hg and pulse is 82/min. Examination shows a 4-cm open wound through the full thickness of the skin with yellow subcutaneous fat visible at its base. No muscle, tendon or bone is visible, and there is no slough or eschar. Which of the following is the most accurate classification of this wound?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stage 1 pressure injury"
+      },
+      {
+        "key": "B",
+        "text": "Stage 2 pressure injury"
+      },
+      {
+        "key": "C",
+        "text": "Stage 4 pressure injury"
+      },
+      {
+        "key": "D",
+        "text": "Unstageable pressure injury"
+      },
+      {
+        "key": "E",
+        "text": "Stage 3 pressure injury"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A stage 3 pressure injury is full-thickness skin loss with fat visible in the base, without exposed muscle, tendon or bone. Staging guides treatment and is documented at each assessment. Offloading pressure, managing moisture and nutrition, and debriding dead tissue are the basis of care.",
+    "distractorRationale": {
+      "A": "Stage 1 is nonblanching redness of intact skin.",
+      "B": "Stage 2 is partial-thickness loss of skin, such as a shallow open blister, without visible fat.",
+      "C": "Stage 4 exposes muscle, tendon, ligament, cartilage or bone.",
+      "D": "Unstageable injuries have a base hidden by slough or eschar."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-pressure-injury",
+    "taskCategoryId": "dx",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pressure-injury",
+      "staging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical staging and general management of pressure-induced skin and soft tissue injury",
+      "guidelineRefs": [
+        "NPIAP pressure injury staging definitions 2016"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pi-002",
+    "stem": "A 74-year-old man is in the intensive care unit after an emergency laparotomy. He is sedated on a ventilator. On day 3 the nurse finds a purple area of intact skin over his sacrum. Temperature is 37.3°C (99.1°F), blood pressure is 112/66 mm Hg and pulse is 94/min. Which of the following best describes the main mechanism of this injury?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sustained pressure over bone that is greater than capillary pressure"
+      },
+      {
+        "key": "B",
+        "text": "Spread of bacteria from the skin into the deeper tissues"
+      },
+      {
+        "key": "C",
+        "text": "Venous hypertension caused by incompetent valves in the deep leg veins"
+      },
+      {
+        "key": "D",
+        "text": "An embolus that has blocked a small artery in the skin"
+      },
+      {
+        "key": "E",
+        "text": "Immune complexes deposited in the walls of skin vessels"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pressure injuries form when soft tissue is compressed between bone and a surface long enough to block capillary flow, causing ischemia. Shear, friction, moisture and poor nutrition add to the damage. Deep tissue injury shows as purple or maroon intact skin because the damage starts in deep tissue near the bone.",
+    "distractorRationale": {
+      "B": "Infection can complicate a pressure injury but does not cause it.",
+      "C": "Venous hypertension causes venous ulcers of the lower legs.",
+      "D": "Emboli cause patchy ischemia unrelated to pressure points.",
+      "E": "Vasculitis causes palpable purpura, not injury over bony prominences."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-pressure-injury",
+    "taskCategoryId": "sci",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pressure-injury",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "epidemiology pathogenesis and risk assessment of pressure-induced skin and soft tissue injury",
+      "guidelineRefs": [
+        "NPIAP pressure injury staging definitions 2016"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-skin-prof-001",
+    "stem": "A PA rounding on a 68-year-old patient the day after a 7-hour operation finds a stage 2 pressure injury on the right heel. The skin was intact before surgery. The patient is alert and asks about the pain in the heel. Which of the following is the most appropriate action?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leave it out of the chart to avoid creating a record of harm"
+      },
+      {
+        "key": "B",
+        "text": "Wait to see whether it heals before documenting it"
+      },
+      {
+        "key": "C",
+        "text": "Tell the patient the injury happened because he did not move"
+      },
+      {
+        "key": "D",
+        "text": "Document it, start treatment and report it through the safety event system"
+      },
+      {
+        "key": "E",
+        "text": "Write in the progress note that the OR nurse failed to pad his heel properly"
+      }
+    ],
+    "answer": "D",
+    "explanation": "A hospital-acquired pressure injury is a patient safety event. The PA should document it accurately, start treatment, tell the patient honestly what happened, and file a report through the institution's safety reporting system so that its causes can be reviewed without blame. Honest disclosure is part of risk management.",
+    "distractorRationale": {
+      "A": "Omitting a known injury from the record is dishonest and can harm care.",
+      "B": "Delay in documentation hides the problem and delays treatment.",
+      "C": "Blaming the patient is inaccurate and harms trust; he was anesthetized.",
+      "E": "Assigning blame in the chart is inappropriate; event reporting is the place to review causes."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-risk-management",
+    "topicId": "skin-lesions-pressure-injury",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "professional-practice",
+      "patient-safety"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "disclosure of adverse events to patients"
+    }
+  }
+]

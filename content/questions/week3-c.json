@@ -1,0 +1,1289 @@
+[
+  {
+    "id": "w3-mast-001",
+    "stem": "A 27-year-old woman who is breastfeeding comes to the clinic 3 weeks after delivery because of a painful red area on her left breast for 2 days with fever and body aches. Temperature is 38.6°C (101.5°F), blood pressure is 118/72 mm Hg and pulse is 102/min. There is a tender, warm, wedge-shaped area of redness in the upper outer quadrant without fluctuance. She has no drug allergies and no risk factors for MRSA. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Metronidazole"
+      },
+      {
+        "key": "B",
+        "text": "Dicloxacillin"
+      },
+      {
+        "key": "C",
+        "text": "Fluconazole"
+      },
+      {
+        "key": "D",
+        "text": "Nitrofurantoin"
+      },
+      {
+        "key": "E",
+        "text": "Ciprofloxacin"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Lactational mastitis is usually caused by Staphylococcus aureus. When symptoms do not settle within about 24 hours of supportive care, or the patient is unwell, an antistaphylococcal antibiotic such as dicloxacillin or cephalexin is given for 10 to 14 days. Clindamycin or trimethoprim-sulfamethoxazole is used when MRSA is a concern.",
+    "distractorRationale": {
+      "A": "Metronidazole covers anaerobes and protozoa, not the staphylococci that cause mastitis.",
+      "C": "Fluconazole treats candidal nipple infection, not bacterial mastitis with fever.",
+      "D": "Nitrofurantoin reaches useful levels only in urine.",
+      "E": "Ciprofloxacin covers staphylococci poorly and is not first-line in breastfeeding."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-mastitis",
+    "taskCategoryId": "pharm",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "mastitis",
+      "antibiotics"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "lactational mastitis",
+      "guidelineRefs": [
+        "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-mast-002",
+    "stem": "A 29-year-old woman who is breastfeeding her 5-week-old son is diagnosed with mastitis of the right breast and started on cephalexin. Temperature is 38.2°C (100.8°F) and pulse is 96/min. There is a red, tender area of the right breast without a mass. She asks whether she should keep breastfeeding. Which of the following is the most appropriate advice?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stop feeding from the right breast until the antibiotic course is done"
+      },
+      {
+        "key": "B",
+        "text": "Switch to formula, because the infection can pass to the baby"
+      },
+      {
+        "key": "C",
+        "text": "Keep breastfeeding or pumping from both breasts"
+      },
+      {
+        "key": "D",
+        "text": "Bind both breasts tightly and apply ice to stop milk production"
+      },
+      {
+        "key": "E",
+        "text": "Pump and discard all milk until 48 hours after the fever ends"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Continued milk removal is part of treatment for mastitis and lowers the risk of abscess. Breastfeeding from the affected side is safe for a healthy term infant, and common antibiotics such as cephalexin and dicloxacillin are compatible with breastfeeding. Rest, analgesics and attention to latch also help.",
+    "distractorRationale": {
+      "A": "Stopping feeds lets milk build up and can lead to an abscess.",
+      "B": "The milk is safe for a healthy term infant, and weaning is not needed.",
+      "D": "Binding is used to suppress lactation and would worsen milk stasis.",
+      "E": "Discarding milk is unnecessary, as cephalexin is compatible with breastfeeding."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-mastitis",
+    "taskCategoryId": "health-maint",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "mastitis",
+      "breastfeeding",
+      "education"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "lactational mastitis",
+      "guidelineRefs": [
+        "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-absc-001",
+    "stem": "A 30-year-old woman who is breastfeeding has been taking dicloxacillin for mastitis of the left breast for 4 days with little improvement. Temperature is 38.3°C (100.9°F), blood pressure is 120/74 mm Hg and pulse is 98/min. There is a tender, fluctuant 3-cm area near the areola with surrounding redness. Ultrasound shows a 3-cm fluid collection. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Switch to a different oral antibiotic and recheck in 1 week"
+      },
+      {
+        "key": "B",
+        "text": "Stop breastfeeding and apply cold packs to the breast"
+      },
+      {
+        "key": "C",
+        "text": "Diagnostic mammogram of both breasts"
+      },
+      {
+        "key": "D",
+        "text": "Excisional biopsy of the area in the operating room"
+      },
+      {
+        "key": "E",
+        "text": "Ultrasound-guided needle aspiration and continued antibiotics"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A breast abscess is drained, usually by ultrasound-guided needle aspiration, repeated as needed, with antibiotics. Incision and drainage is used for large or multiloculated abscesses or when aspiration fails. Pus is sent for culture. Breastfeeding can usually continue.",
+    "distractorRationale": {
+      "A": "A collection of pus needs drainage; changing antibiotics alone is not enough.",
+      "B": "Stopping breastfeeding is not needed and can worsen milk stasis.",
+      "C": "Ultrasound has already shown the abscess, and mammography is painful and unhelpful here.",
+      "D": "Excision is not the treatment for an abscess."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-breast-abscess",
+    "taskCategoryId": "clin-int",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "breast-abscess",
+      "drainage"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "primary breast abscess",
+      "guidelineRefs": [
+        "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-fa-001",
+    "stem": "A 16-year-old girl is brought to the clinic because she found a lump in her right breast 2 months ago. It has not changed in size and does not hurt. Her menses are regular. Vital signs are normal. There is a 2-cm smooth, rubbery, very mobile mass in the upper outer quadrant, with no skin changes or enlarged lymph nodes. Ultrasound shows an oval, well-circumscribed, solid mass oriented parallel to the skin. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phyllodes tumor"
+      },
+      {
+        "key": "B",
+        "text": "Fibroadenoma"
+      },
+      {
+        "key": "C",
+        "text": "Invasive ductal carcinoma"
+      },
+      {
+        "key": "D",
+        "text": "Fat necrosis"
+      },
+      {
+        "key": "E",
+        "text": "Simple cyst"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fibroadenoma is the most common breast mass in adolescents and young women: smooth, rubbery, painless and very mobile. Ultrasound shows a circumscribed oval solid mass. Small, typical lesions in adolescents can be followed with exam and ultrasound; large or growing ones are biopsied or removed.",
+    "distractorRationale": {
+      "A": "Phyllodes tumors are usually larger, grow quickly and occur in older women.",
+      "C": "Breast cancer is extremely rare in adolescents, and the features here are benign.",
+      "D": "Fat necrosis follows trauma or surgery and is usually firm and irregular.",
+      "E": "A simple cyst is fluid-filled and anechoic on ultrasound, not solid."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-fibroadenoma",
+    "taskCategoryId": "dx",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "fibroadenoma",
+      "pediatric",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "breast masses in children and adolescents",
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria for palpable breast masses"
+      ]
+    }
+  },
+  {
+    "id": "w3-fa-002",
+    "stem": "A 24-year-old woman comes to the clinic because of a lump in her left breast that she noticed in the shower a month ago. She has no nipple discharge and no family history of breast cancer. Vital signs are normal. There is a 1.5-cm firm, mobile, nontender mass at the 2 o'clock position, with no skin changes or axillary nodes. Which of the following is the most appropriate initial imaging study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Screening mammography"
+      },
+      {
+        "key": "B",
+        "text": "MRI of both breasts"
+      },
+      {
+        "key": "C",
+        "text": "Breast ultrasound"
+      },
+      {
+        "key": "D",
+        "text": "CT of the chest"
+      },
+      {
+        "key": "E",
+        "text": "Whole-body PET scan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "For a palpable breast mass in a woman under 30, ultrasound is the first imaging test: young breast tissue is dense, ultrasound tells solid from cystic, and it avoids radiation. Women 30 and older get diagnostic mammography with ultrasound. Anything suspicious on imaging needs a core needle biopsy.",
+    "distractorRationale": {
+      "A": "Screening mammography is for women without symptoms, and dense young breasts limit it.",
+      "B": "MRI is not the first test for a palpable mass.",
+      "D": "CT does not characterize breast masses.",
+      "E": "PET has no role in evaluating a new breast mass."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-fibroadenoma",
+    "taskCategoryId": "dx-studies",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "breast-mass",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical manifestations differential diagnosis and evaluation of a palpable breast mass",
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria for palpable breast masses"
+      ]
+    }
+  },
+  {
+    "id": "w3-fcc-001",
+    "stem": "A 35-year-old woman comes to the clinic because of breast pain and lumpiness. Vital signs are normal. Examination shows diffuse, tender nodularity in the upper outer quadrants of both breasts with no dominant mass, skin change or nipple discharge. Which of the following features of her history most supports fibrocystic changes?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bloody discharge from a single duct of one nipple"
+      },
+      {
+        "key": "B",
+        "text": "Skin over one breast has started to look like orange peel"
+      },
+      {
+        "key": "C",
+        "text": "The pain started when she began breastfeeding her baby"
+      },
+      {
+        "key": "D",
+        "text": "Symptoms get worse in the week before her menstrual period"
+      },
+      {
+        "key": "E",
+        "text": "A single lump has grown steadily over the past 3 months"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Fibrocystic change causes bilateral, cyclic breast pain and nodularity that worsen before menses and ease afterward, usually in women aged 30 to 50. It is a benign condition. A dominant mass, skin change or pathologic discharge still needs imaging.",
+    "distractorRationale": {
+      "A": "Single-duct bloody discharge suggests an intraductal papilloma or cancer.",
+      "B": "Peau d'orange suggests inflammatory breast cancer.",
+      "C": "Pain with lactation suggests engorgement, a blocked duct or mastitis.",
+      "E": "A growing dominant mass needs imaging and biopsy, not reassurance."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-fibrocystic-changes",
+    "taskCategoryId": "hp",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "fibrocystic",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "breast pain mastalgia"
+    }
+  },
+  {
+    "id": "w3-pap-001",
+    "stem": "A 44-year-old woman comes to the clinic because of bloody discharge from her right nipple that she has noticed on her bra for 3 weeks. It comes out without squeezing. Vital signs are normal. There is no palpable mass. Pressure at the 9 o'clock edge of the areola produces bloody discharge from a single duct. Mammography is normal, and ultrasound shows a dilated duct with a 5-mm mass inside it. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Intraductal papilloma"
+      },
+      {
+        "key": "B",
+        "text": "Mammary duct ectasia"
+      },
+      {
+        "key": "C",
+        "text": "Prolactinoma with galactorrhea"
+      },
+      {
+        "key": "D",
+        "text": "Paget disease of the nipple"
+      },
+      {
+        "key": "E",
+        "text": "Fibroadenoma"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Spontaneous bloody or clear discharge from a single duct of one breast is pathologic. The most common cause is an intraductal papilloma, a benign tumor in a duct, but cancer must be excluded. Imaging is followed by excision of the duct (or biopsy) for diagnosis.",
+    "distractorRationale": {
+      "B": "Duct ectasia causes thick green or black discharge from several ducts, usually around menopause.",
+      "C": "Galactorrhea is milky and comes from both breasts and many ducts.",
+      "D": "Paget disease causes a scaly, eczema-like nipple, not discharge from one duct.",
+      "E": "Fibroadenomas are solid masses in breast tissue that do not cause discharge."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-neoplasms-breast-benign",
+    "taskCategoryId": "dx",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "papilloma",
+      "nipple-discharge"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "nipple discharge evaluation",
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria for palpable breast masses"
+      ]
+    }
+  },
+  {
+    "id": "w3-bc-001",
+    "stem": "A 52-year-old woman comes to the clinic because of a lump in her left breast for 1 month. Vital signs are normal. There is a 2-cm hard, irregular, fixed mass in the upper outer quadrant with no skin changes. Diagnostic mammography and ultrasound show a spiculated mass rated BI-RADS 5. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Repeat mammography in 6 months"
+      },
+      {
+        "key": "B",
+        "text": "Image-guided core needle biopsy"
+      },
+      {
+        "key": "C",
+        "text": "Excisional biopsy in the operating room"
+      },
+      {
+        "key": "D",
+        "text": "MRI of both breasts"
+      },
+      {
+        "key": "E",
+        "text": "Serum CA 15-3 measurement"
+      }
+    ],
+    "answer": "B",
+    "explanation": "BI-RADS 4 and 5 lesions need tissue diagnosis, and an image-guided core needle biopsy is the standard. It confirms cancer and gives histologic type and ER, PR and HER2 status before surgery, so the operation and any therapy before it can be planned in one step.",
+    "distractorRationale": {
+      "A": "A BI-RADS 5 lesion is highly suggestive of cancer and needs tissue now.",
+      "C": "Core biopsy is preferred first; it allows planning of definitive surgery.",
+      "D": "MRI may help plan surgery later but does not replace a tissue diagnosis.",
+      "E": "Tumor markers do not diagnose breast cancer."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-neoplasms-breast-malignant",
+    "taskCategoryId": "dx-studies",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "breast-cancer",
+      "biopsy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "diagnostic evaluation of suspected breast cancer",
+      "guidelineRefs": [
+        "NCCN guidelines for breast cancer"
+      ]
+    }
+  },
+  {
+    "id": "w3-bc-002",
+    "stem": "A 66-year-old postmenopausal woman comes to the clinic after lumpectomy, sentinel lymph node biopsy and whole-breast radiation for a 1.6-cm invasive ductal carcinoma. The sentinel nodes were negative. The tumor is estrogen and progesterone receptor positive and HER2 negative. She has osteopenia. Vital signs are normal. Which of the following is the most appropriate adjuvant pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trastuzumab"
+      },
+      {
+        "key": "B",
+        "text": "Leuprolide"
+      },
+      {
+        "key": "C",
+        "text": "Raloxifene"
+      },
+      {
+        "key": "D",
+        "text": "Estradiol"
+      },
+      {
+        "key": "E",
+        "text": "Anastrozole"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Hormone receptor–positive breast cancer in a postmenopausal woman is treated with adjuvant endocrine therapy, usually an aromatase inhibitor such as anastrozole, for at least 5 years. Aromatase inhibitors cause bone loss, so bone density is monitored and treated. Tamoxifen is an alternative and is the usual choice before menopause.",
+    "distractorRationale": {
+      "A": "Trastuzumab is only for HER2-positive cancers.",
+      "B": "Ovarian suppression is used in premenopausal women, not after menopause.",
+      "C": "Raloxifene lowers breast cancer risk in prevention but is not used to treat cancer.",
+      "D": "Estrogen would stimulate a hormone receptor–positive cancer."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-neoplasms-breast-malignant",
+    "taskCategoryId": "pharm",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "breast-cancer",
+      "aromatase-inhibitor"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "adjuvant endocrine therapy for hormone receptor positive breast cancer",
+      "guidelineRefs": [
+        "NCCN guidelines for breast cancer"
+      ]
+    }
+  },
+  {
+    "id": "w3-bc-003",
+    "stem": "A 48-year-old woman comes to the clinic because her right breast has been red, swollen and heavy for 3 weeks. She is not breastfeeding. A 10-day course of cephalexin did not help. Temperature is 37.0°C (98.6°F) and pulse is 78/min. Which of the following additional findings would most suggest inflammatory breast cancer rather than mastitis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fever of 39°C (102°F) with shaking chills since yesterday"
+      },
+      {
+        "key": "B",
+        "text": "A soft fluctuant area just beside the edge of the areola"
+      },
+      {
+        "key": "C",
+        "text": "Thickened skin with an orange-peel look over half the breast"
+      },
+      {
+        "key": "D",
+        "text": "Cracked, sore nipples that began during breastfeeding"
+      },
+      {
+        "key": "E",
+        "text": "Pain that began 2 days after a seat-belt injury to the breast"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Inflammatory breast cancer causes rapid redness, swelling and peau d'orange over a third or more of the breast, often without a distinct mass, because tumor blocks dermal lymphatics. Failure to respond to antibiotics is a warning sign. Diagnosis needs imaging and biopsy including skin.",
+    "distractorRationale": {
+      "A": "High fever and chills suggest infection.",
+      "B": "Fluctuance suggests a breast abscess.",
+      "D": "Cracked nipples are a risk factor for lactational mastitis.",
+      "E": "Trauma suggests fat necrosis or hematoma."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-neoplasms-breast-malignant",
+    "taskCategoryId": "hp",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "breast-cancer",
+      "inflammatory",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "inflammatory breast cancer clinical features and treatment",
+      "guidelineRefs": [
+        "NCCN guidelines for breast cancer"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-bc-004",
+    "stem": "A 57-year-old woman has a 1.8-cm invasive ductal carcinoma of the left breast diagnosed by core biopsy. There are no palpable axillary nodes, and axillary ultrasound is normal. The tumor can be removed with good cosmetic results, and she wants to keep her breast. Vital signs and examination are otherwise normal. Which of the following is the most appropriate surgical plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lumpectomy with sentinel lymph node biopsy, then radiation"
+      },
+      {
+        "key": "B",
+        "text": "Lumpectomy alone, with no radiation and no lymph node surgery"
+      },
+      {
+        "key": "C",
+        "text": "Modified radical mastectomy with full axillary node dissection"
+      },
+      {
+        "key": "D",
+        "text": "Bilateral mastectomy with full axillary node dissection on both sides"
+      },
+      {
+        "key": "E",
+        "text": "Axillary node dissection alone, with no surgery on the breast"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Breast-conserving surgery followed by whole-breast radiation gives survival equal to mastectomy for suitable early cancers. A clinically node-negative axilla is staged by sentinel lymph node biopsy, which avoids the arm swelling and numbness of a full dissection.",
+    "distractorRationale": {
+      "B": "Breast conservation without radiation has higher local recurrence in a woman this age, and the axilla must be staged.",
+      "C": "Mastectomy is not required, and axillary dissection is not needed for a clinically negative axilla.",
+      "D": "Removing both breasts and all nodes is more than she needs and is not indicated without high genetic risk.",
+      "E": "The primary tumor must be removed."
+    },
+    "contentCategoryId": "repro",
+    "blueprintTopicId": "repro-neoplasms-breast-malignant",
+    "taskCategoryId": "clin-int",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "breast-cancer",
+      "surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "breast conserving therapy",
+      "guidelineRefs": [
+        "NCCN guidelines for breast cancer"
+      ]
+    }
+  },
+  {
+    "id": "w3-thy-001",
+    "stem": "A 46-year-old woman comes to the clinic because of a lump in her neck that she noticed while putting on a necklace. She has had palpitations and a 3-kg weight loss. Blood pressure is 132/74 mm Hg and pulse is 104/min. There is a 2.5-cm firm, smooth nodule in the right lobe of the thyroid. TSH is 0.05 μU/mL (normal 0.4–4.0) and free T4 is raised. Which of the following is the most appropriate next step in evaluation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fine-needle aspiration of the nodule"
+      },
+      {
+        "key": "B",
+        "text": "CT of the neck with contrast"
+      },
+      {
+        "key": "C",
+        "text": "Serum calcitonin level"
+      },
+      {
+        "key": "D",
+        "text": "Radionuclide thyroid uptake scan"
+      },
+      {
+        "key": "E",
+        "text": "Serum thyroglobulin level"
+      }
+    ],
+    "answer": "D",
+    "explanation": "In a patient with a thyroid nodule and a low TSH, a radionuclide scan shows whether the nodule is hyperfunctioning ('hot'). Hot nodules are rarely malignant and usually do not need FNA; they are treated as toxic adenomas. With a normal or high TSH, ultrasound features and size decide whether to perform FNA.",
+    "distractorRationale": {
+      "A": "With a suppressed TSH, a scan comes first; a hot nodule rarely needs aspiration.",
+      "B": "CT does not show nodule function, and iodinated contrast interferes with later scans and treatment.",
+      "C": "Calcitonin is checked when medullary cancer is suspected, not routinely here.",
+      "E": "Thyroglobulin is used to follow treated thyroid cancer, not to evaluate a nodule."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-thyroid-nodules",
+    "taskCategoryId": "dx-studies",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "thyroid-nodule",
+      "tsh",
+      "scan"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "diagnostic approach to and treatment of thyroid nodules",
+      "guidelineRefs": [
+        "ATA guidelines for adult thyroid nodules and differentiated thyroid cancer 2015"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-thy-002",
+    "stem": "A 15-year-old girl is brought to the clinic because her pediatrician felt a lump in her neck. She has no symptoms. Vital signs are normal. There is a 1.5-cm firm nodule in the left lobe of the thyroid, with no enlarged lymph nodes. TSH is 1.8 μU/mL. Which of the following factors in her history would most increase the likelihood that this nodule is malignant?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A mother who takes levothyroxine for Hashimoto thyroiditis"
+      },
+      {
+        "key": "B",
+        "text": "A diet that includes iodized salt and seafood"
+      },
+      {
+        "key": "C",
+        "text": "Irregular menstrual periods since menarche at age 12"
+      },
+      {
+        "key": "D",
+        "text": "Radiation to the neck at age 6 for Hodgkin lymphoma"
+      },
+      {
+        "key": "E",
+        "text": "A viral upper respiratory infection 2 weeks ago"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Radiation exposure to the head and neck in childhood is the strongest environmental risk factor for thyroid cancer. Thyroid nodules in children are also more often malignant than in adults, so they are evaluated carefully with ultrasound and, often, FNA. Other red flags are rapid growth, a hard fixed nodule, hoarseness and lymph nodes.",
+    "distractorRationale": {
+      "A": "A family history of autoimmune thyroiditis does not raise cancer risk in a nodule.",
+      "B": "Normal iodine intake does not raise the risk of thyroid cancer.",
+      "C": "Irregular menses are common in adolescents and unrelated to nodule risk.",
+      "E": "A recent viral illness suggests subacute thyroiditis, which causes a painful gland, not a malignant nodule."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-thyroid-nodules",
+    "taskCategoryId": "hp",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": false,
+    "tags": [
+      "thyroid-nodule",
+      "radiation",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "thyroid nodules and cancer in children",
+      "guidelineRefs": [
+        "ATA guidelines for adult thyroid nodules and differentiated thyroid cancer 2015"
+      ]
+    }
+  },
+  {
+    "id": "w3-thy-003",
+    "stem": "A 50-year-old man had fine-needle aspiration of a 1.8-cm thyroid nodule with low-suspicion features on ultrasound. Cytology is benign (Bethesda category II). He has no symptoms. Vital signs are normal, and TSH is 2.1 μU/mL. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Total thyroidectomy within the next month"
+      },
+      {
+        "key": "B",
+        "text": "Radioactive iodine treatment of the thyroid"
+      },
+      {
+        "key": "C",
+        "text": "Levothyroxine in doses that suppress TSH"
+      },
+      {
+        "key": "D",
+        "text": "Repeat fine-needle aspiration in 1 month"
+      },
+      {
+        "key": "E",
+        "text": "Repeat thyroid ultrasound in about 12 to 24 months"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Benign cytology carries a very low risk of cancer. Low-suspicion benign nodules are followed with repeat ultrasound, and FNA is repeated only if the nodule grows significantly or develops suspicious features. Surgery is for compressive symptoms or cosmetic concern.",
+    "distractorRationale": {
+      "A": "Surgery is not needed for a small benign nodule without symptoms.",
+      "B": "Radioactive iodine treats hyperfunction, and his TSH is normal.",
+      "C": "TSH suppression is not recommended for benign nodules because of heart and bone risks.",
+      "D": "Benign cytology does not need early repeat aspiration unless the nodule grows."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-thyroid-nodules",
+    "taskCategoryId": "clin-int",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "thyroid-nodule",
+      "surveillance"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "diagnostic approach to and treatment of thyroid nodules",
+      "guidelineRefs": [
+        "ATA guidelines for adult thyroid nodules and differentiated thyroid cancer 2015"
+      ]
+    }
+  },
+  {
+    "id": "w3-thyca-001",
+    "stem": "A 42-year-old man comes to the clinic because of a firm 2-cm thyroid nodule and intermittent diarrhea. His father had a thyroid cancer and an adrenal tumor removed. Vital signs are normal. TSH is normal, and serum calcitonin is markedly raised. FNA shows spindle-shaped cells with amyloid. Which of the following cells is the most likely origin of this tumor?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thyroid follicular cells"
+      },
+      {
+        "key": "B",
+        "text": "Parafollicular C cells"
+      },
+      {
+        "key": "C",
+        "text": "Parathyroid chief cells"
+      },
+      {
+        "key": "D",
+        "text": "Thyroid lymphocytes"
+      },
+      {
+        "key": "E",
+        "text": "Adrenal chromaffin cells"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Medullary thyroid cancer comes from parafollicular C cells, which secrete calcitonin, used as a tumor marker. About a quarter of cases are hereditary, from RET mutations in MEN2. His family history of a thyroid cancer and an adrenal tumor suggests MEN2A, so he needs RET testing and pheochromocytoma screening before surgery.",
+    "distractorRationale": {
+      "A": "Follicular cells give rise to papillary, follicular and anaplastic cancers, which do not make calcitonin.",
+      "C": "Chief cells make PTH and give rise to parathyroid adenomas.",
+      "D": "Lymphocytes give rise to thyroid lymphoma, usually in Hashimoto thyroiditis.",
+      "E": "Chromaffin cells give rise to pheochromocytoma in the adrenal medulla."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-primary-endocrine-malignancy",
+    "taskCategoryId": "sci",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "medullary-thyroid-cancer",
+      "men2",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "medullary thyroid cancer clinical manifestations diagnosis and staging",
+      "guidelineRefs": [
+        "ATA guidelines for medullary thyroid carcinoma 2015"
+      ]
+    }
+  },
+  {
+    "id": "w3-hpt-001",
+    "stem": "A 58-year-old woman comes to the clinic after passing a kidney stone. She reports fatigue and constipation. She takes no medications or supplements. Vital signs are normal. Serum calcium is 11.4 mg/dL (normal 8.5–10.2), albumin is 4.1 g/dL, phosphorus is 2.2 mg/dL, intact PTH is 92 pg/mL (normal 10–65), 25-hydroxyvitamin D is 32 ng/mL and creatinine is 0.8 mg/dL. 24-hour urine calcium is high. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hypercalcemia of malignancy"
+      },
+      {
+        "key": "B",
+        "text": "Familial hypocalciuric hypercalcemia"
+      },
+      {
+        "key": "C",
+        "text": "Primary hyperparathyroidism"
+      },
+      {
+        "key": "D",
+        "text": "Secondary hyperparathyroidism"
+      },
+      {
+        "key": "E",
+        "text": "Vitamin D toxicity"
+      }
+    ],
+    "answer": "C",
+    "explanation": "High calcium with a high or inappropriately normal PTH is primary hyperparathyroidism, usually from a single parathyroid adenoma. Low phosphorus and high urine calcium fit. A kidney stone is a symptom, which makes her a candidate for parathyroidectomy.",
+    "distractorRationale": {
+      "A": "Malignancy causes hypercalcemia with a suppressed PTH.",
+      "B": "FHH causes low urine calcium, not high, and rarely causes stones.",
+      "D": "Secondary hyperparathyroidism has a low or normal calcium, from kidney disease or vitamin D deficiency.",
+      "E": "Vitamin D excess suppresses PTH, and she takes no supplements."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-hyperparathyroidism",
+    "taskCategoryId": "dx",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "hyperparathyroidism",
+      "hypercalcemia"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "primary hyperparathyroidism diagnosis differential diagnosis and evaluation",
+      "guidelineRefs": [
+        "Fifth International Workshop on asymptomatic primary hyperparathyroidism 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-hpt-002",
+    "stem": "A 62-year-old woman with primary hyperparathyroidism found on routine labs comes to the clinic to discuss treatment. She has no symptoms. Blood pressure is 128/76 mm Hg. Serum calcium is 11.6 mg/dL (normal 8.5–10.2), PTH is 110 pg/mL and eGFR is 78 mL/min/1.73 m². DEXA shows a T-score of −2.7 at the distal radius. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Parathyroidectomy"
+      },
+      {
+        "key": "B",
+        "text": "Observation with yearly calcium measurement"
+      },
+      {
+        "key": "C",
+        "text": "Hydrochlorothiazide every day"
+      },
+      {
+        "key": "D",
+        "text": "Cinacalcet as the first treatment"
+      },
+      {
+        "key": "E",
+        "text": "A diet that limits calcium intake"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Parathyroidectomy is advised in primary hyperparathyroidism with symptoms, or without symptoms when any criterion is met: calcium more than 1 mg/dL above the upper limit, osteoporosis or vertebral fracture, eGFR below 60, kidney stones or nephrocalcinosis, high urine calcium, or age under 50. She meets two.",
+    "distractorRationale": {
+      "B": "She meets criteria for surgery: calcium over 1 mg/dL above normal and osteoporosis.",
+      "C": "Thiazides lower urine calcium and raise serum calcium.",
+      "D": "Cinacalcet is for patients who cannot or will not have surgery.",
+      "E": "Restricting dietary calcium raises PTH further and harms bone."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-hyperparathyroidism",
+    "taskCategoryId": "clin-int",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hyperparathyroidism",
+      "surgery-criteria"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "primary hyperparathyroidism management",
+      "guidelineRefs": [
+        "Fifth International Workshop on asymptomatic primary hyperparathyroidism 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-hpt-003",
+    "stem": "A 70-year-old man with a parathyroid adenoma is brought to the emergency department because of 3 days of confusion, vomiting and poor intake. Blood pressure is 102/60 mm Hg and pulse is 110/min. His mucous membranes are dry. Serum calcium is 14.2 mg/dL, albumin is 3.9 g/dL and creatinine is 1.8 mg/dL (baseline 1.0). ECG shows a short QT interval. Which of the following is the most appropriate initial treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV furosemide"
+      },
+      {
+        "key": "B",
+        "text": "IV 0.9% saline"
+      },
+      {
+        "key": "C",
+        "text": "Oral alendronate"
+      },
+      {
+        "key": "D",
+        "text": "Hydrochlorothiazide"
+      },
+      {
+        "key": "E",
+        "text": "Oral calcitriol"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Severe hypercalcemia causes vomiting and kidney salt wasting, so patients are dehydrated. The first step is IV normal saline to restore volume and increase calcium excretion. Calcitonin lowers calcium within hours, and an IV bisphosphonate such as zoledronic acid gives a sustained effect over days. Parathyroidectomy follows once he is stable.",
+    "distractorRationale": {
+      "A": "Loop diuretics are only used after volume is restored, and not routinely; given first they worsen dehydration.",
+      "C": "Oral bisphosphonates act too slowly; an IV bisphosphonate is given after fluids.",
+      "D": "Thiazides raise serum calcium.",
+      "E": "Calcitriol increases calcium absorption."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-hyperparathyroidism",
+    "taskCategoryId": "pharm",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "hypercalcemia",
+      "fluids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "treatment of hypercalcemia",
+      "guidelineRefs": [
+        "Fifth International Workshop on asymptomatic primary hyperparathyroidism 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-hypopara-001",
+    "stem": "A 45-year-old woman has tingling around her mouth and in her fingertips the day after a total thyroidectomy for a large multinodular goiter. Blood pressure is 124/78 mm Hg and pulse is 84/min. Tapping in front of her ear causes twitching at the corner of her mouth. Serum calcium is 7.2 mg/dL, with a normal albumin. Which of the following is the most likely mechanism?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Injury to or removal of the parathyroid glands"
+      },
+      {
+        "key": "B",
+        "text": "Release of calcitonin from the thyroid during surgery"
+      },
+      {
+        "key": "C",
+        "text": "Injury to the recurrent laryngeal nerve"
+      },
+      {
+        "key": "D",
+        "text": "Rapid uptake of calcium by demineralized bone"
+      },
+      {
+        "key": "E",
+        "text": "Dilution of serum calcium by IV fluids given in surgery"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The parathyroid glands sit on the back of the thyroid and can be bruised, devascularized or removed during thyroidectomy. The fall in PTH causes hypocalcemia, usually within 1 to 3 days. Mild cases get oral calcium, often with calcitriol, and severe symptoms or a very low calcium need IV calcium gluconate.",
+    "distractorRationale": {
+      "B": "Calcitonin release from handling the gland does not cause clinically significant hypocalcemia.",
+      "C": "Nerve injury causes hoarseness, not hypocalcemia.",
+      "D": "Hungry bone syndrome follows parathyroidectomy for long-standing hyperparathyroidism.",
+      "E": "Dilution does not explain a calcium of 7.2 mg/dL with Chvostek sign."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-hypoparathyroidism",
+    "taskCategoryId": "sci",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hypoparathyroidism",
+      "thyroidectomy",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hypoparathyroidism after thyroidectomy",
+      "guidelineRefs": [
+        "ATA guidelines for adult thyroid nodules and differentiated thyroid cancer 2015"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pheo-001",
+    "stem": "A 38-year-old man comes to the clinic because of episodes of pounding headache, sweating and palpitations that last 15 to 20 minutes, several times a week. During an episode in the clinic, blood pressure is 196/112 mm Hg and pulse is 124/min; between episodes it is 142/90 mm Hg. CT shows a 4-cm left adrenal mass with an unenhanced attenuation of 38 Hounsfield units. Plasma free metanephrines are five times the upper limit of normal. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aldosterone-producing adenoma"
+      },
+      {
+        "key": "B",
+        "text": "Cortisol-producing adenoma"
+      },
+      {
+        "key": "C",
+        "text": "Adrenocortical carcinoma"
+      },
+      {
+        "key": "D",
+        "text": "Pheochromocytoma"
+      },
+      {
+        "key": "E",
+        "text": "Metastasis to the adrenal gland"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Episodes of headache, sweating and palpitations with severe hypertension, a dense adrenal mass and metanephrines several times normal are diagnostic of pheochromocytoma. Benign adenomas are lipid-rich, with attenuation of 10 Hounsfield units or less. He needs alpha blockade before adrenalectomy and genetic testing.",
+    "distractorRationale": {
+      "A": "Primary aldosteronism causes steady hypertension with low potassium, not episodes with sweating.",
+      "B": "Cortisol excess causes Cushing features, not paroxysms with raised metanephrines.",
+      "C": "Adrenocortical carcinoma does not raise metanephrines.",
+      "E": "A metastasis does not produce catecholamines."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-pheochromocytoma",
+    "taskCategoryId": "dx",
+    "topicId": "adrenal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pheochromocytoma",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation and diagnosis of pheochromocytoma",
+      "guidelineRefs": [
+        "Endocrine Society guideline on pheochromocytoma and paraganglioma 2014"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pheo-002",
+    "stem": "A 44-year-old woman with a biochemically confirmed 3-cm right adrenal pheochromocytoma is scheduled for laparoscopic adrenalectomy in 2 weeks. Blood pressure is 168/102 mm Hg and pulse is 98/min. She has no other medical problems. Which of the following is the most appropriate medication to start now?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Propranolol"
+      },
+      {
+        "key": "B",
+        "text": "Hydrochlorothiazide"
+      },
+      {
+        "key": "C",
+        "text": "Phenoxybenzamine"
+      },
+      {
+        "key": "D",
+        "text": "Clonidine"
+      },
+      {
+        "key": "E",
+        "text": "Lisinopril"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Before pheochromocytoma surgery, an alpha blocker such as phenoxybenzamine or doxazosin is given for 7 to 14 days to control blood pressure, with a high-salt diet and fluids to expand volume. A beta blocker is added only after adequate alpha blockade, to control tachycardia.",
+    "distractorRationale": {
+      "A": "A beta blocker started first leaves alpha stimulation unopposed and can cause a hypertensive crisis.",
+      "B": "Diuretics worsen the volume depletion typical of pheochromocytoma.",
+      "D": "Clonidine is used in a suppression test, not to prepare for surgery.",
+      "E": "ACE inhibitors do not block catecholamine effects and are not the standard preparation."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-pheochromocytoma",
+    "taskCategoryId": "pharm",
+    "topicId": "adrenal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pheochromocytoma",
+      "alpha-blockade"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "treatment of pheochromocytoma in adults",
+      "guidelineRefs": [
+        "Endocrine Society guideline on pheochromocytoma and paraganglioma 2014"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-cush-001",
+    "stem": "A 45-year-old woman is referred for a 3-cm right adrenal mass found on CT done for kidney stones. Over the past year she has gained 12 kg, developed hypertension and been started on metformin for diabetes. Blood pressure is 154/94 mm Hg and BMI is 33 kg/m². Which of the following examination findings is most specific for Cushing syndrome?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Weight gain concentrated around the trunk and abdomen"
+      },
+      {
+        "key": "B",
+        "text": "Dark, velvety skin in the folds of the neck and armpits"
+      },
+      {
+        "key": "C",
+        "text": "Darkening of the palmar creases and the gums"
+      },
+      {
+        "key": "D",
+        "text": "Fine hair growth on the upper lip and chin"
+      },
+      {
+        "key": "E",
+        "text": "Wide purple striae and weakness of the proximal muscles"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Features that best separate Cushing syndrome from common obesity and the metabolic syndrome are easy bruising, facial plethora, proximal myopathy and wide (over 1 cm) purple striae. She needs a 1 mg overnight dexamethasone suppression test, which every adrenal incidentaloma should have.",
+    "distractorRationale": {
+      "A": "Central obesity is common in Cushing syndrome but also in simple obesity.",
+      "B": "Acanthosis nigricans reflects insulin resistance, common in obesity.",
+      "C": "Hyperpigmentation reflects high ACTH, as in Addison disease.",
+      "D": "Mild hirsutism is common and nonspecific."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-cushing-syndrome",
+    "taskCategoryId": "hp",
+    "topicId": "adrenal-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "cushing",
+      "exam",
+      "incidentaloma"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "epidemiology and clinical manifestations of Cushing syndrome",
+      "guidelineRefs": [
+        "ESE/ENSAT guideline on adrenal incidentalomas 2023"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-men-001",
+    "stem": "A 4-year-old boy is brought to the clinic after genetic testing showed that he carries the same RET codon 634 mutation as his mother, who had medullary thyroid cancer and a pheochromocytoma. He is healthy. Vital signs and examination are normal, with no thyroid nodules. Serum calcitonin is normal for age. Which of the following is the most appropriate recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Thyroid ultrasound once he reaches age 18"
+      },
+      {
+        "key": "B",
+        "text": "Thyroidectomy only if a nodule becomes palpable"
+      },
+      {
+        "key": "C",
+        "text": "TSH measurement every year"
+      },
+      {
+        "key": "D",
+        "text": "Radioactive iodine ablation of the thyroid"
+      },
+      {
+        "key": "E",
+        "text": "Total thyroidectomy at or before age 5"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Carriers of RET mutations develop medullary thyroid cancer, so prophylactic total thyroidectomy is timed by the mutation's risk level. For high-risk mutations such as codon 634, surgery is advised at or before age 5, guided by calcitonin levels; for the highest-risk MEN2B mutation, within the first year of life. Screening for pheochromocytoma begins later in childhood.",
+    "distractorRationale": {
+      "A": "Waiting until adulthood risks medullary cancer that has already spread.",
+      "B": "By the time a nodule is felt, cancer is often present with nodal spread.",
+      "C": "TSH does not detect medullary thyroid cancer.",
+      "D": "C cells do not take up iodine, so radioactive iodine does not prevent medullary cancer."
+    },
+    "contentCategoryId": "endo",
+    "blueprintTopicId": "endo-multiple-endocrine-neoplasia",
+    "taskCategoryId": "health-maint",
+    "topicId": "thyroid-parathyroid",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "men2",
+      "ret",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to therapy in multiple endocrine neoplasia type 2",
+      "guidelineRefs": [
+        "ATA guidelines for medullary thyroid carcinoma 2015"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-endo-prof-001",
+    "stem": "A 58-year-old woman who speaks only Vietnamese is in the clinic to hear the results of her breast biopsy, which shows invasive cancer. Her bilingual 16-year-old granddaughter came with her and offers to interpret. A professional interpreter is available by video. Which of the following is the most appropriate approach?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Use the professional video interpreter for the discussion"
+      },
+      {
+        "key": "B",
+        "text": "Let the granddaughter interpret, since the patient trusts her"
+      },
+      {
+        "key": "C",
+        "text": "Speak slowly in English and check that she nods along"
+      },
+      {
+        "key": "D",
+        "text": "Give her a written English summary to have translated at home"
+      },
+      {
+        "key": "E",
+        "text": "Postpone the discussion until a relative who is an adult can come"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Qualified medical interpreters should be used for clinical discussions with patients who have limited English proficiency, and federal rules restrict the use of minors as interpreters. Using family members risks errors, omissions and breaches of privacy, especially for bad news. The granddaughter can stay for support if the patient wishes.",
+    "distractorRationale": {
+      "B": "Family members, especially minors, may omit or soften information and should not interpret serious news.",
+      "C": "Nodding does not show understanding when the patient does not speak the language.",
+      "D": "A serious diagnosis needs a real conversation in her language.",
+      "E": "Delaying results is unnecessary when a professional interpreter is available."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-patient-care-communication",
+    "topicId": "breast-disorders",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "professional-practice",
+      "interpreter"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "use of medical interpreters"
+    }
+  }
+]

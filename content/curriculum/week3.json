@@ -142,7 +142,10 @@
           "w3-pi-002"
         ]
       },
-      "verifyTask": "Look up the dose and time window for tranexamic acid in trauma hemorrhage, and log them."
+      "verifyTask": "Look up the dose and time window for tranexamic acid in trauma hemorrhage, and log them.",
+      "oralIds": [
+        "oral-2-trauma-hypotension"
+      ]
     }
   ]
 }

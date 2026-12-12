@@ -1,0 +1,223 @@
+{
+  "id": "oral-2-trauma-hypotension",
+  "title": "Mock Oral #2: Blunt trauma with hypotension",
+  "difficulty": 3,
+  "durationMin": 15,
+  "blueprintTopicIds": ["cv-shock-hypovolemic", "pulm-pleural", "msk-chest-rib-fractures", "neuro-traumatic-brain-injury"],
+  "topicIds": ["trauma-initial-assessment", "chest-abdominal-trauma"],
+  "stages": [
+    {
+      "id": "arrival",
+      "examinerPrompt": "EMS radios that they are 5 minutes out with a 28-year-old man, the unrestrained driver in a car that hit a tree at highway speed. You are the PA on the trauma team. He arrives on a backboard in a cervical collar. Take me through your initial assessment.",
+      "revealOnRequest": [
+        { "label": "EMS report", "content": "Prolonged extrication of 20 minutes. Steering wheel deformed. Blood pressure 92/60 mm Hg on scene, now lower. One large-bore IV with 500 mL saline running. No known medical history." },
+        { "label": "Airway", "content": "He answers questions in short sentences with a hoarse but clear voice. No blood or vomit in the mouth. Collar in place." },
+        { "label": "Breathing", "content": "Respirations 28/min, SpO2 90% on a nonrebreather mask. Decreased breath sounds and dullness to percussion at the left base. Tender left lower ribs with crepitus. Trachea midline. No paradoxical chest movement." },
+        { "label": "Circulation", "content": "Blood pressure 84/52 mm Hg, pulse 128/min. Cool, pale, clammy skin; capillary refill 4 seconds. Neck veins flat. Abdomen distended and tender in the left upper quadrant. Pelvis stable to gentle compression. No external bleeding." },
+        { "label": "Disability and exposure", "content": "GCS 14 (eyes 4, verbal 4, motor 6), confused about the date. Pupils equal and reactive. Moves all limbs. On exposure, the left thigh is swollen, shortened and deformed. Temperature 35.9°C (96.6°F)." }
+      ],
+      "expectedElements": [
+        "Prepares the team before arrival: roles, blood in the room, massive transfusion protocol ready",
+        "Follows ABCDE in order and treats each problem before moving on",
+        "Keeps cervical spine precautions",
+        "Gives high-flow oxygen and recognizes a left chest problem (hemothorax more likely than tension, given flat neck veins, dullness and a midline trachea)",
+        "Places two large-bore IVs (or intraosseous access) and sends type and crossmatch, CBC, coagulation tests, lactate and base deficit",
+        "Identifies sources of blood loss: chest, abdomen, pelvis, femur, external",
+        "Exposes the patient fully and then prevents hypothermia with warm blankets and warmed fluids"
+      ],
+      "criticalActions": [
+        "Recognizes hemorrhagic shock (class III) and starts blood products early rather than large volumes of crystalloid"
+      ],
+      "dangerousActions": [
+        "Sends him to CT before he is resuscitated and the source of bleeding is known"
+      ],
+      "followUpPimps": [
+        { "q": "What class of hemorrhage is he in, and roughly how much blood has he lost?", "a": "Class III: hypotension, a pulse over 120 and confusion suggest a loss of about 30 to 40% of blood volume, roughly 1.5 to 2 L in an adult." },
+        { "q": "How do you tell a tension pneumothorax from a massive hemothorax at the bedside?", "a": "Both cause absent breath sounds and shock. Tension pneumothorax gives hyperresonance, distended neck veins and tracheal shift; hemothorax gives dullness and flat neck veins." },
+        { "q": "How much blood can a closed femur fracture hide?", "a": "About 1 to 1.5 L into the thigh." }
+      ]
+    },
+    {
+      "id": "adjuncts",
+      "examinerPrompt": "You have IV access, blood is running and the team is waiting for your orders. What adjuncts to the primary survey do you want, and what do you do with the results?",
+      "revealOnRequest": [
+        { "label": "Chest radiograph", "content": "Left lower rib fractures (ribs 9 to 11) with a moderate left hemothorax. No pneumothorax. Mediastinum normal width." },
+        { "label": "Pelvic radiograph", "content": "No pelvic fracture." },
+        { "label": "eFAST", "content": "Free fluid in the left upper quadrant (splenorenal space) and pelvis. No pericardial fluid. Lung sliding present on both sides; fluid above the left diaphragm." },
+        { "label": "Labs", "content": "Hemoglobin 10.8 g/dL, platelets 196,000/mm³, INR 1.4, fibrinogen 160 mg/dL, lactate 5.2 mmol/L, base deficit −8 mmol/L, ionized calcium 1.0 mmol/L. Ethanol negative." },
+        { "label": "Left chest tube", "content": "Placed in the 5th intercostal space at the midaxillary line. Initial output 600 mL of blood, then 50 mL over the next 15 minutes." },
+        { "label": "Femur", "content": "Traction splint applied. Distal pulses present." }
+      ],
+      "expectedElements": [
+        "Chest and pelvic radiographs and eFAST in the bay",
+        "Places a left chest tube and correctly says 600 mL is not, by itself, a massive hemothorax",
+        "Links left lower rib fractures with splenic injury and reads the eFAST as intra-abdominal hemorrhage",
+        "Gives tranexamic acid because he is within 3 hours of injury",
+        "Uses a balanced ratio of plasma, platelets and red cells and replaces calcium",
+        "Splints the femur to reduce bleeding and pain",
+        "Calls the trauma surgeon and alerts the operating room"
+      ],
+      "criticalActions": [
+        "Places a chest tube for the hemothorax",
+        "Recognizes the positive FAST as the likely source of ongoing shock"
+      ],
+      "dangerousActions": [
+        "Clamps the chest tube or ignores the positive FAST"
+      ],
+      "followUpPimps": [
+        { "q": "What chest tube output would make you call for thoracotomy?", "a": "About 1500 mL on insertion, or more than about 200 mL/h for 2 to 4 hours, especially with instability." },
+        { "q": "Why give calcium during massive transfusion?", "a": "Citrate in stored blood binds calcium, and low ionized calcium worsens clotting and heart function." },
+        { "q": "What are the four views of a FAST exam?", "a": "Pericardial, right upper quadrant (hepatorenal), left upper quadrant (splenorenal) and pelvic; eFAST adds both lungs." }
+      ]
+    },
+    {
+      "id": "response",
+      "examinerPrompt": "He has had 2 units of red cells and 2 of plasma. His blood pressure came up to 100/64 mm Hg, and now, 10 minutes later, it is 82/50 mm Hg with a pulse of 132/min. The CT scanner is open. What is your plan?",
+      "revealOnRequest": [
+        { "label": "Repeat vital signs", "content": "Blood pressure 82/50 mm Hg, pulse 132/min, SpO2 95% after the chest tube. Chest tube output 40 mL in the last 10 minutes." },
+        { "label": "Repeat FAST", "content": "More fluid in the left upper quadrant and pelvis than before." }
+      ],
+      "expectedElements": [
+        "Calls him a transient responder who is still bleeding",
+        "Decides on the operating room for laparotomy, not CT",
+        "Continues balanced transfusion and accepts a lower blood pressure until the bleeding is controlled",
+        "Mentions that the head injury makes prolonged hypotension risky, so permissive hypotension is used with care",
+        "Plans head CT once he is stable after surgery",
+        "Checks consent: emergency treatment proceeds under implied consent if he cannot give it"
+      ],
+      "criticalActions": [
+        "Takes him to the operating room for laparotomy"
+      ],
+      "dangerousActions": [
+        "Sends an unstable transient responder to the CT scanner"
+      ],
+      "branches": [
+        { "ifStudent": "Takes him straight to the operating room for laparotomy", "goTo": "laparotomy" },
+        { "ifStudent": "Sends him to CT, or gives more crystalloid and waits", "goTo": "deterioration" }
+      ],
+      "followUpPimps": [
+        { "q": "What are rapid, transient and non-responders?", "a": "Rapid responders stay stable after initial fluid or blood; transient responders improve then decline, meaning ongoing bleeding; non-responders do not improve and need immediate hemorrhage control." },
+        { "q": "What is permissive hypotension, and when should you avoid it?", "a": "Accepting a lower blood pressure (roughly systolic 80 to 90 mm Hg) until bleeding is controlled; avoid it in significant traumatic brain injury, where hypotension worsens outcome." }
+      ]
+    },
+    {
+      "id": "deterioration",
+      "examinerPrompt": "Halfway through the CT scan, the nurse calls out that his blood pressure is 64/30 mm Hg and his pulse is 150/min. He is no longer answering questions. What do you do now?",
+      "revealOnRequest": [
+        { "label": "Status in the scanner", "content": "GCS 8. Blood pressure 64/30 mm Hg, pulse 150/min. The abdominal images that finished show a shattered spleen with active contrast extravasation and a large hemoperitoneum." }
+      ],
+      "expectedElements": [
+        "Stops the scan and moves him to the operating room at once",
+        "Secures the airway now that GCS is 8, with a team ready for hypotension on induction",
+        "Pushes blood products through a rapid infuser and continues the massive transfusion protocol",
+        "Says plainly that the scan should not have happened in an unstable patient"
+      ],
+      "criticalActions": [
+        "Gets him to the operating room for hemorrhage control without further delay"
+      ],
+      "dangerousActions": [
+        "Waits for the rest of the CT images before acting"
+      ],
+      "branches": [
+        { "ifStudent": "Moves him to the operating room and resuscitates on the way", "goTo": "laparotomy" }
+      ],
+      "followUpPimps": [
+        { "q": "Why is the CT scanner called the 'donut of death' for unstable trauma patients?", "a": "It isolates an unstable patient from the resuscitation team and equipment while bleeding continues." }
+      ]
+    },
+    {
+      "id": "laparotomy",
+      "examinerPrompt": "In the operating room the surgeon finds about 2.5 L of blood and a shattered spleen. An hour in, the anesthesiologist reports his temperature is 34.6°C, pH 7.16 and INR 1.9, and the surgeon asks you what the plan should be. What do you recommend?",
+      "revealOnRequest": [
+        { "label": "Operative findings", "content": "Shattered spleen with hilar bleeding. Small liver laceration that is not bleeding. No bowel injury found on a quick run of the bowel. Diffuse oozing from raw surfaces." },
+        { "label": "Resuscitation so far", "content": "10 units of red cells, 8 of plasma, 2 doses of platelets, cryoprecipitate once, tranexamic acid, calcium. Blood pressure 92/58 mm Hg on a low dose of norepinephrine." }
+      ],
+      "expectedElements": [
+        "Splenectomy rather than splenic repair in an unstable patient with a shattered spleen",
+        "Names the lethal triad: hypothermia, acidosis and coagulopathy",
+        "Recommends damage control: control bleeding and contamination, pack, and close temporarily with a planned return",
+        "Active warming, warmed products, calcium, and correction of fibrinogen and platelets, ideally guided by viscoelastic testing",
+        "Plans ICU resuscitation and a return to the OR in about 24 to 48 hours once he is warm and corrected"
+      ],
+      "criticalActions": [
+        "Recognizes the lethal triad and recommends a damage control approach"
+      ],
+      "dangerousActions": [
+        "Recommends a long definitive reconstruction while he is cold, acidotic and coagulopathic"
+      ],
+      "followUpPimps": [
+        { "q": "What is the lethal triad of trauma?", "a": "Hypothermia, acidosis and coagulopathy, each worsening the others." },
+        { "q": "What are the goals of damage control laparotomy?", "a": "Stop the bleeding, control contamination, pack, close temporarily, and restore physiology in the ICU before definitive repair." }
+      ]
+    },
+    {
+      "id": "icu",
+      "examinerPrompt": "He is in the ICU with packs in place and a temporary abdominal closure. Six hours later the nurse calls: urine output has fallen to 10 mL/h, peak airway pressures are rising and the abdomen is tense. What is going on, and what do you do?",
+      "revealOnRequest": [
+        { "label": "Vital signs and ventilator", "content": "Blood pressure 88/52 mm Hg on rising norepinephrine, pulse 124/min, temperature 36.4°C. Peak airway pressure up from 28 to 42 cm H2O." },
+        { "label": "Labs", "content": "Hemoglobin 8.9 g/dL (stable for 3 hours), lactate 4.8 mmol/L, creatinine 1.9 mg/dL, potassium 5.3 mEq/L." },
+        { "label": "Bladder pressure", "content": "28 mm Hg." }
+      ],
+      "expectedElements": [
+        "Suspects abdominal compartment syndrome after massive resuscitation",
+        "Measures bladder pressure and interprets it: above 20 mm Hg with new organ failure",
+        "Considers ongoing bleeding too, and checks hemoglobin, drain output and coagulation",
+        "Calls the surgeon for decompression of the abdomen",
+        "Explains why urine output, ventilation and blood pressure all worsen (compression of the kidneys, diaphragm and vena cava)"
+      ],
+      "criticalActions": [
+        "Recognizes abdominal compartment syndrome and arranges decompression"
+      ],
+      "dangerousActions": [
+        "Treats the low urine output with furosemide alone"
+      ],
+      "followUpPimps": [
+        { "q": "How is intra-abdominal pressure measured?", "a": "Through the urinary catheter: a small volume of saline is instilled and pressure is read at end-expiration with the transducer zeroed at the midaxillary line." },
+        { "q": "Why does abdominal compartment syndrome cause oliguria?", "a": "High pressure compresses the renal veins and parenchyma and lowers cardiac output, reducing kidney perfusion." }
+      ]
+    },
+    {
+      "id": "recovery",
+      "examinerPrompt": "He did well. The abdomen was closed on day 3, and it is now day 6. He is extubated, on the ward and talking about going home. His wife asks you what happened and what comes next. What is on your checklist before discharge, and how do you talk with her?",
+      "revealOnRequest": [
+        { "label": "Ward status", "content": "Afebrile, walking with physical therapy after femur nailing, eating. Uses incentive spirometry. Head CT on day 1 showed a small contusion that was stable on repeat. A tertiary survey has not been documented." },
+        { "label": "Patient's consent", "content": "He is alert, has capacity and asks you to update his wife." }
+      ],
+      "expectedElements": [
+        "Performs and documents a tertiary survey to look for missed injuries",
+        "Gives pneumococcal, meningococcal and Haemophilus influenzae type b vaccines (about 14 days after splenectomy, or before discharge if follow-up is uncertain)",
+        "Teaches that fever after splenectomy needs urgent care",
+        "Starts or confirms VTE prophylaxis once bleeding is controlled",
+        "Pain control and pulmonary toilet for rib fractures",
+        "Plans follow-up for concussion symptoms and return to driving or work",
+        "Talks with his wife with his permission, in plain language, checks understanding and invites questions",
+        "Raises seat belt use and screens for alcohol or substance use"
+      ],
+      "criticalActions": [
+        "Plans post-splenectomy vaccination and counsels on fever"
+      ],
+      "dangerousActions": [
+        "Shares his health information with his wife after he has refused permission"
+      ],
+      "followUpPimps": [
+        { "q": "What is overwhelming post-splenectomy infection?", "a": "Rapid, often fatal sepsis from encapsulated bacteria, especially Streptococcus pneumoniae, in a patient without a spleen." },
+        { "q": "What is a tertiary survey?", "a": "A complete repeat head-to-toe exam and review of imaging, usually within 24 hours and again when the patient is awake, to find injuries missed in the first hours." }
+      ]
+    }
+  ],
+  "rubric": [
+    { "domain": "Data gathering", "maxPoints": 5 },
+    { "domain": "Diagnosis", "maxPoints": 5 },
+    { "domain": "Management", "maxPoints": 7 },
+    { "domain": "Complications", "maxPoints": 4 },
+    { "domain": "Communication", "maxPoints": 4 }
+  ],
+  "debrief": "This is hemorrhagic shock from a splenic injury, with a hemothorax and a femur fracture adding to the blood loss. Strong candidates run the primary survey in order, fixing each problem as they find it, and think of every place blood can hide. They start blood early, give tranexamic acid, and read a transient response as ongoing bleeding that belongs in the operating room, not the CT scanner. In the OR they recognize the lethal triad and argue for damage control. In the ICU they spot abdominal compartment syndrome, and on the ward they finish the job with a tertiary survey, splenectomy vaccines and a clear talk with the family. If you took the CT path, notice how fast a transient responder can crash once separated from the team.",
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "initial management of trauma in adults",
+    "guidelineRefs": ["ATLS 10th edition", "CRASH-2 trial (tranexamic acid)", "WSES guidelines on splenic trauma 2017", "World Society of the Abdominal Compartment Syndrome consensus definitions 2013"],
+    "highRisk": true,
+    "notes": "Check the hemorrhage class thresholds, the thoracotomy thresholds, the permissive hypotension target with a head injury, the bladder pressure cutoff and the timing of vaccines after splenectomy."
+  }
+}

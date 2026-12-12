@@ -29,6 +29,13 @@ describe('mock oral flow', () => {
     expect(nextSteps(c, 'deterioration').map((n) => n.goTo)).toEqual(['drainage']);
     expect(nextSteps(c, 'definitive')).toEqual([{ label: 'Finish and score', goTo: null }]);
   });
+  it('trauma oral: a transient responder goes to the OR or detours through the CT crash', () => {
+    const t = bundle.orals.find((o) => o.id === 'oral-2-trauma-hypotension')!;
+    expect(nextSteps(t, 'response').map((n) => n.goTo)).toEqual(['laparotomy', 'deterioration']);
+    expect(nextSteps(t, 'deterioration').map((n) => n.goTo)).toEqual(['laparotomy']);
+    expect(nextSteps(t, 'laparotomy').map((n) => n.goTo)).toEqual(['icu']);
+    expect(t.rubric.reduce((a, r) => a + r.maxPoints, 0)).toBe(25);
+  });
 });
 
 describe('mock oral scoring', () => {

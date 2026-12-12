@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "w3-div-001",
+    "stem": "A 66-year-old man comes to the clinic because of recurrent urinary tract infections over the past 4 months. He was treated for an episode of left lower quadrant pain and fever 6 months ago. Temperature is 37.2°C (99.0°F), blood pressure is 134/80 mm Hg and pulse is 78/min. There is mild left lower quadrant tenderness. Urinalysis shows mixed bacteria. Which of the following symptoms would most strongly suggest a colovesical fistula?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Passing bubbles of gas in the urine at the end of voiding"
+      },
+      {
+        "key": "B",
+        "text": "Pain in the left flank that spreads down toward the groin"
+      },
+      {
+        "key": "C",
+        "text": "Bright red blood mixed in with formed stools most mornings"
+      },
+      {
+        "key": "D",
+        "text": "Lower abdominal cramps that ease after a bowel movement"
+      },
+      {
+        "key": "E",
+        "text": "Urgency and frequency that are worst early in the morning"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pneumaturia, often with fecaluria and recurrent polymicrobial urinary infections, is the hallmark of a colovesical fistula. Diverticulitis is the most common cause. CT showing air in the bladder supports the diagnosis, and treatment is elective resection of the diseased colon with repair of the bladder.",
+    "distractorRationale": {
+      "B": "Flank pain radiating to the groin suggests a ureteral stone.",
+      "C": "Rectal bleeding does not indicate a connection to the bladder.",
+      "D": "Pain relieved by defecation suggests irritable bowel syndrome.",
+      "E": "Irritative voiding symptoms are common in cystitis and do not point to a fistula."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-diverticular-disease",
+    "taskCategoryId": "hp",
+    "topicId": "diverticular-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "diverticulitis",
+      "fistula",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "colovesical fistula",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020",
+        "AGA clinical practice update on diverticulitis 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-div-002",
+    "stem": "A 58-year-old man comes to the emergency department because of 2 days of left lower quadrant pain and fever. He has never had a similar episode. Temperature is 38.6°C (101.5°F), blood pressure is 128/78 mm Hg and pulse is 98/min. There is left lower quadrant tenderness with voluntary guarding but no rebound. Leukocyte count is 15,200/mm³. Which of the following is the most appropriate study to confirm the diagnosis and look for complications?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Colonoscopy after a standard bowel preparation"
+      },
+      {
+        "key": "B",
+        "text": "CT of the abdomen and pelvis with IV contrast"
+      },
+      {
+        "key": "C",
+        "text": "Barium enema with fluoroscopic images of the colon"
+      },
+      {
+        "key": "D",
+        "text": "Ultrasound of the right upper quadrant"
+      },
+      {
+        "key": "E",
+        "text": "Upright and supine abdominal radiographs"
+      }
+    ],
+    "answer": "B",
+    "explanation": "CT with IV contrast confirms diverticulitis and shows abscess, free air, fistula or obstruction, which changes management. A first episode with fever and guarding needs imaging. Colonoscopy is delayed until about 6 to 8 weeks after recovery.",
+    "distractorRationale": {
+      "A": "Colonoscopy is avoided during acute diverticulitis because insufflation can cause free perforation.",
+      "C": "Barium enema risks barium peritonitis if there is a perforation and gives less information than CT.",
+      "D": "This would evaluate the gallbladder, not the sigmoid colon.",
+      "E": "Plain films can show free air but cannot diagnose diverticulitis or an abscess."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-diverticular-disease",
+    "taskCategoryId": "dx-studies",
+    "topicId": "diverticular-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "diverticulitis",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute colonic diverticulitis clinical manifestations and diagnosis",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020",
+        "AGA clinical practice update on diverticulitis 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-div-003",
+    "stem": "A 63-year-old woman is admitted with 3 days of left lower quadrant pain and fever. Temperature is 38.4°C (101.1°F), blood pressure is 124/76 mm Hg and pulse is 96/min. The abdomen is tender in the left lower quadrant without generalized peritonitis. CT shows sigmoid diverticulitis with a 6-cm rim-enhancing pericolic fluid collection and no free air. IV fluids are started. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral antibiotics and discharge with clinic follow-up"
+      },
+      {
+        "key": "B",
+        "text": "Emergency sigmoid resection with an end colostomy"
+      },
+      {
+        "key": "C",
+        "text": "IV antibiotics and CT-guided percutaneous drainage"
+      },
+      {
+        "key": "D",
+        "text": "Colonoscopy during this admission to exclude cancer"
+      },
+      {
+        "key": "E",
+        "text": "Bowel rest and observation without antibiotics"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Abscesses about 3 to 4 cm or larger that can be reached are drained through the skin under CT guidance, together with IV antibiotics. Smaller abscesses usually settle with antibiotics alone. Drainage often avoids an emergency operation and a colostomy.",
+    "distractorRationale": {
+      "A": "A large abscess needs inpatient care and drainage; outpatient treatment is for uncomplicated disease.",
+      "B": "Emergency resection is for purulent or feculent peritonitis or failed drainage, not a contained abscess.",
+      "D": "Colonoscopy is avoided in acute diverticulitis and is done after recovery.",
+      "E": "A large abscess needs antibiotics and drainage; observation alone is unsafe."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-diverticular-disease",
+    "taskCategoryId": "clin-int",
+    "topicId": "diverticular-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "diverticulitis",
+      "abscess",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute colonic diverticulitis surgical management",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020",
+        "AGA clinical practice update on diverticulitis 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-div-004",
+    "stem": "A 54-year-old woman comes to the clinic 3 weeks after discharge from the hospital, where she was treated for sigmoid diverticulitis with a small abscess. She feels well. She has never had a colonoscopy. Vital signs are normal and the abdomen is soft and nontender. Which of the following is the most appropriate recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Avoid nuts, seeds and popcorn to prevent another attack"
+      },
+      {
+        "key": "B",
+        "text": "Daily mesalamine to prevent a recurrence of the disease"
+      },
+      {
+        "key": "C",
+        "text": "CT of the abdomen every year to watch the colon"
+      },
+      {
+        "key": "D",
+        "text": "Sigmoid colectomy after her second attack of any kind"
+      },
+      {
+        "key": "E",
+        "text": "Colonoscopy about 6 to 8 weeks after the attack"
+      }
+    ],
+    "answer": "E",
+    "explanation": "After complicated diverticulitis, colonoscopy is recommended once inflammation has settled, if no good-quality colonoscopy has been done recently, because a perforated cancer can look like diverticulitis on CT. She is also due for routine colorectal cancer screening by age.",
+    "distractorRationale": {
+      "A": "There is no evidence that nuts, seeds or popcorn cause diverticulitis.",
+      "B": "Mesalamine has not been shown to prevent recurrent diverticulitis.",
+      "C": "Routine CT surveillance is not recommended after recovery.",
+      "D": "Resection is individualized; the number of attacks alone is no longer the rule."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-diverticular-disease",
+    "taskCategoryId": "health-maint",
+    "topicId": "diverticular-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "diverticulitis",
+      "colonoscopy",
+      "follow-up"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "colonoscopy after acute diverticulitis",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020",
+        "AGA clinical practice update on diverticulitis 2021"
+      ]
+    }
+  },
+  {
+    "id": "w3-div-005",
+    "stem": "A 70-year-old man has a screening colonoscopy that shows many diverticula in the sigmoid colon. He has no symptoms. Vital signs and examination are normal. He asks how the pouches formed. Which of the following best explains the formation of these diverticula?",
+    "options": [
+      {
+        "key": "A",
+        "text": "All layers of the wall bulge out at a congenital defect"
+      },
+      {
+        "key": "B",
+        "text": "Inflamed lymph nodes outside the bowel pull the wall outward"
+      },
+      {
+        "key": "C",
+        "text": "Ganglion cells are missing from the myenteric plexus"
+      },
+      {
+        "key": "D",
+        "text": "Mucosa herniates through weak spots where vasa recta pierce the muscle"
+      },
+      {
+        "key": "E",
+        "text": "Chronic NSAID use ulcerates the mucosa and then scars the muscle of the wall"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Colonic diverticula are false (pulsion) diverticula: mucosa and submucosa push through the muscle layer where the vasa recta enter. High pressure in the lumen, a low-fiber diet and aging of the colon wall contribute. The nearby vessel explains why diverticula can bleed briskly.",
+    "distractorRationale": {
+      "A": "That describes a true diverticulum, such as a Meckel diverticulum.",
+      "B": "Traction from scarred nodes forms traction diverticula of the esophagus.",
+      "C": "Absent ganglion cells cause Hirschsprung disease, not diverticula.",
+      "E": "NSAIDs raise the risk of diverticular bleeding but do not create diverticula."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-diverticular-disease",
+    "taskCategoryId": "sci",
+    "topicId": "diverticular-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "diverticulosis",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "colonic diverticulosis and diverticular disease epidemiology risk factors and pathogenesis"
+    }
+  },
+  {
+    "id": "w3-crc-001",
+    "stem": "A 38-year-old man comes to the clinic for a health maintenance visit. His father was diagnosed with colon cancer at age 52 and is doing well after surgery. No other relatives have had cancer. He has no symptoms. Vital signs and examination are normal. Hemoglobin is 14.6 g/dL. Which of the following is the most appropriate colorectal cancer screening plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Colonoscopy at age 45, repeated every 10 years"
+      },
+      {
+        "key": "B",
+        "text": "Colonoscopy at age 42, repeated every 5 years"
+      },
+      {
+        "key": "C",
+        "text": "Fecal immunochemical testing every year from age 45"
+      },
+      {
+        "key": "D",
+        "text": "Colonoscopy now, repeated every year until age 50"
+      },
+      {
+        "key": "E",
+        "text": "Colonoscopy at age 40, repeated every 5 years"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A first-degree relative diagnosed before age 60, or two first-degree relatives at any age, means colonoscopy starting at 40 or 10 years before the youngest relative's diagnosis, whichever is earlier, then every 5 years. For him the earlier age is 40.",
+    "distractorRationale": {
+      "A": "That is the average-risk schedule; his father's cancer raises his risk.",
+      "B": "Screening starts at 40 or 10 years before the relative's diagnosis, whichever comes first, which is 40 here.",
+      "C": "Stool testing is an average-risk option; a first-degree relative diagnosed before 60 calls for colonoscopy.",
+      "D": "Annual colonoscopy is for hereditary syndromes such as Lynch, not for one affected relative."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-colorectal-polyps",
+    "taskCategoryId": "health-maint",
+    "topicId": "colorectal-cancer-polyps",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "crc",
+      "screening",
+      "family-history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "screening for colorectal cancer in patients with a family history of colorectal cancer or advanced polyp",
+      "guidelineRefs": [
+        "US Multi-Society Task Force on colorectal cancer screening 2022",
+        "USPSTF colorectal cancer screening recommendation 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-crc-002",
+    "stem": "A 10-year-old boy is brought to the clinic by his mother. His father had a total colectomy at age 24 for familial adenomatous polyposis, and genetic testing found a disease-causing APC mutation. The boy has no symptoms. Vital signs and examination are normal. Hemoglobin is 13.2 g/dL. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Colonoscopy at age 45, the usual screening age"
+      },
+      {
+        "key": "B",
+        "text": "Measurement of serum CEA every year until adulthood"
+      },
+      {
+        "key": "C",
+        "text": "Prophylactic total colectomy now, before he enters puberty"
+      },
+      {
+        "key": "D",
+        "text": "Genetic testing for the APC mutation found in his father"
+      },
+      {
+        "key": "E",
+        "text": "Fecal immunochemical testing every year from now on"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Children of a parent with FAP are offered testing for the known family mutation at about 10 to 12 years old. Those who carry it, or who are not tested, start yearly endoscopic surveillance at that age. Carriers eventually need colectomy, usually timed by polyp number and size in the late teens or twenties.",
+    "distractorRationale": {
+      "A": "Average-risk screening ages do not apply to a child of a parent with FAP.",
+      "B": "CEA is not a screening test for polyps or cancer.",
+      "C": "Colectomy is timed by polyp burden and is not done before testing and endoscopy.",
+      "E": "Stool tests are not adequate surveillance for FAP."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-colorectal-polyps",
+    "taskCategoryId": "health-maint",
+    "topicId": "colorectal-cancer-polyps",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "fap",
+      "genetics",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "familial adenomatous polyposis screening and management of patients and families",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-crc-003",
+    "stem": "A 4-year-old boy is brought to the clinic because of intermittent painless bright red blood on his stools for 2 months. He is active and eating well. Temperature is 36.8°C (98.2°F) and pulse is 96/min. The abdomen is soft and nontender, and rectal examination is normal. Hemoglobin is 11.8 g/dL. Colonoscopy shows a single 1.5-cm pedunculated polyp in the rectosigmoid. Which of the following is the most likely type of polyp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Juvenile polyp"
+      },
+      {
+        "key": "B",
+        "text": "Tubular adenoma"
+      },
+      {
+        "key": "C",
+        "text": "Villous adenoma"
+      },
+      {
+        "key": "D",
+        "text": "Hyperplastic polyp"
+      },
+      {
+        "key": "E",
+        "text": "Sessile serrated lesion"
+      }
+    ],
+    "answer": "A",
+    "explanation": "A solitary juvenile polyp is the most common cause of painless rectal bleeding in children aged 2 to 10 years. It is a hamartoma with little malignant potential and is removed during colonoscopy. Several juvenile polyps raise the possibility of juvenile polyposis syndrome.",
+    "distractorRationale": {
+      "B": "Adenomas are rare in young children without a polyposis syndrome.",
+      "C": "Villous adenomas occur in older adults.",
+      "D": "Hyperplastic polyps are small, sessile and found in adults.",
+      "E": "Sessile serrated lesions are flat lesions of adults, usually in the right colon."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-colorectal-polyps",
+    "taskCategoryId": "dx",
+    "topicId": "colorectal-cancer-polyps",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "polyps",
+      "pediatric",
+      "rectal-bleeding"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "juvenile polyps in children",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-crc-004",
+    "stem": "A 68-year-old woman comes to the clinic because of 3 months of fatigue and shortness of breath on exertion. She has noticed no blood in her stools. Blood pressure is 122/70 mm Hg and pulse is 94/min. She has conjunctival pallor, and the abdomen is soft without masses. Hemoglobin is 8.9 g/dL, mean corpuscular volume is 72 fL and ferritin is 6 ng/mL. Which of the following is the most likely cause of her anemia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bleeding from sigmoid diverticula"
+      },
+      {
+        "key": "B",
+        "text": "Bleeding from internal hemorrhoids"
+      },
+      {
+        "key": "C",
+        "text": "Adenocarcinoma of the cecum"
+      },
+      {
+        "key": "D",
+        "text": "Not enough iron in her usual diet"
+      },
+      {
+        "key": "E",
+        "text": "Anemia of chronic inflammatory disease"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Right-sided colon cancers bleed slowly and silently, so they often present as iron deficiency anemia with fatigue rather than a change in bowel habits. Iron deficiency in a postmenopausal woman or a man needs colonoscopy and upper endoscopy.",
+    "distractorRationale": {
+      "A": "Diverticular bleeding is sudden and visible, not slow and hidden.",
+      "B": "Hemorrhoids cause visible bright red blood and should not be blamed until the colon is examined.",
+      "D": "Diet rarely explains iron deficiency in a postmenopausal woman; blood loss must be excluded.",
+      "E": "Ferritin is high or normal in anemia of inflammation; a ferritin of 6 ng/mL means iron deficiency."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-neoplasms-malignant",
+    "taskCategoryId": "dx",
+    "topicId": "colorectal-cancer-polyps",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "crc",
+      "anemia",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation diagnosis and staging of colorectal cancer",
+      "guidelineRefs": [
+        "US Multi-Society Task Force on colorectal cancer screening 2022",
+        "USPSTF colorectal cancer screening recommendation 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-crc-005",
+    "stem": "A 61-year-old man has a colonoscopy for a positive fecal immunochemical test. A 3-cm mass in the sigmoid colon is biopsied and shows adenocarcinoma. He feels well. Vital signs and examination are normal. Hemoglobin is 13.0 g/dL and liver tests are normal. Which of the following is the most appropriate next step to stage the cancer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Whole-body PET-CT scan as the only staging test"
+      },
+      {
+        "key": "B",
+        "text": "CT of the chest, abdomen and pelvis and a serum CEA level"
+      },
+      {
+        "key": "C",
+        "text": "Nuclear bone scan of the whole skeleton"
+      },
+      {
+        "key": "D",
+        "text": "Pelvic MRI of the rectum and the surrounding tissues"
+      },
+      {
+        "key": "E",
+        "text": "Serum CA 19-9 level with no imaging of the body"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Colon cancer is staged with contrast CT of the chest, abdomen and pelvis to look for liver and lung metastases, plus a baseline CEA to follow after treatment. Rectal cancer also needs pelvic MRI to stage the tumor and nodes before deciding on treatment before surgery.",
+    "distractorRationale": {
+      "A": "PET-CT is not routine initial staging for colon cancer.",
+      "C": "Bone metastases are uncommon; a bone scan is only for bone symptoms.",
+      "D": "Pelvic MRI stages rectal, not sigmoid colon, cancer.",
+      "E": "CA 19-9 is not used to stage colon cancer, and imaging is required."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-neoplasms-malignant",
+    "taskCategoryId": "dx-studies",
+    "topicId": "colorectal-cancer-polyps",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "crc",
+      "staging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation diagnosis and staging of colorectal cancer",
+      "guidelineRefs": [
+        "NCCN guidelines for colon cancer"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-crc-006",
+    "stem": "A 64-year-old woman comes to the clinic 4 weeks after a right hemicolectomy for adenocarcinoma of the ascending colon. Pathology shows a tumor invading the muscularis propria with 3 of 18 lymph nodes positive and clear margins. CT before surgery showed no metastases. She has recovered well. Vital signs are normal. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Observation with CEA testing every 3 months"
+      },
+      {
+        "key": "B",
+        "text": "External-beam radiation to the right abdomen"
+      },
+      {
+        "key": "C",
+        "text": "Adjuvant oxaliplatin-based chemotherapy"
+      },
+      {
+        "key": "D",
+        "text": "Bevacizumab given as a single agent"
+      },
+      {
+        "key": "E",
+        "text": "Daily low-dose aspirin as the only treatment"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Lymph node involvement makes this stage III colon cancer. Adjuvant chemotherapy with oxaliplatin plus a fluoropyrimidine (FOLFOX or CAPOX) lowers recurrence and improves survival. It is usually started within about 6 to 8 weeks of surgery.",
+    "distractorRationale": {
+      "A": "Node-positive (stage III) disease benefits from chemotherapy; observation alone gives up that benefit.",
+      "B": "Radiation has no routine role after resection of colon cancer.",
+      "D": "Bevacizumab is used in metastatic disease and does not help as adjuvant therapy.",
+      "E": "Aspirin is not a substitute for chemotherapy in stage III disease."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-neoplasms-malignant",
+    "taskCategoryId": "pharm",
+    "topicId": "colorectal-cancer-polyps",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "crc",
+      "chemotherapy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "adjuvant therapy for resected stage III colon cancer",
+      "guidelineRefs": [
+        "NCCN guidelines for colon cancer"
+      ]
+    }
+  },
+  {
+    "id": "w3-ibd-001",
+    "stem": "A 34-year-old woman with ulcerative colitis for 12 years comes to the clinic to discuss her surveillance colonoscopy. Her disease involves the whole colon and has been controlled with mesalamine. Biopsies from a flat area of the transverse colon that could not be removed endoscopically show high-grade dysplasia, confirmed by a second pathologist. Vital signs and examination are normal. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Repeat colonoscopy with biopsies in 1 year"
+      },
+      {
+        "key": "B",
+        "text": "A higher dose of mesalamine"
+      },
+      {
+        "key": "C",
+        "text": "Infliximab infusions"
+      },
+      {
+        "key": "D",
+        "text": "Total proctocolectomy"
+      },
+      {
+        "key": "E",
+        "text": "Segmental resection of the transverse colon"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Unresectable or multifocal high-grade dysplasia in ulcerative colitis is an indication for proctocolectomy, because many such patients already have cancer or will develop it. Removing the colon and rectum also cures the colitis. An ileal pouch–anal anastomosis can restore continence.",
+    "distractorRationale": {
+      "A": "High-grade dysplasia that cannot be removed carries a high risk of cancer; waiting is unsafe.",
+      "B": "Medical therapy does not reverse dysplasia.",
+      "C": "Biologic therapy treats inflammation, not dysplasia.",
+      "E": "In ulcerative colitis the whole colon is at risk, so a segmental resection leaves diseased mucosa behind."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-inflammatory-bowel-disease",
+    "taskCategoryId": "clin-int",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ibd",
+      "ulcerative-colitis",
+      "dysplasia"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "surgical management of ulcerative colitis",
+      "guidelineRefs": [
+        "ACG clinical guideline on ulcerative colitis in adults 2019"
+      ]
+    }
+  },
+  {
+    "id": "w3-ibd-002",
+    "stem": "A 26-year-old man with Crohn disease comes to the emergency department because of 3 days of crampy abdominal pain, distension and vomiting. Symptoms like this have occurred four times this year despite treatment with adalimumab and azathioprine. Temperature is 37.4°C (99.3°F), blood pressure is 122/76 mm Hg and pulse is 92/min. The abdomen is distended and mildly tender. CT shows a 10-cm fibrotic stricture of the terminal ileum with dilated bowel above it and no abscess. Which of the following is the most appropriate surgical procedure?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ileocecal resection of the strictured segment"
+      },
+      {
+        "key": "B",
+        "text": "Total proctocolectomy with an end ileostomy"
+      },
+      {
+        "key": "C",
+        "text": "Ileal resection with 30-cm margins of normal bowel"
+      },
+      {
+        "key": "D",
+        "text": "Diverting loop colostomy above the stricture"
+      },
+      {
+        "key": "E",
+        "text": "Total colectomy with an ileorectal anastomosis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Surgery in Crohn disease treats complications and saves bowel, because the disease can recur anywhere. A symptomatic fibrotic stricture that fails medical therapy is managed by limited resection with margins of grossly normal bowel, or by strictureplasty for short or multiple strictures.",
+    "distractorRationale": {
+      "B": "Crohn disease limited to the ileum does not justify removing the colon and rectum.",
+      "C": "Wide margins do not lower recurrence and waste bowel.",
+      "D": "A colostomy is downstream of an ileal stricture and would not relieve it.",
+      "E": "The colon is not diseased, so removing it does not treat the problem."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-inflammatory-bowel-disease",
+    "taskCategoryId": "clin-int",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ibd",
+      "crohn",
+      "stricture"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "surgical management of Crohn disease",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-ibd-003",
+    "stem": "A 30-year-old man with ulcerative colitis is admitted because of 7 bloody stools a day for 5 days despite oral mesalamine. Temperature is 38.0°C (100.4°F), blood pressure is 118/72 mm Hg and pulse is 104/min. The abdomen is mildly tender without distension. Hemoglobin is 10.2 g/dL and C-reactive protein is 64 mg/L. Stool testing for Clostridioides difficile is negative, and a radiograph shows no colonic dilation. Which of the following is the most appropriate initial treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral loperamide"
+      },
+      {
+        "key": "B",
+        "text": "IV methylprednisolone"
+      },
+      {
+        "key": "C",
+        "text": "Oral mesalamine at a higher dose"
+      },
+      {
+        "key": "D",
+        "text": "IV ciprofloxacin and metronidazole"
+      },
+      {
+        "key": "E",
+        "text": "Oral budesonide in an extended-release form"
+      }
+    ],
+    "answer": "B",
+    "explanation": "This is acute severe ulcerative colitis. First-line treatment is IV corticosteroids, with VTE prophylaxis and close monitoring. If there is no response in about 3 days, rescue therapy (infliximab or cyclosporine) or colectomy is considered, so the surgical team is involved early.",
+    "distractorRationale": {
+      "A": "Antimotility drugs can precipitate toxic megacolon in severe colitis.",
+      "C": "Mesalamine alone is not enough for severe colitis needing admission.",
+      "D": "Antibiotics are not first-line for severe ulcerative colitis without infection.",
+      "E": "Oral budesonide is for mild to moderate disease, not a severe flare."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-inflammatory-bowel-disease",
+    "taskCategoryId": "pharm",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "ibd",
+      "ulcerative-colitis",
+      "steroids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of the hospitalized adult patient with severe ulcerative colitis",
+      "guidelineRefs": [
+        "ACG clinical guideline on ulcerative colitis in adults 2019"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-isch-001",
+    "stem": "A 74-year-old woman with atrial fibrillation who stopped warfarin 2 months ago comes to the emergency department because of sudden severe periumbilical pain for 3 hours. She vomited twice and had one loose stool. Blood pressure is 142/86 mm Hg and pulse is 118/min and irregular. She is writhing in pain. Lactate is 2.1 mmol/L. Which of the following examination findings is most characteristic of her likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rebound tenderness confined to the right lower quadrant"
+      },
+      {
+        "key": "B",
+        "text": "A tender pulsatile mass above the umbilicus"
+      },
+      {
+        "key": "C",
+        "text": "A rigid, board-like abdomen with absent bowel sounds"
+      },
+      {
+        "key": "D",
+        "text": "Ecchymosis spreading across both flanks"
+      },
+      {
+        "key": "E",
+        "text": "A soft abdomen with only mild tenderness"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Acute mesenteric ischemia from a superior mesenteric artery embolus causes severe pain out of proportion to a soft, mildly tender abdomen. Peritonitis means the bowel has already infarcted. A normal or mildly raised lactate does not exclude the diagnosis; CT angiography should be done at once.",
+    "distractorRationale": {
+      "A": "Localized right lower quadrant peritonitis suggests appendicitis.",
+      "B": "A pulsatile tender mass suggests a symptomatic aortic aneurysm.",
+      "C": "Generalized rigidity appears late in mesenteric ischemia, after bowel infarction.",
+      "D": "Flank ecchymosis (Grey Turner sign) suggests retroperitoneal bleeding, as in pancreatitis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-ischemic-bowel-disease",
+    "taskCategoryId": "hp",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "mesenteric-ischemia",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute mesenteric arterial occlusion",
+      "guidelineRefs": [
+        "ACG clinical guideline on colon ischemia 2015",
+        "ESVS guidelines on diseases of the mesenteric arteries and veins 2017"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-isch-002",
+    "stem": "A 70-year-old man has bloody diarrhea and left-sided abdominal pain 2 days after open repair of an abdominal aortic aneurysm. Temperature is 38.1°C (100.6°F), blood pressure is 118/68 mm Hg and pulse is 104/min. The left abdomen is tender. Lactate is 2.8 mmol/L. Flexible sigmoidoscopy shows dusky, ulcerated mucosa in the sigmoid colon. Which of the following is the most likely underlying mechanism?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Toxin released by Clostridioides difficile"
+      },
+      {
+        "key": "B",
+        "text": "Loss of inferior mesenteric artery flow to the left colon"
+      },
+      {
+        "key": "C",
+        "text": "Embolism to the superior mesenteric artery from the heart"
+      },
+      {
+        "key": "D",
+        "text": "A fistula from the aortic graft into the duodenum"
+      },
+      {
+        "key": "E",
+        "text": "Thrombosis of the superior mesenteric vein"
+      }
+    ],
+    "answer": "B",
+    "explanation": "The inferior mesenteric artery is often ligated or covered during aneurysm repair. If collateral flow is poor, the left and sigmoid colon become ischemic. Bloody diarrhea in the first days after repair calls for sigmoidoscopy, and full-thickness necrosis needs colectomy.",
+    "distractorRationale": {
+      "A": "C. difficile causes pseudomembranes, not dusky ischemic mucosa after aortic surgery.",
+      "C": "An SMA embolus affects the small bowel and right colon.",
+      "D": "Aortoenteric fistula is a late complication causing upper GI bleeding.",
+      "E": "Venous thrombosis usually affects the small bowel and is linked to clotting disorders."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-ischemic-bowel-disease",
+    "taskCategoryId": "sci",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ischemic-colitis",
+      "aaa",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "colonic ischemia after abdominal aortic aneurysm repair",
+      "guidelineRefs": [
+        "ACG clinical guideline on colon ischemia 2015",
+        "ESVS guidelines on diseases of the mesenteric arteries and veins 2017"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-obst-001",
+    "stem": "An 82-year-old man who lives in a nursing home is brought to the emergency department because of 2 days of abdominal distension and no bowel movements. He has Parkinson disease and chronic constipation. Temperature is 37.0°C (98.6°F), blood pressure is 132/78 mm Hg and pulse is 92/min. The abdomen is markedly distended and tympanic, with mild tenderness and no peritonitis. An abdominal radiograph shows a hugely dilated loop shaped like a bent inner tube rising from the pelvis toward the right upper quadrant. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cecal volvulus"
+      },
+      {
+        "key": "B",
+        "text": "Acute colonic pseudo-obstruction"
+      },
+      {
+        "key": "C",
+        "text": "Obstructing sigmoid colon cancer"
+      },
+      {
+        "key": "D",
+        "text": "Sigmoid volvulus"
+      },
+      {
+        "key": "E",
+        "text": "Small bowel obstruction from adhesions"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Sigmoid volvulus is typical in older, institutionalized patients with chronic constipation and neurologic disease. The radiograph shows a bent inner tube or coffee bean sign. CT confirms it and shows a whirl of mesentery. Without peritonitis, endoscopic detorsion is the first step.",
+    "distractorRationale": {
+      "A": "Cecal volvulus points the dilated loop toward the left upper quadrant and occurs in younger adults.",
+      "B": "Pseudo-obstruction dilates the colon diffusely without a twisted loop.",
+      "C": "Cancer causes gradual obstruction without a single huge twisted loop.",
+      "E": "He has no prior surgery, and the image shows colon, not small bowel."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-colorectal-obstruction",
+    "taskCategoryId": "dx",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "volvulus",
+      "radiograph"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "sigmoid volvulus",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2016"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-obst-002",
+    "stem": "An 80-year-old woman with dementia is admitted with sigmoid volvulus confirmed by CT. She has had one earlier episode that was untwisted endoscopically 6 months ago. Temperature is 37.1°C (98.8°F), blood pressure is 128/74 mm Hg and pulse is 90/min. The abdomen is distended with no peritonitis. Lactate is 1.2 mmol/L. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Endoscopic detorsion, then sigmoid colectomy during this admission"
+      },
+      {
+        "key": "B",
+        "text": "Endoscopic detorsion, then discharge on a daily laxative routine"
+      },
+      {
+        "key": "C",
+        "text": "Emergency subtotal colectomy with an end ileostomy tonight"
+      },
+      {
+        "key": "D",
+        "text": "IV neostigmine with continuous cardiac monitoring"
+      },
+      {
+        "key": "E",
+        "text": "A water-soluble contrast enema to untwist the loop"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Without signs of ischemia, sigmoid volvulus is first untwisted with flexible sigmoidoscopy and a rectal tube. Because it recurs in most patients, sigmoid colectomy is advised during the same admission in patients fit for surgery. Gangrene or perforation needs emergency resection.",
+    "distractorRationale": {
+      "B": "Recurrence after detorsion alone is high; elective resection is advised.",
+      "C": "Emergency resection is for gangrene or peritonitis, which she does not have.",
+      "D": "Neostigmine treats pseudo-obstruction, not a mechanical twist.",
+      "E": "Contrast enema is a diagnostic test and is not the standard way to reduce volvulus."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-colorectal-obstruction",
+    "taskCategoryId": "clin-int",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "volvulus",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "sigmoid volvulus",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2016"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-obst-003",
+    "stem": "A 67-year-old man has progressive abdominal distension 3 days after a hip replacement. He is passing little gas and has not had a bowel movement. Temperature is 37.2°C (99.0°F), blood pressure is 136/80 mm Hg and pulse is 88/min. The abdomen is distended and tympanic but nontender. CT shows colonic dilation to a cecal diameter of 12 cm with no transition point. Potassium and magnesium have been corrected, opioids stopped, and a nasogastric tube placed, but the cecum is unchanged after 48 hours. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV metoclopramide every 6 hours"
+      },
+      {
+        "key": "B",
+        "text": "IV morphine as needed for comfort"
+      },
+      {
+        "key": "C",
+        "text": "IV neostigmine with cardiac monitoring"
+      },
+      {
+        "key": "D",
+        "text": "Oral loperamide after each loose stool"
+      },
+      {
+        "key": "E",
+        "text": "IV ondansetron every 8 hours"
+      }
+    ],
+    "answer": "C",
+    "explanation": "This is acute colonic pseudo-obstruction (Ogilvie syndrome). When conservative care fails and the cecum is very dilated, neostigmine, an acetylcholinesterase inhibitor, often decompresses the colon quickly. It can cause bradycardia, so it is given with cardiac monitoring and atropine at hand. Colonoscopic decompression is the next option.",
+    "distractorRationale": {
+      "A": "Metoclopramide has little effect on colonic pseudo-obstruction.",
+      "B": "Opioids worsen colonic dysmotility and should be avoided.",
+      "D": "Loperamide slows the colon and would worsen dilation.",
+      "E": "Ondansetron treats nausea but does not decompress the colon."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-colorectal-obstruction",
+    "taskCategoryId": "pharm",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ogilvie",
+      "neostigmine"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute colonic pseudo-obstruction Ogilvie syndrome",
+      "guidelineRefs": [
+        "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2016"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-mega-001",
+    "stem": "A 45-year-old woman who is being treated for Clostridioides difficile infection has increasing abdominal distension and fewer bowel movements. Temperature is 39.0°C (102.2°F), blood pressure is 98/60 mm Hg and pulse is 122/min. The abdomen is distended and diffusely tender. Leukocyte count is 28,000/mm³. Which of the following radiographic findings would confirm toxic megacolon?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Free air under the right hemidiaphragm"
+      },
+      {
+        "key": "B",
+        "text": "Air-fluid levels in dilated small bowel"
+      },
+      {
+        "key": "C",
+        "text": "Thumbprinting of the colon wall without dilation"
+      },
+      {
+        "key": "D",
+        "text": "Gas in the wall of the small intestine"
+      },
+      {
+        "key": "E",
+        "text": "Transverse colon diameter of 8 cm"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Toxic megacolon is a colon dilated beyond 6 cm, usually the transverse colon, with systemic toxicity such as fever, tachycardia, leukocytosis or hypotension. It complicates C. difficile infection and ulcerative colitis. It needs urgent surgical consultation, and colectomy if it does not improve or perforates.",
+    "distractorRationale": {
+      "A": "Free air shows perforation, a complication, but does not define megacolon.",
+      "B": "This suggests small bowel obstruction or ileus.",
+      "C": "Thumbprinting reflects wall edema in colitis but not megacolon.",
+      "D": "Pneumatosis of the small bowel suggests ischemia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-toxic-megacolon",
+    "taskCategoryId": "dx-studies",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "toxic-megacolon",
+      "c-difficile",
+      "radiograph"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "toxic megacolon",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-mega-002",
+    "stem": "A 32-year-old man with ulcerative colitis comes to the emergency department because of 2 days of increasing abdominal distension and fever. He had 10 bloody stools a day last week but now has only 2 a day. Temperature is 38.9°C (102.0°F), blood pressure is 102/62 mm Hg and pulse is 124/min. The abdomen is distended and tender. Which of the following medications he has been taking is most likely to have contributed?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mesalamine that he takes twice a day for his colitis"
+      },
+      {
+        "key": "B",
+        "text": "Folic acid that he was told to take every day"
+      },
+      {
+        "key": "C",
+        "text": "Ferrous sulfate that he takes for iron deficiency"
+      },
+      {
+        "key": "D",
+        "text": "Loperamide that he started on his own for the diarrhea"
+      },
+      {
+        "key": "E",
+        "text": "Vitamin D that he takes once a week"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Antimotility drugs, opioids and anticholinergics can trigger toxic megacolon in severe colitis. Fewer stools with more distension and fever mean worsening, not improvement. These drugs are stopped, and he needs IV steroids, imaging and a surgical opinion.",
+    "distractorRationale": {
+      "A": "Mesalamine treats ulcerative colitis and does not cause megacolon.",
+      "B": "Folic acid does not affect colonic motility.",
+      "C": "Iron can upset the stomach but does not cause toxic megacolon.",
+      "E": "Vitamin D has no effect on colonic dilation."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-toxic-megacolon",
+    "taskCategoryId": "hp",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "toxic-megacolon",
+      "ulcerative-colitis",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "toxic megacolon",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pj-001",
+    "stem": "A 13-year-old girl is brought to the emergency department because of episodes of crampy abdominal pain and vomiting over 6 hours. She has had two similar episodes this year that resolved on their own. Temperature is 37.0°C (98.6°F) and pulse is 104/min. There are small dark-brown macules on her lips and buccal mucosa. The abdomen is mildly distended and tender. CT shows a small bowel intussusception with a polyp at its lead point. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Peutz-Jeghers syndrome"
+      },
+      {
+        "key": "B",
+        "text": "Familial adenomatous polyposis"
+      },
+      {
+        "key": "C",
+        "text": "Lynch syndrome"
+      },
+      {
+        "key": "D",
+        "text": "Juvenile polyposis syndrome"
+      },
+      {
+        "key": "E",
+        "text": "Cowden syndrome"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Peutz-Jeghers syndrome combines hamartomatous polyps, mostly in the small bowel, with pigmented macules of the lips and mouth. The polyps can act as a lead point for intussusception in children and young adults. It also raises lifelong risk of GI, breast, pancreatic and other cancers.",
+    "distractorRationale": {
+      "B": "FAP causes hundreds of colonic adenomas without mucocutaneous pigmentation.",
+      "C": "Lynch syndrome causes few polyps and early cancers but no pigmentation.",
+      "D": "Juvenile polyposis causes hamartomas without the lip freckling.",
+      "E": "Cowden syndrome causes hamartomas with skin trichilemmomas and breast and thyroid cancer risk."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-polyps",
+    "taskCategoryId": "dx",
+    "topicId": "colorectal-cancer-polyps",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "peutz-jeghers",
+      "intussusception",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Peutz-Jeghers syndrome clinical manifestations diagnosis and management",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-prol-001",
+    "stem": "A 78-year-old woman comes to the clinic because of a mass that comes out of her anus when she strains and that she pushes back in. She also has mucus soiling and some fecal incontinence. Vital signs are normal. When she strains on the commode, a 6-cm red mass protrudes. Which of the following findings best distinguishes full-thickness rectal prolapse from prolapsed internal hemorrhoids?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Radial grooves dividing the tissue into separate lumps"
+      },
+      {
+        "key": "B",
+        "text": "Circular folds of mucosa arranged in concentric rings"
+      },
+      {
+        "key": "C",
+        "text": "Bright red blood on the toilet paper after wiping"
+      },
+      {
+        "key": "D",
+        "text": "A bluish, tender lump at the outer anal verge"
+      },
+      {
+        "key": "E",
+        "text": "Itching around the anus that is worse at night"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Full-thickness rectal prolapse shows concentric circular folds because the whole rectal wall turns inside out. Prolapsed hemorrhoids show radial folds between separate cushions. Rectal prolapse is common in older women and is treated surgically, by an abdominal rectopexy or a perineal approach.",
+    "distractorRationale": {
+      "A": "Radial grooves between cushions are typical of prolapsed hemorrhoids.",
+      "C": "Bleeding occurs with both and does not separate them.",
+      "D": "This describes a thrombosed external hemorrhoid.",
+      "E": "Pruritus is nonspecific and occurs with both conditions."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-rectal-prolapse",
+    "taskCategoryId": "hp",
+    "topicId": "colitis-ischemia-volvulus",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "rectal-prolapse",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of rectal prolapse"
+    }
+  },
+  {
+    "id": "w3-crc-prof-001",
+    "stem": "A 70-year-old man with full decision-making capacity is recovering on the surgical ward after resection of a colon cancer. He asks the team not to share his pathology results with anyone in his family yet. That afternoon his daughter calls the nursing station and asks the PA directly whether the cancer has spread. Which of the following is the most appropriate response?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Share the results because she is his next of kin"
+      },
+      {
+        "key": "B",
+        "text": "Share only the good news and leave out the bad"
+      },
+      {
+        "key": "C",
+        "text": "Tell her the results are not back yet so that she will wait for him"
+      },
+      {
+        "key": "D",
+        "text": "Ask the nurse to read her the pathology report instead"
+      },
+      {
+        "key": "E",
+        "text": "Tell her that you cannot share his results without his permission"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A patient with capacity controls who receives his health information. The PA should politely decline to share details, offer to tell the patient that his daughter called, and encourage him to talk with his family when he is ready. HIPAA allows disclosure to family members only when the patient agrees, or does not object when given the chance.",
+    "distractorRationale": {
+      "A": "Being next of kin does not override a capable patient's request for privacy.",
+      "B": "Sharing any of his results breaks his request, whatever the news.",
+      "C": "Lying to the family damages trust and is not appropriate.",
+      "D": "Passing the task to a nurse does not make disclosure acceptable."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-legal-medical-ethics",
+    "topicId": "colorectal-cancer-polyps",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "professional-practice",
+      "confidentiality"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "confidentiality of health information and disclosure to family members"
+    }
+  }
+]

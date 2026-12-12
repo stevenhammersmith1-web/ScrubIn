@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "w3-aaa-001",
+    "stem": "A 68-year-old man comes to the clinic for a health maintenance visit. He smoked a pack of cigarettes a day for 30 years and quit 15 years ago. He has hypertension treated with lisinopril. Blood pressure is 132/80 mm Hg. Abdominal examination is normal, with no palpable mass or bruit. Which of the following is the most appropriate screening recommendation for abdominal aortic aneurysm?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT angiography of the aorta every 5 years"
+      },
+      {
+        "key": "B",
+        "text": "A one-time abdominal ultrasound"
+      },
+      {
+        "key": "C",
+        "text": "No screening, since he quit smoking 15 years ago"
+      },
+      {
+        "key": "D",
+        "text": "Abdominal palpation at each yearly physical"
+      },
+      {
+        "key": "E",
+        "text": "Screening only if a brother or father had an aneurysm"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Men aged 65 to 75 who have ever smoked should have a one-time abdominal ultrasound to look for an aortic aneurysm, because elective repair of large aneurysms prevents death from rupture. A normal aorta on this scan needs no further screening.",
+    "distractorRationale": {
+      "A": "CT exposes him to radiation and contrast; ultrasound is the screening test.",
+      "C": "Screening applies to men aged 65 to 75 who have ever smoked, even long ago.",
+      "D": "Palpation misses many aneurysms, especially in larger patients.",
+      "E": "Family history raises risk, but ever-smoking men qualify without it."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-aortic-aneurysm-dissection",
+    "taskCategoryId": "health-maint",
+    "topicId": "aortic-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "aaa",
+      "screening"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "screening for abdominal aortic aneurysm",
+      "guidelineRefs": [
+        "SVS practice guidelines on the care of patients with an abdominal aortic aneurysm 2018",
+        "USPSTF abdominal aortic aneurysm screening recommendation 2019"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-aaa-002",
+    "stem": "A 72-year-old man comes to the clinic for surveillance of an abdominal aortic aneurysm. It measured 4.6 cm 1 year ago. He has no abdominal or back pain. He has coronary artery disease treated with stents 5 years ago and is active. Blood pressure is 134/78 mm Hg. Ultrasound now shows the infrarenal aneurysm is 5.7 cm in diameter. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Repeat ultrasound in 12 months"
+      },
+      {
+        "key": "B",
+        "text": "Repeat ultrasound in 3 years"
+      },
+      {
+        "key": "C",
+        "text": "Doxycycline to slow the aneurysm's growth"
+      },
+      {
+        "key": "D",
+        "text": "Referral for elective aneurysm repair"
+      },
+      {
+        "key": "E",
+        "text": "Emergency open repair tonight"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Elective repair is advised for asymptomatic infrarenal aneurysms of 5.5 cm or more in men (5.0 cm in women), or with rapid growth of more than about 1 cm a year. He has met both thresholds. Endovascular or open repair is chosen by anatomy, fitness and patient preference after cardiac risk assessment.",
+    "distractorRationale": {
+      "A": "Aneurysms 5.5 cm or larger in men have a high enough rupture risk to justify repair.",
+      "B": "A 3-year interval is for aneurysms of 3.0 to 3.9 cm.",
+      "C": "Doxycycline does not slow aneurysm growth.",
+      "E": "He has no symptoms, so repair is planned electively."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-aortic-aneurysm-dissection",
+    "taskCategoryId": "clin-int",
+    "topicId": "aortic-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "aaa",
+      "repair-threshold"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of asymptomatic abdominal aortic aneurysm",
+      "guidelineRefs": [
+        "SVS practice guidelines on the care of patients with an abdominal aortic aneurysm 2018",
+        "USPSTF abdominal aortic aneurysm screening recommendation 2019"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-aaa-003",
+    "stem": "A 74-year-old man is brought to the emergency department because of sudden severe pain in his left flank and lower back that began 1 hour ago, followed by lightheadedness. He has never had a kidney stone. Blood pressure is 84/52 mm Hg and pulse is 118/min. He is pale and sweaty. There is a tender, pulsatile mass above the umbilicus. Urinalysis shows no blood. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Obstructing ureteral stone"
+      },
+      {
+        "key": "B",
+        "text": "Acute pancreatitis"
+      },
+      {
+        "key": "C",
+        "text": "Ruptured abdominal aortic aneurysm"
+      },
+      {
+        "key": "D",
+        "text": "Perforated duodenal ulcer"
+      },
+      {
+        "key": "E",
+        "text": "Acute inferior myocardial infarction"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pain, hypotension and a pulsatile mass are the classic triad of ruptured abdominal aortic aneurysm, though all three are present in only about half of cases. Rupture is often mistaken for renal colic in older men. An unstable patient goes straight to the operating room with permissive hypotension, without waiting for CT.",
+    "distractorRationale": {
+      "A": "Renal colic does not cause shock, and the urine shows no blood.",
+      "B": "Pancreatitis rarely causes this sudden shock or a pulsatile mass.",
+      "D": "Perforation causes generalized peritonitis, not a pulsatile mass.",
+      "E": "Myocardial infarction does not explain a tender pulsatile mass."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-aortic-aneurysm-dissection",
+    "taskCategoryId": "dx",
+    "topicId": "aortic-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "aaa",
+      "rupture",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features and diagnosis of abdominal aortic aneurysm",
+      "guidelineRefs": [
+        "SVS practice guidelines on the care of patients with an abdominal aortic aneurysm 2018",
+        "USPSTF abdominal aortic aneurysm screening recommendation 2019"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-diss-001",
+    "stem": "A 58-year-old man is brought to the emergency department because of sudden, severe, tearing pain between his shoulder blades. He has poorly controlled hypertension. Blood pressure is 186/104 mm Hg in the right arm and 178/98 mm Hg in the left, and pulse is 98/min. Pulses are present in all limbs. CT angiography shows a dissection that begins beyond the left subclavian artery, with no involvement of the ascending aorta and no organ ischemia. IV morphine has been given. Which of the following is the most appropriate initial pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV esmolol"
+      },
+      {
+        "key": "B",
+        "text": "IV nitroprusside alone"
+      },
+      {
+        "key": "C",
+        "text": "IV alteplase"
+      },
+      {
+        "key": "D",
+        "text": "IV unfractionated heparin"
+      },
+      {
+        "key": "E",
+        "text": "Oral amlodipine"
+      }
+    ],
+    "answer": "A",
+    "explanation": "This is a Stanford type B dissection without complications, treated medically. An IV beta blocker such as esmolol or labetalol is given first to lower the heart rate to about 60/min and reduce the force of ejection. A vasodilator is added if the systolic pressure stays above about 120 mm Hg. Complications such as malperfusion or rupture call for endovascular repair.",
+    "distractorRationale": {
+      "B": "A vasodilator alone causes reflex tachycardia, which increases stress on the aortic wall.",
+      "C": "Thrombolysis can cause fatal bleeding in aortic dissection.",
+      "D": "Anticoagulation is not indicated and could worsen bleeding into the false lumen.",
+      "E": "Oral drugs act too slowly for acute dissection."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-aortic-aneurysm-dissection",
+    "taskCategoryId": "pharm",
+    "topicId": "aortic-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "dissection",
+      "beta-blocker"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute type B aortic dissection",
+      "guidelineRefs": [
+        "ACC/AHA guideline for the diagnosis and management of aortic disease 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-diss-002",
+    "stem": "A 63-year-old woman comes to the emergency department because of sudden, severe chest pain that tore through to her back 2 hours ago. She has hypertension. Blood pressure is 168/96 mm Hg in the right arm and 142/84 mm Hg in the left, and pulse is 92/min. A soft diastolic murmur is heard at the left sternal border. ECG shows no ST-segment changes. Creatinine is 0.9 mg/dL. Which of the following is the most appropriate study to confirm the diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "D-dimer measurement alone"
+      },
+      {
+        "key": "B",
+        "text": "Portable chest radiograph in the emergency department"
+      },
+      {
+        "key": "C",
+        "text": "CT angiography of the chest, abdomen and pelvis"
+      },
+      {
+        "key": "D",
+        "text": "Exercise treadmill stress test"
+      },
+      {
+        "key": "E",
+        "text": "Coronary angiography through the femoral artery"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Tearing chest pain radiating to the back, a blood pressure difference between the arms and a new aortic regurgitation murmur strongly suggest aortic dissection. CT angiography is fast and accurate and shows the extent of the dissection. Transesophageal echocardiography is used when the patient is too unstable for CT.",
+    "distractorRationale": {
+      "A": "A D-dimer cannot confirm dissection, and a high-risk presentation needs imaging.",
+      "B": "A widened mediastinum may be seen, but a normal film does not exclude dissection.",
+      "D": "Stress testing is dangerous and irrelevant in suspected dissection.",
+      "E": "Coronary angiography does not image the aorta well and delays diagnosis."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-aortic-aneurysm-dissection",
+    "taskCategoryId": "dx-studies",
+    "topicId": "aortic-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "dissection",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features and diagnosis of acute aortic dissection",
+      "guidelineRefs": [
+        "ACC/AHA guideline for the diagnosis and management of aortic disease 2022"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pad-001",
+    "stem": "A 66-year-old man comes to the clinic because of cramping pain in his right calf when he walks two blocks. The pain goes away within 3 minutes of standing still. He smokes a pack of cigarettes a day and has diabetes. Blood pressure is 146/84 mm Hg. The right foot is cool with absent dorsalis pedis and posterior tibial pulses and hair loss on the shin. Which of the following is the most appropriate initial test?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT angiography of both legs"
+      },
+      {
+        "key": "B",
+        "text": "Venous duplex ultrasound of the leg"
+      },
+      {
+        "key": "C",
+        "text": "MRI of the lumbar spine"
+      },
+      {
+        "key": "D",
+        "text": "Ankle-brachial index"
+      },
+      {
+        "key": "E",
+        "text": "Nerve conduction studies of the legs"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Reproducible exertional calf pain relieved by rest is classic claudication. The ankle-brachial index is the first test: a value of 0.90 or less confirms peripheral artery disease. In patients with diabetes or kidney disease the arteries may not compress (ABI above 1.40), and a toe-brachial index is used instead.",
+    "distractorRationale": {
+      "A": "CT angiography is for planning revascularization, not the first diagnostic test.",
+      "B": "His symptoms are arterial, not venous.",
+      "C": "Spinal stenosis causes leg pain relieved by sitting or bending forward, not by standing still.",
+      "E": "Neuropathy does not cause exertional pain relieved by rest."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-peripheral-artery-disease",
+    "taskCategoryId": "dx-studies",
+    "topicId": "arterial-disease-compartment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pad",
+      "abi"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features and diagnosis of lower extremity peripheral artery disease",
+      "guidelineRefs": [
+        "ACC/AHA multisociety guideline for lower extremity peripheral artery disease 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pad-002",
+    "stem": "A 64-year-old woman with peripheral artery disease comes to the clinic because calf pain still limits her to walking one block. She stopped smoking a year ago, finished 12 weeks of supervised exercise therapy, and takes aspirin and atorvastatin. She has no heart failure. Blood pressure is 128/76 mm Hg. Pedal pulses are weak. Ankle-brachial index is 0.72 on the right. Which of the following is the most appropriate pharmacotherapy to improve her walking distance?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warfarin"
+      },
+      {
+        "key": "B",
+        "text": "Cilostazol"
+      },
+      {
+        "key": "C",
+        "text": "Isosorbide mononitrate"
+      },
+      {
+        "key": "D",
+        "text": "Furosemide"
+      },
+      {
+        "key": "E",
+        "text": "Naproxen"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Cilostazol, a phosphodiesterase-3 inhibitor, improves pain-free walking distance in claudication. It is contraindicated in heart failure because similar drugs increased mortality in that group. If symptoms remain lifestyle-limiting despite exercise and medicine, revascularization can be considered.",
+    "distractorRationale": {
+      "A": "Warfarin does not improve claudication and raises bleeding risk.",
+      "C": "Nitrates treat angina, not claudication.",
+      "D": "Diuretics do not improve walking distance.",
+      "E": "NSAIDs do not improve claudication and add bleeding and kidney risk."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-peripheral-artery-disease",
+    "taskCategoryId": "pharm",
+    "topicId": "arterial-disease-compartment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pad",
+      "cilostazol"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of claudication",
+      "guidelineRefs": [
+        "ACC/AHA multisociety guideline for lower extremity peripheral artery disease 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pad-003",
+    "stem": "A 59-year-old man has just been told that his calf pain with walking is caused by peripheral artery disease. His ankle-brachial index is 0.78. He smokes a pack of cigarettes a day and takes aspirin and a statin. Blood pressure is 132/80 mm Hg. He asks what he can do to protect his legs. Which of the following is the most important recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stop walking whenever the calf pain begins"
+      },
+      {
+        "key": "B",
+        "text": "Wear tight compression stockings every day"
+      },
+      {
+        "key": "C",
+        "text": "Raise the legs on pillows while sleeping"
+      },
+      {
+        "key": "D",
+        "text": "Limit dietary salt to 1 g each day"
+      },
+      {
+        "key": "E",
+        "text": "Stop smoking completely"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Smoking is the strongest modifiable risk factor for peripheral artery disease progression, amputation, graft failure and cardiovascular death. Stopping smoking, with counseling and medicines, is the single most important step, along with a statin, antiplatelet therapy and structured walking.",
+    "distractorRationale": {
+      "A": "Walking to the point of moderate pain, then resting, is the basis of exercise therapy.",
+      "B": "Compression can reduce blood flow to an ischemic leg.",
+      "C": "Raising the legs reduces arterial flow and can worsen ischemic pain.",
+      "D": "Salt restriction helps blood pressure but is far less important here than stopping smoking."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-peripheral-artery-disease",
+    "taskCategoryId": "health-maint",
+    "topicId": "arterial-disease-compartment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pad",
+      "smoking-cessation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of lower extremity peripheral artery disease",
+      "guidelineRefs": [
+        "ACC/AHA multisociety guideline for lower extremity peripheral artery disease 2024"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-ali-001",
+    "stem": "A 71-year-old woman is brought to the emergency department because of sudden severe pain and coldness of her right leg that began 4 hours ago. She has atrial fibrillation and stopped apixaban a month ago because of cost. She has never had leg pain with walking. Blood pressure is 148/86 mm Hg and pulse is 104/min and irregular. The right leg is pale and cool below the knee, with absent popliteal and pedal pulses. The left leg has normal pulses. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Deep venous thrombosis of the leg"
+      },
+      {
+        "key": "B",
+        "text": "Acute thrombosis of an atherosclerotic artery"
+      },
+      {
+        "key": "C",
+        "text": "Acute arterial embolism"
+      },
+      {
+        "key": "D",
+        "text": "Compartment syndrome of the calf"
+      },
+      {
+        "key": "E",
+        "text": "Lumbar radiculopathy from a disk herniation"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Sudden limb ischemia in a patient with atrial fibrillation, no history of claudication and normal pulses in the other leg points to an embolus from the left atrium. Emboli lodge at branch points such as the common femoral or popliteal bifurcation. She needs immediate heparin and a vascular surgeon.",
+    "distractorRationale": {
+      "A": "DVT causes a swollen, warm, often bluish leg with normal pulses.",
+      "B": "Thrombosis usually occurs in a patient with prior claudication and weak pulses on both sides.",
+      "D": "Compartment syndrome follows trauma or reperfusion and pulses are usually present.",
+      "E": "Radiculopathy does not cause a cold, pulseless leg."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-arterial-embolism-thrombosis",
+    "taskCategoryId": "dx",
+    "topicId": "arterial-disease-compartment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "acute-limb-ischemia",
+      "embolism"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features and diagnosis of acute lower extremity ischemia",
+      "guidelineRefs": [
+        "ESVS guidelines on acute limb ischaemia 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-ali-002",
+    "stem": "A 69-year-old man with atrial fibrillation is brought to the emergency department 3 hours after his left leg suddenly became painful, pale and cold. Blood pressure is 152/90 mm Hg and pulse is 96/min and irregular. The left foot is cool with no palpable or Doppler pedal pulses. Sensation is reduced over the toes, and toe movement is normal. He has no bleeding history. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Arterial duplex ultrasound as an outpatient this week"
+      },
+      {
+        "key": "B",
+        "text": "Aspirin and clopidogrel, then a review of the leg tomorrow morning"
+      },
+      {
+        "key": "C",
+        "text": "Primary below-knee amputation of the left leg"
+      },
+      {
+        "key": "D",
+        "text": "IV heparin bolus and urgent vascular surgery consultation"
+      },
+      {
+        "key": "E",
+        "text": "Warming the leg with a heated blanket for 2 hours"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Acute limb ischemia needs immediate systemic anticoagulation with an IV heparin bolus and infusion to stop clot propagation, and an emergency vascular surgery assessment. A threatened limb is revascularized by embolectomy or endovascular therapy within hours, and the patient is watched for reperfusion injury afterward.",
+    "distractorRationale": {
+      "A": "An acutely ischemic limb is an emergency; waiting days loses the leg.",
+      "B": "Antiplatelet drugs do not stop propagation of the clot, and delay is unsafe.",
+      "C": "The limb is still salvageable; amputation is for irreversible ischemia.",
+      "E": "External heat raises tissue demand and can burn an insensate limb."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-arterial-embolism-thrombosis",
+    "taskCategoryId": "clin-int",
+    "topicId": "arterial-disease-compartment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "acute-limb-ischemia",
+      "heparin"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "initial management of acute lower extremity ischemia",
+      "guidelineRefs": [
+        "ESVS guidelines on acute limb ischaemia 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-ali-003",
+    "stem": "A 76-year-old woman is evaluated for acute ischemia of her right leg that began 6 hours ago. IV heparin has been started. Blood pressure is 138/82 mm Hg and pulse is 88/min. The foot is pale and cool, and no arterial Doppler signal can be heard at the ankle. Which of the following additional findings would indicate that the limb is immediately threatened and needs revascularization within hours?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Intact sensation and full strength in the foot and toes"
+      },
+      {
+        "key": "B",
+        "text": "Pain in the calf that comes on only with walking"
+      },
+      {
+        "key": "C",
+        "text": "Capillary refill of 3 seconds in the toes"
+      },
+      {
+        "key": "D",
+        "text": "Venous Doppler signals that can be heard at the ankle"
+      },
+      {
+        "key": "E",
+        "text": "Loss of sensation above the toes with mild weakness of the foot"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Acute limb ischemia is graded by the Rutherford classification. Sensory loss beyond the toes with mild to moderate weakness (class IIb) means the limb is immediately threatened and needs revascularization without delay. Complete paralysis, profound numbness and absent arterial and venous Doppler signals (class III) mean irreversible damage.",
+    "distractorRationale": {
+      "A": "Intact sensation and strength suggest a viable limb (Rutherford I).",
+      "B": "Exertional pain is chronic claudication, not acute ischemia.",
+      "C": "Slightly slow refill alone does not grade severity.",
+      "D": "Audible venous signals are expected unless the limb is irreversibly damaged."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-arterial-embolism-thrombosis",
+    "taskCategoryId": "hp",
+    "topicId": "arterial-disease-compartment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "acute-limb-ischemia",
+      "rutherford",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical features and diagnosis of acute lower extremity ischemia",
+      "guidelineRefs": [
+        "ESVS guidelines on acute limb ischaemia 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-dvt-001",
+    "stem": "A 62-year-old man has pain and swelling of his left calf on day 5 after a colectomy for colon cancer. Temperature is 37.4°C (99.3°F), blood pressure is 128/78 mm Hg, pulse is 92/min and SpO2 is 97% on room air. Which of the following examination findings is most consistent with deep venous thrombosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Left calf 3 cm larger around than the right, with pitting edema"
+      },
+      {
+        "key": "B",
+        "text": "Pitting edema of both ankles that is the same on each side"
+      },
+      {
+        "key": "C",
+        "text": "A tender, red, firm cord along a vein on the inner thigh"
+      },
+      {
+        "key": "D",
+        "text": "Bruising that tracks down to the ankle after a pop in the calf"
+      },
+      {
+        "key": "E",
+        "text": "An absent dorsalis pedis pulse with a cool, pale left foot and toes"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Unilateral leg swelling, especially a calf circumference 3 cm or more larger than the other side, with pitting edema and tenderness along the deep veins, are Wells score findings for DVT. Recent major surgery and active cancer raise his risk further. Compression ultrasound confirms it.",
+    "distractorRationale": {
+      "B": "Symmetric bilateral edema suggests a systemic cause such as fluid overload.",
+      "C": "A palpable superficial cord suggests superficial thrombophlebitis.",
+      "D": "This suggests a calf muscle tear or a ruptured Baker cyst.",
+      "E": "Absent pulses and a cool foot suggest arterial disease."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-deep-venous-thrombosis",
+    "taskCategoryId": "hp",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "dvt",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation and diagnosis of the nonpregnant adult with suspected deep vein thrombosis of the lower extremity",
+      "guidelineRefs": [
+        "CHEST guideline on antithrombotic therapy for VTE disease 2021",
+        "ASH guidelines for management of venous thromboembolism 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-dvt-002",
+    "stem": "A 58-year-old woman is diagnosed with a proximal deep venous thrombosis of the right leg 3 weeks after a knee replacement. Creatinine is 0.8 mg/dL and platelet count is 240,000/mm³. Apixaban is started. Which of the following best describes the mechanism of action of this drug?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Inhibition of vitamin K epoxide reductase"
+      },
+      {
+        "key": "B",
+        "text": "Direct inhibition of factor Xa"
+      },
+      {
+        "key": "C",
+        "text": "Activation of antithrombin"
+      },
+      {
+        "key": "D",
+        "text": "Direct inhibition of thrombin"
+      },
+      {
+        "key": "E",
+        "text": "Blockade of platelet P2Y12 receptors"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Apixaban and rivaroxaban directly inhibit factor Xa, which blocks the conversion of prothrombin to thrombin. They need no routine monitoring, and andexanet alfa or prothrombin complex concentrate can be used for life-threatening bleeding. A DVT provoked by surgery is usually treated for 3 months.",
+    "distractorRationale": {
+      "A": "This is the action of warfarin.",
+      "C": "Heparins work by binding and enhancing antithrombin.",
+      "D": "Direct thrombin inhibition is the action of dabigatran and argatroban.",
+      "E": "P2Y12 blockade is the action of clopidogrel and ticagrelor."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-deep-venous-thrombosis",
+    "taskCategoryId": "sci",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "dvt",
+      "doac",
+      "pharmacology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "direct oral anticoagulants dosing and adverse effects",
+      "guidelineRefs": [
+        "CHEST guideline on antithrombotic therapy for VTE disease 2021",
+        "ASH guidelines for management of venous thromboembolism 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pe-001",
+    "stem": "A 17-year-old girl is brought to the emergency department because of sudden sharp chest pain on the right that is worse when she breathes in, and shortness of breath. She returned from a 9-hour car trip yesterday. She takes a combined oral contraceptive. Temperature is 37.3°C (99.1°F), pulse is 118/min, respirations are 24/min and SpO2 is 91% on room air. Lungs are clear. Chest radiograph is normal. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Spontaneous pneumothorax"
+      },
+      {
+        "key": "B",
+        "text": "Community-acquired pneumonia"
+      },
+      {
+        "key": "C",
+        "text": "Pulmonary embolism"
+      },
+      {
+        "key": "D",
+        "text": "Costochondritis"
+      },
+      {
+        "key": "E",
+        "text": "Panic attack"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Sudden pleuritic chest pain, dyspnea, tachycardia and hypoxemia with a normal chest radiograph strongly suggest pulmonary embolism. Estrogen-containing contraceptives and prolonged travel are risk factors. CT pulmonary angiography confirms it, and anticoagulation is started while awaiting the scan if suspicion is high.",
+    "distractorRationale": {
+      "A": "A pneumothorax would be visible on the chest radiograph.",
+      "B": "Pneumonia causes fever and an infiltrate on the radiograph.",
+      "D": "Costochondritis does not cause hypoxemia or tachycardia.",
+      "E": "Panic does not cause hypoxemia; this must not be assumed in a patient with risk factors."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-pulmonary-embolism",
+    "taskCategoryId": "dx",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": false,
+    "tags": [
+      "pe",
+      "pediatric",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical presentation evaluation and diagnosis of the nonpregnant adult with suspected acute pulmonary embolism",
+      "guidelineRefs": [
+        "ESC guidelines on acute pulmonary embolism 2019",
+        "CHEST guideline on antithrombotic therapy for VTE disease 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pe-002",
+    "stem": "A 63-year-old woman is brought to the emergency department because of sudden shortness of breath and fainting 2 weeks after a long-haul flight. Blood pressure is 78/48 mm Hg after a 1-L fluid bolus, pulse is 126/min and SpO2 is 88% on 6 L of oxygen. She has no history of bleeding, stroke or recent surgery. CT pulmonary angiography shows a large embolus in both main pulmonary arteries with a dilated right ventricle. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Subcutaneous enoxaparin alone"
+      },
+      {
+        "key": "B",
+        "text": "Oral apixaban alone"
+      },
+      {
+        "key": "C",
+        "text": "IV furosemide"
+      },
+      {
+        "key": "D",
+        "text": "Systemic alteplase"
+      },
+      {
+        "key": "E",
+        "text": "Oral aspirin"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pulmonary embolism with sustained hypotension is high-risk (massive). Without contraindications, systemic thrombolysis with alteplase is given together with heparin, because it rapidly relieves right ventricular strain. If thrombolysis is contraindicated or fails, catheter-directed therapy or surgical embolectomy is used.",
+    "distractorRationale": {
+      "A": "Anticoagulation alone is not enough for PE with shock.",
+      "B": "An oral drug alone is not appropriate for high-risk PE with hypotension.",
+      "C": "Diuresis worsens right ventricular filling and hypotension.",
+      "E": "Aspirin does not treat venous thromboembolism."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-pulmonary-embolism",
+    "taskCategoryId": "pharm",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "pe",
+      "thrombolysis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to thrombolytic fibrinolytic therapy in acute pulmonary embolism",
+      "guidelineRefs": [
+        "ESC guidelines on acute pulmonary embolism 2019",
+        "CHEST guideline on antithrombotic therapy for VTE disease 2021"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-vv-001",
+    "stem": "A 46-year-old woman who is a teacher comes to the clinic because of bulging veins on both legs and aching that gets worse by the end of the school day. She has had two pregnancies. Vital signs are normal, and BMI is 31 kg/m². There are dilated, tortuous veins on the inner thighs and calves without skin changes or ulcers. Pedal pulses are normal. Which of the following is the most appropriate initial recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Daily aspirin to prevent clots in the veins"
+      },
+      {
+        "key": "B",
+        "text": "Avoiding all exercise that involves standing"
+      },
+      {
+        "key": "C",
+        "text": "Immediate surgical stripping of both saphenous veins"
+      },
+      {
+        "key": "D",
+        "text": "Warfarin for 3 months to shrink the veins"
+      },
+      {
+        "key": "E",
+        "text": "Compression stockings, leg elevation, walking and weight loss"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Initial care of symptomatic varicose veins is conservative: graduated compression stockings, elevating the legs, walking to use the calf muscle pump, and weight loss. A venous duplex study is done when procedures are considered, and endovenous ablation treats symptomatic saphenous reflux.",
+    "distractorRationale": {
+      "A": "Aspirin does not treat varicose veins or their symptoms.",
+      "B": "Exercise, especially walking, improves calf muscle pump function.",
+      "C": "Procedures are considered after a venous duplex study shows reflux and symptoms persist.",
+      "D": "Anticoagulation has no role in uncomplicated varicose veins."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-varicose-veins",
+    "taskCategoryId": "health-maint",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "varicose-veins",
+      "compression"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "overview of lower extremity chronic venous disease",
+      "guidelineRefs": [
+        "SVS/AVF guideline on varicose veins 2023"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-vv-002",
+    "stem": "A 52-year-old man comes to the clinic because of leg discomfort. He works as a hairdresser and stands most of the day. Vital signs are normal. There are visible varicose veins along the inner calf of both legs. Pedal pulses are normal. Which of the following descriptions of his symptoms is most typical of venous disease?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Calf cramping on walking that goes away after a few minutes of rest"
+      },
+      {
+        "key": "B",
+        "text": "Aching and heaviness that build through the day and ease with elevation"
+      },
+      {
+        "key": "C",
+        "text": "Forefoot pain at night that eases when he hangs his foot over the bed edge"
+      },
+      {
+        "key": "D",
+        "text": "Burning in the soles of both feet that is worst at night in bed"
+      },
+      {
+        "key": "E",
+        "text": "Thigh pain on standing that eases only when he sits and leans forward"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Venous symptoms are aching, heaviness, swelling, itching and cramps that worsen with prolonged standing and later in the day, and improve with leg elevation and walking. These features help separate venous disease from arterial, neurologic and spinal causes of leg pain.",
+    "distractorRationale": {
+      "A": "This describes arterial claudication.",
+      "C": "This describes ischemic rest pain.",
+      "D": "This describes peripheral neuropathy.",
+      "E": "This describes neurogenic claudication from spinal stenosis."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-varicose-veins",
+    "taskCategoryId": "hp",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "varicose-veins",
+      "history"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical manifestations of lower extremity chronic venous disease",
+      "guidelineRefs": [
+        "SVS/AVF guideline on varicose veins 2023"
+      ]
+    }
+  },
+  {
+    "id": "w3-cvi-001",
+    "stem": "A 68-year-old woman comes to the clinic because of a sore above her left inner ankle for 2 months. She has had leg swelling for years. Vital signs are normal. Examination shows pitting edema of the lower leg, brown discoloration of the skin above the ankle, and a 3-cm shallow ulcer with irregular edges and a red, moist base just above the medial malleolus. Pedal pulses are palpable, and ankle-brachial index is 1.05. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Venous stasis ulcer"
+      },
+      {
+        "key": "B",
+        "text": "Arterial insufficiency ulcer"
+      },
+      {
+        "key": "C",
+        "text": "Diabetic neuropathic ulcer"
+      },
+      {
+        "key": "D",
+        "text": "Pyoderma gangrenosum"
+      },
+      {
+        "key": "E",
+        "text": "Squamous cell carcinoma of the skin"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Venous ulcers form in the gaiter area, most often above the medial malleolus, with edema, hemosiderin staining and lipodermatosclerosis. They are shallow with irregular borders. A normal ABI allows compression therapy, the mainstay of treatment. Ulcers that fail to heal are biopsied.",
+    "distractorRationale": {
+      "B": "Arterial ulcers are painful, punched-out, on the toes or lateral ankle, with weak pulses.",
+      "C": "Neuropathic ulcers form under pressure points on the sole.",
+      "D": "Pyoderma causes rapidly enlarging painful ulcers with purple undermined edges.",
+      "E": "Cancer is a concern in ulcers that do not heal for many months, but this picture is classic for venous disease."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-venous-insufficiency",
+    "taskCategoryId": "dx",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "venous-ulcer",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "clinical manifestations of lower extremity chronic venous disease",
+      "guidelineRefs": [
+        "SVS/AVF guideline on varicose veins 2023"
+      ]
+    }
+  },
+  {
+    "id": "w3-cvi-002",
+    "stem": "A 72-year-old man has a slowly healing ulcer above his right medial malleolus. He had a deep venous thrombosis in that leg 10 years ago. Vital signs are normal. The lower leg is swollen with brown discoloration and hardened skin. Pedal pulses are normal. Which of the following is the main mechanism underlying his ulcer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "High venous pressure from damaged or incompetent vein valves"
+      },
+      {
+        "key": "B",
+        "text": "Narrowed arteries that limit oxygen delivery to the skin of the ankle"
+      },
+      {
+        "key": "C",
+        "text": "Loss of protective sensation from damage to sensory nerves"
+      },
+      {
+        "key": "D",
+        "text": "Immune complex deposition in the walls of skin vessels"
+      },
+      {
+        "key": "E",
+        "text": "Lymphatic obstruction that blocks drainage of protein"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Valve damage after DVT (post-thrombotic syndrome) or primary valve failure leaves the calf muscle pump unable to empty the veins. Sustained venous hypertension leaks fluid, protein and red cells into the tissue, causing edema, hemosiderin staining, fibrosis and ulceration. Compression counteracts the high venous pressure.",
+    "distractorRationale": {
+      "B": "Arterial narrowing causes ischemic ulcers, and his pulses are normal.",
+      "C": "Neuropathy causes ulcers at pressure points on the foot.",
+      "D": "Vasculitis causes palpable purpura and painful ulcers.",
+      "E": "Lymphedema causes nonpitting swelling and skin thickening but rarely ulcers."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-venous-insufficiency",
+    "taskCategoryId": "sci",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "venous-insufficiency",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "pathophysiology of chronic venous disease",
+      "guidelineRefs": [
+        "SVS/AVF guideline on varicose veins 2023"
+      ]
+    }
+  },
+  {
+    "id": "w3-phleb-001",
+    "stem": "A 34-year-old woman has pain in her left forearm on day 3 after an appendectomy. Her peripheral IV was in that arm until yesterday. Temperature is 37.2°C (99.0°F), blood pressure is 118/72 mm Hg and pulse is 80/min. There is a tender, red, firm cord about 6 cm long along a forearm vein at the old IV site. There is no fluctuance, pus or arm swelling. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cellulitis of the forearm"
+      },
+      {
+        "key": "B",
+        "text": "Infusion-related superficial thrombophlebitis"
+      },
+      {
+        "key": "C",
+        "text": "Deep venous thrombosis of the arm"
+      },
+      {
+        "key": "D",
+        "text": "Lymphangitis from a skin infection"
+      },
+      {
+        "key": "E",
+        "text": "Suppurative thrombophlebitis"
+      }
+    ],
+    "answer": "B",
+    "explanation": "A tender, red, firm cord along a vein at a recent IV site is infusion-related superficial thrombophlebitis. It is treated by removing the catheter if still present, warm compresses, elevation and an oral NSAID. Fever, pus or bacteremia suggest suppurative thrombophlebitis, which needs antibiotics and sometimes vein excision.",
+    "distractorRationale": {
+      "A": "Cellulitis causes spreading redness without a firm cord along a vein.",
+      "C": "Arm DVT causes swelling of the whole arm, not a cord at an IV site.",
+      "D": "Lymphangitis causes red streaks toward the nodes, usually with fever.",
+      "E": "Suppurative phlebitis causes fever and pus at the site."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-phlebitis-thrombophlebitis",
+    "taskCategoryId": "dx",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "thrombophlebitis",
+      "iv-site"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "superficial vein thrombosis and superficial thrombophlebitis of the extremities",
+      "guidelineRefs": [
+        "CHEST guideline on antithrombotic therapy for VTE disease 2021",
+        "ASH guidelines for management of venous thromboembolism 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-phleb-002",
+    "stem": "A 49-year-old woman comes to the clinic because of a painful red cord on the inside of her right thigh for 3 days. She has varicose veins. Vital signs are normal. Examination shows a tender, firm cord along the great saphenous vein in the upper thigh. Duplex ultrasound shows thrombus in the great saphenous vein extending to within 2 cm of the saphenofemoral junction, with no deep vein thrombosis. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warm compresses and an NSAID, with no anticoagulation"
+      },
+      {
+        "key": "B",
+        "text": "Prophylactic-dose fondaparinux for 45 days"
+      },
+      {
+        "key": "C",
+        "text": "Placement of an IVC filter"
+      },
+      {
+        "key": "D",
+        "text": "Therapeutic anticoagulation, as for a deep vein thrombosis"
+      },
+      {
+        "key": "E",
+        "text": "Oral antibiotics for 10 days"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Superficial thrombophlebitis within about 3 cm of the saphenofemoral junction is treated like a DVT, with therapeutic anticoagulation for about 3 months, because it can extend into the femoral vein. Clots of 5 cm or more farther from the junction get prophylactic-dose fondaparinux for about 45 days.",
+    "distractorRationale": {
+      "A": "A clot this close to the deep system has a high risk of extending into it.",
+      "B": "Prophylactic dosing is for long clots at least 3 cm from the junction.",
+      "C": "A filter is only for patients with DVT or PE who cannot be anticoagulated.",
+      "E": "Superficial thrombophlebitis is not an infection."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-phlebitis-thrombophlebitis",
+    "taskCategoryId": "clin-int",
+    "topicId": "venous-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "thrombophlebitis",
+      "anticoagulation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "superficial vein thrombosis and superficial thrombophlebitis of the extremities",
+      "guidelineRefs": [
+        "CHEST guideline on antithrombotic therapy for VTE disease 2021",
+        "ASH guidelines for management of venous thromboembolism 2020"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-comp-001",
+    "stem": "A 7-year-old boy had closed reduction and casting of a displaced supracondylar fracture of the right humerus 6 hours ago. He now cries with severe forearm pain despite morphine. Temperature is 37.2°C (99.0°F) and pulse is 128/min. The fingers are swollen, and passive extension of his fingers causes intense pain. The radial pulse is palpable and capillary refill is 2 seconds. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elevate the arm well above the heart and give more morphine"
+      },
+      {
+        "key": "B",
+        "text": "Give ibuprofen and recheck the arm in 4 hours"
+      },
+      {
+        "key": "C",
+        "text": "Obtain repeat radiographs of the elbow"
+      },
+      {
+        "key": "D",
+        "text": "Wait for loss of the radial pulse before acting"
+      },
+      {
+        "key": "E",
+        "text": "Remove the cast and arrange emergency fasciotomy"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Escalating pain, pain on passive stretch and swelling after a supracondylar fracture are forearm compartment syndrome until proven otherwise, even with a pulse. The cast and padding are removed at once, the arm is kept at heart level, and the child goes for emergency fasciotomy. Missed compartment syndrome causes Volkmann ischemic contracture.",
+    "distractorRationale": {
+      "A": "Elevation lowers arterial inflow to the compartment, and more opioid masks worsening.",
+      "B": "Waiting allows irreversible muscle and nerve damage.",
+      "C": "Imaging does not diagnose compartment syndrome and delays treatment.",
+      "D": "Pulses are often present in compartment syndrome; losing them is a late sign."
+    },
+    "contentCategoryId": "msk",
+    "blueprintTopicId": "msk-compartment-syndrome",
+    "taskCategoryId": "clin-int",
+    "topicId": "arterial-disease-compartment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "compartment-syndrome",
+      "pediatric",
+      "supracondylar"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute compartment syndrome of the extremities in children",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-comp-002",
+    "stem": "A 28-year-old man has increasing pain in his left lower leg 10 hours after intramedullary nailing of a tibial shaft fracture. He has needed three doses of IV hydromorphone in the past 2 hours. Blood pressure is 136/82 mm Hg and pulse is 104/min. The calf is swollen and tense. Which of the following findings is the earliest sign of acute compartment syndrome?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Absent dorsalis pedis and posterior tibial pulses in the foot"
+      },
+      {
+        "key": "B",
+        "text": "Complete paralysis of ankle dorsiflexion"
+      },
+      {
+        "key": "C",
+        "text": "Severe pain when the toes are passively stretched"
+      },
+      {
+        "key": "D",
+        "text": "Pale, cold skin over the foot"
+      },
+      {
+        "key": "E",
+        "text": "Loss of all sensation on the sole of the foot"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pain out of proportion to the injury, rising analgesic needs and pain with passive stretch of the muscles in the compartment are the earliest findings of compartment syndrome. Paresthesia follows. Paralysis, pulselessness and pallor are late. Compartment pressures help when the patient cannot be examined, and treatment is emergency four-compartment fasciotomy.",
+    "distractorRationale": {
+      "A": "Loss of pulses is a late sign; pulses are usually present.",
+      "B": "Paralysis is a late sign that suggests irreversible damage.",
+      "D": "Pallor and coolness are late findings of arterial compromise.",
+      "E": "Complete sensory loss is late; early nerve ischemia causes tingling."
+    },
+    "contentCategoryId": "msk",
+    "blueprintTopicId": "msk-compartment-syndrome",
+    "taskCategoryId": "hp",
+    "topicId": "arterial-disease-compartment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "compartment-syndrome",
+      "tibia",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute compartment syndrome of the extremities",
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-vasc-prof-001",
+    "stem": "A 70-year-old man with full decision-making capacity signed a consent form yesterday for elective endovascular repair of a 5.8-cm abdominal aortic aneurysm. On the morning of surgery he tells the PA that he has changed his mind and wants to go home and think about it. Which of the following is the most appropriate response?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tell him the signed form means the operation must now go ahead as planned"
+      },
+      {
+        "key": "B",
+        "text": "Proceed after giving a sedative to calm his anxiety"
+      },
+      {
+        "key": "C",
+        "text": "Ask his wife to sign a new consent on his behalf"
+      },
+      {
+        "key": "D",
+        "text": "Discharge him and tell him he cannot be rescheduled"
+      },
+      {
+        "key": "E",
+        "text": "Respect his decision and make sure he understands the risks of waiting"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Informed consent is a process, not a signature, and a patient with capacity may withdraw it at any time. The PA should explore his concerns, explain the risks of waiting (including rupture) and the alternatives, tell the surgeon, document the discussion, and arrange follow-up.",
+    "distractorRationale": {
+      "A": "A signed form does not bind a patient; consent can be withdrawn at any time.",
+      "B": "Sedating a patient to get around a refusal is unethical and unlawful.",
+      "C": "A surrogate cannot override a patient who has capacity.",
+      "D": "Punishing a patient for withdrawing consent is inappropriate."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-legal-medical-ethics",
+    "topicId": "aortic-disease",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": false,
+    "tags": [
+      "professional-practice",
+      "informed-consent"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "informed procedural consent"
+    }
+  }
+]

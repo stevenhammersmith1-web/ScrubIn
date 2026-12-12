@@ -23,13 +23,18 @@
       "day": 12,
       "title": "Anorectal and skin/soft tissue",
       "focus": "Hemorrhoids, fissure, abscess/fistula, pilonidal, hidradenitis, lipoma/cyst, necrotizing infection, pressure injury",
-      "topicIds": [],
+      "topicIds": [
+        "anorectal-disorders",
+        "skin-lesions-pressure-injury",
+        "soft-tissue-infections"
+      ],
       "readingMinutes": 10,
       "quiz": {
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "verifyTask": "Look up the empiric antibiotic regimen for necrotizing soft-tissue infection, and log why clindamycin is part of it."
     },
     {
       "day": 13,

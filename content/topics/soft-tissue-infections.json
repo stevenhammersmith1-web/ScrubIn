@@ -1,0 +1,69 @@
+{
+  "id": "soft-tissue-infections",
+  "title": "Skin abscess, cellulitis and necrotizing soft-tissue infection",
+  "week": 3,
+  "days": [12],
+  "blueprintTopicIds": ["derm-infectious-bacterial", "id-methicillin-resistant-staphylococcus-aureus-infections", "id-sepsis-systemic-inflammatory-response-syndrome"],
+  "setting": ["ED", "outpatient", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "Separate purulent from nonpurulent infection. A skin abscess needs incision and drainage; antibiotics with MRSA coverage are added when it is large, there are systemic signs, the patient is very young or old or immunocompromised, or cellulitis surrounds it. Nonpurulent cellulitis is usually streptococcal and is treated with an oral beta-lactam. Necrotizing soft-tissue infection is the one not to miss: pain out of proportion to the skin findings, rapid spread, tense swelling, bullae, crepitus or skin numbness, and systemic toxicity. Diagnosis is clinical and confirmed in the operating room. Treatment is emergency debridement, a return to the OR within about 24 hours, and broad antibiotics including clindamycin to suppress toxins. Imaging should not delay surgery.",
+  "keyPoints": [
+    "Abscess: incision and drainage is the main treatment; culture the pus.",
+    "Add an anti-MRSA antibiotic (for example, trimethoprim-sulfamethoxazole or doxycycline) for abscesses with systemic signs, large size, extensive cellulitis, immunosuppression or extremes of age.",
+    "Nonpurulent cellulitis: cover streptococci (for example, cephalexin); elevate the limb and treat tinea or edema.",
+    "Mark the edge of cellulitis to follow spread; some redness often extends in the first 24 to 48 hours of treatment.",
+    "Necrotizing infection warning signs: pain out of proportion, tense edema beyond the redness, bullae, gray skin, crepitus, numbness, rapid progression, shock.",
+    "Necrotizing infection is a surgical emergency: debridement is the treatment; antibiotics alone fail.",
+    "Empiric regimen: vancomycin plus piperacillin-tazobactam (or a carbapenem) plus clindamycin.",
+    "Re-explore within about 24 hours, and again until no dead tissue remains.",
+    "Type I is polymicrobial (diabetes, perineum); type II is group A streptococcus with or without S. aureus; Vibrio follows seawater exposure in patients with liver disease.",
+    "A normal CT or a low LRINEC score does not exclude necrotizing infection."
+  ],
+  "presentation": [
+    "Abscess: fluctuant, tender, red nodule, sometimes with a pustule",
+    "Cellulitis: spreading warm, red, tender skin without a clear edge to drain",
+    "Erysipelas: bright red, raised, sharply demarcated, often on the face or leg",
+    "Necrotizing infection: severe pain, then tense swelling, dusky skin, blisters, numbness and septic shock",
+    "Gas gangrene: crepitus and a brownish 'dishwater' discharge after trauma or surgery"
+  ],
+  "workup": [
+    "Abscess and simple cellulitis: clinical diagnosis; bedside ultrasound to find a drainable collection",
+    "Pus culture after drainage; blood cultures if systemically ill",
+    "Suspected necrotizing infection: CBC, metabolic panel, lactate, CK, blood cultures and an immediate surgical consult",
+    "CT can show gas or fascial fluid but must not delay the operating room",
+    "Glucose and HbA1c; HIV testing when appropriate"
+  ],
+  "management": [
+    "Abscess: incision and drainage with breakup of loculations; packing is optional for small abscesses",
+    "Cellulitis: oral beta-lactam for mild disease; IV cefazolin for moderate; add MRSA coverage for penetrating trauma, injection drug use, purulence or MRSA colonization",
+    "Necrotizing infection: fluid resuscitation, broad IV antibiotics, emergency wide debridement, planned re-look",
+    "Decolonization (chlorhexidine washes, nasal mupirocin) for recurrent MRSA abscesses",
+    "Tetanus immunization if not up to date"
+  ],
+  "complications": [
+    "Septic shock and multiorgan failure",
+    "Limb loss and large wounds needing reconstruction",
+    "Streptococcal toxic shock syndrome",
+    "Recurrent MRSA abscesses"
+  ],
+  "pimpQuestions": [
+    { "q": "What organism causes most nonpurulent cellulitis?", "a": "Beta-hemolytic streptococci, especially group A." },
+    { "q": "Why is clindamycin added for necrotizing infection?", "a": "It stops bacterial protein synthesis, which suppresses toxin production by streptococci and clostridia." },
+    { "q": "What finding at surgery confirms necrotizing fasciitis?", "a": "Gray, dead fascia that separates easily with a finger, little bleeding, and thin 'dishwater' fluid." },
+    { "q": "Which patients get Vibrio vulnificus soft-tissue infection?", "a": "People with liver disease or iron overload after seawater exposure of a wound or eating raw shellfish." },
+    { "q": "Which oral antibiotics cover community MRSA?", "a": "Trimethoprim-sulfamethoxazole, doxycycline, minocycline, clindamycin (depending on local resistance) and linezolid." },
+    { "q": "What is Fournier gangrene?", "a": "Necrotizing infection of the perineum and genitals, usually polymicrobial, more common in men with diabetes." }
+  ],
+  "pearls": [
+    "Pain that the morphine is not touching, with skin that looks only mildly red, is necrotizing infection until a surgeon has looked.",
+    "The skin is the last layer to show necrotizing infection; the fascia underneath dies first.",
+    "Draw a line around cellulitis with the time and date; it turns 'looks worse' into data."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "necrotizing soft tissue infections",
+    "guidelineRefs": ["IDSA practice guidelines for skin and soft tissue infections 2014", "WSES/SIS-E guidelines for skin and soft-tissue infections 2018", "IDSA MRSA guideline 2011"],
+    "highRisk": true,
+    "notes": "Check the antibiotic choices and the indications for adding MRSA coverage after drainage, which changed after trials published after the 2014 IDSA guideline."
+  }
+}

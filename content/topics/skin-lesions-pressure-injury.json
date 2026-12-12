@@ -1,0 +1,69 @@
+{
+  "id": "skin-lesions-pressure-injury",
+  "title": "Pilonidal disease, hidradenitis, lipomas and cysts, pressure injury",
+  "week": 3,
+  "days": [12],
+  "blueprintTopicIds": ["derm-pilonidal-disease", "derm-hidradenitis-suppurativa", "derm-lipomas-epidermal-inclusion-cysts", "derm-pressure-injury"],
+  "setting": ["outpatient", "inpatient", "OR"],
+  "pediatric": false,
+  "summary": "These are common skin problems sent to general surgery. Pilonidal disease is a hair-driven sinus in the natal cleft of young adults; an abscess is drained, chronic disease is excised, and hair removal lowers recurrence. Hidradenitis suppurativa causes recurring painful nodules, tunnels and scars in the armpits, groin and under the breasts; drainage alone gives temporary relief, so medical treatment and, for severe disease, excision or deroofing are needed. A lipoma is soft and mobile; an epidermal inclusion cyst is firmer with a central punctum, and the whole cyst wall must come out or it recurs. Pressure injuries form over bony prominences in immobile patients; prevention by turning, support surfaces and nutrition is the main treatment.",
+  "keyPoints": [
+    "Pilonidal abscess: incision and drainage, ideally just off the midline; antibiotics only for cellulitis or systemic signs.",
+    "Chronic pilonidal disease: excision, with off-midline closure or open healing; laser or shaving hair removal reduces recurrence.",
+    "Hidradenitis: double-ended comedones, sinus tracts and scarring in skin folds; linked with smoking and obesity.",
+    "Hidradenitis treatment by Hurley stage: topical clindamycin, oral tetracyclines, then biologics (for example, adalimumab); deroofing or wide excision for tunnels.",
+    "Lipoma: soft, doughy, mobile; image before removal if larger than about 5 cm, deep, growing quickly or painful, to look for liposarcoma.",
+    "Epidermal inclusion cyst: firm, with a central punctum; excise the entire wall when it is not inflamed.",
+    "An inflamed or infected cyst: incision and drainage first, excision later.",
+    "Pressure injury stages: 1 nonblanchable redness; 2 partial thickness; 3 full thickness into fat; 4 exposed bone, tendon or muscle.",
+    "Unstageable injuries are covered by slough or eschar; deep tissue injury is purple or maroon intact skin.",
+    "Prevention: reposition about every 2 hours, pressure-redistributing surfaces, moisture control, nutrition; Braden scale for risk."
+  ],
+  "presentation": [
+    "Pilonidal: painful swelling or draining pits in the natal cleft",
+    "Hidradenitis: recurrent painful nodules and draining tunnels in the axillae, groin, buttocks or under the breasts",
+    "Lipoma: painless soft mass under the skin that slides under the finger",
+    "Epidermal inclusion cyst: firm dome with a punctum; foul cheesy material if it ruptures",
+    "Pressure injury: over the sacrum, heels, hips or occiput in bedbound or sedated patients"
+  ],
+  "workup": [
+    "These are clinical diagnoses in most cases",
+    "Ultrasound or MRI for a large, deep, firm or growing soft-tissue mass",
+    "Glucose or HbA1c in recurrent abscesses",
+    "Pressure injury: assess nutrition (albumin is not a good marker), look for osteomyelitis with MRI or bone biopsy when bone is exposed or the wound will not heal"
+  ],
+  "management": [
+    "Pilonidal: drain abscesses; excise chronic sinuses; teach hair removal and hygiene",
+    "Hidradenitis: weight loss, stopping smoking, topical and oral antibiotics, biologic therapy; surgery for chronic tunnels",
+    "Lipoma and cyst: excision for symptoms, cosmetic reasons or diagnostic doubt",
+    "Pressure injury: offload pressure, manage moisture and incontinence, debride necrotic tissue, optimize nutrition; flap reconstruction for selected stage 4 injuries",
+    "Do not debride a stable dry heel eschar without perfusion assessment"
+  ],
+  "complications": [
+    "Recurrence after pilonidal and cyst surgery",
+    "Wound breakdown after midline pilonidal closure",
+    "Squamous cell carcinoma in long-standing hidradenitis or chronic wounds (Marjolin ulcer)",
+    "Osteomyelitis and sepsis from stage 4 pressure injuries"
+  ],
+  "pimpQuestions": [
+    { "q": "Who typically gets pilonidal disease?", "a": "Young, hairy men who sit for long periods, though women get it too." },
+    { "q": "Why is a midline closure of a pilonidal wound avoided?", "a": "Midline wounds in the cleft heal poorly and recur more; off-midline closure flattens the cleft." },
+    { "q": "What is a Hurley stage III hidradenitis?", "a": "Diffuse involvement with many connected tunnels and scars across an area." },
+    { "q": "What is the most important step in removing an epidermal inclusion cyst?", "a": "Removing the entire cyst wall, or it recurs." },
+    { "q": "What is a Marjolin ulcer?", "a": "Squamous cell carcinoma arising in a chronic wound, burn scar or long-standing sinus." },
+    { "q": "What does a stage 4 pressure injury expose?", "a": "Bone, tendon or muscle." },
+    { "q": "What does the Braden scale measure?", "a": "Risk of pressure injury: sensory perception, moisture, activity, mobility, nutrition and friction or shear." }
+  ],
+  "pearls": [
+    "A 'recurrent abscess' in the axilla or groin is often hidradenitis; repeated drainage alone will not fix it.",
+    "A soft-tissue mass that is deep to fascia, firm, or larger than a golf ball needs imaging before anyone cuts.",
+    "Pressure injuries can start in the operating room during long cases: pad the heels and sacrum."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "pilonidal disease",
+    "guidelineRefs": ["ASCRS clinical practice guideline for pilonidal disease 2019", "North American hidradenitis suppurativa clinical management guidelines 2019", "NPIAP pressure injury staging definitions 2016"],
+    "highRisk": true,
+    "notes": "Check the repositioning interval, the lipoma size threshold for imaging, and the biologics named for hidradenitis."
+  }
+}

@@ -1,0 +1,1314 @@
+[
+  {
+    "id": "w3-shock-001",
+    "stem": "A 30-year-old man is brought to the emergency department after a motorcycle crash with a deformed, swollen right thigh. His airway is clear and breath sounds are equal. Initial vital signs are blood pressure 124/96 mm Hg, pulse 112/min and respirations 22/min. He is anxious. Which of the following changes in vital signs is typically seen first as blood loss increases?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Falling systolic pressure with a slowing heart rate"
+      },
+      {
+        "key": "B",
+        "text": "Rising heart rate with a narrowing pulse pressure"
+      },
+      {
+        "key": "C",
+        "text": "Rising systolic pressure with a widening pulse pressure"
+      },
+      {
+        "key": "D",
+        "text": "Falling respiratory rate with a rising temperature"
+      },
+      {
+        "key": "E",
+        "text": "Falling oxygen saturation with a normal heart rate"
+      }
+    ],
+    "answer": "B",
+    "explanation": "With class II hemorrhage (about 15 to 30% of blood volume), heart rate rises and diastolic pressure rises from vasoconstriction, narrowing the pulse pressure, while systolic pressure stays normal. Hypotension appears only in class III, after a loss of about 30% or more. A 'normal' blood pressure does not exclude significant bleeding.",
+    "distractorRationale": {
+      "A": "Bradycardia with hypotension is not the usual early pattern of hemorrhage.",
+      "C": "A widening pulse pressure with hypertension suggests raised intracranial pressure.",
+      "D": "Breathing usually quickens with blood loss, and fever is not expected.",
+      "E": "Saturation is usually preserved early, and tachycardia comes first."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-hypovolemic",
+    "taskCategoryId": "hp",
+    "topicId": "trauma-initial-assessment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "shock",
+      "hemorrhage-class",
+      "vitals"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "initial management of trauma in adults",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-shock-002",
+    "stem": "A 25-year-old man is brought to the emergency department 50 minutes after being crushed between two cars. Blood pressure is 82/50 mm Hg and pulse is 132/min. Pelvic radiograph shows an open-book pelvic fracture, and a pelvic binder has been applied. The massive transfusion protocol has been activated. He takes no medications. Which of the following is the most appropriate additional pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vitamin K"
+      },
+      {
+        "key": "B",
+        "text": "Protamine sulfate"
+      },
+      {
+        "key": "C",
+        "text": "Tranexamic acid"
+      },
+      {
+        "key": "D",
+        "text": "Desmopressin"
+      },
+      {
+        "key": "E",
+        "text": "Heparin"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Tranexamic acid, an antifibrinolytic, reduces death from bleeding in trauma when given within 3 hours of injury: 1 g IV over 10 minutes, then 1 g over 8 hours. Given after 3 hours it may cause harm. It is given alongside hemorrhage control and balanced blood product transfusion.",
+    "distractorRationale": {
+      "A": "Vitamin K reverses warfarin, which he does not take, and acts too slowly.",
+      "B": "Protamine reverses heparin, which he has not received.",
+      "D": "Desmopressin is used for von Willebrand disease and uremic bleeding.",
+      "E": "Anticoagulation would worsen hemorrhage."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-hypovolemic",
+    "taskCategoryId": "pharm",
+    "topicId": "trauma-initial-assessment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "shock",
+      "txa"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "tranexamic acid in trauma",
+      "guidelineRefs": [
+        "ATLS 10th edition",
+        "CRASH-2 trial (tranexamic acid)"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-shock-003",
+    "stem": "A 34-year-old woman is brought to the emergency department after a high-speed car crash. Her airway is clear and breath sounds are equal. Blood pressure is 76/40 mm Hg and pulse is 138/min. After 1 L of crystalloid and 2 units of red cells, blood pressure rises to 96/60 mm Hg, then falls to 78/44 mm Hg over 10 minutes. FAST shows free fluid in the hepatorenal space. Chest and pelvic radiographs are normal. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT of the abdomen and pelvis with IV contrast"
+      },
+      {
+        "key": "B",
+        "text": "Another 2 L of crystalloid, then reassessment"
+      },
+      {
+        "key": "C",
+        "text": "Diagnostic peritoneal lavage in the bay"
+      },
+      {
+        "key": "D",
+        "text": "Emergency exploratory laparotomy"
+      },
+      {
+        "key": "E",
+        "text": "Admission to the ICU for serial examinations"
+      }
+    ],
+    "answer": "D",
+    "explanation": "A transient responder with a positive FAST has ongoing intra-abdominal hemorrhage and needs immediate laparotomy for control, with continued balanced transfusion. CT is for hemodynamically stable patients, in whom many solid organ injuries can be managed without surgery.",
+    "distractorRationale": {
+      "A": "An unstable patient should not go to the CT scanner.",
+      "B": "Large crystalloid volumes worsen coagulopathy; she needs bleeding control.",
+      "C": "FAST has already shown intraperitoneal blood, so lavage adds nothing.",
+      "E": "Observation is for stable patients; she is still bleeding."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-hypovolemic",
+    "taskCategoryId": "clin-int",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "shock",
+      "fast",
+      "laparotomy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "initial evaluation and management of blunt abdominal trauma in adults",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-shock-004",
+    "stem": "A 10-year-old boy is recovering on the ward after an emergency splenectomy for a shattered spleen after falling from a tree. His routine childhood vaccines are up to date. Temperature is 37.0°C (98.6°F), blood pressure is 108/66 mm Hg and pulse is 92/min. The incision is healing well. Which of the following is the most appropriate recommendation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vaccines against pneumococcus, meningococcus and Haemophilus influenzae type b"
+      },
+      {
+        "key": "B",
+        "text": "No further vaccines, since his childhood vaccines are up to date"
+      },
+      {
+        "key": "C",
+        "text": "Abdominal ultrasound each year to look for regrowth of the spleen"
+      },
+      {
+        "key": "D",
+        "text": "Avoiding all travel outside his home state for a year"
+      },
+      {
+        "key": "E",
+        "text": "Lifelong daily ciprofloxacin to prevent any serious bacterial infection after surgery"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Loss of the spleen raises the risk of overwhelming infection with encapsulated bacteria, especially Streptococcus pneumoniae. Asplenic patients get pneumococcal, meningococcal (including serogroup B) and Haemophilus influenzae type b vaccines, ideally about 14 days after emergency splenectomy, and yearly influenza vaccine. Fever needs urgent medical review.",
+    "distractorRationale": {
+      "B": "Asplenic patients need additional doses and vaccines beyond the routine schedule.",
+      "C": "Routine imaging has no role after splenectomy.",
+      "D": "Travel restriction is not needed, though he should know to seek care quickly for fever.",
+      "E": "Ciprofloxacin is not used for prophylaxis after splenectomy."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-hypovolemic",
+    "taskCategoryId": "health-maint",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "splenectomy",
+      "vaccines",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "prevention of infection in patients with impaired splenic function",
+      "guidelineRefs": [
+        "WSES guidelines on splenic trauma 2017",
+        "CDC adult and child immunization schedules"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-tpx-001",
+    "stem": "A 22-year-old man is brought to the emergency department after being stabbed in the left chest. He is gasping and anxious. Blood pressure is 76/40 mm Hg, pulse is 136/min and SpO2 is 84% on a nonrebreather mask. Breath sounds are absent on the left, the left chest is hyperresonant, the neck veins are distended, and the trachea is shifted to the right. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Needle decompression of the left chest, then a chest tube"
+      },
+      {
+        "key": "B",
+        "text": "Chest radiograph to confirm the diagnosis before treatment"
+      },
+      {
+        "key": "C",
+        "text": "Intubation with positive-pressure ventilation first"
+      },
+      {
+        "key": "D",
+        "text": "Pericardiocentesis under ultrasound guidance"
+      },
+      {
+        "key": "E",
+        "text": "A 2-L crystalloid bolus, then reassessment"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Hypotension, absent breath sounds, hyperresonance, distended neck veins and tracheal deviation are a tension pneumothorax, a cause of obstructive shock. It is decompressed immediately with a needle or finger thoracostomy, in adults at the 4th or 5th intercostal space just anterior to the midaxillary line, followed by a chest tube.",
+    "distractorRationale": {
+      "B": "Tension pneumothorax is a clinical diagnosis; waiting for a film can be fatal.",
+      "C": "Positive pressure can worsen a tension pneumothorax and cause arrest.",
+      "D": "Unilateral absent breath sounds and hyperresonance point to the pleura, not the pericardium.",
+      "E": "Fluids do not relieve the obstruction to venous return."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-obstructive",
+    "taskCategoryId": "clin-int",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "tension-pneumothorax",
+      "obstructive-shock"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "tension pneumothorax",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-neuro-001",
+    "stem": "A 27-year-old man is brought to the emergency department after diving into a shallow pool. He cannot move his arms or legs. Blood pressure is 82/44 mm Hg and pulse is 48/min. The skin of his legs is warm and dry. FAST is negative, and chest and pelvic radiographs are normal. CT shows a C5 fracture-dislocation. Blood pressure remains low after 2 L of crystalloid. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "High-dose IV methylprednisolone"
+      },
+      {
+        "key": "B",
+        "text": "IV furosemide"
+      },
+      {
+        "key": "C",
+        "text": "Norepinephrine infusion"
+      },
+      {
+        "key": "D",
+        "text": "IV esmolol"
+      },
+      {
+        "key": "E",
+        "text": "IV nitroglycerin"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Neurogenic shock follows cervical or high thoracic cord injury: loss of sympathetic tone causes hypotension, bradycardia and warm, dry skin. Once hemorrhage is excluded and volume restored, a vasopressor with both alpha and beta effects, such as norepinephrine, supports blood pressure and heart rate. Spinal cord perfusion is maintained with a MAP target set by local protocol.",
+    "distractorRationale": {
+      "A": "Corticosteroids are not recommended for acute spinal cord injury because harms outweigh benefits.",
+      "B": "Diuresis would worsen hypotension.",
+      "D": "A beta blocker would worsen bradycardia and hypotension.",
+      "E": "A vasodilator would worsen distributive shock."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-distributive",
+    "taskCategoryId": "pharm",
+    "topicId": "trauma-initial-assessment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "neurogenic-shock",
+      "spinal-cord",
+      "vasopressor"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute traumatic spinal cord injury",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-tamp-001",
+    "stem": "A 31-year-old man is brought to the emergency department 20 minutes after a stab wound just to the left of the sternum. He is restless. Blood pressure is 80/56 mm Hg and pulse is 128/min. His neck veins are distended, and heart sounds are faint. Breath sounds are equal and clear on both sides, and the trachea is midline. Systolic pressure falls by 15 mm Hg with inspiration. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tension pneumothorax"
+      },
+      {
+        "key": "B",
+        "text": "Massive hemothorax"
+      },
+      {
+        "key": "C",
+        "text": "Acute myocardial infarction"
+      },
+      {
+        "key": "D",
+        "text": "Hemorrhagic shock from blood loss"
+      },
+      {
+        "key": "E",
+        "text": "Cardiac tamponade"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Hypotension, distended neck veins and muffled heart sounds (Beck triad) with pulsus paradoxus after a wound in the cardiac box are cardiac tamponade. Equal breath sounds help separate it from tension pneumothorax. Pericardial ultrasound confirms it, and the definitive treatment is surgical repair, with pericardiocentesis only as a temporary measure.",
+    "distractorRationale": {
+      "A": "Tension pneumothorax causes absent breath sounds on one side and tracheal shift.",
+      "B": "Massive hemothorax causes dullness and absent breath sounds on one side, with flat neck veins.",
+      "C": "Myocardial infarction does not explain a stab wound with muffled heart sounds.",
+      "D": "Blood loss causes flat, not distended, neck veins."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-cardiac-tamponade",
+    "taskCategoryId": "dx",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "tamponade",
+      "beck-triad"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "cardiac tamponade",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-tamp-002",
+    "stem": "A 40-year-old man is brought to the emergency department after a stab wound to the left anterior chest. Blood pressure is 86/60 mm Hg and pulse is 124/min. Neck veins are distended and breath sounds are equal. Two large-bore IVs have been placed. Which of the following is the most appropriate study to confirm the suspected diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT of the chest with IV contrast"
+      },
+      {
+        "key": "B",
+        "text": "Bedside ultrasound of the pericardium (FAST)"
+      },
+      {
+        "key": "C",
+        "text": "12-lead electrocardiogram to look for low voltage"
+      },
+      {
+        "key": "D",
+        "text": "Portable chest radiograph"
+      },
+      {
+        "key": "E",
+        "text": "Cardiac MRI"
+      }
+    ],
+    "answer": "B",
+    "explanation": "The pericardial view of the FAST exam quickly shows blood around the heart in the trauma bay and is highly accurate in penetrating chest trauma. A positive study in an unstable patient means immediate operative repair by sternotomy or thoracotomy.",
+    "distractorRationale": {
+      "A": "An unstable patient should not be taken to the CT scanner.",
+      "C": "Low voltage or electrical alternans may appear but are not reliable.",
+      "D": "The heart shadow is often normal in acute tamponade because little fluid is needed.",
+      "E": "MRI is slow and unsuitable for an unstable trauma patient."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-cardiac-tamponade",
+    "taskCategoryId": "dx-studies",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "tamponade",
+      "fast"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "cardiac tamponade",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pleur-001",
+    "stem": "A 45-year-old man is brought to the emergency department after a gunshot wound to the right chest. Blood pressure is 88/54 mm Hg and pulse is 126/min. Breath sounds are absent on the right, with dullness to percussion. A right chest tube is placed and immediately drains 1600 mL of blood. Blood products are being given. Which of the following is the most appropriate next step in management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A second chest tube on the right side"
+      },
+      {
+        "key": "B",
+        "text": "Observation of chest tube output for 24 hours"
+      },
+      {
+        "key": "C",
+        "text": "CT of the chest with IV contrast"
+      },
+      {
+        "key": "D",
+        "text": "Operative thoracotomy"
+      },
+      {
+        "key": "E",
+        "text": "Clamping the chest tube to tamponade the bleeding"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Massive hemothorax is about 1500 mL of blood on chest tube placement, or ongoing drainage of more than about 200 mL/h for 2 to 4 hours. Either, especially with instability, calls for operative thoracotomy to control the bleeding, usually from intercostal, internal mammary or lung vessels.",
+    "distractorRationale": {
+      "A": "A second tube does not stop the bleeding source.",
+      "B": "Waiting is unsafe with this volume of blood loss.",
+      "C": "An unstable patient with massive hemothorax needs the operating room, not the scanner.",
+      "E": "Clamping hides ongoing bleeding and can cause tension physiology."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-pleural",
+    "taskCategoryId": "clin-int",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hemothorax",
+      "thoracotomy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "initial evaluation and management of penetrating thoracic trauma in adults",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pleur-002",
+    "stem": "A 26-year-old man develops worsening shortness of breath and hypotension after a blow to the right chest during a football game. Blood pressure is 80/50 mm Hg and pulse is 130/min. Breath sounds are absent on the right, and his neck veins are distended. Which of the following best explains his hypotension?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Low oxygen levels in the blood that directly weaken the heart muscle itself"
+      },
+      {
+        "key": "B",
+        "text": "Loss of a large volume of blood into the pleural space"
+      },
+      {
+        "key": "C",
+        "text": "A vagal reflex triggered by collapse of the lung"
+      },
+      {
+        "key": "D",
+        "text": "Raised pressure in the chest that reduces venous return to the heart"
+      },
+      {
+        "key": "E",
+        "text": "Loss of sympathetic tone from a spinal cord injury"
+      }
+    ],
+    "answer": "D",
+    "explanation": "In tension pneumothorax, air enters the pleural space with each breath but cannot leave, so intrathoracic pressure rises. This compresses and kinks the venae cavae and shifts the mediastinum, reducing venous return and cardiac output: obstructive shock. Decompression restores venous return at once.",
+    "distractorRationale": {
+      "A": "Hypoxia contributes but is not the main cause of the shock.",
+      "B": "That describes hemothorax, which causes flat neck veins.",
+      "C": "A vagal reflex does not explain distended neck veins and absent breath sounds.",
+      "E": "That describes neurogenic shock, with bradycardia and warm skin."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-pleural",
+    "taskCategoryId": "sci",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "tension-pneumothorax",
+      "pathophysiology"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "tension pneumothorax",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-pleur-003",
+    "stem": "A 52-year-old woman is brought to the emergency department on a backboard after a car crash. She has left chest wall tenderness. Blood pressure is 128/80 mm Hg, pulse is 104/min and SpO2 is 94% on 2 L of oxygen. A supine portable chest radiograph shows an unusually deep, lucent left costophrenic angle, a sharply outlined left heart border and two left rib fractures. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Left pneumothorax"
+      },
+      {
+        "key": "B",
+        "text": "Left hemothorax"
+      },
+      {
+        "key": "C",
+        "text": "Left pulmonary contusion"
+      },
+      {
+        "key": "D",
+        "text": "Left diaphragmatic rupture"
+      },
+      {
+        "key": "E",
+        "text": "A normal supine radiograph"
+      }
+    ],
+    "answer": "A",
+    "explanation": "On a supine film, air in the pleural space rises to the front and bottom of the chest, producing a deep, lucent costophrenic angle (deep sulcus sign) rather than the usual apical line. Supine films miss many pneumothoraces; eFAST and CT are more sensitive. Most traumatic pneumothoraces are treated with a chest tube.",
+    "distractorRationale": {
+      "B": "Blood layers behind the lung on a supine film and causes a hazy hemithorax.",
+      "C": "Contusion causes patchy opacity of the lung, not a lucent deep sulcus.",
+      "D": "Diaphragmatic rupture shows bowel or a tube in the chest or an elevated hemidiaphragm.",
+      "E": "A deep, lucent costophrenic angle is abnormal."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-pleural",
+    "taskCategoryId": "dx",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pneumothorax",
+      "radiograph"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "imaging of pneumothorax",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-rib-001",
+    "stem": "A 78-year-old woman is admitted after a fall at home with fractures of the left fourth through seventh ribs. She has COPD. Temperature is 37.0°C (98.6°F), blood pressure is 142/84 mm Hg, pulse is 92/min, respirations are 22/min and SpO2 is 93% on 2 L of oxygen. She splints when she breathes. Which of the following is the most appropriate measure to prevent pneumonia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Binding the chest tightly with an elastic wrap"
+      },
+      {
+        "key": "B",
+        "text": "Strict bed rest until the pain has resolved"
+      },
+      {
+        "key": "C",
+        "text": "Prophylactic antibiotics for the first 7 days"
+      },
+      {
+        "key": "D",
+        "text": "Avoiding coughing so the fractures can heal"
+      },
+      {
+        "key": "E",
+        "text": "Good pain control with hourly incentive spirometry while awake"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Older patients with multiple rib fractures have high rates of pneumonia and death because pain limits breathing and coughing. Multimodal analgesia, including regional techniques such as epidural or nerve blocks when needed, plus incentive spirometry, coughing and early mobilization, lowers these complications.",
+    "distractorRationale": {
+      "A": "Tight binding limits chest expansion and promotes atelectasis.",
+      "B": "Immobility increases atelectasis, pneumonia and clots.",
+      "C": "Antibiotics do not prevent pneumonia here and promote resistance.",
+      "D": "Coughing and deep breathing clear secretions and should be encouraged."
+    },
+    "contentCategoryId": "msk",
+    "blueprintTopicId": "msk-chest-rib-fractures",
+    "taskCategoryId": "health-maint",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "rib-fractures",
+      "pneumonia-prevention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "initial evaluation and management of rib fractures",
+      "guidelineRefs": [
+        "EAST guideline on pain management in blunt thoracic trauma 2016"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-rib-002",
+    "stem": "A 55-year-old man is brought to the emergency department after his chest struck the steering wheel in a car crash. Respirations are 30/min and SpO2 is 89% on a nonrebreather mask. Blood pressure is 132/84 mm Hg and pulse is 110/min. Chest radiograph shows fractures of the right third through sixth ribs, each broken in two places. Which of the following examination findings is most characteristic of this injury pattern?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Crepitus under the skin of the neck and upper chest on the right"
+      },
+      {
+        "key": "B",
+        "text": "Bruising in the shape of the seat belt across the chest"
+      },
+      {
+        "key": "C",
+        "text": "A segment of chest wall that moves inward when he breathes in"
+      },
+      {
+        "key": "D",
+        "text": "Absent breath sounds with dullness on the right"
+      },
+      {
+        "key": "E",
+        "text": "Distended neck veins with muffled heart sounds"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Flail chest occurs when two or more adjacent ribs are broken in two or more places, creating a segment that moves paradoxically, inward on inspiration and outward on expiration. The hypoxia comes mainly from the pulmonary contusion beneath it. Treatment is analgesia, oxygen, ventilatory support when needed and, in selected patients, rib fixation.",
+    "distractorRationale": {
+      "A": "Subcutaneous emphysema suggests a pneumothorax or airway injury.",
+      "B": "A seat-belt mark shows the mechanism, not a flail segment.",
+      "D": "This suggests a hemothorax.",
+      "E": "This suggests cardiac tamponade."
+    },
+    "contentCategoryId": "msk",
+    "blueprintTopicId": "msk-chest-rib-fractures",
+    "taskCategoryId": "hp",
+    "topicId": "chest-abdominal-trauma",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "flail-chest",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "flail chest",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-tbi-001",
+    "stem": "A 19-year-old man is brought to the emergency department after being hit in the left temple by a baseball. He lost consciousness for about a minute, then was talking normally for an hour. Now he has a worsening headache, has vomited twice and is drowsy. Blood pressure is 164/90 mm Hg and pulse is 58/min. GCS is 11, and the left pupil is larger than the right. Noncontrast CT shows a biconvex hyperdense collection over the left temporal lobe that does not cross suture lines. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Subdural hematoma"
+      },
+      {
+        "key": "B",
+        "text": "Epidural hematoma"
+      },
+      {
+        "key": "C",
+        "text": "Traumatic subarachnoid hemorrhage"
+      },
+      {
+        "key": "D",
+        "text": "Diffuse axonal injury"
+      },
+      {
+        "key": "E",
+        "text": "Concussion"
+      }
+    ],
+    "answer": "B",
+    "explanation": "An epidural hematoma usually comes from a tear of the middle meningeal artery beneath a temporal bone fracture. It is lens-shaped because it is limited by the dura's attachment at the sutures. A lucid interval followed by decline and a dilated pupil on the same side calls for emergency craniotomy.",
+    "distractorRationale": {
+      "A": "Subdural hematomas are crescent-shaped and cross suture lines.",
+      "C": "Subarachnoid blood fills the sulci and cisterns rather than forming a lens shape.",
+      "D": "Diffuse axonal injury causes immediate coma with small hemorrhages, not a lucid interval.",
+      "E": "Concussion has a normal CT and does not cause a dilating pupil."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-traumatic-brain-injury",
+    "taskCategoryId": "dx",
+    "topicId": "trauma-initial-assessment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "tbi",
+      "epidural-hematoma"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "intracranial epidural hematoma in adults",
+      "guidelineRefs": [
+        "Brain Trauma Foundation guidelines for severe traumatic brain injury, 4th edition 2016",
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-tbi-002",
+    "stem": "A 35-year-old woman is intubated in the emergency department after a fall from a ladder. CT shows a large right subdural hematoma with midline shift, and the neurosurgeon is on the way. While waiting, her right pupil becomes dilated and unreactive. Blood pressure is 138/82 mm Hg, pulse is 74/min and SpO2 is 99%. Serum sodium is 140 mEq/L. Which of the following is the most appropriate pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV dexamethasone"
+      },
+      {
+        "key": "B",
+        "text": "Oral nimodipine"
+      },
+      {
+        "key": "C",
+        "text": "IV labetalol"
+      },
+      {
+        "key": "D",
+        "text": "IV levetiracetam"
+      },
+      {
+        "key": "E",
+        "text": "IV mannitol"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A newly dilated, fixed pupil signals herniation. As a bridge to surgery, hyperosmolar therapy with mannitol or hypertonic saline lowers intracranial pressure; the head is raised to 30 degrees, and brief hyperventilation can be used. Hypotension must be avoided, so mannitol is used with care in patients who are hypovolemic.",
+    "distractorRationale": {
+      "A": "Corticosteroids increase mortality in traumatic brain injury.",
+      "B": "Nimodipine prevents vasospasm in aneurysmal subarachnoid hemorrhage.",
+      "C": "Lowering blood pressure would reduce cerebral perfusion.",
+      "D": "Seizure prophylaxis does not treat herniation."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-traumatic-brain-injury",
+    "taskCategoryId": "pharm",
+    "topicId": "trauma-initial-assessment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "tbi",
+      "herniation",
+      "osmotherapy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute moderate and severe traumatic brain injury",
+      "guidelineRefs": [
+        "Brain Trauma Foundation guidelines for severe traumatic brain injury, 4th edition 2016",
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-tbi-003",
+    "stem": "A 4-year-old girl is brought to the emergency department after falling about 2 feet from a couch onto a carpeted floor 1 hour ago. She cried at once and did not lose consciousness. She has not vomited and is playing normally. Vital signs are normal for age. GCS is 15. She has a small bruise on her forehead, no scalp hematoma, and no signs of a skull fracture. Neurologic examination is normal. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Noncontrast CT of the head before she goes home"
+      },
+      {
+        "key": "B",
+        "text": "Observation and discharge with head injury advice, without CT"
+      },
+      {
+        "key": "C",
+        "text": "Plain radiographs of the skull in two views"
+      },
+      {
+        "key": "D",
+        "text": "MRI of the brain under sedation in the morning"
+      },
+      {
+        "key": "E",
+        "text": "CT of the head with and without IV contrast"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Validated pediatric head injury rules such as PECARN identify children at very low risk of significant brain injury. For a child 2 years or older with normal mental status, no loss of consciousness, no vomiting, a minor mechanism, no severe headache and no signs of basilar skull fracture, CT is not recommended. Parents get clear instructions on when to return.",
+    "distractorRationale": {
+      "A": "She meets low-risk criteria, so CT adds radiation without benefit.",
+      "C": "Skull films do not show brain injury and are not recommended.",
+      "D": "Sedated MRI is not needed for a minor head injury with a normal exam.",
+      "E": "Contrast is not used for trauma imaging of the head."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-traumatic-brain-injury",
+    "taskCategoryId": "dx-studies",
+    "topicId": "trauma-initial-assessment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "tbi",
+      "pecarn",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "minor head trauma in infants and children evaluation",
+      "guidelineRefs": [
+        "PECARN pediatric head injury prediction rules 2009"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-spine-001",
+    "stem": "A 74-year-old man is brought to the emergency department after falling forward down stairs and striking his chin. He has neck pain and cannot grip with either hand. Blood pressure is 142/86 mm Hg and pulse is 80/min. Strength is 2/5 in both hands and arms and 4/5 in both legs. He has burning pain in both arms. Rectal tone is preserved. CT shows severe cervical spondylosis without a fracture. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Central cord syndrome"
+      },
+      {
+        "key": "B",
+        "text": "Anterior cord syndrome"
+      },
+      {
+        "key": "C",
+        "text": "Brown-Séquard syndrome"
+      },
+      {
+        "key": "D",
+        "text": "Complete cord transection"
+      },
+      {
+        "key": "E",
+        "text": "Bilateral carpal tunnel syndrome"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Central cord syndrome typically follows a hyperextension injury in an older patient with cervical spondylosis. The arms are weaker than the legs because the central cord fibers serving the arms are injured most. Many patients recover some function. Management includes immobilization, perfusion support and spine surgery consultation.",
+    "distractorRationale": {
+      "B": "Anterior cord syndrome causes paralysis and loss of pain below the level, with intact position sense.",
+      "C": "Brown-Séquard causes weakness on one side and loss of pain on the other.",
+      "D": "Complete injury abolishes all motor and sensory function below the level.",
+      "E": "Carpal tunnel syndrome does not cause arm weakness after a fall."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-spinal-cord-injuries",
+    "taskCategoryId": "dx",
+    "topicId": "trauma-initial-assessment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "spinal-cord",
+      "central-cord"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute traumatic spinal cord injury",
+      "guidelineRefs": [
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-spine-002",
+    "stem": "A 30-year-old woman is brought to the emergency department in a cervical collar after a low-speed rear-end car crash. She is alert and sober, with a GCS of 15. Vital signs are normal. She has no other injuries and a normal neurologic examination. Which of the following findings would mean she needs cervical spine imaging rather than clinical clearance?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tenderness of both trapezius muscles when they are pressed firmly"
+      },
+      {
+        "key": "B",
+        "text": "A small abrasion on her forehead from the visor"
+      },
+      {
+        "key": "C",
+        "text": "Her age of 30 years"
+      },
+      {
+        "key": "D",
+        "text": "Tenderness when pressing on the midline of the back of the neck"
+      },
+      {
+        "key": "E",
+        "text": "The low-speed rear-end mechanism of the crash"
+      }
+    ],
+    "answer": "D",
+    "explanation": "The NEXUS criteria allow clinical clearance of the cervical spine without imaging when there is no midline tenderness, no focal neurologic deficit, normal alertness, no intoxication and no painful distracting injury. Midline posterior tenderness requires imaging, usually CT.",
+    "distractorRationale": {
+      "A": "Muscle tenderness beside the spine is not a high-risk finding.",
+      "B": "A minor abrasion is not a distracting injury.",
+      "C": "Age 65 or older is a high-risk factor; 30 is not.",
+      "E": "A simple rear-end collision is a low-risk feature in the Canadian C-spine rule."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-spinal-cord-injuries",
+    "taskCategoryId": "hp",
+    "topicId": "trauma-initial-assessment",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "c-spine",
+      "nexus",
+      "exam"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation and acute management of cervical spinal column injuries in adults",
+      "guidelineRefs": [
+        "NEXUS low-risk criteria 2000",
+        "Canadian C-spine rule 2001"
+      ]
+    }
+  },
+  {
+    "id": "w3-burn-001",
+    "stem": "A 36-year-old man who weighs 80 kg is brought to the emergency department 1 hour after a house fire. He has partial- and full-thickness burns covering 40% of his body surface area, plus superficial redness without blisters over another 10%. His airway is secure. The team uses the Parkland formula with lactated Ringer solution. Which of the following volumes should he receive during the first 8 hours after the burn?",
+    "options": [
+      {
+        "key": "A",
+        "text": "8,000 mL"
+      },
+      {
+        "key": "B",
+        "text": "9,600 mL"
+      },
+      {
+        "key": "C",
+        "text": "6,400 mL"
+      },
+      {
+        "key": "D",
+        "text": "12,800 mL"
+      },
+      {
+        "key": "E",
+        "text": "16,000 mL"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Parkland: 4 mL × 80 kg × 40% = 12,800 mL over 24 hours, with half (6,400 mL) in the first 8 hours from the time of the burn and the rest over the next 16 hours. Superficial (first-degree) burns are not counted. The formula is only a starting point; the rate is then adjusted to a urine output of about 0.5 mL/kg/h.",
+    "distractorRationale": {
+      "A": "This incorrectly counts the superficial burns, which are left out of the calculation.",
+      "B": "This is three quarters of the 24-hour total; half is given in the first 8 hours.",
+      "D": "This is the full 24-hour volume, not the first 8 hours.",
+      "E": "This is a 24-hour volume that also counts the superficial burns."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-burns",
+    "taskCategoryId": "pharm",
+    "topicId": "burns",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "burns",
+      "parkland",
+      "fluids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "emergency care of moderate and severe thermal burns in adults",
+      "guidelineRefs": [
+        "American Burn Association guidelines for burn shock resuscitation 2023",
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-burn-002",
+    "stem": "A 42-year-old woman is brought to the emergency department after being trapped in a burning apartment for 10 minutes. She has burns on her face and both arms. Blood pressure is 134/82 mm Hg, pulse is 112/min, respirations are 24/min and SpO2 is 98% on a nonrebreather mask. Which of the following findings most strongly indicates the need for early intubation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Superficial redness of both forearms"
+      },
+      {
+        "key": "B",
+        "text": "Blisters on the back of the right hand"
+      },
+      {
+        "key": "C",
+        "text": "A hoarse voice with soot in the mouth and nose"
+      },
+      {
+        "key": "D",
+        "text": "An oxygen saturation of 98% by pulse oximetry"
+      },
+      {
+        "key": "E",
+        "text": "Pain in both arms rated 8 out of 10"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Hoarseness, stridor, soot in the mouth or nose, carbonaceous sputum, singed nasal hair and facial burns after an enclosed-space fire indicate inhalation injury. Airway swelling worsens over hours, especially with fluid resuscitation, so early intubation by an experienced operator is safer than waiting.",
+    "distractorRationale": {
+      "A": "Superficial burns of the arms do not threaten the airway.",
+      "B": "Hand blisters are a partial-thickness burn, not an airway sign.",
+      "D": "A normal reading is unreliable, as oximetry cannot detect carbon monoxide.",
+      "E": "Pain shows the burns are not full thickness but says nothing about the airway."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-burns",
+    "taskCategoryId": "hp",
+    "topicId": "burns",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "burns",
+      "inhalation-injury",
+      "airway"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "inhalation injury from heat smoke or chemical irritants",
+      "guidelineRefs": [
+        "American Burn Association guidelines for burn shock resuscitation 2023",
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-burn-003",
+    "stem": "A 2-year-old boy weighing 12 kg is admitted with scald burns covering 20% of his body surface area. Lactated Ringer solution is started by a burn formula, and the team also orders a maintenance infusion that contains dextrose. Temperature is 37.4°C (99.3°F) and pulse is 148/min. Which of the following best explains the need for the dextrose infusion?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Small glycogen stores put young children at risk of hypoglycemia"
+      },
+      {
+        "key": "B",
+        "text": "Lactated Ringer solution contains too little sodium for young children"
+      },
+      {
+        "key": "C",
+        "text": "Dextrose reduces capillary leak from the burned skin"
+      },
+      {
+        "key": "D",
+        "text": "Dextrose prevents bacterial infection of the burn wound"
+      },
+      {
+        "key": "E",
+        "text": "Children cannot metabolize the lactate in Ringer solution"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Young children have limited glycogen stores and high metabolic needs, so they can become hypoglycemic during burn resuscitation with dextrose-free fluid. Maintenance fluid containing dextrose is added to the burn formula, and glucose is monitored. Their urine output target is higher, about 1 mL/kg/h.",
+    "distractorRationale": {
+      "B": "Lactated Ringer solution has an appropriate sodium content.",
+      "C": "Dextrose does not reduce capillary leak.",
+      "D": "Glucose does not prevent wound infection.",
+      "E": "Children metabolize lactate normally."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-burns",
+    "taskCategoryId": "sci",
+    "topicId": "burns",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "burns",
+      "pediatric",
+      "fluids"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "treatment of burns in children",
+      "guidelineRefs": [
+        "American Burn Association guidelines for burn shock resuscitation 2023",
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-burn-004",
+    "stem": "A 50-year-old man is pulled from a burning warehouse after being trapped in a smoke-filled room. He is confused. Blood pressure is 88/52 mm Hg, pulse is 124/min and SpO2 is 99% on 100% oxygen by nonrebreather mask. Carboxyhemoglobin is 18%. Arterial blood gas shows severe metabolic acidosis with a lactate of 12 mmol/L. Which of the following is the most appropriate additional pharmacotherapy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Methylene blue"
+      },
+      {
+        "key": "B",
+        "text": "Naloxone"
+      },
+      {
+        "key": "C",
+        "text": "Flumazenil"
+      },
+      {
+        "key": "D",
+        "text": "Hydroxocobalamin"
+      },
+      {
+        "key": "E",
+        "text": "N-acetylcysteine"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Burning plastics and synthetic materials release hydrogen cyanide. Smoke inhalation with altered mental status, hypotension and a lactate above about 8 to 10 mmol/L suggests cyanide toxicity, treated with IV hydroxocobalamin, which binds cyanide to form cyanocobalamin. Carbon monoxide is treated with 100% oxygen, and hyperbaric oxygen in selected cases.",
+    "distractorRationale": {
+      "A": "Methylene blue treats methemoglobinemia.",
+      "B": "Naloxone reverses opioids; nothing suggests opioid toxicity.",
+      "C": "Flumazenil reverses benzodiazepines and can cause seizures.",
+      "E": "N-acetylcysteine treats acetaminophen toxicity."
+    },
+    "contentCategoryId": "derm",
+    "blueprintTopicId": "derm-burns",
+    "taskCategoryId": "pharm",
+    "topicId": "burns",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "burns",
+      "cyanide",
+      "smoke-inhalation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "smoke inhalation cyanide poisoning",
+      "guidelineRefs": [
+        "American Burn Association guidelines for burn shock resuscitation 2023",
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-rhabdo-001",
+    "stem": "A 34-year-old electrician is admitted after contact with a high-voltage line. He has small entry and exit wounds on his right hand and left foot, and his right forearm is swollen. Blood pressure is 128/76 mm Hg and pulse is 104/min. His urine is dark brown. Creatine kinase is 52,000 U/L, potassium is 5.4 mEq/L and creatinine is 1.3 mg/dL. Urinalysis is positive for blood but shows no red cells. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fluid restriction to limit further swelling of the injured forearm"
+      },
+      {
+        "key": "B",
+        "text": "IV furosemide alone to flush the kidneys"
+      },
+      {
+        "key": "C",
+        "text": "Hemodialysis started immediately"
+      },
+      {
+        "key": "D",
+        "text": "Oral fluids and discharge with a recheck in 1 week"
+      },
+      {
+        "key": "E",
+        "text": "Aggressive IV isotonic fluid to keep urine output high"
+      }
+    ],
+    "answer": "E",
+    "explanation": "High-voltage injury damages deep muscle far beyond the small skin wounds, causing rhabdomyolysis. Myoglobin injures the kidneys, so patients get aggressive IV isotonic fluid titrated to a high urine output, with close monitoring of potassium and calcium. The swollen forearm also needs checks for compartment syndrome.",
+    "distractorRationale": {
+      "A": "Restricting fluid would worsen kidney injury from myoglobin.",
+      "B": "Diuretics without volume replacement worsen hypovolemia.",
+      "C": "Dialysis is for refractory hyperkalemia, acidosis or fluid overload, not first-line.",
+      "D": "Severe rhabdomyolysis needs admission, monitoring and IV fluid."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-rhabdomyolysis",
+    "taskCategoryId": "clin-int",
+    "topicId": "burns",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "rhabdomyolysis",
+      "electrical-injury"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "rhabdomyolysis prevention and treatment of acute kidney injury",
+      "guidelineRefs": [
+        "American Burn Association guidelines for burn shock resuscitation 2023",
+        "ATLS 10th edition"
+      ],
+      "highRisk": true
+    }
+  },
+  {
+    "id": "w3-trauma-prof-001",
+    "stem": "A 2-year-old girl is brought to the emergency department by her mother's boyfriend with burns on both feet. He says she stepped into a hot bath by herself. Examination shows symmetric scalds of both feet and ankles with sharp, straight upper borders like socks and no splash marks. Vital signs are normal for age. Which of the following is the most appropriate action by the PA?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask the boyfriend to explain before deciding whether to report"
+      },
+      {
+        "key": "B",
+        "text": "Report the suspicion of abuse to child protective services"
+      },
+      {
+        "key": "C",
+        "text": "Wait until abuse has been proven before making a report"
+      },
+      {
+        "key": "D",
+        "text": "Discharge her home with follow-up in the burn clinic"
+      },
+      {
+        "key": "E",
+        "text": "Ask the mother for permission to make a report"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Symmetric immersion scalds with sharp 'stocking' borders and no splash marks, in a toddler with an inconsistent story, strongly suggest inflicted injury. Clinicians are mandated reporters: reasonable suspicion must be reported to child protective services. The child is treated, kept safe and evaluated for other injuries.",
+    "distractorRationale": {
+      "A": "Confronting the caregiver can endanger the child and is not required before reporting.",
+      "C": "Reporting is required for reasonable suspicion, not proof.",
+      "D": "Sending her home without a report may return her to danger.",
+      "E": "Mandated reporting does not need a parent's permission."
+    },
+    "contentCategoryId": "prof",
+    "blueprintTopicId": "prof-legal-medical-ethics",
+    "topicId": "burns",
+    "week": 3,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": false,
+    "tags": [
+      "professional-practice",
+      "child-abuse",
+      "pediatric"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "physical child abuse recognition"
+    }
+  }
+]

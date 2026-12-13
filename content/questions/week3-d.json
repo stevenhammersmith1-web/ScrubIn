@@ -80,7 +80,7 @@
       }
     ],
     "answer": "D",
-    "explanation": "Elective repair is advised for asymptomatic infrarenal aneurysms of 5.5 cm or more in men (5.0 cm in women), or with rapid growth of more than about 1 cm a year. He has met both thresholds. Endovascular or open repair is chosen by anatomy, fitness and patient preference after cardiac risk assessment.",
+    "explanation": "Elective repair is advised for asymptomatic infrarenal aneurysms of 5.5 cm or more in men (5.0 cm in women), or with rapid growth of 0.5 cm or more in 6 months (about 1 cm a year). He has met both thresholds. Endovascular or open repair is chosen by anatomy, fitness and patient preference after cardiac risk assessment.",
     "distractorRationale": {
       "A": "Aneurysms 5.5 cm or larger in men have a high enough rupture risk to justify repair.",
       "B": "A 3-year interval is for aneurysms of 3.0 to 3.9 cm.",
@@ -191,7 +191,7 @@
       }
     ],
     "answer": "A",
-    "explanation": "This is a Stanford type B dissection without complications, treated medically. An IV beta blocker such as esmolol or labetalol is given first to lower the heart rate to about 60/min and reduce the force of ejection. A vasodilator is added if the systolic pressure stays above about 120 mm Hg. Complications such as malperfusion or rupture call for endovascular repair.",
+    "explanation": "This is a Stanford type B dissection without complications, treated medically. An IV beta blocker such as esmolol or labetalol is given first to lower the heart rate to 60 to 80/min and reduce the force of ejection. A vasodilator is added if the systolic pressure stays above about 120 mm Hg. Complications such as malperfusion or rupture call for endovascular repair.",
     "distractorRationale": {
       "B": "A vasodilator alone causes reflex tachycardia, which increases stress on the aortic wall.",
       "C": "Thrombolysis can cause fatal bleeding in aortic dissection.",

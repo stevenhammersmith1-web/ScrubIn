@@ -18,7 +18,7 @@
       ],
       "expectedElements": [
         "Prepares the team before arrival: roles, blood in the room, massive transfusion protocol ready",
-        "Follows ABCDE in order and treats each problem before moving on",
+        "Follows xABCDE in order, controlling catastrophic bleeding first, and treats each problem before moving on",
         "Keeps cervical spine precautions",
         "Gives high-flow oxygen and recognizes a left chest problem (hemothorax more likely than tension, given flat neck veins, dullness and a midline trachea)",
         "Places two large-bore IVs (or intraosseous access) and sends type and crossmatch, CBC, coagulation tests, lactate and base deficit",

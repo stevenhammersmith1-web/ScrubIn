@@ -1008,7 +1008,7 @@
       }
     ],
     "answer": "C",
-    "explanation": "Parkland: 4 mL × 80 kg × 40% = 12,800 mL over 24 hours, with half (6,400 mL) in the first 8 hours from the time of the burn and the rest over the next 16 hours. Superficial (first-degree) burns are not counted. The formula is only a starting point; the rate is then adjusted to a urine output of about 0.5 mL/kg/h.",
+    "explanation": "Parkland: 4 mL × 80 kg × 40% = 12,800 mL over 24 hours, with half (6,400 mL) in the first 8 hours from the time of the burn and the rest over the next 16 hours. Superficial (first-degree) burns are not counted. The formula is only a starting point; the rate is then adjusted to a urine output of about 0.5 mL/kg/h. Current American Burn Association guidance starts adults at 2 mL/kg/%TBSA, half the Parkland volume, so know which formula your burn center uses.",
     "distractorRationale": {
       "A": "This incorrectly counts the superficial burns, which are left out of the calculation.",
       "B": "This is three quarters of the 24-hour total; half is given in the first 8 hours.",

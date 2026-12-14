@@ -26,11 +26,12 @@
   ],
   "workup": [
     "Check the surgical consent and site marking are present before the patient enters the room",
-    "Confirm allergies, antibiotic prophylaxis and VTE prophylaxis during the time-out",
-    "Know the sponge, sharps and instrument counts happen before incision, before closure and at skin closure"
+    "Allergies are reviewed at sign-in, before induction; antibiotic prophylaxis given within 60 minutes before incision is confirmed at the time-out. Many hospitals add VTE prophylaxis and a repeat allergy check as local time-out items",
+    "Know when sponge, sharps and instrument counts happen: before the procedure starts, whenever items are added, before closing a cavity within a cavity, when wound closure begins, at skin closure, and when the scrub person or circulator is relieved"
   ],
   "management": [
-    "Surgical skin prep: chlorhexidine-alcohol is generally preferred unless contraindicated; allow it to dry fully before draping because it is flammable",
+    "Surgical skin prep: use an alcohol-based antiseptic unless contraindicated. WHO favors chlorhexidine-alcohol, and povidone-iodine (iodophor) in alcohol is an accepted alternative. Allow it to dry fully before draping because it is flammable",
+    "Keep alcohol-based preps off mucosa and eyes, and don't use them on neonates; keep chlorhexidine away from the meninges, brain, eye and middle ear",
     "Hair removal, when needed, uses clippers rather than razors",
     "Handle sharps with instruments, use a neutral zone to pass them, and never recap needles by hand",
     "Report needlestick or splash exposures immediately for occupational health follow-up"
@@ -58,8 +59,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "surgical hand antisepsis and sterile technique",
-    "guidelineRefs": ["Joint Commission Universal Protocol", "WHO Surgical Safety Checklist", "AORN Guidelines for Perioperative Practice"],
+    "guidelineRefs": ["Joint Commission Universal Protocol", "WHO Surgical Safety Checklist (2009)", "WHO Guidelines for Safe Surgery (2009)", "WHO SSI prevention recommendations (2016)", "CDC SSI prevention guideline (2017)", "AORN Guidelines for Perioperative Practice"],
     "highRisk": true,
-    "notes": "Check the gown sterility boundaries and the skin prep statement against the reviewer's institutional policy."
+    "notes": "Check the gown sterility boundaries and the skin prep statement against the reviewer's institutional policy. 2026-12-14: per OpenEvidence review, allergies moved to sign-in (WHO checklist), count times completed, skin prep wording softened to alcohol-based with chlorhexidine favored and iodophor-alcohol accepted, prep contraindications added."
   }
 }

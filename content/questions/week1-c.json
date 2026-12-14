@@ -468,7 +468,7 @@
   },
   {
     "id": "w1-or-005",
-    "stem": "A 14-year-old boy is brought to the operating room for laparoscopic appendectomy. As anesthesia is about to begin, the physician assistant student, who has been standing for 3 hours without eating, feels lightheaded, warm and nauseated while scrubbed at the table. Which of the following is the most appropriate action?",
+    "stem": "Forty-five minutes into a laparoscopic appendectomy on a 14-year-old boy, the physician assistant student, who has been on their feet since early morning without eating, feels lightheaded, warm and nauseated while scrubbed at the table. Which of the following is the most appropriate action?",
     "options": [
       {
         "key": "A",
@@ -492,7 +492,7 @@
       }
     ],
     "answer": "E",
-    "explanation": "Students who feel faint should say so and step back from the field to sit down; the team would much rather replace a student than catch one. Eating beforehand, staying hydrated and shifting weight between the legs help prevent fainting.",
+    "explanation": "Students who feel faint should say so and step back from the field to sit down; the team would much rather replace a student than catch one. Sitting or lying down at the first warning signs prevents the faint and the injury that comes with it, and tensing the leg, arm and abdominal muscles or crossing the legs can help hold it off. Eating beforehand, staying hydrated and shifting weight between the legs help prevent fainting.",
     "distractorRationale": {
       "A": "Locking the knees reduces venous return and makes fainting more likely.",
       "B": "Leaning on the field contaminates it and does not prevent fainting.",
@@ -514,7 +514,12 @@
     "verification": {
       "status": "needs_review",
       "uptodateQuery": "vasovagal syncope prevention",
-      "highRisk": true
+      "highRisk": true,
+      "guidelineRefs": [
+        "WHO Surgical Safety Checklist (2009)",
+        "ACC/AHA/HRS Syncope Guideline (2017)"
+      ],
+      "notes": "2026-12-14: per OpenEvidence review, stem timing fixed (no one is scrubbed at the field at induction) and counter-pressure maneuvers added to the explanation. Key unchanged (E)."
     }
   }
 ]

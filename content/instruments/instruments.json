@@ -1104,18 +1104,22 @@
     "category": "other",
     "description": "A small ring-handled clamp with sharp, curved tips that pierce and hold drapes together.",
     "commonUses": [
-      "Securing drapes",
-      "Holding cords and tubing to the drapes"
+      "Securing drapes (perforating type)"
     ],
     "handlingTips": [
       "Once a towel clamp has pierced the drapes, the tips are no longer sterile: don't move it.",
+      "Secure cords and tubing with nonperforating clamps or drape tabs, not a perforating towel clamp, because a perforation breaches the drape barrier.",
       "Sharp tips can catch gloves and skin."
     ],
     "svg": "towel-clamp.svg",
     "quizable": true,
     "verification": {
       "status": "needs_review",
-      "uptodateQuery": "Towel clamp surgical instrument"
+      "uptodateQuery": "Towel clamp surgical instrument",
+      "guidelineRefs": [
+        "AORN Guideline for Sterile Technique"
+      ],
+      "notes": "2026-12-14: per OpenEvidence review, removed cords and tubing as a use (perforating clamps breach the drape barrier). Confirm the AORN edition year against the current Guidelines for Perioperative Practice."
     }
   },
   {

@@ -964,10 +964,10 @@
       }
     ],
     "answer": "D",
-    "explanation": "For contaminated wounds, a tetanus booster is given if 5 or more years have passed since the last dose; for clean minor wounds, if 10 or more years. Tetanus immune globulin is added only when the patient has had fewer than 3 doses or the history is unknown.",
+    "explanation": "For contaminated wounds, a tetanus booster is given if 5 or more years have passed since the last dose; for clean minor wounds, if 10 or more years. Tetanus immune globulin is added for wounds that are not clean and minor when the patient has had fewer than 3 doses or the history is unknown, and for contaminated wounds in patients with HIV infection or severe immunodeficiency regardless of immunization history.",
     "distractorRationale": {
       "A": "Her last dose was 2 years ago, less than the 5-year threshold for dirty wounds.",
-      "B": "Immune globulin is only for those with fewer than 3 doses or unknown history.",
+      "B": "Immune globulin is for fewer than 3 doses, unknown history, or severe immunodeficiency, none of which applies to her.",
       "C": "She is fully immunized, so passive immunization is not needed.",
       "E": "A booster is not due; her last dose was 2 years ago."
     },
@@ -988,8 +988,10 @@
       "status": "needs_review",
       "uptodateQuery": "tetanus prophylaxis wound management",
       "guidelineRefs": [
-        "CDC tetanus prophylaxis in wound management"
-      ]
+        "CDC tetanus prophylaxis in wound management",
+        "ACIP pertussis, tetanus and diphtheria vaccine recommendations 2018"
+      ],
+      "notes": "2026-12-14: per OpenEvidence review, explanation adds immune globulin for contaminated wounds in HIV or severe immunodeficiency. Key unchanged (D)."
     }
   },
   {

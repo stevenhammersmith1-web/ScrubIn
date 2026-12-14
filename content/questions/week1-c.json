@@ -442,7 +442,7 @@
       }
     ],
     "answer": "D",
-    "explanation": "A sudden gush of serosanguinous (salmon-colored) fluid from a laparotomy wound around days 5 to 8 is the classic sign of fascial dehiscence, even when the skin is intact. The patient needs a sterile moist dressing, an abdominal binder and evaluation for return to the operating room.",
+    "explanation": "A sudden gush of serosanguinous (salmon-colored) fluid from a laparotomy wound around days 5 to 8 is the classic sign of fascial dehiscence, even when the skin is intact. The patient needs a sterile moist dressing and an abdominal binder, and return to the operating room for re-laparotomy with fascial re-closure is the treatment of choice.",
     "distractorRationale": {
       "A": "A seroma is a collection above the fascia and rarely produces this sudden drainage after coughing.",
       "B": "Fistula drainage is bilious or feculent, not serosanguinous fluid after a cough.",
@@ -463,7 +463,8 @@
     ],
     "verification": {
       "status": "needs_review",
-      "uptodateQuery": "wound dehiscence after laparotomy"
+      "uptodateQuery": "wound dehiscence after laparotomy",
+      "notes": "2026-12-14: per OpenEvidence review, explanation now states re-laparotomy with fascial re-closure as the treatment of choice."
     }
   },
   {

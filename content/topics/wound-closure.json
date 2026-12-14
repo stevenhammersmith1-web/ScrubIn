@@ -17,7 +17,7 @@
     "Remove skin sutures sooner on the face and later over joints and the back to balance scarring against dehiscence.",
     "Abdominal wall from outside in: skin, subcutaneous fat (Camper and Scarpa fascia), muscle and aponeuroses, transversalis fascia, preperitoneal fat, peritoneum.",
     "Below the arcuate line, all the aponeuroses pass in front of the rectus, leaving only transversalis fascia and peritoneum behind it.",
-    "Fascia is closed with a slowly absorbable running suture using small, closely spaced bites, which lowers incisional hernia risk."
+    "Elective midline fascia is closed with a slowly absorbable running suture using small, closely spaced bites and a suture-to-wound length ratio of at least 4:1. In the STITCH trial, small bites cut 1-year incisional hernia from 21% to 13%, and the benefit held in long-term follow-up; guidelines still rate the evidence low-certainty."
   ],
   "presentation": [
     "Lacerations: note mechanism, time since injury, contamination, tetanus status and neurovascular function",
@@ -58,8 +58,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "closure of skin wounds with sutures",
-    "guidelineRefs": ["European Hernia Society guidelines on closure of abdominal wall incisions 2015"],
+    "guidelineRefs": ["European Hernia Society guidelines on closure of abdominal wall incisions 2015", "EHS/AHS updated guideline for closure of abdominal wall incisions 2022", "STITCH trial 2015"],
     "highRisk": true,
-    "notes": "Brand names of sutures are left out on purpose; the reviewer may want common OR names added. Check the suture removal timing statement and the fascial closure recommendation."
+    "notes": "Brand names of sutures are left out on purpose; the reviewer may want common OR names added. Check the suture removal timing statement and the fascial closure recommendation. 2026-12-14: per OpenEvidence review, the small-bites key point now gives the 4:1 length ratio, the STITCH result and the evidence strength."
   }
 }

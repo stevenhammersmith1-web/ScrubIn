@@ -37,7 +37,7 @@
           "name": "Suture sizes",
           "facts": [
             "Sizes run from thick to fine: 2, 1, 0, then 2-0, 3-0, 4-0 and so on down to 10-0. More zeros means finer.",
-            "Typical choices: fascia 0 or 1; subcutaneous and deep dermal 2-0 to 4-0; skin of the trunk and limbs 3-0 or 4-0; face 5-0 or 6-0; small vessels 5-0 to 7-0.",
+            "Typical choices: fascia 2-0 slowly absorbable monofilament on a small needle for small-bites midline closure, or 0 or 1 for traditional large-bite closure; subcutaneous and deep dermal 2-0 to 4-0; skin of the trunk and limbs 3-0 or 4-0; face 5-0 or 6-0; small vessels 5-0 to 7-0.",
             "Use the finest suture that is strong enough for the tissue."
           ]
         }
@@ -67,7 +67,7 @@
           "facts": [
             "Absorbable, natural, twisted, treated with chromium salts to slow breakdown.",
             "Holds for about 2 to 3 weeks.",
-            "Uses: mucosa, oral and perineal repairs."
+            "Uses: mucosa and oral repairs. For perineal lacerations, a synthetic absorbable suture such as polyglactin 910 is recommended instead, because chromic gut causes more short-term pain and more wound breakdown."
           ]
         },
         {
@@ -112,7 +112,7 @@
           "name": "Silk",
           "facts": [
             "Nonabsorbable (slowly degrades over years), natural, braided.",
-            "Handles and ties beautifully, but causes the most tissue reaction.",
+            "Handles and ties beautifully, but causes the most tissue reaction of the commonly used nonabsorbable sutures.",
             "Uses: securing drains and lines to the skin, tying off vessels."
           ]
         },
@@ -137,7 +137,7 @@
           "facts": [
             "Nonabsorbable, synthetic, monofilament.",
             "Very low tissue reaction and very smooth, so knots slip: needs several throws.",
-            "Uses: vascular anastomoses, hernia repair, running fascial closure, skin."
+            "Uses: vascular anastomoses, hernia repair, skin. Some surgeons still use it for fascia, but guidelines suggest a slowly absorbable monofilament such as polydioxanone."
           ]
         },
         {
@@ -354,7 +354,8 @@
           "name": "When sutures come out",
           "facts": [
             "Face: about 3 to 5 days.",
-            "Scalp, trunk and arms: about 7 to 10 days.",
+            "Scalp and arms: about 7 to 10 days (some references give 10 to 14 for arms).",
+            "Trunk: about 7 to 14 days, toward the longer end on the back.",
             "Legs: about 10 to 14 days.",
             "Over joints or under tension: about 14 days.",
             "Children and well-perfused areas heal faster; patients with poor healing may need longer. Follow your preceptor's instructions."
@@ -367,6 +368,6 @@
     "status": "needs_review",
     "uptodateQuery": "skin laceration repair suture selection",
     "highRisk": true,
-    "notes": "Strength-retention and absorption times are approximate, vary by suture size and product, and need checking against the manufacturer's information or UpToDate. Suture removal times also vary by source."
+    "notes": "Strength-retention and absorption times are approximate, vary by suture size and product, and need checking against the manufacturer's information or UpToDate. Suture removal times also vary by source. 2026-12-14: per OpenEvidence review, fascia size split into small-bites 2-0 vs large-bite 0/1, chromic no longer listed for perineal repair (ACOG PB 198, 2018), silk tissue reaction limited to nonabsorbables, polypropylene no longer listed for routine fascial closure (EHS/AHS 2022), trunk removal time widened to 7 to 14 days."
   }
 }

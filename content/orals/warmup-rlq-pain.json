@@ -39,13 +39,13 @@
         "CBC, BMP, urinalysis, pregnancy test",
         "CT abdomen/pelvis with IV contrast",
         "NPO, IV fluids, analgesia",
-        "IV antibiotics once the diagnosis is made",
+        "A single dose of IV antibiotic prophylaxis within 60 minutes before incision (a longer course while waiting is not needed if surgery is within 24 hours)",
         "Surgical consult / plan for laparoscopic appendectomy"
       ],
       "criticalActions": ["Starts IV antibiotics before surgery", "Plans appendectomy"],
       "dangerousActions": [],
       "followUpPimps": [
-        { "q": "What would you do differently if CT showed a 4 cm walled-off abscess?", "a": "Percutaneous drainage plus IV antibiotics, with appendectomy later if indicated." }
+        { "q": "What would you do differently if CT showed a 4 cm walled-off abscess?", "a": "At 22, early laparoscopic appendectomy is suggested where the expertise exists. Antibiotics, with percutaneous drainage of the abscess, then interval appendectomy at 6 to 12 weeks, is the alternative and still common US practice. At 35 or older, nonoperative management comes first." }
       ]
     }
   ],
@@ -56,12 +56,12 @@
     { "domain": "Complications", "maxPoints": 2 },
     { "domain": "Communication", "maxPoints": 2 }
   ],
-  "debrief": "Strong answers move from a focused history (including pregnancy) to a targeted exam, order CT in a nonpregnant adult, start antibiotics, and plan laparoscopic appendectomy. The key branch point is perforation with abscess, which changes management to drainage first.",
+  "debrief": "Strong answers move from a focused history (including pregnancy) to a targeted exam, order CT in a nonpregnant adult, start antibiotics, and plan laparoscopic appendectomy. The key branch point is perforation with abscess, where management depends on age (under 35 versus 35 or older) and laparoscopic expertise.",
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "acute appendicitis in adults diagnosis",
-    "guidelineRefs": ["WSES Jerusalem guidelines 2020"],
+    "guidelineRefs": ["WSES Jerusalem guidelines, 2025 edition (JAMA Surgery 2026)", "WSES Jerusalem guidelines 2020", "PERFECT-Antibiotics trial (JAMA Surgery 2025)"],
     "highRisk": true,
-    "notes": "Short warm-up case for day 6. Check the pregnancy-test and antibiotic timing items."
+    "notes": "Short warm-up case for day 6. Check the pregnancy-test and antibiotic timing items. 2026-12-14: per OpenEvidence review, workup expected answer 4 now reads as a single preoperative dose (PERFECT-Antibiotics); the abscess follow-up answer and debrief are age-stratified per the WSES 2025 edition. Critical actions unchanged."
   }
 }

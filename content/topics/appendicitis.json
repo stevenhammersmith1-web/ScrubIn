@@ -6,7 +6,7 @@
   "blueprintTopicIds": ["gi-appendicitis"],
   "setting": ["ED", "OR", "inpatient"],
   "pediatric": true,
-  "summary": "Appendicitis is the most common cause of emergency abdominal surgery. Obstruction of the appendiceal lumen leads to distension, bacterial overgrowth, ischemia and, if untreated, perforation. The classic story is vague periumbilical pain that moves to the right lower quadrant, followed by anorexia, nausea and low-grade fever. Diagnosis combines history, exam, labs and imaging: CT in most adults, ultrasound first in children and pregnant patients. Standard treatment for uncomplicated disease is laparoscopic appendectomy with preoperative antibiotics. Selected uncomplicated cases may be managed with antibiotics alone, with a meaningful recurrence rate. A perforated appendix with a contained abscess is often drained percutaneously and treated with antibiotics first.",
+  "summary": "Appendicitis is the most common cause of emergency abdominal surgery. Obstruction of the appendiceal lumen leads to distension, bacterial overgrowth, ischemia and, if untreated, perforation. The classic story is vague periumbilical pain that moves to the right lower quadrant, followed by anorexia, nausea and low-grade fever. Diagnosis combines history, exam, labs and imaging: CT in most adults, ultrasound first in children and pregnant patients. Standard treatment for uncomplicated disease is laparoscopic appendectomy with preoperative antibiotics. Selected uncomplicated cases may be managed with antibiotics alone, with a meaningful recurrence rate. A contained abscess after perforation is managed by age: early laparoscopic appendectomy under 35 where expertise exists; drainage and antibiotics first, then interval appendectomy, at 35 or older.",
   "keyPoints": [
     "Pain typically starts periumbilical (visceral) and migrates to the right lower quadrant (parietal) over hours.",
     "Anorexia is common; a hungry patient makes appendicitis less likely but does not exclude it.",
@@ -36,7 +36,8 @@
     "Preoperative IV antibiotics covering gram-negative and anaerobic organisms",
     "Laparoscopic appendectomy for uncomplicated appendicitis",
     "Antibiotics-only management is an option for selected uncomplicated cases after shared decision-making",
-    "Perforation with abscess: percutaneous drainage plus antibiotics, with or without later interval appendectomy"
+    "Perforation with abscess, under 35 years and in children: early laparoscopic appendectomy is suggested where laparoscopic expertise exists; antibiotics with percutaneous drainage of a drainable collection, then interval appendectomy at 6 to 12 weeks, is the alternative",
+    "Perforation with abscess, 35 years or older: antibiotics with percutaneous drainage of a drainable collection first, then interval appendectomy at 6 to 12 weeks, because up to about 14% of these patients have an appendiceal neoplasm"
   ],
   "complications": [
     "Perforation and generalized peritonitis",
@@ -56,12 +57,13 @@
   "pearls": [
     "Follow the taenia coli on the cecum to their convergence to find the appendix base.",
     "Always ask about the last menstrual period and check a pregnancy test before imaging a patient who could be pregnant.",
-    "If the appendix looks normal at surgery, look for another cause such as Meckel diverticulum, ovarian pathology or terminal ileitis."
+    "If the appendix looks normal at surgery, look for another cause such as Meckel diverticulum, ovarian pathology or terminal ileitis.",
+    "The 2025 WSES advice for early surgery under 35 is a conditional (weak) recommendation, and antibiotics with percutaneous drainage first is still common US practice for a stable patient with an abscess; follow your service's approach."
   ],
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "acute appendicitis in adults management",
-    "guidelineRefs": ["WSES Jerusalem guidelines 2020", "ACR Appropriateness Criteria: right lower quadrant pain"],
-    "notes": "Phase 0 sample topic. Check the antibiotics-only option wording and the pregnancy imaging sequence."
+    "guidelineRefs": ["WSES Jerusalem guidelines, 2025 edition (JAMA Surgery 2026)", "WSES Jerusalem guidelines 2020", "ACR Appropriateness Criteria: right lower quadrant pain"],
+    "notes": "Phase 0 sample topic. Check the antibiotics-only option wording and the pregnancy imaging sequence. 2026-12-14: per OpenEvidence review, the abscess advice (summary sentence 7 and management) is now age-stratified (under 35 versus 35 or older) per the WSES 2025 edition, with a pearl that drainage first remains common US practice; management 5 split into two items."
   }
 }

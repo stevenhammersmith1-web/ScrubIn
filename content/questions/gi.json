@@ -25,7 +25,7 @@
       }
     ],
     "answer": "B",
-    "explanation": "This is uncomplicated acute appendicitis confirmed on CT. The standard treatment is IV antibiotics before incision followed by laparoscopic appendectomy. Delay increases the risk of perforation.",
+    "explanation": "This is uncomplicated acute appendicitis confirmed on CT. The standard treatment is IV antibiotic prophylaxis before incision followed by laparoscopic appendectomy. A longer time from symptom onset to arrival is linked to perforation, but in a randomized trial, operating within 24 hours of admission rather than within 8 hours did not raise the perforation rate. Plan surgery for the next available list, and do not delay it beyond 24 hours.",
     "distractorRationale": {
       "A": "Colonoscopy has no role in acute appendicitis and the insufflation risks perforating an inflamed appendix.",
       "C": "Percutaneous drainage is for a well-formed abscess after perforation; this CT shows none.",
@@ -49,10 +49,11 @@
       "status": "needs_review",
       "uptodateQuery": "acute appendicitis in adults management",
       "guidelineRefs": [
-        "WSES Jerusalem guidelines 2020"
+        "WSES Jerusalem guidelines 2020",
+        "PERFECT trial (Lancet 2023)"
       ],
       "highRisk": true,
-      "notes": "Phase 0 sample. highRisk because it states vital signs and a leukocyte count."
+      "notes": "Phase 0 sample. highRisk because it states vital signs and a leukocyte count. 2026-12-14: per OpenEvidence review, explanation now separates delay before arrival from in-hospital delay within 24 hours (PERFECT trial). Key stays B."
     }
   },
   {

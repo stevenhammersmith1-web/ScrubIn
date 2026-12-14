@@ -768,12 +768,12 @@
       }
     ],
     "answer": "D",
-    "explanation": "A stable patient with a mature, contained appendiceal abscess is usually treated with IV antibiotics and percutaneous drainage. Interval appendectomy can be considered later. Adults in this age group should also have a later colonoscopy because an appendiceal or cecal tumor can present this way.",
+    "explanation": "A stable patient with a mature, contained appendiceal abscess is usually treated with IV antibiotics and percutaneous drainage. At 35 or older, interval appendectomy 6 to 12 weeks later is recommended because an appendiceal tumor can present this way. Older WSES guidance (2020) also suggested colonoscopy and interval contrast CT from age 40; the 2025 edition lowers the age of tumor concern to 35.",
     "distractorRationale": {
       "A": "Operating in a dense inflammatory mass raises the risk of bowel injury and a larger resection.",
       "B": "A major resection is not indicated for a contained abscess without evidence of cancer.",
       "C": "A collection this large usually needs drainage to control the infection.",
-      "E": "Colonoscopy now risks perforation; it is done weeks later in adults over about 40 to look for cancer."
+      "E": "Colonoscopy now risks perforation; any colonoscopy to look for a tumor is done weeks later, after the infection settles."
     },
     "contentCategoryId": "gi",
     "blueprintTopicId": "gi-appendicitis",
@@ -792,9 +792,11 @@
       "status": "needs_review",
       "uptodateQuery": "management of acute appendicitis in adults appendiceal abscess",
       "guidelineRefs": [
+        "WSES Jerusalem guidelines, 2025 edition (JAMA Surgery 2026)",
         "WSES Jerusalem guidelines 2020"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, explanation now recommends interval appendectomy at 35 or older and notes the 2025 age threshold of 35 (2020 used 40 for colonoscopy). Key stays D."
     }
   },
   {

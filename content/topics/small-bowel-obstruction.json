@@ -47,7 +47,7 @@
   ],
   "pimpQuestions": [
     { "q": "What is the most common cause of small bowel obstruction in adults?", "a": "Postoperative adhesions." },
-    { "q": "What is the most common cause in a patient who has never had surgery?", "a": "Hernia, with malignancy also high on the list." },
+    { "q": "What is the most common cause in a patient who has never had surgery?", "a": "Examine the groins and abdominal wall first, because an incarcerated external hernia must be excluded. Once it is, adhesions (congenital or from earlier inflammation) are still the most common cause. Malignancy accounts for roughly 1 in 10 cases, so CT is needed to look for it." },
     { "q": "What is the 3-6-9 rule?", "a": "Upper limits of normal bowel diameter: small bowel 3 cm, colon 6 cm, cecum 9 cm." },
     { "q": "Which acid-base disorder follows prolonged vomiting of gastric contents?", "a": "Hypochloremic, hypokalemic metabolic alkalosis." },
     { "q": "How do you tell small bowel from colon on a radiograph?", "a": "Small bowel folds (valvulae conniventes) cross the whole width of the lumen; colonic haustra do not." },
@@ -62,8 +62,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "management of small bowel obstruction in adults",
-    "guidelineRefs": ["WSES Bologna guidelines for adhesive small bowel obstruction 2017", "EAST guideline on small bowel obstruction 2012"],
+    "guidelineRefs": ["WSES Bologna guidelines for adhesive small bowel obstruction 2017", "EAST guideline on small bowel obstruction 2012", "WSES position paper on small bowel obstruction in the virgin abdomen 2021"],
     "highRisk": true,
-    "notes": "Check the length of a safe nonoperative trial (72 hours) and the water-soluble contrast timing (24 hours)."
+    "notes": "Check the length of a safe nonoperative trial (72 hours) and the water-soluble contrast timing (24 hours). 2026-12-14: per OpenEvidence review, the never-operated pimp answer now says to exclude an external hernia first, then adhesions remain the most common cause, with malignancy in about 1 in 10."
   }
 }

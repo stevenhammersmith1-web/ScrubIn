@@ -187,7 +187,7 @@
       }
     ],
     "answer": "E",
-    "explanation": "Without earlier surgery, adhesions are unlikely and a hernia becomes a leading cause. Femoral hernias are more common in older women, are small and are easily missed. The bulge lies below the inguinal ligament and lateral to the pubic tubercle.",
+    "explanation": "Without earlier surgery, an incarcerated groin hernia must be excluded on examination. Femoral hernias are more common in older women, are small and are easily missed. If no hernia is found, adhesions are still the most common cause, and CT looks for malignancy and other causes. The bulge lies below the inguinal ligament and lateral to the pubic tubercle.",
     "distractorRationale": {
       "A": "Liver size does not explain a bowel obstruction.",
       "B": "A renal bruit suggests renal artery stenosis, which does not block the bowel.",
@@ -210,7 +210,11 @@
     "verification": {
       "status": "needs_review",
       "uptodateQuery": "etiologies clinical manifestations and diagnosis of mechanical small bowel obstruction in adults",
-      "highRisk": true
+      "guidelineRefs": [
+        "WSES position paper on small bowel obstruction in the virgin abdomen 2021"
+      ],
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, explanation no longer says adhesions are unlikely without earlier surgery; adhesions remain the most common cause once a hernia is excluded. Key stays E."
     }
   },
   {
@@ -774,7 +778,7 @@
     "answer": "B",
     "explanation": "Gas in a necrotic collection with sepsis means infected necrosis. The step-up approach starts with antibiotics and percutaneous or endoscopic drainage, followed by minimally invasive necrosectomy only if needed. It leads to fewer complications than early open surgery.",
     "distractorRationale": {
-      "A": "Open necrosectomy as the first step carries higher rates of organ failure, fistula and death.",
+      "A": "Open necrosectomy as the first step led to more major complications than the step-up approach, including new multiple organ failure, incisional hernia and new diabetes. Mortality was similar in the randomized trial, although pooled cohort data link minimally invasive necrosectomy to lower mortality.",
       "C": "He has worsening sepsis from infected necrosis and needs source control.",
       "D": "Removing the gallbladder does not treat infected necrosis.",
       "E": "This is an elective operation for chronic pancreatitis, not for infected necrosis."
@@ -795,9 +799,12 @@
       "status": "needs_review",
       "uptodateQuery": "management of acute pancreatitis infected necrosis step-up approach",
       "guidelineRefs": [
-        "ACG guideline on acute pancreatitis 2024"
+        "ACG guideline on acute pancreatitis 2024",
+        "PANTER trial (NEJM 2010) and long-term follow-up (Gastroenterology 2019)",
+        "IAP/APA revised guidelines on acute pancreatitis 2025"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, why-A rationale no longer claims higher mortality or fistula with open necrosectomy in the randomized trial (PANTER: mortality similar; fewer major complications and new organ failure with step-up). Key stays B."
     }
   },
   {

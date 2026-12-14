@@ -12,7 +12,7 @@
     "CT of the abdomen and pelvis with IV contrast is the test of choice when the diagnosis is unclear or complications are possible.",
     "Uncomplicated diverticulitis in an immunocompetent patient who can drink: outpatient care, with antibiotics used selectively.",
     "Admit for inability to tolerate fluids, sepsis, immunosuppression, significant comorbidity or failed outpatient treatment.",
-    "Abscess about 3 to 4 cm or larger: percutaneous drainage plus antibiotics; smaller abscesses usually settle with antibiotics.",
+    "Abscess: antibiotics, plus percutaneous drainage for abscesses larger than 4 cm or with clinical worsening; abscesses under 3 cm usually resolve with antibiotics alone.",
     "Purulent or feculent peritonitis (Hinchey III–IV) needs emergency surgery.",
     "Colonoscopy about 6 to 8 weeks after an episode, especially a complicated one, if no recent good-quality study, to exclude cancer.",
     "Elective sigmoid colectomy is individualized: persistent symptoms, complicated disease, fistula, stricture or immunosuppression.",
@@ -65,8 +65,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "acute colonic diverticulitis medical management",
-    "guidelineRefs": ["ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020", "AGA clinical practice update on diverticulitis 2021", "WSES guidelines for left colon acute diverticulitis 2020"],
+    "guidelineRefs": ["ASCRS clinical practice guideline for left-sided colonic diverticulitis 2026", "AGA clinical practice update on diverticulitis 2021", "WSES guidelines for left colon acute diverticulitis 2020"],
     "highRisk": true,
-    "notes": "Check the abscess size cutoff for drainage, the selective-antibiotic advice and the colonoscopy timing. Guidelines differ slightly on routine colonoscopy after uncomplicated CT-confirmed disease."
+    "notes": "Check the abscess size cutoff for drainage, the selective-antibiotic advice and the colonoscopy timing. Guidelines differ slightly on routine colonoscopy after uncomplicated CT-confirmed disease. 2026-12-14: per OpenEvidence review, the abscess key point now uses drainage above 4 cm or with worsening (ASCRS 2026; WSES 2020 uses 4 to 5 cm) and antibiotics alone under 3 cm."
   }
 }

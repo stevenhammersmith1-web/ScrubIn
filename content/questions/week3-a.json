@@ -136,7 +136,7 @@
       }
     ],
     "answer": "C",
-    "explanation": "Abscesses about 3 to 4 cm or larger that can be reached are drained through the skin under CT guidance, together with IV antibiotics. Smaller abscesses usually settle with antibiotics alone. Drainage often avoids an emergency operation and a colostomy.",
+    "explanation": "Diverticular abscesses are treated with IV antibiotics, and CT-guided percutaneous drainage is typically added when an abscess is larger than 4 cm and can be reached, or when the patient worsens. Abscesses under 3 cm usually resolve with antibiotics alone. Drainage often avoids an emergency operation and a colostomy.",
     "distractorRationale": {
       "A": "A large abscess needs inpatient care and drainage; outpatient treatment is for uncomplicated disease.",
       "B": "Emergency resection is for purulent or feculent peritonitis or failed drainage, not a contained abscess.",
@@ -160,10 +160,11 @@
       "status": "needs_review",
       "uptodateQuery": "acute colonic diverticulitis surgical management",
       "guidelineRefs": [
-        "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020",
-        "AGA clinical practice update on diverticulitis 2021"
+        "AGA clinical practice update on diverticulitis 2021",
+        "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2026"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, drainage threshold updated to larger than 4 cm per ASCRS 2026. Key unchanged."
     }
   },
   {
@@ -674,7 +675,7 @@
       }
     ],
     "answer": "A",
-    "explanation": "Surgery in Crohn disease treats complications and saves bowel, because the disease can recur anywhere. A symptomatic fibrotic stricture that fails medical therapy is managed by limited resection with margins of grossly normal bowel, or by strictureplasty for short or multiple strictures.",
+    "explanation": "Surgery in Crohn disease treats complications and medically refractory disease, and saves bowel, because the disease can recur anywhere. A symptomatic fibrotic stricture that fails medical therapy is managed by limited resection with margins of grossly normal bowel, or by strictureplasty for short or multiple strictures.",
     "distractorRationale": {
       "B": "Crohn disease limited to the ileum does not justify removing the colon and rectum.",
       "C": "Wide margins do not lower recurrence and waste bowel.",
@@ -697,7 +698,11 @@
     "verification": {
       "status": "needs_review",
       "uptodateQuery": "surgical management of Crohn disease",
-      "highRisk": true
+      "highRisk": true,
+      "guidelineRefs": [
+        "ACG clinical guideline on Crohn disease in adults 2025"
+      ],
+      "notes": "2026-12-14: per OpenEvidence review, first sentence adds medically refractory disease as an indication. Key unchanged."
     }
   },
   {
@@ -948,7 +953,7 @@
     "answer": "A",
     "explanation": "Without signs of ischemia, sigmoid volvulus is first untwisted with flexible sigmoidoscopy and a rectal tube. Because it recurs in most patients, sigmoid colectomy is advised during the same admission in patients fit for surgery. Gangrene or perforation needs emergency resection.",
     "distractorRationale": {
-      "B": "Recurrence after detorsion alone is high; elective resection is advised.",
+      "B": "Recurrence after detorsion alone is high; sigmoid colectomy during the same admission is advised.",
       "C": "Emergency resection is for gangrene or peritonitis, which she does not have.",
       "D": "Neostigmine treats pseudo-obstruction, not a mechanical twist.",
       "E": "Contrast enema is a diagnostic test and is not the standard way to reduce volvulus."
@@ -969,9 +974,10 @@
       "status": "needs_review",
       "uptodateQuery": "sigmoid volvulus",
       "guidelineRefs": [
-        "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2016"
+        "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2021"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, why-B now says same-admission colectomy, matching the explanation. Key unchanged."
     }
   },
   {
@@ -1260,7 +1266,7 @@
       }
     ],
     "answer": "E",
-    "explanation": "A patient with capacity controls who receives his health information. The PA should politely decline to share details, offer to tell the patient that his daughter called, and encourage him to talk with his family when he is ready. HIPAA allows disclosure to family members only when the patient agrees, or does not object when given the chance.",
+    "explanation": "A patient with capacity controls who receives his health information. The PA should politely decline to share details, offer to tell the patient that his daughter called, and encourage him to talk with his family when he is ready. HIPAA lets clinicians share with involved family when the patient agrees or does not object when given the chance, when they can reasonably infer he would not object, or, if he is absent or incapacitated, when it is in his best interest. None of these applies to a capable patient who has refused.",
     "distractorRationale": {
       "A": "Being next of kin does not override a capable patient's request for privacy.",
       "B": "Sharing any of his results breaks his request, whatever the news.",
@@ -1280,7 +1286,11 @@
     ],
     "verification": {
       "status": "needs_review",
-      "uptodateQuery": "confidentiality of health information and disclosure to family members"
+      "uptodateQuery": "confidentiality of health information and disclosure to family members",
+      "guidelineRefs": [
+        "HIPAA Privacy Rule, 45 CFR 164.510(b)"
+      ],
+      "notes": "2026-12-14: per OpenEvidence review, HIPAA sentence now lists all the permitted family disclosures. Key unchanged."
     }
   }
 ]

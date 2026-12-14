@@ -18,7 +18,7 @@
     "OR"
   ],
   "pediatric": false,
-  "summary": "These are the colon emergencies. Acute mesenteric ischemia causes pain out of proportion to the exam, usually from an embolus to the superior mesenteric artery; CT angiography, heparin and fast revascularization save bowel. Ischemic colitis is milder and more common: crampy pain then bloody diarrhea in an older patient, and most recover with supportive care. Sigmoid volvulus is untwisted with a scope, then resected in the same admission. Cecal volvulus needs surgery. Toxic megacolon is a dilated, toxic colon from ulcerative colitis or C. difficile; failure to improve within about 72 hours, or perforation, means colectomy. Proctocolectomy cures ulcerative colitis; Crohn disease recurs, so surgery spares bowel.",
+  "summary": "These are the colon emergencies. Acute mesenteric ischemia causes pain out of proportion to the exam, from an embolus or an in-situ thrombosis of the superior mesenteric artery, now about equally common; CT angiography, heparin and fast revascularization save bowel. Ischemic colitis is milder and more common: crampy pain then bloody diarrhea in an older patient, and most recover with supportive care. Sigmoid volvulus is untwisted with a scope, then resected in the same admission. Cecal volvulus needs surgery. Toxic megacolon is a dilated, toxic colon from ulcerative colitis or C. difficile; failure to improve within 24 to 48 hours, or perforation, bleeding or shock, means colectomy. Proctocolectomy cures ulcerative colitis; Crohn disease recurs, so surgery spares bowel.",
   "keyPoints": [
     "Acute mesenteric ischemia: severe pain with a soft abdomen; atrial fibrillation suggests an SMA embolus.",
     "CT angiography is the first test for suspected mesenteric ischemia; a normal lactate does not exclude it.",
@@ -28,7 +28,7 @@
     "Acute colonic pseudo-obstruction (Ogilvie): treat the cause; neostigmine with cardiac monitoring if the cecum is very dilated and conservative care fails.",
     "Toxic megacolon: colon over 6 cm with fever, tachycardia, leukocytosis or hypotension; stop opioids and antimotility drugs.",
     "Ulcerative colitis surgery: total proctocolectomy, often with an ileal pouch–anal anastomosis, is curative.",
-    "Crohn disease surgery: for complications only; limited resection or strictureplasty, because disease recurs.",
+    "Crohn disease surgery: for complications (obstruction, perforation, abscess, bleeding, dysplasia or cancer) or medically refractory disease; early laparoscopic ileocecal resection is an alternative to anti-TNF therapy for limited (under 40 cm), nonstricturing ileocecal disease. Spare bowel with limited resection or strictureplasty, because disease recurs.",
     "Rectal prolapse: full-thickness protrusion with concentric folds; repair is surgical."
   ],
   "presentation": [
@@ -45,13 +45,13 @@
     "CT with IV contrast for ischemic colitis, volvulus and toxic megacolon",
     "Abdominal radiograph: bent inner tube (coffee bean) sign of sigmoid volvulus",
     "Stool C. difficile testing in toxic megacolon; flexible sigmoidoscopy with care",
-    "Colonoscopy, once stable, to confirm ischemic colitis"
+    "Colonoscopy with biopsy early, generally within 48 hours and with minimal air insufflation, to confirm ischemic colitis when there is no peritonitis"
   ],
   "management": [
     "Acute mesenteric ischemia: fluids, broad-spectrum antibiotics, IV heparin, embolectomy or endovascular revascularization, resection of dead bowel, second-look operation",
     "Ischemic colitis: bowel rest, fluids, stop vasoconstrictors; antibiotics for moderate or severe disease; surgery for gangrene or peritonitis",
-    "Sigmoid volvulus: endoscopic detorsion and a rectal tube, then elective sigmoid colectomy; emergency resection if gangrenous",
-    "Toxic megacolon: IV fluids, bowel rest, IV corticosteroids for ulcerative colitis, treatment of C. difficile, serial exams and films; subtotal colectomy with end ileostomy if not improving or perforated",
+    "Sigmoid volvulus: endoscopic detorsion and a rectal tube, then sigmoid colectomy during the same admission because recurrence is 43 to 75%; emergency resection if gangrenous",
+    "Toxic megacolon: IV fluids, bowel rest, IV corticosteroids for ulcerative colitis, treatment of C. difficile, serial exams and films; subtotal colectomy with end ileostomy if not improving within 24 to 48 hours, or for perforation, massive bleeding or shock",
     "Crohn strictures: strictureplasty or limited resection; abscess drainage before resection"
   ],
   "complications": [
@@ -64,7 +64,7 @@
   "pimpQuestions": [
     {
       "q": "What are the four causes of acute mesenteric ischemia?",
-      "a": "Arterial embolus (most common), arterial thrombosis, nonocclusive ischemia from low flow, and mesenteric venous thrombosis."
+      "a": "Arterial embolus and in-situ arterial thrombosis (now about equally common, each roughly a third), nonocclusive ischemia from low flow, and mesenteric venous thrombosis."
     },
     {
       "q": "Why are the splenic flexure and rectosigmoid at risk in ischemic colitis?",
@@ -102,10 +102,15 @@
     "guidelineRefs": [
       "ACG clinical guideline on colon ischemia 2015",
       "ESVS guidelines on diseases of the mesenteric arteries and veins 2017",
-      "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2016",
-      "ACG clinical guideline on ulcerative colitis in adults 2019"
+      "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2021",
+      "ACG clinical guideline on ulcerative colitis in adults 2025",
+      "ESC guidelines on peripheral arterial and aortic diseases 2024",
+      "Incidence and outcomes of acute mesenteric ischaemia, meta-analysis (BMJ Open 2022)",
+      "WSES-AAST guidelines on emergency surgery in inflammatory bowel disease 2021",
+      "ACG clinical guideline on Crohn disease in adults 2025",
+      "LIR!C trial 10-year follow-up (Lancet Gastroenterol Hepatol 2026)"
     ],
     "highRisk": true,
-    "notes": "Check the toxic megacolon diameter and the time frame before colectomy, the neostigmine advice, and the antibiotic advice for ischemic colitis."
+    "notes": "Check the toxic megacolon diameter and the time frame before colectomy, the neostigmine advice, and the antibiotic advice for ischemic colitis. 2026-12-14: per OpenEvidence review, embolism and thrombosis now described as about equally common causes of acute mesenteric ischemia; toxic megacolon colectomy after 24 to 48 hours without improvement; Crohn surgery adds refractory disease and early ileocecal resection; ischemic colitis colonoscopy early (within 48 hours); sigmoid colectomy in the same admission after detorsion."
   }
 }

@@ -179,7 +179,7 @@
       }
     ],
     "answer": "B",
-    "explanation": "Severe pain with a nearly normal abdominal examination is the classic early picture of acute mesenteric ischemia. An embolus to the superior mesenteric artery, usually from atrial fibrillation, is the most common cause. Peritoneal signs appear late, once the bowel wall has infarcted.",
+    "explanation": "Severe pain with a nearly normal abdominal examination is the classic early picture of acute mesenteric ischemia. An embolus to the superior mesenteric artery, usually from atrial fibrillation, is a leading cause; embolism and in-situ thrombosis are now about equally common. Peritoneal signs appear late, once the bowel wall has infarcted.",
     "distractorRationale": {
       "A": "This suggests malignant biliary obstruction, which does not cause sudden severe pain.",
       "C": "Flank bruising suggests retroperitoneal bleeding, as in hemorrhagic pancreatitis or a ruptured aneurysm.",
@@ -202,9 +202,11 @@
       "status": "needs_review",
       "uptodateQuery": "acute mesenteric arterial occlusion",
       "guidelineRefs": [
-        "WSES guidelines for acute mesenteric ischemia 2022"
+        "WSES guidelines for acute mesenteric ischemia 2022",
+        "ESC guidelines on peripheral arterial and aortic diseases 2024"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, embolism no longer called the most common cause; embolism and thrombosis are now about equally common. Key unchanged."
     }
   },
   {

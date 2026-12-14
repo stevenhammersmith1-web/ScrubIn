@@ -14,7 +14,7 @@
     "Adenomas: villous histology, size of 1 cm or more and high-grade dysplasia raise cancer risk.",
     "Small distal hyperplastic polyps carry little risk; sessile serrated lesions are cancer precursors, often on the right.",
     "FAP (APC gene): hundreds to thousands of adenomas; prophylactic colectomy.",
-    "Lynch syndrome (mismatch repair genes): early colorectal, endometrial and other cancers; colonoscopy every 1 to 2 years from age 20 to 25.",
+    "Lynch syndrome (mismatch repair genes): early colorectal, endometrial and other cancers. Colonoscopy every 1 to 2 years from age 20 to 25 for MLH1, MSH2 or EPCAM, and every 1 to 3 years from 30 to 35 for MSH6 or PMS2; start earlier if a relative had a very early cancer.",
     "Staging: CT chest, abdomen and pelvis plus CEA; pelvic MRI for rectal cancer.",
     "Stage III (node-positive) colon cancer: adjuvant chemotherapy after resection.",
     "Streptococcus gallolyticus (bovis) bacteremia or endocarditis calls for colonoscopy."
@@ -38,7 +38,7 @@
     "Polyps: complete endoscopic removal; surgery if they cannot be removed endoscopically",
     "Colon cancer: segmental colectomy with regional lymph nodes (at least 12 nodes examined)",
     "Adjuvant chemotherapy (for example, oxaliplatin-based) for stage III disease and selected stage II",
-    "Locally advanced rectal cancer: chemoradiation and chemotherapy before surgery, then total mesorectal excision",
+    "Locally advanced rectal cancer depends on mismatch repair status. Proficient (pMMR): total neoadjuvant therapy (chemoradiation plus chemotherapy), or chemotherapy with selective chemoradiation for lower-risk tumors, then total mesorectal excision. Deficient (dMMR/MSI-H): checkpoint inhibitor immunotherapy first. After a clinical complete response, watch-and-wait can be discussed instead of surgery",
     "Obstructing left-sided cancer: resection, a stent as a bridge, or a diverting stoma",
     "Surveillance: CEA, CT and colonoscopy at set intervals after treatment"
   ],
@@ -55,7 +55,7 @@
     { "q": "Why is CEA measured before surgery?", "a": "As a baseline to follow for recurrence. It is not a screening test." },
     { "q": "Where does colorectal cancer most often spread first by blood?", "a": "The liver, through the portal venous system." },
     { "q": "What are the Amsterdam criteria for Lynch syndrome, roughly?", "a": "Three relatives with Lynch-associated cancers, across two generations, one diagnosed before 50 (the 3-2-1 rule)." },
-    { "q": "What is the most common site of colorectal cancer?", "a": "The rectum and sigmoid together, though right-sided cancers are becoming more common." }
+    { "q": "What is the most common site of colorectal cancer?", "a": "The rectum and sigmoid together. In the US the share arising in the rectum is rising, driven by adults under 65, while proximal cancers still predominate in older adults." }
   ],
   "pearls": [
     "Do not explain iron deficiency anemia in an older adult by diet or hemorrhoids until the colon has been examined.",
@@ -65,8 +65,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "screening for colorectal cancer strategies in patients at average risk",
-    "guidelineRefs": ["USPSTF colorectal cancer screening recommendation 2021", "US Multi-Society Task Force on colorectal cancer screening 2022", "NCCN guidelines for colon and rectal cancer"],
+    "guidelineRefs": ["USPSTF colorectal cancer screening recommendation 2021", "US Multi-Society Task Force on colorectal cancer screening 2022", "NCCN guidelines for colon and rectal cancer", "NCCN guideline on genetic/familial high-risk assessment: colorectal", "Dostarlimab for mismatch repair-deficient tumors (NEJM 2025)", "American Cancer Society colorectal cancer statistics 2023"],
     "highRisk": true,
-    "notes": "Check screening ages and intervals, the family-history rule, the Lynch surveillance interval and the 12-node standard."
+    "notes": "Check screening ages and intervals, the family-history rule, the Lynch surveillance interval and the 12-node standard. 2026-12-14: per OpenEvidence review, Lynch surveillance is now gene-specific; the rectal cancer item adds mismatch repair status, immunotherapy first for dMMR and watch-and-wait; the site pimp no longer says right-sided cancers are rising."
   }
 }

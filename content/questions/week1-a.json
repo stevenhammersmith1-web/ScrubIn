@@ -348,7 +348,7 @@
     "answer": "D",
     "explanation": "Major abdominal surgery for cancer puts him at high VTE risk with low bleeding risk. He should receive pharmacologic plus mechanical prophylaxis in hospital and extended low-molecular-weight heparin for about 4 weeks after surgery.",
     "distractorRationale": {
-      "A": "Ambulation alone is for low-risk patients; major cancer surgery is high risk.",
+      "A": "Ambulation alone is for very-low-risk patients (Caprini 0); major cancer surgery is high risk.",
       "B": "Mechanical prophylaxis alone is for patients whose bleeding risk is too high for anticoagulants.",
       "C": "VTE risk after cancer surgery persists for weeks after discharge.",
       "E": "This is treatment-intensity anticoagulation, not prophylaxis, and adds bleeding risk."
@@ -372,7 +372,8 @@
         "ACCP antithrombotic therapy guidelines, 9th ed.",
         "ASCO VTE prophylaxis in patients with cancer 2023"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, option A rationale now says very low risk (Caprini 0). Key unchanged (D)."
     }
   },
   {

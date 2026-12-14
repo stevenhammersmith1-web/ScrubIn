@@ -6,17 +6,17 @@
   "blueprintTopicIds": ["cv-deep-venous-thrombosis", "pulm-pulmonary-embolism", "derm-infectious-bacterial"],
   "setting": ["inpatient", "OR"],
   "pediatric": false,
-  "summary": "Two kinds of prophylaxis come up in nearly every case. Venous thromboembolism prophylaxis matches the intensity to the patient's risk: a score such as Caprini weighs procedure and patient factors, then early ambulation, mechanical devices, low-dose anticoagulants or a combination are chosen, balanced against bleeding risk. Surgical antibiotic prophylaxis aims to have adequate tissue levels at the moment of incision: the right drug for the likely skin and visceral organisms, given within the hour before incision, redosed for long cases or heavy blood loss, and stopped within 24 hours. Prophylaxis is not treatment; an established infection needs a full course.",
+  "summary": "Two kinds of prophylaxis come up in nearly every case. Venous thromboembolism prophylaxis matches the intensity to the patient's risk: a score such as Caprini weighs procedure and patient factors, then early ambulation, mechanical devices, low-dose anticoagulants or a combination are chosen, balanced against bleeding risk. Surgical antibiotic prophylaxis aims to have adequate tissue levels at the moment of incision: the right drug for the likely skin and visceral organisms, given within the hour before incision, redosed for long cases or heavy blood loss, and stopped when the incision is closed. Prophylaxis is not treatment; an established infection needs a full course.",
   "keyPoints": [
     "Caprini score combines age, procedure type, mobility, cancer, prior VTE and other factors to grade VTE risk after surgery.",
-    "Low-risk patients need only early ambulation; moderate and high-risk patients get pharmacologic prophylaxis, mechanical prophylaxis, or both.",
+    "Very-low-risk patients (Caprini 0) need only early ambulation; low-risk patients (Caprini 1 to 2) get mechanical prophylaxis, preferably intermittent pneumatic compression; moderate-risk patients (3 to 4) get pharmacologic or mechanical prophylaxis; high-risk patients (5 or more) get both.",
     "Low-molecular-weight heparin and subcutaneous unfractionated heparin are the usual pharmacologic options; mechanical prophylaxis is used when bleeding risk is high.",
     "Extended VTE prophylaxis (about 4 weeks) is recommended after major abdominal or pelvic cancer surgery.",
     "Cefazolin is the usual prophylactic antibiotic for clean and many clean-contaminated procedures.",
     "Give the dose within 60 minutes before incision; vancomycin and fluoroquinolones start within 120 minutes because they infuse slowly.",
     "Redose during long operations (for cefazolin, about every 4 hours) and after major blood loss.",
     "Colorectal surgery needs anaerobic coverage, for example cefazolin plus metronidazole.",
-    "Stop prophylactic antibiotics within 24 hours after surgery; longer courses add resistance and C. difficile risk without benefit."
+    "Stop prophylactic antibiotics when the incision is closed, even if a drain is left in; doses after closure add resistance, C. difficile and kidney injury risk without benefit."
   ],
   "presentation": [
     "DVT: unilateral leg swelling, pain, warmth; often silent after surgery",
@@ -32,7 +32,7 @@
     "Start pharmacologic VTE prophylaxis when hemostasis is secure, often the evening of surgery or the next morning",
     "Use intermittent pneumatic compression when anticoagulants are contraindicated",
     "Adjust cefazolin dose for very high body weight",
-    "For a true severe beta-lactam allergy, use clindamycin or vancomycin, adding gram-negative coverage for GI procedures",
+    "For a cefazolin allergy or a severe delayed reaction to a beta-lactam, use clindamycin or vancomycin, adding gram-negative coverage for GI procedures",
     "Add vancomycin for known MRSA colonization when the procedure warrants it"
   ],
   "complications": [
@@ -45,7 +45,7 @@
   "pimpQuestions": [
     { "q": "When should prophylactic cefazolin be given?", "a": "Within 60 minutes before the incision." },
     { "q": "Why does vancomycin get a 120-minute window?", "a": "It must be infused slowly, so it is started earlier to finish before incision." },
-    { "q": "How long should prophylactic antibiotics continue after surgery?", "a": "No more than 24 hours; usually a single preoperative dose with redosing as needed." },
+    { "q": "How long should prophylactic antibiotics continue after surgery?", "a": "No doses after the incision is closed; usually a single preoperative dose with intraoperative redosing as needed." },
     { "q": "Which patients need extended VTE prophylaxis after discharge?", "a": "Patients who had major abdominal or pelvic surgery for cancer, typically for about 4 weeks." },
     { "q": "What antibiotic coverage is added for colorectal surgery?", "a": "Anaerobic coverage, such as metronidazole with cefazolin." },
     { "q": "What lab do you follow in a patient on heparin?", "a": "Platelet count, to catch heparin-induced thrombocytopenia." }
@@ -53,17 +53,20 @@
   "pearls": [
     "Confirm the antibiotic was given during the time-out; it is part of the checklist.",
     "Mechanical devices only work when they are on the patient and running.",
-    "A penicillin allergy label should be clarified, because cefazolin is usually safe in non-severe penicillin allergy."
+    "Cefazolin can be given to most patients with a penicillin allergy label, including a history of anaphylaxis, because its side chain differs from penicillin's; avoid it after a severe delayed reaction such as Stevens-Johnson syndrome. Non-beta-lactam alternatives carry a higher SSI risk."
   ],
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "antimicrobial prophylaxis for prevention of surgical site infection in adults",
     "guidelineRefs": [
       "ASHP/IDSA/SIS/SHEA clinical practice guidelines for antimicrobial prophylaxis in surgery 2013",
+      "SHEA/IDSA/APIC strategies to prevent surgical site infections in acute-care hospitals: 2022 update",
+      "AAAAI/ACAAI drug allergy practice parameter 2022",
+      "WHO global guidelines for the prevention of surgical site infection 2016",
       "ACCP prevention of VTE in nonorthopedic surgical patients",
       "CDC guideline for prevention of surgical site infection 2017"
     ],
     "highRisk": true,
-    "notes": "Check timing windows, redosing interval, extended prophylaxis duration and the beta-lactam allergy statement."
+    "notes": "Check timing windows, redosing interval, extended prophylaxis duration and the beta-lactam allergy statement. 2026-12-14: per OpenEvidence review, antibiotic prophylaxis now stops at incision closure (replaces the 2013 24-hour rule), Caprini tiers split per ACCP 2012, and cefazolin is allowed with a penicillin allergy label including anaphylaxis."
   }
 }

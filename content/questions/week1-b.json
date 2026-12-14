@@ -547,7 +547,7 @@
       }
     ],
     "answer": "A",
-    "explanation": "SGLT2 inhibitors can cause diabetic ketoacidosis with glucose below about 250 mg/dL, especially with fasting and surgical stress. He has an anion-gap acidosis (138 − 102 − 12 = 24) with ketones, which is why these drugs are held for at least 3 days before elective surgery.",
+    "explanation": "SGLT2 inhibitors can cause diabetic ketoacidosis with glucose below 200 mg/dL (older sources use 250 mg/dL), especially with fasting and surgical stress. He has an anion-gap acidosis (138 − 102 − 12 = 24) with ketones, which is why these drugs are held for at least 3 days before elective surgery.",
     "distractorRationale": {
       "B": "HHS requires marked hyperglycemia and hyperosmolality without significant ketoacidosis.",
       "C": "His ketones are elevated, which points to ketoacidosis.",
@@ -570,9 +570,11 @@
       "status": "needs_review",
       "uptodateQuery": "euglycemic diabetic ketoacidosis SGLT2 inhibitors",
       "guidelineRefs": [
-        "FDA drug safety communication on SGLT2 inhibitors 2020"
+        "FDA drug safety communication on SGLT2 inhibitors 2020",
+        "ADA/EASD consensus report on hyperglycemic crises 2024"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, euglycemic DKA threshold updated to below 200 mg/dL. Key unchanged (A)."
     }
   },
   {

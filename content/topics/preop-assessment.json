@@ -20,7 +20,7 @@
     "Routine preoperative labs in healthy patients having low-risk surgery are not recommended; test to answer a clinical question.",
     "Warfarin is usually stopped about 5 days before surgery; bridging with heparin is reserved for patients at high thrombotic risk.",
     "Direct oral anticoagulants are held for a period based on the drug, kidney function and the bleeding risk of the procedure.",
-    "Metformin is usually held on the day of surgery; SGLT2 inhibitors are stopped several days before because of euglycemic ketoacidosis risk.",
+    "Guidance on metformin differs: the ADA advises holding it on the day of surgery, while the ACC/AHA perioperative guideline considers continuing it reasonable, so follow the local protocol. SGLT2 inhibitors are stopped 3 to 4 days before surgery because of euglycemic ketoacidosis risk.",
     "Patients on long-term glucocorticoids should continue their usual dose; some need stress-dose coverage for major surgery.",
     "Fasting: clear liquids are allowed until 2 hours before anesthesia; a light meal until 6 hours before.",
     "Informed consent covers the nature of the procedure, risks, benefits and alternatives, including no treatment, and needs a patient with capacity."
@@ -76,6 +76,6 @@
       "ACCP perioperative management of antithrombotic therapy 2022"
     ],
     "highRisk": true,
-    "notes": "Highest-priority review. Check the warfarin hold interval, SGLT2 hold interval, fasting times and stress-dose steroid statement. Guidance on GLP-1 receptor agonists differs between the ASA 2023 statement and the 2024 multisociety guidance, so the pearl is deliberately non-specific."
+    "notes": "Highest-priority review. Check the warfarin hold interval, SGLT2 hold interval, fasting times and stress-dose steroid statement. Guidance on GLP-1 receptor agonists differs between the ASA 2023 statement and the 2024 multisociety guidance, so the pearl is deliberately non-specific. 2026-12-14: per OpenEvidence review, metformin key point now notes the ADA vs ACC/AHA difference."
   }
 }

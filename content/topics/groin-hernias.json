@@ -6,7 +6,7 @@
   "blueprintTopicIds": ["gi-hernias"],
   "setting": ["outpatient", "ED", "OR"],
   "pediatric": true,
-  "summary": "A groin hernia is a bulge of abdominal contents through a weak spot in the lower abdominal wall. Indirect inguinal hernias pass through the internal ring, lateral to the inferior epigastric vessels, and are the most common type in every age group and both sexes. Direct hernias push through Hesselbach triangle, medial to those vessels. Femoral hernias lie below the inguinal ligament, are more common in women and strangulate often. Diagnosis is usually by exam with the patient standing and coughing. Men with minimal symptoms may choose watchful waiting; symptomatic and femoral hernias are repaired, usually with mesh. A tender, irreducible hernia with skin changes or systemic illness is a surgical emergency.",
+  "summary": "A groin hernia is a bulge of abdominal contents through a weak spot in the lower abdominal wall. Indirect inguinal hernias pass through the internal ring, lateral to the inferior epigastric vessels, and are the most common type overall and in both sexes, though direct hernias grow more common with age in men. Direct hernias push through Hesselbach triangle, medial to those vessels. Femoral hernias lie below the inguinal ligament, are more common in women and strangulate often. Diagnosis is usually by exam with the patient standing and coughing. Men with minimal symptoms may choose watchful waiting; symptomatic and femoral hernias are repaired, usually with mesh. A tender, irreducible hernia with skin changes or systemic illness is a surgical emergency.",
   "keyPoints": [
     "Indirect: lateral to the inferior epigastric vessels, through the internal ring; due to a patent processus vaginalis.",
     "Direct: medial to the inferior epigastric vessels, through Hesselbach triangle; due to acquired weakness of the floor.",
@@ -15,7 +15,8 @@
     "Skin redness, fever, severe tenderness or leukocytosis mean strangulation: do not reduce it; operate.",
     "Watchful waiting is reasonable for men with minimal or no symptoms; many eventually choose repair.",
     "Mesh repair (open or laparoscopic) lowers recurrence compared with most tissue repairs in adults.",
-    "Inguinal hernias in infants are indirect and are repaired soon after diagnosis because they incarcerate easily."
+    "Direct hernias become more frequent with age in men, and femoral and obturator hernias make up a larger share in elderly women.",
+    "Inguinal hernias in infants are indirect and are repaired promptly in term infants because they incarcerate easily; in preterm infants in the NICU, repair is usually deferred until after discharge."
   ],
   "presentation": [
     "Groin bulge that grows with standing, coughing or lifting and shrinks when lying down",
@@ -35,7 +36,7 @@
     "Laparoscopic repair is favored for bilateral or recurrent hernias after open repair, and often for women",
     "Gentle reduction (taxis) with analgesia for a recent incarceration without signs of strangulation, then early repair",
     "Emergency surgery for strangulation, with bowel resection if it is not viable",
-    "Infants: repair soon after diagnosis (high ligation of the sac, no mesh)"
+    "Infants: high ligation of the sac, no mesh; prompt repair in term infants and after any incarceration, while repair in preterm infants in the NICU is usually deferred until after discharge"
   ],
   "complications": [
     "Chronic postoperative groin pain, often from nerve injury or entrapment",
@@ -61,7 +62,7 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults",
-    "guidelineRefs": ["HerniaSurge international guidelines for groin hernia management 2018"],
-    "notes": "Check the watchful waiting advice and the recommended timing of repair in infants, especially those born preterm."
+    "guidelineRefs": ["HerniaSurge international guidelines for groin hernia management 2018", "HIP trial (JAMA 2024)", "AAP clinical report on inguinal hernias in children 2023"],
+    "notes": "Check the watchful waiting advice and the recommended timing of repair in infants, especially those born preterm. 2026-12-14: per OpenEvidence review, summary sentence 2 no longer says indirect is most common in every age group; infant repair timing now separates term infants (prompt) from preterm NICU infants (usually after discharge, HIP trial)."
   }
 }

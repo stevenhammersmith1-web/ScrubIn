@@ -496,7 +496,7 @@
       }
     ],
     "answer": "C",
-    "explanation": "A varicocele is a dilated pampiniform plexus. It is more common on the left because the left gonadal vein joins the left renal vein at a right angle. A right-sided varicocele, or one that does not drain when lying down, needs imaging for a retroperitoneal mass.",
+    "explanation": "A varicocele is a dilated pampiniform plexus. It is more common on the left because the left gonadal vein joins the left renal vein at a right angle. A new-onset or non-reducible varicocele, especially a large one, should prompt abdominal imaging for a retroperitoneal mass; an isolated small or moderate right varicocele does not need routine imaging.",
     "distractorRationale": {
       "A": "A spermatocele is a smooth, round cyst at the top of the testis that does not change with position.",
       "B": "A hernia feels like a smooth bulge through the external ring and may contain gurgling bowel.",
@@ -517,7 +517,11 @@
     ],
     "verification": {
       "status": "needs_review",
-      "uptodateQuery": "causes of painless scrotal swelling in children and adolescents varicocele"
+      "uptodateQuery": "causes of painless scrotal swelling in children and adolescents varicocele",
+      "guidelineRefs": [
+        "AUA/ASRM guideline on diagnosis and treatment of infertility in men 2021"
+      ],
+      "notes": "2026-12-14: per OpenEvidence review, explanation no longer says every right-sided varicocele needs imaging. Key stays C."
     }
   },
   {
@@ -971,7 +975,7 @@
       }
     ],
     "answer": "A",
-    "explanation": "Ascites raises abdominal pressure and makes a repair fail. Sodium restriction, diuretics, paracentesis or TIPS come first, with hepatology and surgery planning together. Emergency repair is needed if the hernia strangulates or the skin breaks and leaks.",
+    "explanation": "Ascites raises abdominal pressure and makes a repair fail. Sodium restriction, diuretics, paracentesis or TIPS come first, with hepatology and surgery planning together. Emergency repair is needed if the hernia strangulates or the skin breaks and leaks. When liver transplant is near, repair is usually deferred to the transplant. Rapid large-volume paracentesis can paradoxically cause incarceration, so watch the hernia afterward.",
     "distractorRationale": {
       "B": "Repair under tense ascites has high rates of leak, infection and recurrence.",
       "C": "A binder does not treat ascites and may injure thin skin.",
@@ -993,7 +997,8 @@
     ],
     "verification": {
       "status": "needs_review",
-      "uptodateQuery": "umbilical hernia in patients with cirrhosis and ascites management"
+      "uptodateQuery": "umbilical hernia in patients with cirrhosis and ascites management",
+      "notes": "2026-12-14: per OpenEvidence review, added deferring repair to a near transplant and the incarceration risk after rapid large-volume paracentesis. Key stays A."
     }
   },
   {

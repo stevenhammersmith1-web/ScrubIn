@@ -178,7 +178,7 @@
       }
     ],
     "answer": "D",
-    "explanation": "Enhanced recovery pathways shorten ileus with early feeding, early walking, chewing gum, opioid-sparing analgesia and avoidance of routine nasogastric tubes and fluid overload.",
+    "explanation": "Enhanced recovery pathways speed the return of bowel function with early feeding, early walking, opioid-sparing analgesia and avoidance of routine nasogastric tubes and fluid overload. Chewing gum is safe and may modestly help.",
     "distractorRationale": {
       "A": "Bed rest prolongs ileus and raises VTE and pulmonary risk.",
       "B": "Early oral intake is safe after colectomy and is part of ERAS.",
@@ -202,9 +202,11 @@
       "status": "needs_review",
       "uptodateQuery": "enhanced recovery after colorectal surgery",
       "guidelineRefs": [
-        "ERAS Society guidelines for colorectal surgery 2018"
+        "ERAS Society guidelines for colorectal surgery 2018",
+        "ASCRS/SAGES enhanced recovery guideline for colon and rectal surgery 2023"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, chewing gum described as safe with modest benefit. Key unchanged (D)."
     }
   },
   {

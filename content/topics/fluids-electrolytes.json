@@ -8,8 +8,8 @@
   "pediatric": false,
   "summary": "Surgical patients lose fluid from bleeding, drains, nasogastric tubes, insensible losses and fluid shifting into tissues, while stress hormones make them hold salt and water. Order fluids in three parts: correct any deficit, give maintenance needs, and replace ongoing losses with a fluid that matches what is being lost. Balanced crystalloids such as lactated Ringer solution are the usual choice for resuscitation; large volumes of normal saline cause hyperchloremic metabolic acidosis. Watch urine output, vital signs and daily labs, and correct potassium and magnesium, which commonly fall after surgery and slow the return of bowel function.",
   "keyPoints": [
-    "Maintenance water by the 4-2-1 rule: 4 mL/kg/h for the first 10 kg, 2 mL/kg/h for the next 10 kg, 1 mL/kg/h for each kg above 20.",
-    "A 70-kg adult needs about 110 mL/h of maintenance fluid.",
+    "Maintenance water by the 4-2-1 rule: 4 mL/kg/h for the first 10 kg, 2 mL/kg/h for the next 10 kg, 1 mL/kg/h for each kg above 20. The rule was derived for children and overestimates needs in many adults.",
+    "By that rule a 70-kg adult gets about 110 mL/h, within the usual adult default of 100 to 120 mL/h, though many adults need less.",
     "Adequate urine output in an adult is at least 0.5 mL/kg/h.",
     "Balanced crystalloids are preferred for large-volume resuscitation; excess normal saline causes non-anion-gap hyperchloremic acidosis.",
     "Replace nasogastric losses mL for mL with an isotonic fluid plus potassium; vomiting and NG suction cause hypokalemic, hypochloremic metabolic alkalosis.",
@@ -36,7 +36,7 @@
     "Match replacement fluid to the type of loss (gastric, biliary, pancreatic, small bowel)",
     "Replete potassium orally when possible; limit IV potassium infusion rates",
     "Stop maintenance fluids once the patient is drinking adequately",
-    "Avoid routine fluid overload: goal-directed or restrictive strategies are part of enhanced recovery pathways"
+    "Avoid both fluid overload and undue restriction: aim for near-euvolemia (about 1 L positive at the end of major colorectal surgery), and use goal-directed hemodynamic therapy for high-risk patients or operations with large expected losses"
   ],
   "complications": [
     "Pulmonary edema and bowel wall edema from overload",
@@ -46,7 +46,7 @@
     "Refeeding syndrome in malnourished patients"
   ],
   "pimpQuestions": [
-    { "q": "What is the maintenance rate for an 80-kg adult by the 4-2-1 rule?", "a": "120 mL/h: 40 + 20 + 60." },
+    { "q": "What is the maintenance rate for an 80-kg adult by the 4-2-1 rule?", "a": "120 mL/h: 40 + 20 + 60. The rule comes from pediatrics and tends to overestimate adult needs." },
     { "q": "Which acid-base disorder follows prolonged nasogastric suction?", "a": "Hypokalemic, hypochloremic metabolic alkalosis." },
     { "q": "What acid-base problem do large volumes of normal saline cause?", "a": "Non-anion-gap hyperchloremic metabolic acidosis." },
     { "q": "What is the minimum acceptable urine output in an adult?", "a": "About 0.5 mL/kg/h." },
@@ -54,15 +54,15 @@
     { "q": "What is the first drug for hyperkalemia with ECG changes?", "a": "IV calcium (gluconate or chloride) to stabilize the cardiac membrane." }
   ],
   "pearls": [
-    "Low urine output after surgery is hypovolemia until proven otherwise, but check the Foley catheter for kinks or clots first.",
+    "Low urine output after surgery needs a bedside assessment, not a reflex bolus: check the catheter for kinks or clots, then look for hypovolemia (tachycardia, hypotension, rising creatinine). Oliguria alone with normal vital signs is often the normal ADH and aldosterone stress response and should not by itself trigger fluid; anuria always needs investigation.",
     "Look at the trend, not one number: weights, I/O and sodium tell the fluid story together.",
     "Write fluids as three orders in your head: deficit, maintenance and replacement."
   ],
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "maintenance and replacement fluid therapy in adults",
-    "guidelineRefs": ["ERAS Society guidelines for perioperative care", "NICE CG174 intravenous fluid therapy in adults"],
+    "guidelineRefs": ["ERAS Society guidelines for perioperative care", "ASCRS/SAGES enhanced recovery guideline for colon and rectal surgery 2023", "RELIEF trial (restrictive vs liberal fluids), NEJM 2018", "NEJM review of maintenance IV fluids in acutely ill patients 2015", "AAP clinical practice guideline on maintenance IV fluids in children 2018"],
     "highRisk": true,
-    "notes": "Check the 4-2-1 numbers, urine output threshold and the hyponatremia correction statement (no rate given on purpose)."
+    "notes": "Check the 4-2-1 numbers, urine output threshold and the hyponatremia correction statement (no rate given on purpose). 2026-12-14: per OpenEvidence review, restrictive fluids no longer taught as an ERAS goal (RELIEF), urine output pearl no longer equates oliguria with hypovolemia, 4-2-1 qualified for adults. NICE CG174 removed from sources because it gives lower adult volumes and hypotonic maintenance, which this page does not teach."
   }
 }

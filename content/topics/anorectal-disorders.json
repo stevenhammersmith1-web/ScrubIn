@@ -47,7 +47,7 @@
   "management": [
     "Hemorrhoids: fiber, sitz baths, short courses of topical agents; banding; excisional hemorrhoidectomy for grade III–IV or failure",
     "Fissure: fiber, sitz baths, topical nifedipine or nitroglycerin (headache is the common side effect), botulinum toxin, sphincterotomy",
-    "Abscess: drainage through a skin incision close to the anal verge; packing as needed",
+    "Abscess: drainage through a skin incision close to the anal verge; routine packing is not needed, since unpacked wounds heal as well or better with less pain",
     "Fistula: fistulotomy when little sphincter is involved; seton, advancement flap or LIFT procedure when more is involved",
     "Crohn perianal disease: drain sepsis, setons, and medical therapy"
   ],
@@ -102,6 +102,6 @@
       "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
     ],
     "highRisk": true,
-    "notes": "Check the 72-hour window for excising a thrombosed external hemorrhoid, the fissure chronicity cutoff and the antibiotic indications after abscess drainage. Confirm the ASCRS guideline years."
+    "notes": "Check the 72-hour window for excising a thrombosed external hemorrhoid, the fissure chronicity cutoff and the antibiotic indications after abscess drainage. Confirm the ASCRS guideline years. 2026-12-14: per OpenEvidence review, abscess management notes that routine packing is unnecessary (ASCRS 2022)."
   }
 }

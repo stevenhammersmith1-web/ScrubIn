@@ -62,8 +62,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "pilonidal disease",
-    "guidelineRefs": ["ASCRS clinical practice guideline for pilonidal disease 2019", "North American hidradenitis suppurativa clinical management guidelines 2019", "NPIAP pressure injury staging definitions 2016"],
+    "guidelineRefs": ["ASCRS clinical practice guideline for pilonidal disease 2019", "Joint AAD-HS Foundation guidelines of care for hidradenitis suppurativa 2026", "NPIAP pressure injury staging definitions 2016"],
     "highRisk": true,
-    "notes": "Check the repositioning interval, the lipoma size threshold for imaging, and the biologics named for hidradenitis."
+    "notes": "Check the repositioning interval, the lipoma size threshold for imaging, and the biologics named for hidradenitis. 2026-12-14: per OpenEvidence review, hidradenitis source updated to the 2026 joint AAD-HS Foundation guideline (strong recommendations for adalimumab, bimekizumab, infliximab and secukinumab); content already consistent."
   }
 }

@@ -6,10 +6,10 @@
   "blueprintTopicIds": ["derm-infectious-bacterial", "id-methicillin-resistant-staphylococcus-aureus-infections", "id-sepsis-systemic-inflammatory-response-syndrome"],
   "setting": ["ED", "outpatient", "inpatient", "OR"],
   "pediatric": false,
-  "summary": "Separate purulent from nonpurulent infection. A skin abscess needs incision and drainage; antibiotics with MRSA coverage are added when it is large, there are systemic signs, the patient is very young or old or immunocompromised, or cellulitis surrounds it. Nonpurulent cellulitis is usually streptococcal and is treated with an oral beta-lactam. Necrotizing soft-tissue infection is the one not to miss: pain out of proportion to the skin findings, rapid spread, tense swelling, bullae, crepitus or skin numbness, and systemic toxicity. Diagnosis is clinical and confirmed in the operating room. Treatment is emergency debridement, a return to the OR within about 24 hours, and broad antibiotics including clindamycin to suppress toxins. Imaging should not delay surgery.",
+  "summary": "Separate purulent from nonpurulent infection. A skin abscess needs incision and drainage; an added anti-MRSA antibiotic raises cure rates even for small, uncomplicated abscesses and should be considered for all patients. Nonpurulent cellulitis is usually streptococcal and is treated with an oral beta-lactam. Necrotizing soft-tissue infection is the one not to miss: pain out of proportion to the skin findings, rapid spread, tense swelling, bullae, crepitus or skin numbness, and systemic toxicity. Diagnosis is clinical and confirmed in the operating room. Treatment is emergency debridement, a return to the OR within about 24 hours, and broad antibiotics including clindamycin to suppress toxins. Imaging should not delay surgery.",
   "keyPoints": [
     "Abscess: incision and drainage is the main treatment; culture the pus.",
-    "Add an anti-MRSA antibiotic (for example, trimethoprim-sulfamethoxazole or doxycycline) for abscesses with systemic signs, large size, extensive cellulitis, immunosuppression or extremes of age.",
+    "Offer an anti-MRSA antibiotic after drainage: trimethoprim-sulfamethoxazole or clindamycin have the trial evidence, doxycycline is an alternative. The case is strongest with systemic signs, large size, extensive cellulitis, immunosuppression or extremes of age; drainage alone is reasonable for a small abscess in a healthy patient.",
     "Nonpurulent cellulitis: cover streptococci (for example, cephalexin); elevate the limb and treat tinea or edema.",
     "Mark the edge of cellulitis to follow spread; some redness often extends in the first 24 to 48 hours of treatment.",
     "Necrotizing infection warning signs: pain out of proportion, tense edema beyond the redness, bullae, gray skin, crepitus, numbness, rapid progression, shock.",
@@ -62,8 +62,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "necrotizing soft tissue infections",
-    "guidelineRefs": ["IDSA practice guidelines for skin and soft tissue infections 2014", "WSES/SIS-E guidelines for skin and soft-tissue infections 2018", "IDSA MRSA guideline 2011"],
+    "guidelineRefs": ["Surgical Infection Society guideline on complicated skin and soft tissue infections 2020", "Trimethoprim-sulfamethoxazole versus placebo for uncomplicated skin abscess (NEJM 2016)", "Placebo-controlled trial of antibiotics for smaller skin abscesses (NEJM 2017)", "IDSA practice guidelines for skin and soft tissue infections 2014", "WSES/SIS-E guidelines for skin and soft-tissue infections 2018", "IDSA MRSA guideline 2011"],
     "highRisk": true,
-    "notes": "Check the antibiotic choices and the indications for adding MRSA coverage after drainage, which changed after trials published after the 2014 IDSA guideline."
+    "notes": "Check the antibiotic choices and the indications for adding MRSA coverage after drainage, which changed after trials published after the 2014 IDSA guideline. 2026-12-14: per OpenEvidence review, summary sentence 2 and key point 2 now say an anti-MRSA antibiotic after drainage improves cure rates even for small abscesses and should be considered for all patients (SIS 2020; NEJM 2016 and 2017 trials)."
   }
 }

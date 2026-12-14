@@ -25,7 +25,7 @@
       }
     ],
     "answer": "C",
-    "explanation": "Internal hemorrhoids are graded by prolapse: grade I bleeds without prolapse, grade II prolapses and reduces by itself, grade III needs manual reduction, and grade IV cannot be reduced. Grade I to III disease that does not settle with fiber is usually treated with rubber band ligation in the office.",
+    "explanation": "Internal hemorrhoids are graded by prolapse: grade I bleeds without prolapse, grade II prolapses and reduces by itself, grade III needs manual reduction, and grade IV cannot be reduced. Grade I to III disease that does not settle with fiber is usually treated with rubber band ligation in the office. At 45 he is also due for colorectal cancer screening, so colonoscopy should be discussed rather than putting the bleeding down to hemorrhoids alone.",
     "distractorRationale": {
       "A": "Grade I hemorrhoids bleed but do not prolapse.",
       "B": "Grade III hemorrhoids prolapse and must be pushed back in by hand.",
@@ -50,7 +50,8 @@
       "guidelineRefs": [
         "ASCRS clinical practice guideline for the management of hemorrhoids 2024"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, explanation adds colorectal cancer screening at 45, matching the anorectal workup item. Key unchanged."
     }
   },
   {
@@ -402,7 +403,7 @@
     "explanation": "A perianal abscess is treated by prompt incision and drainage, through an incision close to the anal verge to keep any later fistula tract short. Antibiotics are added for surrounding cellulitis, systemic infection, diabetes, immunosuppression or certain heart valve conditions.",
     "distractorRationale": {
       "A": "Antibiotics alone do not treat a collection of pus and delay lets it spread.",
-      "B": "Fistulas are dealt with later; a search for one is not done during the acute abscess.",
+      "B": "MRI is not needed for a superficial perianal abscess and must not delay drainage. A fistula is not aggressively probed for, but if a simple fistula is found at drainage, fistulotomy may be done in selected patients when the benefit outweighs the risk of incontinence.",
       "C": "A superficial perianal abscess is a clinical diagnosis and needs prompt drainage.",
       "D": "Waiting allows the abscess to enlarge and can lead to more serious infection."
     },
@@ -425,7 +426,8 @@
       "guidelineRefs": [
         "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, why-B now allows fistulotomy of a simple fistula found at drainage (ASCRS 2022). Key unchanged."
     }
   },
   {
@@ -804,7 +806,7 @@
       "status": "needs_review",
       "uptodateQuery": "hidradenitis suppurativa pathogenesis clinical features and diagnosis",
       "guidelineRefs": [
-        "North American hidradenitis suppurativa clinical management guidelines 2019"
+        "Joint AAD-HS Foundation guidelines of care for hidradenitis suppurativa 2026"
       ]
     }
   },
@@ -857,9 +859,10 @@
       "status": "needs_review",
       "uptodateQuery": "hidradenitis suppurativa management",
       "guidelineRefs": [
-        "North American hidradenitis suppurativa clinical management guidelines 2019"
+        "Joint AAD-HS Foundation guidelines of care for hidradenitis suppurativa 2026"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, source updated to the 2026 joint AAD-HS Foundation guideline; adalimumab remains a strongly recommended biologic and it conditionally recommends against isotretinoin. Key unchanged."
     }
   },
   {
@@ -880,7 +883,7 @@
       },
       {
         "key": "D",
-        "text": "Plain radiograph of the femur"
+        "text": "Plain radiograph of the femur, with no further imaging if it is normal"
       },
       {
         "key": "E",
@@ -892,7 +895,7 @@
     "distractorRationale": {
       "A": "Removing a possible sarcoma without imaging and planning can ruin the chance of a curative operation.",
       "C": "Size over 5 cm, growth, firmness and deep location are warning signs that need imaging.",
-      "D": "Radiographs show bone but do not characterize soft-tissue masses.",
+      "D": "A radiograph is a reasonable first adjunct, since it shows calcification or bone involvement, but it cannot characterize or locally stage a deep 7-cm mass. Contrast MRI is the preferred study and should not be delayed.",
       "E": "Liposuction is not used for a mass of uncertain nature."
     },
     "contentCategoryId": "derm",
@@ -911,7 +914,11 @@
     "verification": {
       "status": "needs_review",
       "uptodateQuery": "approach to the patient with a soft tissue mass",
-      "highRisk": true
+      "highRisk": true,
+      "guidelineRefs": [
+        "NCCN guidelines for soft tissue sarcoma"
+      ],
+      "notes": "2026-12-14: per OpenEvidence review, option D reworded so it is clearly inferior and why-D now credits the radiograph as an adjunct. Key unchanged."
     }
   },
   {
@@ -1127,7 +1134,8 @@
       "uptodateQuery": "methicillin-resistant Staphylococcus aureus infections in children",
       "guidelineRefs": [
         "IDSA practice guidelines for skin and soft tissue infections 2014",
-        "WSES/SIS-E guidelines for skin and soft-tissue infections 2018"
+        "WSES/SIS-E guidelines for skin and soft-tissue infections 2018",
+        "Surgical Infection Society guideline on complicated skin and soft tissue infections 2020"
       ],
       "highRisk": true
     }

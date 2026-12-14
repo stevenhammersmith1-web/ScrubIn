@@ -6,7 +6,7 @@
   "blueprintTopicIds": ["gi-gastrointestinal-bleeding", "gi-varices", "gi-mallory-weiss-tear"],
   "setting": ["ED", "inpatient", "OR"],
   "pediatric": false,
-  "summary": "Bleeding above the ligament of Treitz is upper; below it is lower. Hematemesis and melena point to an upper source, and hematochezia to a lower one, but a brisk upper bleed can also cause red blood per rectum. Resuscitation comes before diagnosis: two large-bore IVs, crystalloid, type and crossmatch, and blood when hemoglobin is below about 7 g/dL or sooner with instability or heart disease. Upper endoscopy within 24 hours of presentation finds and treats most upper sources. Varices need octreotide and antibiotics too. Lower bleeding usually stops by itself; colonoscopy finds the source, and CT angiography comes first when the patient is unstable. Surgery is for bleeding that endoscopy and embolization cannot stop.",
+  "summary": "Upper bleeding is above the ligament of Treitz, small-bowel bleeding is between Treitz and the ileocecal valve, and lower bleeding is from the colon or rectum. Hematemesis and melena suggest an upper source and hematochezia a lower one, though a brisk upper bleed can cause rectal bleeding. Resuscitation comes before diagnosis: two large-bore IVs, crystalloid, type and crossmatch, and blood when hemoglobin is below about 7 g/dL or sooner with instability or heart disease. Upper endoscopy within 24 hours finds and treats most upper sources. Varices need octreotide and antibiotics too. Lower bleeding usually stops by itself; colonoscopy finds the source, and CT angiography comes first if unstable. Surgery is for bleeding that endoscopy and embolization cannot stop.",
   "keyPoints": [
     "Resuscitate first: two large-bore peripheral IVs, crystalloid, type and crossmatch.",
     "Restrictive transfusion: transfuse below 7 g/dL for most stable patients; a higher threshold (about 8 g/dL) for cardiovascular disease.",
@@ -35,9 +35,9 @@
   ],
   "management": [
     "Airway protection for massive hematemesis or altered mental status",
-    "IV proton pump inhibitor for suspected ulcer bleeding before endoscopy",
-    "Endoscopic treatment of high-risk ulcers with combination therapy (for example, epinephrine plus clips or thermal therapy)",
-    "Varices: octreotide, antibiotics, band ligation; TIPS or balloon tamponade if bleeding continues",
+    "IV proton pump inhibitor is often started before endoscopy for suspected ulcer bleeding; it modestly lowers the need for endoscopic treatment but not rebleeding, surgery or death, and must not delay endoscopy. High-dose PPI after endoscopic hemostasis is the evidence-based step",
+    "High-risk ulcers (active bleeding or a nonbleeding visible vessel): thermal therapy, clips or sclerosant injection, alone or with epinephrine. Never epinephrine injection alone",
+    "Varices: octreotide, antibiotics, band ligation. Pre-emptive TIPS within 72 hours (ideally 24) for Child-Turcotte-Pugh class C (score 10 to 13), or class B above 7 with active bleeding at endoscopy. Rescue TIPS if bleeding persists or recurs; balloon tamponade only as a bridge",
     "Reverse anticoagulation for life-threatening bleeding; weigh the clotting risk",
     "Transcatheter embolization, then surgery, when endoscopic control fails"
   ],
@@ -48,7 +48,7 @@
     "Hepatic encephalopathy after bleeding in cirrhosis"
   ],
   "pimpQuestions": [
-    { "q": "What landmark divides upper from lower GI bleeding?", "a": "The ligament of Treitz, at the duodenojejunal flexure." },
+    { "q": "How are upper, small-bowel and lower GI bleeding divided?", "a": "Upper bleeding is from the esophagus, stomach or duodenum, above the ligament of Treitz at the duodenojejunal flexure. Small-bowel (mid-GI) bleeding is between Treitz and the ileocecal valve. Lower bleeding is from the colon and rectum. Older texts call everything past Treitz lower." },
     { "q": "What is the most common cause of upper GI bleeding?", "a": "Peptic ulcer disease." },
     { "q": "Why does BUN rise in an upper GI bleed?", "a": "Digested blood is absorbed as protein, and volume loss lowers renal blood flow." },
     { "q": "Why are antibiotics given in variceal bleeding?", "a": "Patients with cirrhosis are prone to bacterial infection during a bleed; prophylaxis lowers infection, rebleeding and mortality." },
@@ -64,8 +64,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults",
-    "guidelineRefs": ["ACG guideline on upper gastrointestinal and ulcer bleeding 2021", "ACG guideline on lower gastrointestinal bleeding 2023", "Baveno VII 2022"],
+    "guidelineRefs": ["ACG guideline on upper gastrointestinal and ulcer bleeding 2021", "ACG guideline on lower gastrointestinal bleeding 2023", "International Consensus Group on nonvariceal upper GI bleeding 2019", "Baveno VII 2022", "AASLD practice guidance on portal hypertension and varices 2024"],
     "highRisk": true,
-    "notes": "Check transfusion thresholds, the 24-hour endoscopy window and the order of tests in unstable lower GI bleeding."
+    "notes": "Check transfusion thresholds, the 24-hour endoscopy window and the order of tests in unstable lower GI bleeding. 2026-12-14: per OpenEvidence review, the summary and first pimp now use the three-part upper, small-bowel and lower definition; the pre-endoscopy PPI item states its limited benefit; high-risk ulcer treatment no longer requires epinephrine combination and forbids epinephrine alone; the variceal item adds pre-emptive TIPS criteria and limits balloon tamponade to a bridge."
   }
 }

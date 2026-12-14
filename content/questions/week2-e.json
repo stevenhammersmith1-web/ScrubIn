@@ -882,7 +882,7 @@
       }
     ],
     "answer": "E",
-    "explanation": "Nonselective beta-blockers lower portal pressure by reducing cardiac output and narrowing splanchnic vessels. Carvedilol also blocks alpha-1 receptors, which lowers resistance in the liver, and is preferred in compensated cirrhosis. Endoscopic band ligation is the alternative if beta-blockers cannot be used.",
+    "explanation": "Nonselective beta-blockers lower portal pressure by reducing cardiac output and narrowing splanchnic vessels. Carvedilol also blocks alpha-1 receptors, which lowers resistance in the liver, and Baveno VII prefers it in compensated cirrhosis. Endoscopic band ligation is an accepted alternative first-line option and is used when beta-blockers are contraindicated or not tolerated.",
     "distractorRationale": {
       "A": "Metoprolol blocks mainly beta-1 receptors and does not narrow splanchnic vessels enough.",
       "B": "Calcium channel blockers do not lower portal pressure.",
@@ -906,9 +906,11 @@
       "status": "needs_review",
       "uptodateQuery": "primary prevention of bleeding from esophageal varices in patients with cirrhosis",
       "guidelineRefs": [
-        "Baveno VII 2022"
+        "Baveno VII 2022",
+        "ACG guideline on preventive care in cirrhosis 2026"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, band ligation is described as an accepted first-line alternative (ACG 2026 recommends either carvedilol or ligation for high-risk varices), not only a fallback. Key unchanged."
     }
   },
   {
@@ -992,7 +994,7 @@
       }
     ],
     "answer": "A",
-    "explanation": "Four-factor prothrombin complex concentrate replaces factors II, VII, IX and X within minutes and in a small volume. IV vitamin K, given slowly, keeps the INR down as the concentrate wears off. Plasma is a slower, larger-volume alternative when the concentrate is not available.",
+    "explanation": "Four-factor prothrombin complex concentrate replaces factors II, VII, IX and X within minutes and in a small volume. IV vitamin K, given slowly, keeps the INR down as the concentrate wears off. Plasma is a slower, larger-volume alternative when the concentrate is not available. Guidelines agree on the concentrate over plasma but differ on vitamin K: the ACC and European guidelines give IV vitamin K with it, while the 2022 ACG-CAG guideline suggests against its routine use.",
     "distractorRationale": {
       "B": "Oral vitamin K takes about a day to work, too slow for life-threatening bleeding.",
       "C": "Protamine reverses heparin, not warfarin.",
@@ -1016,10 +1018,11 @@
       "status": "needs_review",
       "uptodateQuery": "management of warfarin-associated bleeding or supratherapeutic INR",
       "guidelineRefs": [
-        "ACG-CAG guideline on anticoagulants and antiplatelets in GI bleeding 2022"
+        "ACG-CAG guideline on anticoagulants and antiplatelets in GI bleeding 2022",
+        "ACC expert consensus decision pathway on bleeding with oral anticoagulants 2020"
       ],
       "highRisk": true,
-      "notes": "The 2022 ACG-CAG guideline suggests against routine vitamin K in GI bleeding; other guidelines (ACC) give it with PCC for life-threatening bleeding. Reviewer to confirm the preferred wording."
+      "notes": "The 2022 ACG-CAG guideline suggests against routine vitamin K in GI bleeding; other guidelines (ACC) give it with PCC for life-threatening bleeding. Reviewer to confirm the preferred wording. 2026-12-14: per OpenEvidence review, the explanation now states that guidelines differ on vitamin K. Key unchanged."
     }
   },
   {

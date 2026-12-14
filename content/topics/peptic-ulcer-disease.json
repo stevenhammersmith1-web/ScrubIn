@@ -28,7 +28,7 @@
   "workup": [
     "H. pylori testing in every patient with an ulcer",
     "Upper endoscopy for alarm features, with biopsy of gastric ulcers",
-    "Upright chest radiograph for free air; CT if the film is negative and suspicion remains",
+    "CT for suspected perforation; an upright chest radiograph comes first only when CT is not promptly available, and a negative film does not exclude perforation",
     "CBC, metabolic panel, lipase, lactate and type and screen if a complication is suspected"
   ],
   "management": [
@@ -65,6 +65,6 @@
     "uptodateQuery": "peptic ulcer disease treatment and secondary prevention",
     "guidelineRefs": ["ACG guideline on Helicobacter pylori 2024", "WSES guidelines for perforated and bleeding peptic ulcer 2020"],
     "highRisk": true,
-    "notes": "Check the first-line H. pylori regimen and length, the PPI washout before testing, and the age cutoff for endoscopy in new dyspepsia."
+    "notes": "Check the first-line H. pylori regimen and length, the PPI washout before testing, and the age cutoff for endoscopy in new dyspepsia. 2026-12-14: per OpenEvidence review, the perforation workup now makes CT the preferred study, with an upright chest film only when CT is not promptly available."
   }
 }

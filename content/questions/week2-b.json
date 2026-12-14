@@ -733,7 +733,7 @@
   },
   {
     "id": "w2-chole-005",
-    "stem": "A 49-year-old woman is admitted with 20 hours of right upper quadrant pain and fever. Temperature is 38.3°C (100.9°F), pulse is 94/min and blood pressure is 128/80 mm Hg. Leukocyte count is 14,600/mm³, and liver tests and lipase are normal. Ultrasonography shows gallstones, a 5-mm gallbladder wall and a positive sonographic Murphy sign. She has no other medical problems. IV fluids, antibiotics and analgesia are started. Which of the following is the most appropriate definitive management?",
+    "stem": "A 49-year-old woman is admitted with 20 hours of right upper quadrant pain and fever. Temperature is 38.3°C (100.9°F), pulse is 94/min and blood pressure is 128/80 mm Hg. Leukocyte count is 14,600/mm³, and liver tests and lipase are normal. Ultrasonography shows gallstones, a 5-mm gallbladder wall, a 4-mm common bile duct and a positive sonographic Murphy sign. She has no other medical problems. IV fluids, antibiotics and analgesia are started. Which of the following is the most appropriate definitive management?",
     "options": [
       {
         "key": "A",
@@ -757,10 +757,10 @@
       }
     ],
     "answer": "B",
-    "explanation": "Early laparoscopic cholecystectomy in the same admission, ideally within about 72 hours and up to 7 to 10 days from the start of symptoms, is preferred for fit patients. It shortens the total hospital stay and avoids repeat attacks without increasing bile duct injury.",
+    "explanation": "Early laparoscopic cholecystectomy in the same admission is preferred for fit patients, as soon as possible, ideally within about 72 hours, and within 7 days of admission and 10 days of symptom onset. It shortens the total hospital stay and avoids repeat attacks without increasing bile duct injury.",
     "distractorRationale": {
       "A": "Delaying surgery leads to repeat attacks and readmissions without making the operation safer.",
-      "C": "Normal liver tests and no duct dilation make a duct stone unlikely.",
+      "C": "Normal liver tests and a normal-caliber duct make a duct stone unlikely.",
       "D": "Tube drainage is for patients too ill for surgery; she is healthy.",
       "E": "Ursodiol works slowly, only on small cholesterol stones, and does not treat acute inflammation."
     },
@@ -783,7 +783,8 @@
         "Tokyo Guidelines 2018",
         "WSES guidelines for acute calculous cholecystitis 2020"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, timing split into within 7 days of admission and 10 days of symptom onset; stem now gives a normal 4-mm duct. Key stays B."
     }
   },
   {
@@ -866,7 +867,7 @@
       }
     ],
     "answer": "E",
-    "explanation": "Severe cholangitis with shock and confusion requires biliary drainage as soon as the patient has been resuscitated. ERCP with sphincterotomy and stone removal, or a stent, relieves the pressure. Antibiotics alone rarely control infection behind an obstruction.",
+    "explanation": "Severe cholangitis with shock and confusion requires biliary drainage as soon as the patient has been resuscitated. ERCP with sphincterotomy and stone removal, or a stent, relieves the pressure; in a patient who stays unstable or is coagulopathic, a stent without sphincterotomy is placed and the stones are removed later. Antibiotics alone rarely control infection behind an obstruction.",
     "distractorRationale": {
       "A": "Removing the gallbladder does not drain the infected duct; it is done later.",
       "B": "The stone has already been seen, and more imaging delays treatment.",
@@ -893,7 +894,8 @@
         "Tokyo Guidelines 2018",
         "ASGE guideline on cholangitis 2021"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-14: per OpenEvidence review, added stent without sphincterotomy for an unstable or coagulopathic patient (found in the whole-app check for W2 Part 2). Key stays E."
     }
   },
   {

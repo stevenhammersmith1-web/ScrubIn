@@ -32,8 +32,8 @@
   ],
   "management": [
     "Cholangitis: IV fluids, blood cultures, IV antibiotics covering enteric gram-negative organisms and anaerobes when indicated",
-    "ERCP with sphincterotomy and stone extraction or stent placement",
-    "Percutaneous transhepatic drainage when ERCP fails or the anatomy prevents it",
+    "ERCP with sphincterotomy and stone extraction or stent placement; in a patient who is in shock or coagulopathic, a stent without sphincterotomy, with the stones removed at a second ERCP",
+    "Percutaneous transhepatic or endoscopic ultrasound-guided biliary drainage when ERCP fails or the anatomy prevents it",
     "Vasopressors and ICU care for septic shock, with urgent drainage",
     "Laparoscopic cholecystectomy after the duct is cleared; intraoperative cholangiogram with duct exploration is an alternative"
   ],
@@ -63,6 +63,6 @@
     "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
     "guidelineRefs": ["Tokyo Guidelines 2018", "ASGE guideline on choledocholithiasis 2019", "ASGE guideline on cholangitis 2021"],
     "highRisk": true,
-    "notes": "Check the 6 mm duct threshold and the recommended timing of ERCP by severity (Tokyo grade)."
+    "notes": "Check the 6 mm duct threshold and the recommended timing of ERCP by severity (Tokyo grade). 2026-12-14: per OpenEvidence review, management adds stent without sphincterotomy for shock or coagulopathy and EUS-guided drainage as a backup."
   }
 }

@@ -91,7 +91,7 @@
       "branches": [{ "ifStudent": "Resuscitates her and arranges urgent drainage", "goTo": "drainage" }],
       "followUpPimps": [
         { "q": "What does Reynolds pentad add to Charcot triad?", "a": "Hypotension and altered mental status." },
-        { "q": "Which vasopressor is first choice in septic shock, and what is the usual target?", "a": "Norepinephrine, aiming for a mean arterial pressure of about 65 mm Hg." }
+        { "q": "Which vasopressor is first choice in septic shock, and what is the usual target?", "a": "Norepinephrine, aiming for a mean arterial pressure of about 65 mm Hg. The 2026 guideline suggests 60 to 65 mm Hg for adults 65 or older, like her." }
       ]
     },
     {
@@ -99,8 +99,8 @@
       "examinerPrompt": "The gastroenterologist can do an ERCP tonight and asks you to get her ready. Her daughter is at the bedside and wants to know what is going on. What do you tell them, and how do you prepare her?",
       "revealOnRequest": [
         { "label": "Patient's questions", "content": "\"Why can't you just take my gallbladder out? And what could go wrong with this scope?\"" },
-        { "label": "ERCP result", "content": "Pus drains from the ampulla. Two stones are removed after a sphincterotomy, and a plastic stent is placed." },
-        { "label": "If asked: what if ERCP fails?", "content": "Interventional radiology is available for percutaneous transhepatic drainage." }
+        { "label": "ERCP result", "content": "Pus drains from the ampulla. Because she is in shock with an INR of 1.6 and platelets of 96,000/mm³, a plastic biliary stent is placed without sphincterotomy. Stone extraction is deferred to a second ERCP once the coagulopathy and shock have resolved." },
+        { "label": "If asked: what if ERCP fails?", "content": "Interventional radiology is available for percutaneous transhepatic drainage, and endoscopic ultrasound-guided drainage is an option where the expertise exists." }
       ],
       "expectedElements": [
         "Explains the problem in plain words: a stone is blocking the bile duct and the bile is infected",
@@ -109,12 +109,13 @@
         "Asks the patient's permission before sharing details with her daughter",
         "Confirms capacity; if she cannot consent, uses a surrogate or the emergency exception",
         "Checks INR, platelets, medications and NPO status before the procedure",
-        "Has a backup plan: percutaneous transhepatic drainage"
+        "Has a backup plan: percutaneous transhepatic or endoscopic ultrasound-guided biliary drainage"
       ],
       "criticalActions": ["Confirms who can give consent, and includes the risk of pancreatitis"],
       "dangerousActions": ["Cancels the ERCP because her fever came down after one dose of antibiotics"],
       "followUpPimps": [
         { "q": "Why don't antibiotics alone work here?", "a": "High pressure in an obstructed duct limits antibiotic entry into bile and pushes bacteria into the blood." },
+        { "q": "Why was no sphincterotomy done tonight?", "a": "She is in shock and coagulopathic. Sphincterotomy raises the bleeding risk without improving the result, so the duct is decompressed with a stent and the stones are removed at a second ERCP once she has recovered." },
         { "q": "What lowers the risk of pancreatitis after ERCP?", "a": "Rectal indomethacin or diclofenac around the procedure, and a pancreatic duct stent in selected high-risk patients." }
       ]
     },
@@ -157,12 +158,12 @@
         "Discusses risks: bile duct injury, bile leak, bleeding, infection and conversion to open surgery",
         "Respects that the decision is hers and checks understanding with teach-back",
         "Narrows antibiotics to culture results and sets a stop date",
-        "Arranges removal of the biliary stent and tells her why it matters",
+        "Arranges the second ERCP to clear the duct stones and remove the stent, and tells her why it matters",
         "Gives return precautions: fever, jaundice, worsening pain, vomiting"
       ],
       "criticalActions": [
         "Recommends cholecystectomy before discharge",
-        "Arranges follow-up to remove the biliary stent"
+        "Arranges the second ERCP to clear the duct stones and remove the biliary stent"
       ],
       "dangerousActions": ["Discharges her with no plan for the gallbladder or the stent"],
       "followUpPimps": [
@@ -178,12 +179,12 @@
     { "domain": "Complications", "maxPoints": 4 },
     { "domain": "Communication", "maxPoints": 5 }
   ],
-  "debrief": "This is acute cholangitis from a common duct stone. The three moves that matter are recognizing sepsis in a jaundiced, febrile patient, starting antibiotics and fluids before every result is back, and draining the duct. Cholecystectomy is the last step, not the first. Strong candidates say why ERCP comes before MRCP here, name a backup if ERCP fails, and think of perforation as well as pancreatitis when pain follows ERCP. They also finish the job: cholecystectomy before discharge and a plan to remove the stent. If you took the delayed path, look back at what you were waiting for, because that is the usual way these patients get sicker.",
+  "debrief": "This is acute cholangitis from a common duct stone. The three moves that matter are recognizing sepsis in a jaundiced, febrile patient, starting antibiotics and fluids before every result is back, and draining the duct. Cholecystectomy is the last step, not the first. Strong candidates say why ERCP comes before MRCP here, name a backup if ERCP fails, and think of perforation as well as pancreatitis when pain follows ERCP. They also finish the job: cholecystectomy before discharge and a second ERCP to clear the stones and remove the stent. If you took the delayed path, look back at what you were waiting for, because that is the usual way these patients get sicker.",
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
-    "guidelineRefs": ["Tokyo Guidelines 2018", "ASGE guideline on cholangitis 2021", "Surviving Sepsis Campaign 2021", "ACG guideline on acute pancreatitis 2024"],
+    "guidelineRefs": ["Tokyo Guidelines 2018", "ASGE guideline on cholangitis 2021", "Surviving Sepsis Campaign 2026", "ACG guideline on acute pancreatitis 2024"],
     "highRisk": true,
-    "notes": "Check the vasopressor target, the fluid bolus, the rectal NSAID advice, and the timing of cholecystectomy after cholangitis complicated by mild post-ERCP pancreatitis."
+    "notes": "Check the vasopressor target, the fluid bolus, the rectal NSAID advice, and the timing of cholecystectomy after cholangitis complicated by mild post-ERCP pancreatitis. 2026-12-14: per OpenEvidence review, Stage 4 ERCP result now places a stent without sphincterotomy and defers stone extraction because of shock and coagulopathy (ASGE 2021 cholangitis guideline; OpenEvidence also cited a 2026 ASGE ERCP adverse-events guideline that I could not confirm from an open source, so it is not listed); new follow-up question on why; Stage 6 stent follow-up now names the second ERCP; backup drainage adds the EUS-guided route; Surviving Sepsis updated to 2026 (norepinephrine first line, initial MAP 65, 60 to 65 at 65 or older, at least 30 mL/kg in 3 hours, confirmed on the SCCM page). Item counts unchanged."
   }
 }

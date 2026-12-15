@@ -48,7 +48,39 @@
         "todayCount": 7,
         "spiralCount": 3
       },
-      "pimpCount": 5
+      "pimpCount": 5,
+      "figures": [
+        {
+          "id": "fig-consent-seven-elements",
+          "title": "The seven elements of informed consent",
+          "svg": "consent-seven-elements.svg",
+          "alt": "Three groups of steps. Before the talk: 1 capacity, 2 voluntariness. The talk: 3 disclosure, 4 recommendation, 5 understanding checked by teach-back. The decision: 6 decision, 7 authorization, which the signed form records. A refusal needs the same seven elements, and the discussion is documented either way.",
+          "caption": "Consent is a conversation, not a signature. Check capacity and freedom from pressure first, give and check the information, then the patient decides and authorizes.",
+          "sourceRefs": [
+            "the seven-element model of informed consent in Beauchamp TL, Childress JF, Principles of Biomedical Ethics (Oxford University Press)"
+          ]
+        },
+        {
+          "id": "fig-consent-capacity-check",
+          "title": "Checking capacity before consent",
+          "svg": "consent-capacity-check.svg",
+          "alt": "Flowchart. A patient needs to consent to surgery or a procedure. If there is no known dementia, delirium or other condition that affects thinking, ask brief questions on each U-ARE element during the consent talk: understand, appreciate, reason, express a choice. If the answers are as expected, the patient gives consent and signs. If there is a known impairment, bring in the family member or likely surrogate. A known impairment or unexpected answers lead to a formal capacity assessment by the attending or a consultant. With capacity for this decision, the patient consents and signs. Without it: tell the patient a surrogate will decide, explain it to the patient anyway and seek their assent, and the surrogate consents and signs. If a patient without capacity objects, stop and involve the attending; ethics or legal input may be needed.",
+          "caption": "Capacity is specific to the decision at hand. U-ARE stands for the four abilities you check: Understand, Appreciate, Reason and Express a choice. Follow your hospital's policy on who assesses capacity and who may act as surrogate.",
+          "sourceRefs": [
+            "Hamilton RKB et al., The U-ARE Protocol: A Pragmatic Approach to Decisional Capacity Assessment for Clinical Research, J Alzheimers Dis 2020;73(2):431-442 (online December 2019), adapted here from research consent to surgical consent"
+          ]
+        },
+        {
+          "id": "fig-consent-supported-decisions",
+          "title": "Supported decision-making",
+          "svg": "consent-supported-decisions.svg",
+          "alt": "A loop of four steps. Set up the room: quiet and private, good light, glasses and hearing aids on, enough time. Find what is impaired: memory, attention, language, hearing or vision. Plan the support: plain words, pictures, a written summary, a trusted person present, a second visit. Reassess capacity to consent with that support in place; if the support is not enough, plan more. If the patient can now decide, the patient decides with support. If not, even with all available support, a surrogate decides, guided by the patient's known wishes.",
+          "caption": "Before you turn to a surrogate, try to support the patient to decide for themselves. A surrogate decides only when capacity cannot be reached with the support available.",
+          "sourceRefs": [
+            "the supported decision-making approach to consent for patients with cognitive impairment"
+          ]
+        }
+      ]
     },
     {
       "day": 20,

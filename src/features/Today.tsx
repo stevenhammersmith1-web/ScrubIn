@@ -95,6 +95,16 @@ export function Today() {
               <p class="muted">Readings for this day arrive with its content phase.</p>
             )}
           </Card>
+          {day.figures && day.figures.length > 0 && (
+            <Card>
+              <h3>Diagrams</h3>
+              <ul class="links">
+                {day.figures.map((f) => (
+                  <li><a href={href('day', day.day)}>{f.title}</a></li>
+                ))}
+              </ul>
+            </Card>
+          )}
           <Card>
             <h3>Quiz</h3>
             <p class="muted">{day.quiz.todayCount} on today's topics + {day.quiz.spiralCount} spiral review.</p>

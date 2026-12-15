@@ -2,6 +2,7 @@ import { Page, Card, ReviewBadge, UpToDateButton, List } from '../components/ui'
 import { curriculum, dayByNumber, topicById, oralById } from '../app/content';
 import { href } from '../app/router';
 import { useState } from 'preact/hooks';
+import { Figures } from '../components/Figures';
 
 export function Curriculum() {
   return (
@@ -44,6 +45,7 @@ export function DayPage({ n }: { n: number }) {
           <p class="muted">Content for this day is written in a later phase.</p>
         )}
       </Card>
+      {d.figures && d.figures.length > 0 && <Figures figures={d.figures} />}
       {d.tools && d.tools.length > 0 && (
         <Card>
           <h3>Study tools for today</h3>

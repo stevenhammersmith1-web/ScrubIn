@@ -31,7 +31,7 @@ export function blueprintIndex(bp: ContentBundle['blueprint']) {
 
 export function checkContent(
   b: ContentBundle,
-  fs: { svgExists: (n: string) => boolean; mediaExists: (n: string) => boolean },
+  fs: { svgExists: (n: string) => boolean; mediaExists: (n: string) => boolean; figureExists?: (n: string) => boolean },
 ): CheckResult {
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -137,6 +137,8 @@ export function checkContent(
         else if (!t.days.includes(d.day)) errors.push(`curriculum day ${d.day}: topic ${tid} does not list day ${d.day} in its days`);
       }
       for (const oid of d.oralIds ?? []) if (!oralIds.has(oid)) errors.push(`curriculum day ${d.day}: unknown oral "${oid}"`);
+      for (const fig of d.figures ?? [])
+        if (fs.figureExists && !fs.figureExists(fig.svg)) errors.push(`curriculum day ${d.day}: missing figure file ${fig.svg}`);
       const ex = d.exam;
       if (ex?.questionIds) {
         const known = new Set(b.questions.map((q) => q.id));

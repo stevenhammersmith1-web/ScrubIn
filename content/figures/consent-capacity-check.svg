@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 571" role="img" aria-label="Flowchart for checking capacity before consent. With no known cognitive impairment, ask brief U-ARE questions during the consent talk; expected answers lead to the patient consenting. A known impairment or unexpected answers lead to a formal capacity assessment. With capacity, the patient consents; without it, the patient is told a surrogate will decide, their assent is sought, and the surrogate consents." font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<defs><marker id="fc-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fg-arrow" d="M0 0 L10 5 L0 10 z" fill="#4c5a61"/></marker></defs>
+<rect class="fg-box" x="70" y="8" width="200" height="45.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<text class="fg-t" x="170.0" y="27" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="170.0" dy="0">A patient needs to consent</tspan><tspan x="170.0" dy="15.6">to surgery or a procedure</tspan></text>
+<path class="fg-line" d="M170 53.6 L170 67.6" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<rect class="fg-q" x="40" y="67.6" width="260" height="45.6" rx="8" fill="#e2f1f1" stroke="#0f6e6e" stroke-width="1.5"/>
+<text class="fg-t" x="170.0" y="86.6" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="170.0" dy="0">Known dementia, delirium or another</tspan><tspan x="170.0" dy="15.6">condition that affects thinking?</tspan></text>
+<path class="fg-line" d="M40 90.39999999999999 L83.0 90.39999999999999 L83.0 139.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<text class="fg-a" x="73.0" y="84.39999999999999" font-size="12" text-anchor="end" fill="#0f6e6e" font-weight="700"><tspan x="73.0" dy="0">No</tspan></text>
+<path class="fg-line" d="M300 90.39999999999999 L257.0 90.39999999999999 L257.0 139.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<text class="fg-a" x="267.0" y="84.39999999999999" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="267.0" dy="0">Yes</tspan></text>
+<rect class="fg-box" x="8" y="141.2" width="150" height="114.80000000000001" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<text class="fg-t" x="83.0" y="159.2" font-size="11" text-anchor="middle" fill="#14191c"><tspan x="83.0" dy="0">During the consent</tspan><tspan x="83.0" dy="14.3">talk, ask brief</tspan><tspan x="83.0" dy="14.3">questions on each</tspan><tspan x="83.0" dy="14.3">U-ARE element:</tspan><tspan x="83.0" dy="14.3">Understand,</tspan><tspan x="83.0" dy="14.3">Appreciate, Reason,</tspan><tspan x="83.0" dy="14.3">Express a choice</tspan></text>
+<path class="fg-line" d="M83.0 256.0 L83.0 270.0" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<rect class="fg-q" x="8" y="270.0" width="150" height="30.0" rx="8" fill="#e2f1f1" stroke="#0f6e6e" stroke-width="1.5"/>
+<text class="fg-t" x="83.0" y="289.0" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="83.0" dy="0">Answers as expected?</tspan></text>
+<rect class="fg-box" x="182" y="141.2" width="150" height="57.60000000000001" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<text class="fg-t" x="257.0" y="159.2" font-size="11" text-anchor="middle" fill="#14191c"><tspan x="257.0" dy="0">Bring in the family</tspan><tspan x="257.0" dy="14.3">member or likely</tspan><tspan x="257.0" dy="14.3">surrogate</tspan></text>
+<path class="fg-line" d="M257.0 198.8 L257.0 212.8" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<rect class="fg-box" x="182" y="255.0" width="150" height="71.9" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<text class="fg-t" x="257.0" y="273.0" font-size="11" text-anchor="middle" fill="#14191c"><tspan x="257.0" dy="0">Attending or a</tspan><tspan x="257.0" dy="14.3">consultant does a</tspan><tspan x="257.0" dy="14.3">formal capacity</tspan><tspan x="257.0" dy="14.3">assessment (U-ARE)</tspan></text>
+<path class="fg-line" d="M158 285.0 L182 285.0" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<text class="fg-a" x="170" y="279.0" font-size="12" text-anchor="middle" fill="#0f6e6e" font-weight="700"><tspan x="170" dy="0">No</tspan></text>
+<path class="fg-line" d="M257.0 326.9 L257.0 340.9" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<rect class="fg-q" x="182" y="340.9" width="150" height="45.6" rx="8" fill="#e2f1f1" stroke="#0f6e6e" stroke-width="1.5"/>
+<text class="fg-t" x="257.0" y="359.9" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="257.0" dy="0">Has capacity for</tspan><tspan x="257.0" dy="15.6">this decision?</tspan></text>
+<path class="fg-line" d="M83.0 300.0 L83.0 345.7" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<text class="fg-a" x="89.0" y="314.0" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="89.0" dy="0">Yes</tspan></text>
+<rect class="fg-good" x="8" y="345.7" width="150" height="45.6" rx="8" fill="#e3f3e7" stroke="#1d6b33" stroke-width="1.5"/>
+<text class="fg-t" x="83.0" y="364.7" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="83.0" dy="0">Patient gives</tspan><tspan x="83.0" dy="15.6">consent and signs</tspan></text>
+<path class="fg-line" d="M182 363.7 L158 363.7" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<text class="fg-a" x="170" y="357.7" font-size="12" text-anchor="middle" fill="#0f6e6e" font-weight="700"><tspan x="170" dy="0">Yes</tspan></text>
+<path class="fg-line" d="M257.0 386.5 L257.0 402.5" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<text class="fg-a" x="263.0" y="398.5" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="263.0" dy="0">No</tspan></text>
+<rect class="fg-bad" x="182" y="404.5" width="150" height="158.70000000000002" rx="8" fill="#fbe7e5" stroke="#a3261b" stroke-width="1.5"/>
+<text class="fg-t" x="192" y="422.5" font-size="11" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="192" dy="0">1.</tspan></text>
+<text class="fg-t" x="206" y="422.5" font-size="11" text-anchor="start" fill="#14191c"><tspan x="206" dy="0">Tell the patient</tspan><tspan x="206" dy="14.3">that a surrogate</tspan><tspan x="206" dy="14.3">will make this</tspan><tspan x="206" dy="14.3">decision</tspan></text>
+<text class="fg-t" x="192" y="485.7" font-size="11" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="192" dy="0">2.</tspan></text>
+<text class="fg-t" x="206" y="485.7" font-size="11" text-anchor="start" fill="#14191c"><tspan x="206" dy="0">Explain it to the</tspan><tspan x="206" dy="14.3">patient anyway and</tspan><tspan x="206" dy="14.3">seek their assent</tspan></text>
+<text class="fg-t" x="192" y="534.5999999999999" font-size="11" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="192" dy="0">3.</tspan></text>
+<text class="fg-t" x="206" y="534.5999999999999" font-size="11" text-anchor="start" fill="#14191c"><tspan x="206" dy="0">Surrogate gives</tspan><tspan x="206" dy="14.3">consent and signs</tspan></text>
+<rect class="fg-note" x="8" y="463.40000000000003" width="150" height="99.80000000000001" rx="8" fill="#fff3cd" stroke="none" stroke-width="1.5"/>
+<text class="fg-t" x="16" y="480.40000000000003" font-size="11" text-anchor="start" fill="#14191c"><tspan x="16" dy="0">If a patient without</tspan><tspan x="16" dy="14.3">capacity objects, stop</tspan><tspan x="16" dy="14.3">and involve the</tspan><tspan x="16" dy="14.3">attending. Ethics or</tspan><tspan x="16" dy="14.3">legal input may be</tspan><tspan x="16" dy="14.3">needed.</tspan></text>
+</svg>

@@ -1,12 +1,12 @@
 // npm run validate — schema + cross-reference validation of everything in /content.
 // Exits 1 on any error. Warnings are printed but do not fail.
-import { loadContent, svgExists, mediaExists } from './lib/load-content.ts';
+import { loadContent, svgExists, mediaExists, figureExists } from './lib/load-content.ts';
 import { checkContent } from './lib/checks.ts';
 
 const { bundle, errors: schemaErrors, files } = loadContent();
 const { errors, warnings } = schemaErrors.length
   ? { errors: [], warnings: [] }
-  : checkContent(bundle, { svgExists: (n) => svgExists(n), mediaExists: (n) => mediaExists(n) });
+  : checkContent(bundle, { svgExists: (n) => svgExists(n), mediaExists: (n) => mediaExists(n), figureExists: (n) => figureExists(n) });
 const allErrors = [...schemaErrors, ...errors];
 
 console.log(`Validated ${files} files: ${bundle.topics.length} topics, ${bundle.questions.length} questions, ` +

@@ -19,6 +19,8 @@ export const curriculum = values<CurriculumWeek>(import.meta.glob('../../content
 
 const svgs = import.meta.glob('../../content/instruments/svg/*.svg', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
 export const instrumentSvg = (file: string) => svgs[`../../content/instruments/svg/${file}`];
+const figureSvgs = import.meta.glob('../../content/figures/*.svg', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
+export const figureSvg = (file: string) => figureSvgs[`../../content/figures/${file}`];
 
 export const topicById = new Map(topics.map((t) => [t.id, t]));
 export const questionById = new Map(questions.map((q) => [q.id, q]));

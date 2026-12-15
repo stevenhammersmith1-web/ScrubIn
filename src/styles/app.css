@@ -121,6 +121,22 @@ p { margin: 0.4rem 0; }
 
 .instrument-svg { color: var(--text); max-width: 320px; margin: 0 auto 0.5rem; }
 .instrument-svg svg { width: 100%; height: auto; }
+/* Teaching diagrams (content/figures). Colors follow the theme; the SVG files carry light-theme fallbacks. */
+.figure-svg { margin: 0.25rem auto 0.75rem; max-width: 520px; }
+.figure-svg svg { width: 100%; height: auto; display: block; }
+.figure-svg .fg-box { fill: var(--surface); stroke: var(--border); }
+.figure-svg .fg-band { fill: var(--accent-soft); }
+.figure-svg .fg-q { fill: var(--accent-soft); stroke: var(--accent); }
+.figure-svg .fg-good { fill: var(--good-soft); stroke: var(--good); }
+.figure-svg .fg-bad { fill: var(--bad-soft); stroke: var(--bad); }
+.figure-svg .fg-note { fill: var(--warn-bg); }
+.figure-svg .fg-line { stroke: var(--muted); }
+.figure-svg .fg-arrow { fill: var(--muted); }
+.figure-svg .fg-t { fill: var(--text); }
+.figure-svg .fg-m { fill: var(--muted); }
+.figure-svg .fg-a { fill: var(--accent); }
+.figure-svg .fg-num { fill: var(--accent); }
+.figure-svg .fg-numt { fill: var(--accent-text); }
 
 .disclaimer { font-size: 0.9rem; }
 .gate { position: fixed; inset: 0; z-index: 20; background: rgb(0 0 0 / 0.55); display: flex; align-items: flex-end; justify-content: center; padding: 1rem; }

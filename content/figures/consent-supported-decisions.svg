@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 471" role="img" aria-label="Supported decision-making loop: set up the room, find what is impaired, plan the support, then reassess capacity. If the support is not enough, plan more support. If the patient can decide, they decide with support; if not even with all available support, a surrogate decides using the patient's known wishes." font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<defs><marker id="fs-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fg-arrow" d="M0 0 L10 5 L0 10 z" fill="#4c5a61"/></marker></defs>
+<rect class="fg-box" x="40" y="8" width="250" height="61.199999999999996" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<text class="fg-t" x="165.0" y="27" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="165.0" dy="0">Set up the room: quiet and private,</tspan><tspan x="165.0" dy="15.6">good light, glasses and hearing aids</tspan><tspan x="165.0" dy="15.6">on, enough time</tspan></text>
+<path class="fg-line" d="M165.0 69.19999999999999 L165.0 83.19999999999999" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fs-arr)"/>
+<rect class="fg-box" x="40" y="83.19999999999999" width="250" height="61.199999999999996" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<text class="fg-t" x="165.0" y="102.19999999999999" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="165.0" dy="0">Find what is impaired: memory,</tspan><tspan x="165.0" dy="15.6">attention, language, hearing or</tspan><tspan x="165.0" dy="15.6">vision</tspan></text>
+<path class="fg-line" d="M165.0 144.39999999999998 L165.0 158.39999999999998" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fs-arr)"/>
+<rect class="fg-box" x="40" y="158.39999999999998" width="250" height="76.80000000000001" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<text class="fg-t" x="165.0" y="177.39999999999998" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="165.0" dy="0">Plan the support: plain words,</tspan><tspan x="165.0" dy="15.6">pictures, a written summary, a</tspan><tspan x="165.0" dy="15.6">trusted person present, a second</tspan><tspan x="165.0" dy="15.6">visit</tspan></text>
+<path class="fg-line" d="M165.0 235.2 L165.0 249.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fs-arr)"/>
+<rect class="fg-box" x="40" y="249.2" width="250" height="45.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<text class="fg-t" x="165.0" y="268.2" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="165.0" dy="0">Reassess capacity to consent with</tspan><tspan x="165.0" dy="15.6">that support in place</tspan></text>
+<path class="fg-line" d="M290 272.0 L312 272.0 L312 196.79999999999998 L292 196.79999999999998" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fs-arr)"/>
+<text class="fg-a" x="308" y="238.2" font-size="11" text-anchor="end" fill="#0f6e6e" font-weight="700"><tspan x="308" dy="0">Not</tspan><tspan x="308" dy="13">enough?</tspan></text>
+<path class="fg-line" d="M165.0 294.8 L165.0 308.8" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fs-arr)"/>
+<rect class="fg-q" x="40" y="308.8" width="250" height="45.6" rx="8" fill="#e2f1f1" stroke="#0f6e6e" stroke-width="1.5"/>
+<text class="fg-t" x="165.0" y="327.8" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="165.0" dy="0">Can the patient now make this</tspan><tspan x="165.0" dy="15.6">decision?</tspan></text>
+<path class="fg-line" d="M80 354.40000000000003 L86.0 384.40000000000003" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fs-arr)"/>
+<text class="fg-a" x="28" y="374.40000000000003" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="28" dy="0">Yes</tspan></text>
+<path class="fg-line" d="M250 354.40000000000003 L254.0 384.40000000000003" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fs-arr)"/>
+<text class="fg-a" x="330" y="370.40000000000003" font-size="11" text-anchor="end" fill="#0f6e6e" font-weight="700"><tspan x="330" dy="0">No, even with</tspan><tspan x="330" dy="13">all available support</tspan></text>
+<rect class="fg-good" x="8" y="386.40000000000003" width="156" height="45.6" rx="8" fill="#e3f3e7" stroke="#1d6b33" stroke-width="1.5"/>
+<text class="fg-t" x="86.0" y="405.40000000000003" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="86.0" dy="0">The patient decides,</tspan><tspan x="86.0" dy="15.6">with support</tspan></text>
+<rect class="fg-bad" x="176" y="386.40000000000003" width="156" height="76.80000000000001" rx="8" fill="#fbe7e5" stroke="#a3261b" stroke-width="1.5"/>
+<text class="fg-t" x="254.0" y="405.40000000000003" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="254.0" dy="0">A surrogate decides,</tspan><tspan x="254.0" dy="15.6">guided by the</tspan><tspan x="254.0" dy="15.6">patient's known</tspan><tspan x="254.0" dy="15.6">wishes</tspan></text>
+</svg>

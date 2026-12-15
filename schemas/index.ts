@@ -227,6 +227,19 @@ export const SutureGuide = z
 export type SutureGuide = z.infer<typeof SutureGuide>;
 
 // ---------- Curriculum (§5) ----------
+// An original teaching diagram (SVG in content/figures/), drawn for the app; sourceRefs credit the ideas it adapts.
+export const Figure = z
+  .object({
+    id,
+    title: nonEmpty,
+    svg: z.string().regex(/^[a-z0-9-]+\.svg$/), // file name in content/figures/
+    alt: nonEmpty, // full text description for screen readers
+    caption: nonEmpty,
+    sourceRefs: z.array(nonEmpty).min(1),
+  })
+  .strict();
+export type Figure = z.infer<typeof Figure>;
+
 export const CurriculumDay = z
   .object({
     day: z.number().int().min(1).max(20),
@@ -248,6 +261,7 @@ export const CurriculumDay = z
       .optional(),
     oralIds: z.array(id).optional(),
     tools: z.array(z.enum(['instruments', 'flashcards', 'sutures'])).optional(), // in-app references for the day
+    figures: z.array(Figure).optional(), // teaching diagrams shown on the day page
   })
   .strict();
 

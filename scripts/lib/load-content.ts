@@ -71,6 +71,9 @@ export function loadContent(contentDir = CONTENT): LoadResult {
 export function svgExists(name: string, contentDir = CONTENT): boolean {
   return existsSync(join(contentDir, 'instruments', 'svg', name));
 }
+export function figureExists(name: string, contentDir = CONTENT): boolean {
+  return existsSync(join(contentDir, 'figures', name));
+}
 export function mediaExists(name: string, contentDir = CONTENT): boolean {
   return existsSync(join(contentDir, 'media', name));
 }

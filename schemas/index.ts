@@ -261,7 +261,7 @@ export const CurriculumDay = z
     title: nonEmpty,
     focus: nonEmpty,
     topicIds: z.array(id),
-    readingMinutes: z.number().int().positive(),
+    readingMinutes: z.number().int().nonnegative(), // 0 on a test-only day, like the Week 4 final exam day
     quiz: z.object({ todayCount: z.number().int(), spiralCount: z.number().int() }).strict(),
     pimpCount: z.number().int(),
     verifyTask: nonEmpty.optional(), // "Verify one fact in UpToDate" task; filled in during content phases

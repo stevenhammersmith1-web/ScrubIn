@@ -1,51 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 603" role="img" aria-label="Seven elements of informed consent in three groups: before the talk (capacity, voluntariness), the talk (disclosure, recommendation, understanding) and the decision (decision, authorization)." font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 673" role="img" aria-label="Seven elements of informed consent in three groups: before the talk (capacity, voluntariness), the talk (disclosure, recommendation, understanding) and the decision (decision, authorization)." font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
 <defs><marker id="f7-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fg-arrow" d="M0 0 L10 5 L0 10 z" fill="#4c5a61"/></marker></defs>
-<rect class="fg-band" x="4" y="8" width="332" height="153.2" rx="12" fill="#e2f1f1" stroke="none" stroke-width="1.5"/>
+<rect class="fg-band" x="4" y="8" width="332" height="173.2" rx="12" fill="#e2f1f1" stroke="none" stroke-width="1.5"/>
 <text class="fg-a" x="16" y="28" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="16" dy="0">BEFORE THE TALK</tspan></text>
 <text class="fg-m" x="16" y="44" font-size="12" text-anchor="start" fill="#4c5a61"><tspan x="16" dy="0">Can this patient give consent?</tspan></text>
-<rect class="fg-box" x="12" y="54" width="316" height="46.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<rect class="fg-box" x="12" y="54" width="316" height="56.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
 <circle class="fg-num" cx="32" cy="73" r="11" fill="#0f6e6e"/>
 <text class="fg-numt" x="32" y="77.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">1</text>
 <text class="fg-t" x="52" y="72" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Capacity</tspan></text>
 <text class="fg-m" x="52" y="87" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">Understands, appreciates, reasons and states</tspan><tspan x="52" dy="14.3">a choice about this decision</tspan></text>
-<rect class="fg-box" x="12" y="106.6" width="316" height="46.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
-<circle class="fg-num" cx="32" cy="125.6" r="11" fill="#0f6e6e"/>
-<text class="fg-numt" x="32" y="130.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">2</text>
-<text class="fg-t" x="52" y="124.6" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Voluntariness</tspan></text>
-<text class="fg-m" x="52" y="139.6" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">Free of pressure from the team, family or</tspan><tspan x="52" dy="14.3">anyone else</tspan></text>
-<path class="fg-line" d="M170.0 163.2 L170.0 177.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#f7-arr)"/>
-<rect class="fg-band" x="4" y="181.2" width="332" height="205.8" rx="12" fill="#e2f1f1" stroke="none" stroke-width="1.5"/>
-<text class="fg-a" x="16" y="201.2" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="16" dy="0">THE TALK</tspan></text>
-<text class="fg-m" x="16" y="217.2" font-size="12" text-anchor="start" fill="#4c5a61"><tspan x="16" dy="0">Give and check the information</tspan></text>
-<rect class="fg-box" x="12" y="227.2" width="316" height="60.900000000000006" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
-<circle class="fg-num" cx="32" cy="246.2" r="11" fill="#0f6e6e"/>
-<text class="fg-numt" x="32" y="250.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">3</text>
-<text class="fg-t" x="52" y="245.2" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Disclosure</tspan></text>
-<text class="fg-m" x="52" y="260.2" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">Diagnosis, the procedure, its risks and</tspan><tspan x="52" dy="14.3">benefits, and the alternatives, including no</tspan><tspan x="52" dy="14.3">surgery</tspan></text>
-<rect class="fg-box" x="12" y="294.1" width="316" height="32.3" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
-<circle class="fg-num" cx="32" cy="313.1" r="11" fill="#0f6e6e"/>
-<text class="fg-numt" x="32" y="317.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">4</text>
-<text class="fg-t" x="52" y="312.1" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Recommendation</tspan></text>
-<text class="fg-m" x="52" y="327.1" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">The surgeon's advice and the reason for it</tspan></text>
-<rect class="fg-box" x="12" y="332.40000000000003" width="316" height="46.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
-<circle class="fg-num" cx="32" cy="351.40000000000003" r="11" fill="#0f6e6e"/>
-<text class="fg-numt" x="32" y="355.90000000000003" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">5</text>
-<text class="fg-t" x="52" y="350.40000000000003" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Understanding</tspan></text>
-<text class="fg-m" x="52" y="365.40000000000003" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">The patient explains it back in their own</tspan><tspan x="52" dy="14.3">words (teach-back)</tspan></text>
-<path class="fg-line" d="M170.0 389.0 L170.0 403.0" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#f7-arr)"/>
-<rect class="fg-band" x="4" y="407.0" width="332" height="138.9" rx="12" fill="#e2f1f1" stroke="none" stroke-width="1.5"/>
-<text class="fg-a" x="16" y="427.0" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="16" dy="0">THE DECISION</tspan></text>
-<text class="fg-m" x="16" y="443.0" font-size="12" text-anchor="start" fill="#4c5a61"><tspan x="16" dy="0">The patient chooses and gives permission</tspan></text>
-<rect class="fg-box" x="12" y="453.0" width="316" height="32.3" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
-<circle class="fg-num" cx="32" cy="472.0" r="11" fill="#0f6e6e"/>
-<text class="fg-numt" x="32" y="476.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">6</text>
-<text class="fg-t" x="52" y="471.0" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Decision</tspan></text>
-<text class="fg-m" x="52" y="486.0" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">The patient chooses a plan</tspan></text>
-<rect class="fg-box" x="12" y="491.3" width="316" height="46.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
-<circle class="fg-num" cx="32" cy="510.3" r="11" fill="#0f6e6e"/>
-<text class="fg-numt" x="32" y="514.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">7</text>
-<text class="fg-t" x="52" y="509.3" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Authorization</tspan></text>
-<text class="fg-m" x="52" y="524.3" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">The patient gives permission; the signed form</tspan><tspan x="52" dy="14.3">records it but is not the consent itself</tspan></text>
-<rect class="fg-note" x="4" y="549.9" width="332" height="47.2" rx="8" fill="#fff3cd" stroke="none" stroke-width="1.5"/>
-<text class="fg-t" x="16" y="567.9" font-size="12" text-anchor="start" fill="#14191c"><tspan x="16" dy="0">A refusal needs the same seven elements.</tspan><tspan x="16" dy="15.6">Document the discussion either way.</tspan></text>
+<rect class="fg-box" x="12" y="116.6" width="316" height="56.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<circle class="fg-num" cx="32" cy="135.6" r="11" fill="#0f6e6e"/>
+<text class="fg-numt" x="32" y="140.1" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<text class="fg-t" x="52" y="134.6" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Voluntariness</tspan></text>
+<text class="fg-m" x="52" y="149.6" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">Free of pressure from the team, family or</tspan><tspan x="52" dy="14.3">anyone else</tspan></text>
+<path class="fg-line" d="M170.0 183.2 L170.0 197.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#f7-arr)"/>
+<rect class="fg-band" x="4" y="201.2" width="332" height="235.8" rx="12" fill="#e2f1f1" stroke="none" stroke-width="1.5"/>
+<text class="fg-a" x="16" y="221.2" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="16" dy="0">THE TALK</tspan></text>
+<text class="fg-m" x="16" y="237.2" font-size="12" text-anchor="start" fill="#4c5a61"><tspan x="16" dy="0">Give and check the information</tspan></text>
+<rect class="fg-box" x="12" y="247.2" width="316" height="70.9" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<circle class="fg-num" cx="32" cy="266.2" r="11" fill="#0f6e6e"/>
+<text class="fg-numt" x="32" y="270.7" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<text class="fg-t" x="52" y="265.2" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Disclosure</tspan></text>
+<text class="fg-m" x="52" y="280.2" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">Diagnosis, the procedure, its risks and</tspan><tspan x="52" dy="14.3">benefits, and the alternatives, including no</tspan><tspan x="52" dy="14.3">surgery</tspan></text>
+<rect class="fg-box" x="12" y="324.1" width="316" height="42.3" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<circle class="fg-num" cx="32" cy="343.1" r="11" fill="#0f6e6e"/>
+<text class="fg-numt" x="32" y="347.6" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<text class="fg-t" x="52" y="342.1" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Recommendation</tspan></text>
+<text class="fg-m" x="52" y="357.1" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">The surgeon's advice and the reason for it</tspan></text>
+<rect class="fg-box" x="12" y="372.40000000000003" width="316" height="56.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<circle class="fg-num" cx="32" cy="391.40000000000003" r="11" fill="#0f6e6e"/>
+<text class="fg-numt" x="32" y="395.90000000000003" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+<text class="fg-t" x="52" y="390.40000000000003" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Understanding</tspan></text>
+<text class="fg-m" x="52" y="405.40000000000003" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">The patient explains it back in their own</tspan><tspan x="52" dy="14.3">words (teach-back)</tspan></text>
+<path class="fg-line" d="M170.0 439.0 L170.0 453.0" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#f7-arr)"/>
+<rect class="fg-band" x="4" y="457.0" width="332" height="158.9" rx="12" fill="#e2f1f1" stroke="none" stroke-width="1.5"/>
+<text class="fg-a" x="16" y="477.0" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="16" dy="0">THE DECISION</tspan></text>
+<text class="fg-m" x="16" y="493.0" font-size="12" text-anchor="start" fill="#4c5a61"><tspan x="16" dy="0">The patient chooses and gives permission</tspan></text>
+<rect class="fg-box" x="12" y="503.0" width="316" height="42.3" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<circle class="fg-num" cx="32" cy="522.0" r="11" fill="#0f6e6e"/>
+<text class="fg-numt" x="32" y="526.5" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">6</text>
+<text class="fg-t" x="52" y="521.0" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Decision</tspan></text>
+<text class="fg-m" x="52" y="536.0" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">The patient chooses a plan</tspan></text>
+<rect class="fg-box" x="12" y="551.3" width="316" height="56.6" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
+<circle class="fg-num" cx="32" cy="570.3" r="11" fill="#0f6e6e"/>
+<text class="fg-numt" x="32" y="574.8" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">7</text>
+<text class="fg-t" x="52" y="569.3" font-size="13" text-anchor="start" fill="#14191c" font-weight="700"><tspan x="52" dy="0">Authorization</tspan></text>
+<text class="fg-m" x="52" y="584.3" font-size="11" text-anchor="start" fill="#4c5a61"><tspan x="52" dy="0">The patient gives permission; the signed form</tspan><tspan x="52" dy="14.3">records it but is not the consent itself</tspan></text>
+<rect class="fg-note" x="4" y="619.9" width="332" height="47.2" rx="8" fill="#fff3cd" stroke="none" stroke-width="1.5"/>
+<text class="fg-t" x="16" y="637.9" font-size="12" text-anchor="start" fill="#14191c"><tspan x="16" dy="0">A refusal needs the same seven elements.</tspan><tspan x="16" dy="15.6">Document the discussion either way.</tspan></text>
 </svg>

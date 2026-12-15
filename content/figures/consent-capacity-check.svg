@@ -5,10 +5,10 @@
 <path class="fg-line" d="M170 53.6 L170 67.6" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
 <rect class="fg-q" x="40" y="67.6" width="260" height="45.6" rx="8" fill="#e2f1f1" stroke="#0f6e6e" stroke-width="1.5"/>
 <text class="fg-t" x="170.0" y="86.6" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="170.0" dy="0">Known dementia, delirium or another</tspan><tspan x="170.0" dy="15.6">condition that affects thinking?</tspan></text>
-<path class="fg-line" d="M40 90.39999999999999 L83.0 90.39999999999999 L83.0 139.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
-<text class="fg-a" x="73.0" y="84.39999999999999" font-size="12" text-anchor="end" fill="#0f6e6e" font-weight="700"><tspan x="73.0" dy="0">No</tspan></text>
-<path class="fg-line" d="M300 90.39999999999999 L257.0 90.39999999999999 L257.0 139.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
-<text class="fg-a" x="267.0" y="84.39999999999999" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="267.0" dy="0">Yes</tspan></text>
+<path class="fg-line" d="M83.0 113.19999999999999 L83.0 139.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<text class="fg-a" x="89.0" y="130.2" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="89.0" dy="0">No</tspan></text>
+<path class="fg-line" d="M257.0 113.19999999999999 L257.0 139.2" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
+<text class="fg-a" x="263.0" y="130.2" font-size="12" text-anchor="start" fill="#0f6e6e" font-weight="700"><tspan x="263.0" dy="0">Yes</tspan></text>
 <rect class="fg-box" x="8" y="141.2" width="150" height="114.80000000000001" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
 <text class="fg-t" x="83.0" y="159.2" font-size="11" text-anchor="middle" fill="#14191c"><tspan x="83.0" dy="0">During the consent</tspan><tspan x="83.0" dy="14.3">talk, ask brief</tspan><tspan x="83.0" dy="14.3">questions on each</tspan><tspan x="83.0" dy="14.3">U-ARE element:</tspan><tspan x="83.0" dy="14.3">Understand,</tspan><tspan x="83.0" dy="14.3">Appreciate, Reason,</tspan><tspan x="83.0" dy="14.3">Express a choice</tspan></text>
 <path class="fg-line" d="M83.0 256.0 L83.0 270.0" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
@@ -16,9 +16,9 @@
 <text class="fg-t" x="83.0" y="289.0" font-size="12" text-anchor="middle" fill="#14191c"><tspan x="83.0" dy="0">Answers as expected?</tspan></text>
 <rect class="fg-box" x="182" y="141.2" width="150" height="57.60000000000001" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
 <text class="fg-t" x="257.0" y="159.2" font-size="11" text-anchor="middle" fill="#14191c"><tspan x="257.0" dy="0">Bring in the family</tspan><tspan x="257.0" dy="14.3">member or likely</tspan><tspan x="257.0" dy="14.3">surrogate</tspan></text>
-<path class="fg-line" d="M257.0 198.8 L257.0 212.8" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
 <rect class="fg-box" x="182" y="255.0" width="150" height="71.9" rx="8" fill="#fff" stroke="#9aa" stroke-width="1.5"/>
 <text class="fg-t" x="257.0" y="273.0" font-size="11" text-anchor="middle" fill="#14191c"><tspan x="257.0" dy="0">Attending or a</tspan><tspan x="257.0" dy="14.3">consultant does a</tspan><tspan x="257.0" dy="14.3">formal capacity</tspan><tspan x="257.0" dy="14.3">assessment (U-ARE)</tspan></text>
+<path class="fg-line" d="M257.0 198.8 L257.0 255.0" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
 <path class="fg-line" d="M158 285.0 L182 285.0" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>
 <text class="fg-a" x="170" y="279.0" font-size="12" text-anchor="middle" fill="#0f6e6e" font-weight="700"><tspan x="170" dy="0">No</tspan></text>
 <path class="fg-line" d="M257.0 326.9 L257.0 340.9" fill="none" stroke="#4c5a61" stroke-width="1.6" marker-end="url(#fc-arr)"/>

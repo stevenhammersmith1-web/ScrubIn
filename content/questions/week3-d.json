@@ -80,7 +80,7 @@
       }
     ],
     "answer": "D",
-    "explanation": "Elective repair is advised for asymptomatic infrarenal aneurysms of 5.5 cm or more in men (5.0 cm in women), or with rapid growth of 0.5 cm or more in 6 months (about 1 cm a year). He has met both thresholds. Endovascular or open repair is chosen by anatomy, fitness and patient preference after cardiac risk assessment.",
+    "explanation": "Elective repair is recommended for asymptomatic infrarenal aneurysms of 5.5 cm or more in men (5.0 cm in women), which he has reached. His growth of 1.1 cm in a year also counts as rapid, a weaker indication on its own that prompts referral. Endovascular or open repair is chosen by anatomy, fitness and patient preference after cardiac risk assessment.",
     "distractorRationale": {
       "A": "Aneurysms 5.5 cm or larger in men have a high enough rupture risk to justify repair.",
       "B": "A 3-year interval is for aneurysms of 3.0 to 3.9 cm.",
@@ -104,9 +104,11 @@
       "uptodateQuery": "management of asymptomatic abdominal aortic aneurysm",
       "guidelineRefs": [
         "SVS practice guidelines on the care of patients with an abdominal aortic aneurysm 2018",
-        "USPSTF abdominal aortic aneurysm screening recommendation 2019"
+        "USPSTF abdominal aortic aneurysm screening recommendation 2019",
+        "ACC/AHA guideline for the diagnosis and management of aortic disease 2022"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, rapid growth described as a weaker (class 2b) indication than size. Key unchanged."
     }
   },
   {
@@ -679,7 +681,7 @@
       }
     ],
     "answer": "B",
-    "explanation": "Apixaban and rivaroxaban directly inhibit factor Xa, which blocks the conversion of prothrombin to thrombin. They need no routine monitoring, and andexanet alfa or prothrombin complex concentrate can be used for life-threatening bleeding. A DVT provoked by surgery is usually treated for 3 months.",
+    "explanation": "Apixaban and rivaroxaban directly inhibit factor Xa, which blocks the conversion of prothrombin to thrombin. They need no routine monitoring. For life-threatening bleeding, four-factor prothrombin complex concentrate is the main reversal option in the United States (off-label); andexanet alfa was withdrawn from the US market in December 2025. A DVT provoked by surgery is usually treated for 3 months.",
     "distractorRationale": {
       "A": "This is the action of warfarin.",
       "C": "Heparins work by binding and enhancing antithrombin.",
@@ -706,7 +708,8 @@
         "CHEST guideline on antithrombotic therapy for VTE disease 2021",
         "ASH guidelines for management of venous thromboembolism 2020"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, andexanet alfa removed as a reversal option (US withdrawal Dec 2025, confirmed via FDA and AABB); 4F-PCC is the main option."
     }
   },
   {
@@ -791,10 +794,10 @@
       }
     ],
     "answer": "D",
-    "explanation": "Pulmonary embolism with sustained hypotension is high-risk (massive). Without contraindications, systemic thrombolysis with alteplase is given together with heparin, because it rapidly relieves right ventricular strain. If thrombolysis is contraindicated or fails, catheter-directed therapy or surgical embolectomy is used.",
+    "explanation": "Pulmonary embolism with persistent hypotension is Category E in the 2026 AHA/ACC guideline (high-risk in ESC terms, formerly called massive). It needs advanced therapy with PE response team input. With acceptable bleeding risk, as here, systemic thrombolysis with alteplase plus heparin is reasonable because it rapidly relieves right ventricular strain; catheter-based therapy or surgical embolectomy are alternatives, especially when bleeding risk is high.",
     "distractorRationale": {
       "A": "Anticoagulation alone is not enough for PE with shock.",
-      "B": "An oral drug alone is not appropriate for high-risk PE with hypotension.",
+      "B": "An oral drug alone is not appropriate for PE with persistent hypotension.",
       "C": "Diuresis worsens right ventricular filling and hypotension.",
       "E": "Aspirin does not treat venous thromboembolism."
     },
@@ -815,9 +818,11 @@
       "uptodateQuery": "approach to thrombolytic fibrinolytic therapy in acute pulmonary embolism",
       "guidelineRefs": [
         "ESC guidelines on acute pulmonary embolism 2019",
-        "CHEST guideline on antithrombotic therapy for VTE disease 2021"
+        "CHEST guideline on antithrombotic therapy for VTE disease 2021",
+        "AHA/ACC multisociety guideline for acute pulmonary embolism 2026"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, explanation uses the 2026 AHA/ACC Category E term; thrombolysis is reasonable (class 2a) with catheter or surgical therapy alongside, not only as a fallback. Key unchanged."
     }
   },
   {
@@ -846,11 +851,11 @@
       }
     ],
     "answer": "E",
-    "explanation": "Initial care of symptomatic varicose veins is conservative: graduated compression stockings, elevating the legs, walking to use the calf muscle pump, and weight loss. A venous duplex study is done when procedures are considered, and endovenous ablation treats symptomatic saphenous reflux.",
+    "explanation": "Symptomatic varicose veins are evaluated with venous duplex ultrasound. Compression stockings, leg elevation, walking and weight loss are reasonable first measures, and compression is the main treatment when the patient prefers it or is not a candidate for a procedure. Patients with saphenous reflux who are candidates can be offered endovenous ablation without first completing a compression trial, and ablation is preferred over ligation and stripping.",
     "distractorRationale": {
       "A": "Aspirin does not treat varicose veins or their symptoms.",
       "B": "Exercise, especially walking, improves calf muscle pump function.",
-      "C": "Procedures are considered after a venous duplex study shows reflux and symptoms persist.",
+      "C": "Stripping is not the first step, and endovenous ablation is preferred over stripping once a duplex study shows saphenous reflux.",
       "D": "Anticoagulation has no role in uncomplicated varicose veins."
     },
     "contentCategoryId": "cv",
@@ -869,9 +874,10 @@
       "status": "needs_review",
       "uptodateQuery": "overview of lower extremity chronic venous disease",
       "guidelineRefs": [
-        "SVS/AVF guideline on varicose veins 2023"
+        "SVS/AVF/AVLS guidelines on varicose veins 2022 (Part I) and 2023 (Part II)"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, duplex is for all symptomatic patients, and no compression trial is required before ablation. Key unchanged."
     }
   },
   {

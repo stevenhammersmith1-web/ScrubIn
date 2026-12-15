@@ -6,14 +6,14 @@
   "blueprintTopicIds": ["cv-deep-venous-thrombosis", "pulm-pulmonary-embolism", "cv-phlebitis-thrombophlebitis", "cv-varicose-veins", "cv-venous-insufficiency"],
   "setting": ["inpatient", "ED", "outpatient"],
   "pediatric": false,
-  "summary": "Surgical patients are at high risk of venous thromboembolism. Use clinical probability to pick tests: low probability and a negative D-dimer rule out DVT or PE; high probability goes straight to compression ultrasound or CT pulmonary angiography. A direct oral anticoagulant is first-line for most patients, for at least 3 months; a clot provoked by surgery usually needs no more. PE with hypotension is high risk and is treated with thrombolysis or embolectomy unless that is contraindicated. Superficial thrombophlebitis is a tender cord; a long segment, or one near the deep system, needs anticoagulation. Chronic venous insufficiency causes swelling, brown skin staining and ulcers above the medial ankle; compression is the mainstay, and ablation treats saphenous reflux.",
+  "summary": "Surgical patients are at high risk of venous thromboembolism. Use clinical probability to pick tests: low probability and a negative D-dimer rule out DVT or PE; high probability goes straight to compression ultrasound or CT pulmonary angiography. A direct oral anticoagulant is first-line for most patients, for at least 3 months; a clot provoked by surgery usually needs no more. PE with persistent hypotension (AHA/ACC Category E, formerly massive) gets thrombolysis if bleeding risk allows, or catheter-based therapy or embolectomy. Superficial thrombophlebitis is a tender cord; a long segment, or one near the deep system, needs anticoagulation. Chronic venous insufficiency causes swelling, brown skin staining and ulcers above the medial ankle; compression is the mainstay, and ablation treats saphenous reflux.",
   "keyPoints": [
     "Use the Wells score: low probability → D-dimer; high probability → imaging without D-dimer.",
     "Compression ultrasound diagnoses DVT; CT pulmonary angiography diagnoses PE.",
     "Start anticoagulation while waiting for imaging when suspicion is high and bleeding risk is low.",
-    "DOACs (apixaban, rivaroxaban) are first-line for most; LMWH or a DOAC for cancer-associated clots.",
+    "DOACs (apixaban, rivaroxaban) are first-line for most. Cancer-associated VTE: an oral factor Xa inhibitor (apixaban, edoxaban or rivaroxaban) is preferred over LMWH; apixaban or LMWH with luminal GI cancers.",
     "Provoked by surgery: 3 months. Unprovoked: at least 3 months, then consider extended therapy.",
-    "High-risk (massive) PE with hypotension: systemic thrombolysis (alteplase) if no contraindication; otherwise catheter or surgical embolectomy.",
+    "PE with persistent hypotension (AHA/ACC Category E; high-risk in ESC terms, formerly massive): advanced therapy with PE response team input, systemic thrombolysis (alteplase) if bleeding risk is acceptable, or catheter-based therapy or surgical embolectomy.",
     "IVC filter only when anticoagulation is contraindicated in acute proximal DVT or PE.",
     "Superficial thrombophlebitis of 5 cm or longer: prophylactic-dose fondaparinux for about 45 days; within 3 cm of the saphenofemoral junction: treat as a DVT.",
     "Venous ulcer: gaiter area above the medial malleolus, shallow, moderately painful; check an ABI before strong compression.",
@@ -21,7 +21,7 @@
   ],
   "presentation": [
     "DVT: unilateral leg swelling, calf pain, warmth; often silent after surgery",
-    "PE: sudden dyspnea, pleuritic chest pain, tachycardia, hypoxemia; syncope or shock in massive PE",
+    "PE: sudden dyspnea, pleuritic chest pain, tachycardia, hypoxemia; syncope or shock when it causes hypotension",
     "Phlegmasia cerulea dolens: massively swollen, blue, painful leg from iliofemoral DVT",
     "Thrombophlebitis: tender, red, firm cord along a superficial vein or IV site",
     "Varicose veins: aching, heaviness and itching that worsen with standing",
@@ -33,11 +33,11 @@
     "Compression duplex ultrasound for DVT; ultrasound of superficial clots to check extent and distance from the deep system",
     "CT pulmonary angiography; V/Q scan when contrast is contraindicated",
     "Troponin, BNP and echocardiography or CT for right ventricular strain to stratify PE",
-    "Venous duplex for reflux before varicose vein treatment"
+    "Venous duplex ultrasound for every patient with symptomatic varicose veins or venous insufficiency"
   ],
   "management": [
-    "Anticoagulation: DOAC, LMWH, or unfractionated heparin when procedures or thrombolysis are likely",
-    "Massive PE: thrombolysis, catheter-directed therapy or surgical embolectomy",
+    "Anticoagulation: a DOAC for most; when parenteral therapy is needed, LMWH over unfractionated heparin; unfractionated heparin remains an option in severe renal impairment and around a thrombolytic infusion",
+    "PE with persistent hypotension (Category E): systemic thrombolysis, catheter-based therapy or surgical embolectomy, with PE response team input",
     "Thrombophlebitis: warm compresses, NSAIDs, remove an involved catheter; anticoagulate as above",
     "Venous insufficiency: compression, leg elevation, exercise, wound care; ablation of refluxing veins to speed ulcer healing",
     "VTE prevention after surgery: early walking plus mechanical and/or drug prophylaxis based on risk"
@@ -52,7 +52,7 @@
   "pimpQuestions": [
     { "q": "What is Virchow triad?", "a": "Venous stasis, endothelial injury and hypercoagulability." },
     { "q": "Why is D-dimer less useful after surgery?", "a": "Surgery raises D-dimer, so a positive result is expected and does not help." },
-    { "q": "What defines high-risk (massive) PE?", "a": "PE causing sustained hypotension or shock." },
+    { "q": "What is PE with persistent hypotension called now?", "a": "Category E in the 2026 AHA/ACC guideline (high-risk in ESC terms, formerly massive); transient hypotension or normotensive shock is Category D." },
     { "q": "When is an IVC filter indicated?", "a": "Acute proximal DVT or PE when anticoagulation is contraindicated or has had to stop." },
     { "q": "Where do venous ulcers typically form?", "a": "The gaiter area, especially above the medial malleolus." },
     { "q": "Why check an ABI before compression therapy?", "a": "Strong compression on a leg with significant arterial disease can cause ischemia." },
@@ -66,8 +66,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "overview of the treatment of lower extremity deep vein thrombosis",
-    "guidelineRefs": ["CHEST guideline on antithrombotic therapy for VTE disease 2021", "ASH guidelines for management of venous thromboembolism 2020", "ESC guidelines on acute pulmonary embolism 2019", "SVS/AVF guideline on varicose veins 2023"],
+    "guidelineRefs": ["CHEST guideline on antithrombotic therapy for VTE disease 2021", "ASH guidelines for management of venous thromboembolism 2020", "ESC guidelines on acute pulmonary embolism 2019", "AHA/ACC multisociety guideline for acute pulmonary embolism 2026", "SVS/AVF/AVLS guidelines on varicose veins 2022 (Part I) and 2023 (Part II)"],
     "highRisk": true,
-    "notes": "Check the durations of anticoagulation, the superficial thrombophlebitis length and distance cutoffs, and the fondaparinux dose and duration. Confirm the year of the SVS/AVF varicose vein guideline."
+    "notes": "Check the durations of anticoagulation, the superficial thrombophlebitis length and distance cutoffs, and the fondaparinux dose and duration. Confirm the year of the SVS/AVF varicose vein guideline. 2026-12-15: per OpenEvidence review, PE severity now uses the 2026 AHA/ACC Categories A to E (persistent hypotension is Category E, transient hypotension or normotensive shock Category D), with systemic thrombolysis class 2a and catheter or surgical options alongside it; LMWH is preferred over unfractionated heparin when parenteral therapy is needed; cancer-associated VTE prefers an oral factor Xa inhibitor over LMWH (CHEST 2021); duplex for all symptomatic varicose veins."
   }
 }

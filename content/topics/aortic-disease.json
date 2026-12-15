@@ -16,11 +16,11 @@
     "inpatient"
   ],
   "pediatric": false,
-  "summary": "An abdominal aortic aneurysm is an aorta 3 cm or wider. Most cause no symptoms. Men aged 65 to 75 who have ever smoked get a one-time ultrasound. Small aneurysms are followed with imaging; repair is advised at about 5.5 cm in men and 5.0 cm in women, with fast growth, or with symptoms. Rupture causes pain, hypotension and a pulsatile mass: an unstable patient goes straight to the operating room, with permissive hypotension on the way. Aortic dissection causes sudden tearing chest or back pain. Type A involves the ascending aorta and needs emergency surgery. Type B is treated with IV beta blockade to lower heart rate and blood pressure, with endovascular repair for complications.",
+  "summary": "An abdominal aortic aneurysm is an aorta 3 cm or wider. Most cause no symptoms. Men aged 65 to 75 who have ever smoked get a one-time ultrasound. Small aneurysms are followed with imaging; repair is advised at about 5.5 cm in men, 5.0 cm in women, or with symptoms; rapid growth is a weaker reason. Rupture causes pain, hypotension and a pulsatile mass: an unstable patient goes straight to the operating room, with permissive hypotension on the way. Aortic dissection causes sudden tearing chest or back pain. Type A involves the ascending aorta and needs emergency surgery. Type B is treated with IV beta blockade to lower heart rate and blood pressure, with endovascular repair for complications.",
   "keyPoints": [
     "AAA screening: one-time abdominal ultrasound for men aged 65 to 75 who have ever smoked.",
     "Surveillance: about every 3 years for 3.0–3.9 cm, yearly for 4.0–4.9 cm, every 6 months for 5.0–5.4 cm.",
-    "Elective repair: 5.5 cm or more in men, 5.0 cm or more in women, growth of 0.5 cm or more in 6 months (about 1 cm a year), or symptoms.",
+    "Repair is recommended at 5.5 cm or more in men, 5.0 cm or more in women, or with symptoms. Rapid growth (0.5 cm or more in 6 months, or 1 cm or more in a year) is a weaker indication that prompts vascular referral and consideration of repair.",
     "Smoking cessation is the most important way to slow growth.",
     "Ruptured AAA triad: pain, hypotension, pulsatile mass. Unstable patients go straight to the OR without CT.",
     "Permissive hypotension before control: aim for a systolic of about 70 to 90 mm Hg with preserved mentation.",
@@ -102,6 +102,6 @@
       "ACC/AHA guideline for the diagnosis and management of aortic disease 2022"
     ],
     "highRisk": true,
-    "notes": "Check the surveillance intervals, the repair thresholds for women, the permissive hypotension target and the heart rate target in dissection. Dec 2026: dissection heart rate changed to 60 to 80 and fast growth to 0.5 cm in 6 months, per ACC/AHA 2022."
+    "notes": "Check the surveillance intervals, the repair thresholds for women, the permissive hypotension target and the heart rate target in dissection. Dec 2026: dissection heart rate changed to 60 to 80 and fast growth to 0.5 cm in 6 months, per ACC/AHA 2022. 2026-12-15: per OpenEvidence review, size and symptoms are the class 1 indications; rapid growth is class 2b (may be reasonable), per ACC/AHA 2022."
   }
 }

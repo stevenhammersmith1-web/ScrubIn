@@ -44,14 +44,17 @@ export function DayPage({ n }: { n: number }) {
       <Card>
         <p>{d.focus}</p>
       </Card>
-      <Card>
-        <h3>Topics</h3>
-        {d.topicIds.length ? (
+      {d.topicIds.length > 0 ? (
+        <Card>
+          <h3>Topics</h3>
           <ul class="links">{d.topicIds.map((id) => <li><a href={href('topic', id)}>{topicById.get(id)?.title ?? id}</a></li>)}</ul>
-        ) : (
+        </Card>
+      ) : !(d.exam?.questionIds || d.oralIds?.length) && (
+        <Card>
+          <h3>Topics</h3>
           <p class="muted">Content for this day is written in a later phase.</p>
-        )}
-      </Card>
+        </Card>
+      )}
       {d.figures && d.figures.length > 0 && <Figures figures={d.figures} />}
       {d.tools && d.tools.length > 0 && (
         <Card>

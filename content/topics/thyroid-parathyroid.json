@@ -54,18 +54,18 @@
     { "q": "Which nerve runs close to the inferior thyroid artery and is at risk in thyroidectomy?", "a": "The recurrent laryngeal nerve." },
     { "q": "What does a positive Chvostek sign look like?", "a": "Tapping the facial nerve in front of the ear causes twitching of the corner of the mouth." },
     { "q": "What is hungry bone syndrome?", "a": "Severe, prolonged hypocalcemia after parathyroidectomy as demineralized bone takes up calcium quickly." },
-    { "q": "Why give potassium iodide before surgery for Graves disease?", "a": "It reduces thyroid hormone release and the gland's blood supply (Wolff-Chaikoff effect)." }
+    { "q": "Why give potassium iodide before surgery for Graves disease?", "a": "Iodide acutely blocks hormone release, inhibits organification (the Wolff-Chaikoff effect) and reduces the gland's blood supply." }
   ],
   "pearls": [
-    "A neck hematoma after thyroid surgery is an airway problem first: open the wound, then call for help.",
+    "A neck hematoma after thyroid surgery is an airway problem first: call senior surgical and anesthesia help at once, sit the patient up, and open the wound at the bedside without delay if the airway is compromised.",
     "Ask every patient before thyroid surgery about voice changes, and document vocal cord function in those with hoarseness or prior neck surgery.",
     "Calcium must be corrected for albumin, or measured as ionized calcium, before calling it high or low."
   ],
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "diagnostic approach to and treatment of thyroid nodules",
-    "guidelineRefs": ["ATA guidelines for adult thyroid nodules and differentiated thyroid cancer 2015", "ACR TI-RADS 2017", "Bethesda System for Reporting Thyroid Cytopathology 2023", "Fifth International Workshop on asymptomatic primary hyperparathyroidism 2022"],
+    "guidelineRefs": ["ATA guidelines for adult thyroid nodules 2015", "ATA management guidelines for adult differentiated thyroid cancer 2025", "ATA guidelines for hyperthyroidism 2016", "ACR TI-RADS 2017", "Bethesda System for Reporting Thyroid Cytopathology 2023", "Fifth International Workshop on asymptomatic primary hyperparathyroidism 2022"],
     "highRisk": true,
-    "notes": "Check the asymptomatic parathyroidectomy criteria, the potassium iodide duration and the intraoperative PTH rule. The ATA thyroid cancer guideline was being updated; confirm the current version."
+    "notes": "Check the asymptomatic parathyroidectomy criteria, the potassium iodide duration and the intraoperative PTH rule. 2026-12-15: per OpenEvidence review, the 2025 ATA guideline replaces the 2015 one for differentiated thyroid cancer; the iodide answer now names all three effects; the hematoma pearl puts calling for senior help and opening the wound without delay first."
   }
 }

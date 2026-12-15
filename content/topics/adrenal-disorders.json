@@ -6,11 +6,11 @@
   "blueprintTopicIds": ["endo-pheochromocytoma", "endo-cushing-syndrome", "endo-multiple-endocrine-neoplasia", "endo-primary-adrenal-insufficiency"],
   "setting": ["outpatient", "inpatient", "OR"],
   "pediatric": false,
-  "summary": "An adrenal mass found on imaging raises two questions: does it make hormones, and could it be cancer? Every incidentaloma gets a 1 mg overnight dexamethasone suppression test and plasma or urine metanephrines; patients with hypertension or low potassium also get an aldosterone-to-renin ratio. A mass under 10 Hounsfield units on unenhanced CT is a benign adenoma. Large or suspicious masses and functioning tumors are removed. Pheochromocytoma causes episodes of headache, sweating and palpitations with high blood pressure. Before surgery it needs alpha blockade for 1 to 2 weeks, then a beta blocker if needed, never the beta blocker first. Removing a cortisol-secreting adenoma needs steroid cover. MEN syndromes link these tumors to parathyroid, pituitary, pancreatic and thyroid tumors.",
+  "summary": "An incidental adrenal mass raises two questions: does it make hormones, and could it be cancer? Every incidentaloma gets a 1 mg overnight dexamethasone suppression test; metanephrines are added if it is not a typical adenoma or there are adrenergic symptoms, and an aldosterone-to-renin ratio with hypertension or low potassium. A mass under 10 Hounsfield units on unenhanced CT is a benign adenoma. Tumors with significant hormone excess or suspicious imaging are removed. Pheochromocytoma causes episodes of headache, sweating and palpitations with high blood pressure. It needs alpha blockade for 1 to 2 weeks before surgery, never a beta blocker first. Removing a cortisol-secreting adenoma needs steroid cover. MEN syndromes link these tumors to parathyroid, pituitary, pancreatic and thyroid tumors.",
   "keyPoints": [
-    "Every adrenal incidentaloma: 1 mg overnight dexamethasone suppression test and metanephrines; aldosterone-to-renin ratio if hypertensive or hypokalemic.",
+    "Every adrenal incidentaloma: 1 mg overnight dexamethasone suppression test; metanephrines if not a typical adenoma (heterogeneous or over 10 HU) or adrenergic symptoms; aldosterone-to-renin ratio if hypertensive or hypokalemic.",
     "Unenhanced CT attenuation of 10 Hounsfield units or less means a lipid-rich benign adenoma.",
-    "Consider adrenalectomy for functioning tumors, masses larger than about 4 cm, or suspicious imaging.",
+    "Adrenalectomy for significant hormone excess or suspicious imaging (for example 4 cm or more and heterogeneous or over 20 HU); for mild autonomous cortisol secretion, decide case by case when cortisol-related conditions are present.",
     "Do not biopsy an adrenal mass until pheochromocytoma has been excluded.",
     "Pheochromocytoma: plasma free or urine fractionated metanephrines; then CT or MRI.",
     "Before pheochromocytoma surgery: alpha blocker (phenoxybenzamine or doxazosin) for 7 to 14 days, liberal salt and fluids, then a beta blocker for tachycardia.",
@@ -23,12 +23,12 @@
     "Incidental adrenal mass on CT done for abdominal pain or trauma",
     "Pheochromocytoma: paroxysmal headache, sweating and palpitations; hypertension that is episodic or resistant",
     "Cushing syndrome: central obesity, purple striae, proximal weakness, easy bruising, new diabetes and hypertension",
-    "Primary aldosteronism: hypertension with low potassium",
+    "Primary aldosteronism: hypertension, usually with normal potassium; low potassium in a minority",
     "Adrenal crisis: hypotension that does not respond to fluids and pressors, especially after surgery in a steroid-dependent patient"
   ],
   "workup": [
     "Unenhanced adrenal-protocol CT (or MRI) to characterize the mass",
-    "Hormone testing as above for every incidentaloma",
+    "Dexamethasone suppression test for every incidentaloma; metanephrines and aldosterone-to-renin ratio when indicated as above",
     "Genetic testing for every patient with pheochromocytoma, given the high hereditary rate",
     "Calcitonin and RET testing in suspected MEN2; calcium and PTH in MEN syndromes"
   ],
@@ -62,8 +62,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "evaluation and management of the adrenal incidentaloma",
-    "guidelineRefs": ["ESE/ENSAT guideline on adrenal incidentalomas 2023", "Endocrine Society guideline on pheochromocytoma and paraganglioma 2014", "Endocrine Society guideline on the diagnosis of Cushing syndrome 2008", "ATA guidelines for medullary thyroid carcinoma 2015"],
+    "guidelineRefs": ["ESE/ENSAT guideline on adrenal incidentalomas 2023", "Endocrine Society guideline on primary aldosteronism 2025", "Endocrine Society guideline on pheochromocytoma and paraganglioma 2014", "Endocrine Society guideline on the diagnosis of Cushing syndrome 2008", "ATA guidelines for medullary thyroid carcinoma 2015"],
     "highRisk": true,
-    "notes": "Check the size threshold for adrenalectomy, the Hounsfield cutoff and the length of alpha blockade."
+    "notes": "Check the size threshold for adrenalectomy, the Hounsfield cutoff and the length of alpha blockade. 2026-12-15: per OpenEvidence review, metanephrines only when the mass is not a typical adenoma or there are adrenergic symptoms (ESE/ENSAT 2023); surgery for significant hormone excess or suspicious imaging, with mild autonomous cortisol secretion decided case by case; NCCN 2026 and some surgical reviews still use a 4 cm size threshold, so sources differ. Primary aldosteronism usually has normal potassium (low in about 9 to 37 percent)."
   }
 }

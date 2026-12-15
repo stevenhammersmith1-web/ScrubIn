@@ -25,7 +25,7 @@
       }
     ],
     "answer": "B",
-    "explanation": "Lactational mastitis is usually caused by Staphylococcus aureus. When symptoms do not settle within about 24 hours of supportive care, or the patient is unwell, an antistaphylococcal antibiotic such as dicloxacillin or cephalexin is given for 10 to 14 days. Clindamycin or trimethoprim-sulfamethoxazole is used when MRSA is a concern.",
+    "explanation": "Lactational mastitis is usually caused by Staphylococcus aureus. When mastitis looks infectious, as with fever and body aches here, or does not improve within 24 to 48 hours of ice, NSAIDs and normal feeding, an antistaphylococcal antibiotic such as dicloxacillin or cephalexin is given for 10 to 14 days. Clindamycin or trimethoprim-sulfamethoxazole is used when MRSA is a concern.",
     "distractorRationale": {
       "A": "Metronidazole covers anaerobes and protozoa, not the staphylococci that cause mastitis.",
       "C": "Fluconazole treats candidal nipple infection, not bacterial mastitis with fever.",
@@ -50,7 +50,8 @@
       "guidelineRefs": [
         "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, antibiotic trigger aligned to infectious mastitis or no improvement in 24 to 48 hours."
     }
   },
   {
@@ -79,11 +80,11 @@
       }
     ],
     "answer": "C",
-    "explanation": "Continued milk removal is part of treatment for mastitis and lowers the risk of abscess. Breastfeeding from the affected side is safe for a healthy term infant, and common antibiotics such as cephalexin and dicloxacillin are compatible with breastfeeding. Rest, analgesics and attention to latch also help.",
+    "explanation": "Continuing to breastfeed is part of treatment: she should feed on cue from both breasts, without extra pumping or deep massage, which can worsen the inflammation. Breastfeeding from the affected side is safe for a healthy term infant, and common antibiotics such as cephalexin and dicloxacillin are compatible with breastfeeding. Ice, NSAIDs and attention to latch also help.",
     "distractorRationale": {
-      "A": "Stopping feeds lets milk build up and can lead to an abscess.",
+      "A": "Stopping feeds is unnecessary and leaves the breast engorged and more painful.",
       "B": "The milk is safe for a healthy term infant, and weaning is not needed.",
-      "D": "Binding is used to suppress lactation and would worsen milk stasis.",
+      "D": "Binding is used to suppress lactation and is not part of mastitis treatment.",
       "E": "Discarding milk is unnecessary, as cephalexin is compatible with breastfeeding."
     },
     "contentCategoryId": "repro",
@@ -103,9 +104,11 @@
       "status": "needs_review",
       "uptodateQuery": "lactational mastitis",
       "guidelineRefs": [
-        "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022"
+        "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022",
+        "ASBrS/SBI/CAP guidelines on infectious and inflammatory breast lesions 2025"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, explanation no longer says extra milk removal prevents abscess; normal on-cue feeding, no extra pumping."
     }
   },
   {
@@ -134,10 +137,10 @@
       }
     ],
     "answer": "E",
-    "explanation": "A breast abscess is drained, usually by ultrasound-guided needle aspiration, repeated as needed, with antibiotics. Incision and drainage is used for large or multiloculated abscesses or when aspiration fails. Pus is sent for culture. Breastfeeding can usually continue.",
+    "explanation": "A breast abscess needs drainage plus antibiotics, and of these choices only aspiration drains it. A single ultrasound-guided aspiration is reasonable for a small collection like this one. For most abscesses, the 2025 breast surgery, imaging and pathology society guideline prefers a stab incision with a small drain and no packing, and does not advise repeated aspirations; the ACR still prefers ultrasound-guided aspiration, so sources differ. Operative drainage is only for patients who cannot tolerate an office procedure. Pus is sent for culture, and breastfeeding can continue.",
     "distractorRationale": {
       "A": "A collection of pus needs drainage; changing antibiotics alone is not enough.",
-      "B": "Stopping breastfeeding is not needed and can worsen milk stasis.",
+      "B": "Stopping breastfeeding is not needed and leaves the breast engorged.",
       "C": "Ultrasound has already shown the abscess, and mammography is painful and unhelpful here.",
       "D": "Excision is not the treatment for an abscess."
     },
@@ -157,9 +160,11 @@
       "status": "needs_review",
       "uptodateQuery": "primary breast abscess",
       "guidelineRefs": [
-        "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022"
+        "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022",
+        "ASBrS/SBI/CAP guidelines on infectious and inflammatory breast lesions 2025"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, explanation now prefers stab incision with a small drain for most abscesses, single aspiration under about 3 cm, no serial aspirations; ACR still prefers aspiration (conflict noted)."
     }
   },
   {
@@ -561,7 +566,7 @@
     "answer": "A",
     "explanation": "Breast-conserving surgery followed by whole-breast radiation gives survival equal to mastectomy for suitable early cancers. A clinically node-negative axilla is staged by sentinel lymph node biopsy, which avoids the arm swelling and numbness of a full dissection.",
     "distractorRationale": {
-      "B": "Breast conservation without radiation has higher local recurrence in a woman this age, and the axilla must be staged.",
+      "B": "Breast conservation without radiation has higher local recurrence in a woman this age. Sentinel node biopsy remains the standard for a clinically negative axilla; omitting it is an option only for selected patients 50 or older with a unifocal cancer of 2 cm or less that is grade 1 to 2, hormone receptor–positive and HER2-negative, with a negative axillary ultrasound, who are having lumpectomy and whole-breast radiation.",
       "C": "Mastectomy is not required, and axillary dissection is not needed for a clinically negative axilla.",
       "D": "Removing both breasts and all nodes is more than she needs and is not indicated without high genetic risk.",
       "E": "The primary tumor must be removed."
@@ -582,8 +587,10 @@
       "status": "needs_review",
       "uptodateQuery": "breast conserving therapy",
       "guidelineRefs": [
-        "NCCN guidelines for breast cancer"
-      ]
+        "NCCN guidelines for breast cancer",
+        "ASCO guideline on sentinel lymph node biopsy in early breast cancer 2025"
+      ],
+      "notes": "2026-12-15: per OpenEvidence review, why-B no longer says the axilla must always be staged; sentinel node omission criteria (SOUND, INSEMA) added. Stem left unchanged."
     }
   },
   {
@@ -1047,7 +1054,7 @@
     "answer": "D",
     "explanation": "Episodes of headache, sweating and palpitations with severe hypertension, a dense adrenal mass and metanephrines several times normal are diagnostic of pheochromocytoma. Benign adenomas are lipid-rich, with attenuation of 10 Hounsfield units or less. He needs alpha blockade before adrenalectomy and genetic testing.",
     "distractorRationale": {
-      "A": "Primary aldosteronism causes steady hypertension with low potassium, not episodes with sweating.",
+      "A": "Primary aldosteronism causes steady hypertension, usually with normal potassium, without paroxysms and with normal metanephrines.",
       "B": "Cortisol excess causes Cushing features, not paroxysms with raised metanephrines.",
       "C": "Adrenocortical carcinoma does not raise metanephrines.",
       "E": "A metastasis does not produce catecholamines."
@@ -1068,9 +1075,11 @@
       "status": "needs_review",
       "uptodateQuery": "clinical presentation and diagnosis of pheochromocytoma",
       "guidelineRefs": [
-        "Endocrine Society guideline on pheochromocytoma and paraganglioma 2014"
+        "Endocrine Society guideline on pheochromocytoma and paraganglioma 2014",
+        "Endocrine Society guideline on primary aldosteronism 2025"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, why-A no longer ties primary aldosteronism to low potassium."
     }
   },
   {

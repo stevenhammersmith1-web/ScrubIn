@@ -6,7 +6,7 @@
   "blueprintTopicIds": ["repro-fibroadenoma", "repro-fibrocystic-changes", "repro-mastitis", "repro-breast-abscess", "repro-neoplasms-breast-benign", "repro-neoplasms-breast-malignant"],
   "setting": ["outpatient", "OR"],
   "pediatric": false,
-  "summary": "Every breast mass gets triple assessment: exam, imaging and, unless imaging is clearly benign, a core needle biopsy. Ultrasound comes first under age 30; diagnostic mammography with ultrasound from 30 on. A fibroadenoma is a smooth, rubbery, mobile mass in a young woman. Fibrocystic change causes cyclic, bilateral tenderness and lumpiness. Spontaneous bloody discharge from one duct is usually an intraductal papilloma but needs imaging. Lactational mastitis is treated with continued milk removal and an antistaphylococcal antibiotic; an abscess is drained by needle or incision. Redness that does not respond to antibiotics may be inflammatory breast cancer. Breast cancer is treated with surgery of the breast and axilla, guided by receptor status, plus radiation and systemic therapy as needed.",
+  "summary": "Every breast mass gets exam and imaging; BI-RADS 4 or 5 lesions get a core needle biopsy, and BI-RADS 3 lesions may be followed. Ultrasound comes first under 30; diagnostic mammography with ultrasound from 30 on. A fibroadenoma is a smooth, rubbery, mobile mass in a young woman. Fibrocystic change causes cyclic, bilateral tenderness and lumpiness. Spontaneous bloody discharge from one duct is usually a papilloma but needs imaging. Lactational mastitis is treated with normal breastfeeding, ice and NSAIDs, plus an antistaphylococcal antibiotic if infectious; abscesses are drained. Redness that does not respond to antibiotics may be inflammatory breast cancer. Breast cancer is treated with surgery of the breast and axilla plus radiation and systemic therapy guided by receptor status.",
   "keyPoints": [
     "Triple assessment: exam, imaging, and core needle biopsy for anything suspicious (BI-RADS 4 or 5).",
     "Under 30: ultrasound first. Age 30 and over: diagnostic mammogram plus ultrasound.",
@@ -14,8 +14,8 @@
     "A large, rapidly growing 'fibroadenoma' may be a phyllodes tumor, which needs excision with clear margins.",
     "Simple cyst: aspirate only if painful; bloody fluid or a mass that remains after aspiration needs further workup.",
     "Pathologic nipple discharge: spontaneous, one breast, one duct, bloody or clear; physiologic discharge is bilateral, multiductal and expressed.",
-    "Lactational mastitis: keep breastfeeding or pumping; dicloxacillin or cephalexin; cover MRSA if risk factors or no response.",
-    "Breast abscess: ultrasound to confirm, then needle aspiration (repeated if needed) or incision and drainage.",
+    "Lactational mastitis: keep breastfeeding on cue without extra pumping, ice and NSAIDs; add dicloxacillin or cephalexin if infectious or no better in 24 to 48 hours; cover MRSA if risk factors.",
+    "Breast abscess: ultrasound to confirm, then a stab incision with a small drain and no packing; a single aspiration may be tried under 3 cm. Serial aspirations are not advised.",
     "Inflammatory breast cancer: redness, swelling and peau d'orange over a third or more of the breast; skin punch biopsy.",
     "Average-risk screening mammography every 2 years from 40 to 74 (USPSTF 2024)."
   ],
@@ -31,7 +31,7 @@
     "Exam of both breasts, axillae and supraclavicular nodes",
     "Ultrasound and/or diagnostic mammography by age; MRI for selected high-risk patients",
     "Image-guided core needle biopsy; ER, PR and HER2 testing on any cancer",
-    "Genetic counseling for strong family history, young age at diagnosis or triple-negative cancer"
+    "Germline BRCA1/2 testing for everyone diagnosed at 65 or younger and for selected older patients"
   ],
   "management": [
     "Benign concordant biopsy: imaging follow-up",
@@ -39,7 +39,7 @@
     "Early breast cancer: breast-conserving surgery plus radiation, or mastectomy; sentinel lymph node biopsy for clinically negative axilla",
     "Hormone receptor–positive: endocrine therapy (tamoxifen, or an aromatase inhibitor after menopause)",
     "HER2-positive: trastuzumab-based therapy; triple-negative: chemotherapy",
-    "Mastitis: milk removal, analgesia, antibiotics for 10 to 14 days"
+    "Mastitis: breastfeed on cue (no extra pumping or deep massage), ice and NSAIDs; antibiotics for 10 to 14 days if infectious or not better in 24 to 48 hours"
   ],
   "complications": [
     "Lymphedema after axillary surgery",
@@ -51,7 +51,7 @@
     { "q": "What are the three parts of triple assessment?", "a": "Clinical exam, imaging and tissue sampling." },
     { "q": "What is the most common cause of bloody nipple discharge?", "a": "Intraductal papilloma." },
     { "q": "What organism causes most lactational mastitis?", "a": "Staphylococcus aureus." },
-    { "q": "Should a mother with mastitis stop breastfeeding?", "a": "No. Continued milk removal helps it resolve and the milk is safe for the baby." },
+    { "q": "Should a mother with mastitis stop breastfeeding?", "a": "No. Breastfeeding normally on cue is part of treatment and the milk is safe for the baby; extra pumping is not needed." },
     { "q": "What does a sentinel lymph node biopsy find?", "a": "The first node or nodes draining the tumor; if negative, a full axillary dissection can usually be avoided." },
     { "q": "Which drug treats HER2-positive breast cancer?", "a": "Trastuzumab, a monoclonal antibody against HER2; it can cause cardiomyopathy, so heart function is monitored." },
     { "q": "What is Paget disease of the nipple?", "a": "Eczema-like change of the nipple caused by cancer cells in the epidermis, usually with an underlying cancer." }
@@ -64,8 +64,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "clinical manifestations differential diagnosis and evaluation of a palpable breast mass",
-    "guidelineRefs": ["ACR Appropriateness Criteria for palpable breast masses", "USPSTF breast cancer screening recommendation 2024", "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022", "NCCN guidelines for breast cancer"],
+    "guidelineRefs": ["ACR Appropriateness Criteria for palpable breast masses", "USPSTF breast cancer screening recommendation 2024", "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022", "NCCN guidelines for breast cancer", "ASBrS/SBI/CAP guidelines on infectious and inflammatory breast lesions 2025", "ASCO guideline on sentinel lymph node biopsy in early breast cancer 2025", "ASCO-SSO guideline on germline testing in breast cancer 2024"],
     "highRisk": true,
-    "notes": "Check the imaging age cutoff, the mastitis antibiotic duration and the screening ages."
+    "notes": "Check the imaging age cutoff, the mastitis antibiotic duration and the screening ages. 2026-12-15: per OpenEvidence review, biopsy is now tied to BI-RADS category, lactational mastitis uses normal on-cue feeding with antibiotics only if infectious or not improving, abscesses are drained by stab incision and small drain (a single aspiration may be tried under 3 cm; ASBrS/SBI/CAP 2025 does not advise serial aspirations, while the ACR still prefers ultrasound-guided aspiration, so sources differ), and germline BRCA1/2 testing is offered to all diagnosed at 65 or younger (ASCO-SSO 2024; NCCN criteria are narrower)."
   }
 }

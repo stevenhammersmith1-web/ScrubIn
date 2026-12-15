@@ -25,7 +25,7 @@
       }
     ],
     "answer": "B",
-    "explanation": "With class II hemorrhage (about 15 to 30% of blood volume), heart rate rises and diastolic pressure rises from vasoconstriction, narrowing the pulse pressure, while systolic pressure stays normal. Hypotension appears only in class III, after a loss of about 30% or more. A 'normal' blood pressure does not exclude significant bleeding.",
+    "explanation": "With class II hemorrhage (about 15 to 30% of blood volume), vasoconstriction raises diastolic pressure and narrows the pulse pressure while systolic pressure stays normal; heart rate is normal or mildly raised, and base deficit is about −2 to −6 mEq/L (ATLS 10 table). Even in class III (31 to 40%) systolic pressure may still be normal or only falling. Hypotension is a late sign, so a normal blood pressure does not exclude significant bleeding.",
     "distractorRationale": {
       "A": "Bradycardia with hypotension is not the usual early pattern of hemorrhage.",
       "C": "A widening pulse pressure with hypertension suggests raised intracranial pressure.",
@@ -49,9 +49,12 @@
       "status": "needs_review",
       "uptodateQuery": "initial management of trauma in adults",
       "guidelineRefs": [
-        "ATLS 11th edition 2025"
+        "ATLS 11th edition 2025",
+        "ATLS 10th edition hemorrhage table 2018",
+        "European guideline on management of major bleeding and coagulopathy following trauma, 6th edition (Crit Care 2023)"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence ATLS check, explanation follows the ATLS 10 table (class II heart rate normal or mildly raised; hypotension is late, not the defining class III sign). Key unchanged."
     }
   },
   {

@@ -21,7 +21,7 @@
     "GCS of 8 or less, or a threatened airway: secure a definitive airway.",
     "Two large-bore IVs; limit crystalloid (about 1 L in adults) and move early to blood in a balanced ratio of plasma, platelets and red cells.",
     "Tranexamic acid within 3 hours of injury for significant hemorrhage: 1 g over 10 minutes, then 1 g over 8 hours.",
-    "Class II hemorrhage (15–30%): tachycardia and narrow pulse pressure with normal systolic pressure. Class III (30–40%): hypotension and confusion.",
+    "Class II hemorrhage (15–30%): narrow pulse pressure with normal systolic pressure; heart rate normal or mildly raised; base deficit −2 to −6 mEq/L. Class III (31–40%): tachycardia, low urine output and confusion; systolic pressure normal or falling; base deficit −6 to −10 mEq/L. Hypotension is a late sign, and a normal systolic pressure does not exclude major blood loss.",
     "A transient responder to fluid is still bleeding and needs blood and a surgeon.",
     "Lethal triad: hypothermia, acidosis and coagulopathy. Keep the patient warm.",
     "Neurogenic shock: hypotension, bradycardia, warm dry skin; fluids, then vasopressors. Corticosteroids are not recommended.",
@@ -67,7 +67,7 @@
     },
     {
       "q": "Which vital sign change shows class II hemorrhage?",
-      "a": "Tachycardia with a narrowed pulse pressure; systolic pressure is still normal."
+      "a": "A narrowed pulse pressure while systolic pressure stays normal; heart rate is normal or mildly raised, and base deficit is about −2 to −6 mEq/L."
     },
     {
       "q": "What is the Cushing triad?",
@@ -96,12 +96,14 @@
     "uptodateQuery": "initial management of trauma in adults",
     "guidelineRefs": [
       "ATLS 11th edition 2025",
+      "ATLS 10th edition hemorrhage table 2018",
+      "European guideline on management of major bleeding and coagulopathy following trauma, 6th edition (Crit Care 2023)",
       "Brain Trauma Foundation guidelines for severe traumatic brain injury, 4th edition 2016",
       "CRASH-2 trial (tranexamic acid)",
       "ACS TQIP best practices guidelines in imaging",
       "ACS TQIP best practices guidelines in the management of traumatic brain injury 2024"
     ],
     "highRisk": true,
-    "notes": "Check the TXA dose and window, the crystalloid volume, the hemorrhage class thresholds and the blood pressure targets in TBI. 2026-12-15: per OpenEvidence review, ATLS 11th edition (2025) is current and formally adopts xABCDE. TBI oxygen: avoid SpO2 below 90% and aim for 94% or higher (ACS 2024, WSES 2023); the Brain Trauma Foundation prehospital guideline still says above 90%, so sources differ. Steroids in cord injury: not recommended per AANS/CNS, but newer guidance allows a 24-hour methylprednisolone infusion started within 8 hours as an option, so sources differ. Cord injury MAP: traditionally 85 to 90 mm Hg for 7 days; newer guidance ranges from 75-80 to 90-95 mm Hg for 3 to 7 days, so local protocol wording stays."
+    "notes": "Check the TXA dose and window, the crystalloid volume, the hemorrhage class thresholds and the blood pressure targets in TBI. 2026-12-15: per OpenEvidence review, ATLS 11th edition (2025) is current and formally adopts xABCDE. TBI oxygen: avoid SpO2 below 90% and aim for 94% or higher (ACS 2024, WSES 2023); the Brain Trauma Foundation prehospital guideline still says above 90%, so sources differ. Steroids in cord injury: not recommended per AANS/CNS, but newer guidance allows a 24-hour methylprednisolone infusion started within 8 hours as an option, so sources differ. Cord injury MAP: traditionally 85 to 90 mm Hg for 7 days; newer guidance ranges from 75-80 to 90-95 mm Hg for 3 to 7 days, so local protocol wording stays. 2026-12-15: per OpenEvidence ATLS check, hemorrhage classes follow the ATLS 10 table (trend arrows plus base deficit; class III is 31 to 40% and systolic pressure may still be normal), as reproduced in the 2023 European bleeding guideline. The older numeric heart rate cutoffs (ATLS 9) are gone. The ATLS 11 manual is not openly published and the summaries of its changes do not mention a new grading, so this is attributed to ATLS 10; check against the manual itself."
   }
 }

@@ -32,7 +32,7 @@
         "Sends him to CT before he is resuscitated and the source of bleeding is known"
       ],
       "followUpPimps": [
-        { "q": "What class of hemorrhage is he in, and roughly how much blood has he lost?", "a": "Class III: hypotension, a pulse over 120 and confusion suggest a loss of about 30 to 40% of blood volume, roughly 1.5 to 2 L in an adult." },
+        { "q": "What class of hemorrhage is he in, and roughly how much blood has he lost?", "a": "Class III: tachycardia, narrow pulse pressure, low urine output and confusion, with a normal or falling systolic pressure, suggest a loss of about 31 to 40% of blood volume, roughly 1.5 to 2 L in a 70 kg adult. He needs blood products." },
         { "q": "How do you tell a tension pneumothorax from a massive hemothorax at the bedside?", "a": "Both cause absent breath sounds and shock. Tension pneumothorax gives hyperresonance, distended neck veins and tracheal shift; hemothorax gives dullness and flat neck veins." },
         { "q": "How much blood can a closed femur fracture hide?", "a": "About 1 to 1.5 L into the thigh." }
       ]
@@ -216,8 +216,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "initial management of trauma in adults",
-    "guidelineRefs": ["ATLS 11th edition 2025", "CRASH-2 trial (tranexamic acid)", "WSES guidelines on splenic trauma 2017", "World Society of the Abdominal Compartment Syndrome consensus definitions 2013"],
+    "guidelineRefs": ["ATLS 11th edition 2025", "ATLS 10th edition hemorrhage table 2018", "European guideline on management of major bleeding and coagulopathy following trauma, 6th edition (Crit Care 2023)", "CRASH-2 trial (tranexamic acid)", "WSES guidelines on splenic trauma 2017", "World Society of the Abdominal Compartment Syndrome consensus definitions 2013"],
     "highRisk": true,
-    "notes": "Check the hemorrhage class thresholds, the thoracotomy thresholds, the permissive hypotension target with a head injury, the bladder pressure cutoff and the timing of vaccines after splenectomy. 2026-12-15: per OpenEvidence review, vaccine element now lists meningococcal ACWY and B and Hib only if not previously immunized (ACIP says vaccinate once stable; the 14-day wording is also acceptable). Thoracotomy follow-up keeps ATLS figures; WSES-AAST 2025 uses more than 1,500 mL in 24 hours or more than 200 mL/h for 3 hours."
+    "notes": "Check the hemorrhage class thresholds, the thoracotomy thresholds, the permissive hypotension target with a head injury, the bladder pressure cutoff and the timing of vaccines after splenectomy. 2026-12-15: per OpenEvidence review, vaccine element now lists meningococcal ACWY and B and Hib only if not previously immunized (ACIP says vaccinate once stable; the 14-day wording is also acceptable). Thoracotomy follow-up keeps ATLS figures; WSES-AAST 2025 uses more than 1,500 mL in 24 hours or more than 200 mL/h for 3 hours. 2026-12-15: per OpenEvidence ATLS check, class III answer now uses the ATLS 10 signs (31 to 40%, systolic pressure normal or falling); the pulse over 120 cutoff was from ATLS 9. The 1.5 to 2 L figure applies to a 70 kg adult."
   }
 }

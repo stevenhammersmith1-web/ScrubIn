@@ -20,7 +20,7 @@
   "pediatric": false,
   "summary": "Chest injuries that kill in minutes are found in the primary survey. Tension pneumothorax causes shock, absent breath sounds and distended neck veins; decompress it at once without waiting for a radiograph. Massive hemothorax needs a chest tube and, if bleeding continues, thoracotomy. Cardiac tamponade causes hypotension, distended neck veins and muffled heart sounds, and FAST shows the fluid. Rib fractures in older patients lead to pneumonia, so pain control and lung expansion matter. In the abdomen, an unstable patient with a positive FAST goes to the operating room. A stable patient gets a contrast CT, and most solid organ injuries are managed without surgery. An unstable pelvic fracture gets a binder, then angioembolization or packing.",
   "keyPoints": [
-    "Tension pneumothorax is a clinical diagnosis: needle decompression (4th–5th intercostal space, anterior to the midaxillary line in adults), then a chest tube.",
+    "Tension pneumothorax is a clinical diagnosis; decompress without waiting for imaging. Adults: needle (8 cm over-the-needle catheter) at the 4th–5th intercostal space just anterior to the midaxillary line, or finger thoracostomy at the same site by a trained operator and whenever the needle fails. Children: ATLS uses the 2nd intercostal space, midclavicular line, with a shorter catheter; the European Resuscitation Council (2021) prefers the 4th–5th space. Always follow with a chest tube.",
     "Open pneumothorax: a dressing taped on three sides, then a chest tube away from the wound.",
     "Massive hemothorax: 1500 mL on chest tube placement, or more than 200 mL/h for 2 to 4 hours, suggests the need for thoracotomy.",
     "Beck triad of tamponade: hypotension, distended neck veins, muffled heart sounds; pericardiocentesis is a bridge to surgery.",
@@ -100,6 +100,8 @@
     "uptodateQuery": "initial evaluation and management of blunt thoracic trauma in adults",
     "guidelineRefs": [
       "ATLS 11th edition 2025",
+      "ATLS 10th edition 2018 (needle decompression site)",
+      "European Resuscitation Council guidelines 2021: paediatric life support",
       "EAST practice management guideline for nonoperative management of blunt splenic injury 2012",
       "WSES guidelines on splenic trauma 2017",
       "EAST guideline on pain management in blunt thoracic trauma 2016",
@@ -107,6 +109,6 @@
       "CDC/ACIP general best practice guidelines, altered immunocompetence 2024"
     ],
     "highRisk": true,
-    "notes": "Check the needle decompression site, the hemothorax volume thresholds and the bladder pressure cutoff for abdominal compartment syndrome. 2026-12-15: per OpenEvidence review, post-splenectomy vaccines are pneumococcal, meningococcal ACWY and B, Hib only if not previously immunized, and yearly influenza; small pneumothoraces in stable patients can be observed. Thoracotomy: ATLS figures are kept; WSES-AAST 2025 uses more than 1,500 mL in 24 hours or more than 200 mL/h for 3 consecutive hours and stresses physiology over volume."
+    "notes": "Check the needle decompression site, the hemothorax volume thresholds and the bladder pressure cutoff for abdominal compartment syndrome. 2026-12-15: per OpenEvidence review, post-splenectomy vaccines are pneumococcal, meningococcal ACWY and B, Hib only if not previously immunized, and yearly influenza; small pneumothoraces in stable patients can be observed. Thoracotomy: ATLS figures are kept; WSES-AAST 2025 uses more than 1,500 mL in 24 hours or more than 200 mL/h for 3 consecutive hours and stresses physiology over volume. 2026-12-15: per OpenEvidence ATLS check, the decompression key point adds the 8 cm catheter, finger thoracostomy (same site, trained operator, and whenever the needle fails) and children. The adult site is the ATLS 10 (2018) change from the 2nd intercostal space; ATLS 11 is not openly published and is not reported to change it. Children: ATLS keeps the 2nd intercostal space, midclavicular line; ERC 2021 prefers the 4th to 5th space, so sources differ. WSES-AAST 2025 makes a chest tube the treatment of choice, with a needle when no tube is available."
   }
 }

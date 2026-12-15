@@ -129,9 +129,9 @@
       }
     ],
     "answer": "C",
-    "explanation": "With a loss of about 15% to 30% of blood volume (ATLS class II), heart rate rises and pulse pressure narrows while systolic pressure is usually maintained. Tachycardia is often the earliest sign of hemorrhage.",
+    "explanation": "With a loss of about 15% to 30% of blood volume (ATLS class II), pulse pressure narrows while systolic pressure is maintained, and heart rate is normal or raised. A rising heart rate with a narrowing pulse pressure is often the earliest sign of hemorrhage.",
     "distractorRationale": {
-      "A": "Marked hypotension appears with larger losses, above about 30% of blood volume.",
+      "A": "Hypotension is a late sign of larger losses (class III to IV); systolic pressure can still be normal in class III.",
       "B": "Bradycardia with warm skin suggests neurogenic or distributive shock, not hemorrhage.",
       "D": "Altered mental status develops with larger losses (class III to IV).",
       "E": "Anuria is seen with severe (class IV) hemorrhage."
@@ -152,9 +152,12 @@
       "status": "needs_review",
       "uptodateQuery": "initial management of moderate to severe hemorrhage in the adult trauma patient",
       "guidelineRefs": [
-        "ATLS 11th edition 2025"
+        "ATLS 11th edition 2025",
+        "ATLS 10th edition hemorrhage table 2018",
+        "European guideline on management of major bleeding and coagulopathy following trauma, 6th edition (Crit Care 2023)"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence ATLS check, explanation and rationale A follow the ATLS 10 table (heart rate normal or raised in class II; hypotension is late). Key unchanged."
     }
   },
   {

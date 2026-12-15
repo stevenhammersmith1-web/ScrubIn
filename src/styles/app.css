@@ -193,3 +193,8 @@ p { margin: 0.4rem 0; }
 .check input { width: 24px; height: 24px; flex: none; margin: 0; accent-color: var(--accent); }
 .reveal { border-top: 1px solid var(--border); padding: 0.5rem 0; }
 .chip-btn { min-width: 44px; }
+
+/* Pre-case cards: one compact screen per section */
+.steps { margin: 0.2rem 0; padding-left: 1.4rem; }
+.steps li { margin: 0.35rem 0; line-height: 1.35; }
+.precase .bullets li { line-height: 1.35; }

@@ -9,6 +9,7 @@ import { Orals, OralRunner } from '../features/Orals';
 import { More } from '../features/More';
 import { ExamPage } from '../features/Exam';
 import { Instruments, InstrumentPage, Flashcards, Sutures } from '../features/Instruments';
+import { PreCaseList, PreCasePage } from '../features/PreCase';
 
 function Screen({ route }: { route: string[] }) {
   const [name, arg] = route;
@@ -25,6 +26,8 @@ function Screen({ route }: { route: string[] }) {
     case 'instrument': return <InstrumentPage id={arg} />;
     case 'flashcards': return <Flashcards />;
     case 'sutures': return <Sutures />;
+    case 'cases': return <PreCaseList />;
+    case 'case': return <PreCasePage id={arg} />;
     default: return <Today />;
   }
 }

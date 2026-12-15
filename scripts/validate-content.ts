@@ -10,7 +10,7 @@ const { errors, warnings } = schemaErrors.length
 const allErrors = [...schemaErrors, ...errors];
 
 console.log(`Validated ${files} files: ${bundle.topics.length} topics, ${bundle.questions.length} questions, ` +
-  `${bundle.orals.length} orals, ${bundle.instruments.length} instruments, ${bundle.curriculum.length} curriculum weeks.`);
+  `${bundle.orals.length} orals, ${bundle.instruments.length} instruments, ${bundle.precase?.length ?? 0} pre-case cards, ${bundle.curriculum.length} curriculum weeks.`);
 for (const w of warnings) console.log(`  warn  ${w}`);
 for (const e of allErrors) console.error(`  ERROR ${e}`);
 console.log(allErrors.length ? `\n✗ ${allErrors.length} error(s), ${warnings.length} warning(s)` : `\n✓ valid (${warnings.length} warning(s))`);

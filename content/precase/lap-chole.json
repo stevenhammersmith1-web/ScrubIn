@@ -1,0 +1,50 @@
+{
+  "id": "lap-chole",
+  "title": "Laparoscopic cholecystectomy",
+  "topicIds": [
+    "gallstones-cholecystitis",
+    "choledocholithiasis-cholangitis"
+  ],
+  "steps": [
+    "Time-out, pneumoperitoneum, camera at the umbilicus and usually three more ports in the upper abdomen.",
+    "Retract the fundus up over the liver and pull the infundibulum out to the side to open the hepatocystic triangle.",
+    "Clear the triangle and free the lower third of the gallbladder from the liver bed.",
+    "Pause and confirm the critical view of safety before anything is clipped or cut.",
+    "Clip and divide the cystic artery and cystic duct.",
+    "Take the gallbladder off the liver bed, check the clips and bleeding, and remove it in a bag.",
+    "Anatomy unclear? Cholangiogram, call another surgeon, or bail out with a subtotal cholecystectomy."
+  ],
+  "anatomy": [
+    "Hepatocystic triangle: cystic duct, common hepatic duct and the edge of the liver. The cystic artery usually runs through it.",
+    "The cystic artery usually arises from the right hepatic artery.",
+    "Rouvière sulcus on the liver marks the level of the common bile duct; keep the dissection above it.",
+    "The classic disaster is clipping the common bile duct after mistaking it for the cystic duct."
+  ],
+  "attendingQuestions": [
+    {
+      "q": "What is the critical view of safety?",
+      "a": "The hepatocystic triangle is cleared, the lower part of the gallbladder is off the liver bed, and only two structures enter the gallbladder."
+    },
+    {
+      "q": "You can't get the critical view. Now what?",
+      "a": "Don't clip what you can't identify. Get a cholangiogram, call another surgeon, or bail out with a subtotal cholecystectomy."
+    },
+    {
+      "q": "Why pull the infundibulum out to the side?",
+      "a": "It opens the triangle and angles the cystic duct away from the common duct, so the two don't line up."
+    },
+    {
+      "q": "Pain, fever or rising bilirubin a few days after a lap chole?",
+      "a": "Think bile leak or bile duct injury. Image (ultrasound or CT) and involve someone experienced in bile duct injury early; ERCP often treats a leak."
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "laparoscopic cholecystectomy critical view of safety",
+    "guidelineRefs": [
+      "Multi-society practice guideline on safe cholecystectomy (SAGES and partner societies) 2020",
+      "Tokyo Guidelines 2018"
+    ],
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed."
+  }
+}

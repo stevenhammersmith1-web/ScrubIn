@@ -1,0 +1,48 @@
+{
+  "id": "inguinal-hernia-repair",
+  "title": "Inguinal hernia repair",
+  "topicIds": [
+    "groin-hernias"
+  ],
+  "steps": [
+    "Open (Lichtenstein): incision above the inguinal ligament; open the external oblique along its fibers.",
+    "Find and protect the ilioinguinal, iliohypogastric and genital nerves.",
+    "Lift the cord on a Penrose drain and look for an indirect sac on its front and inner side.",
+    "Free and tie off or reduce the indirect sac; push a direct bulge back in.",
+    "Flat mesh on the floor: past the pubic tubercle, sewn to the shelving edge of the inguinal ligament, tails around the cord to make a new internal ring.",
+    "Laparoscopic (TEP or TAPP): work in the preperitoneal space, reduce the sac, and cover the direct, indirect and femoral spaces with one large mesh."
+  ],
+  "anatomy": [
+    "Inferior epigastric vessels: indirect hernias lie lateral to them, direct hernias medial, in Hesselbach triangle.",
+    "The ilioinguinal nerve runs on the cord, the iliohypogastric above it, and the genital branch inside the cord.",
+    "Laparoscopic view: no tacks in the triangle of doom (external iliac vessels, between the vas and the gonadal vessels) or the triangle of pain (nerves, lateral to the gonadal vessels below the iliopubic tract)."
+  ],
+  "attendingQuestions": [
+    {
+      "q": "What are the borders of Hesselbach triangle?",
+      "a": "The rectus sheath edge medially, the inferior epigastric vessels laterally and the inguinal ligament inferiorly."
+    },
+    {
+      "q": "Where on the cord do you look for an indirect sac?",
+      "a": "On its front and inner (anteromedial) side, alongside the vas."
+    },
+    {
+      "q": "Why does the mesh go past the pubic tubercle?",
+      "a": "So no gap is left at the medial end, where a recurrence can start. The overlap is about 1.5 to 2 cm."
+    },
+    {
+      "q": "Numbness of the upper inner thigh and scrotum after repair?",
+      "a": "The ilioinguinal nerve, which supplies that skin, was stretched, trapped or cut."
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "open inguinal hernia repair Lichtenstein technique",
+    "guidelineRefs": [
+      "HerniaSurge international guidelines for groin hernia management 2018",
+      "American Hernia Society description of the Lichtenstein technique"
+    ],
+    "highRisk": true,
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Mesh overlap of 1.5 to 2 cm past the pubic tubercle is from the American Hernia Society technique description."
+  }
+}

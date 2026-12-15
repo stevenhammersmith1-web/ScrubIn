@@ -226,6 +226,21 @@ export const SutureGuide = z
   .strict();
 export type SutureGuide = z.infer<typeof SutureGuide>;
 
+// ---------- Pre-case card ----------
+// One phone screen per common operation, read in the minutes before scrubbing: key steps, anatomy, likely attending questions.
+export const PreCaseCard = z
+  .object({
+    id,
+    title: nonEmpty,
+    topicIds: z.array(id).min(1), // topic pages it draws on; the topic page links back to the card
+    steps: z.array(nonEmpty).min(4).max(7),
+    anatomy: z.array(nonEmpty).min(2).max(4),
+    attendingQuestions: z.array(QA).min(3).max(5),
+    verification: Verification,
+  })
+  .strict();
+export type PreCaseCard = z.infer<typeof PreCaseCard>;
+
 // ---------- Curriculum (§5) ----------
 // An original teaching diagram (SVG in content/figures/), drawn for the app; sourceRefs credit the ideas it adapts.
 export const Figure = z

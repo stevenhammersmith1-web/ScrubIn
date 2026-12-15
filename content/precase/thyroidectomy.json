@@ -1,0 +1,47 @@
+{
+  "id": "thyroidectomy",
+  "title": "Thyroidectomy",
+  "topicIds": [
+    "thyroid-parathyroid"
+  ],
+  "steps": [
+    "Before surgery: ask about voice; laryngeal exam if hoarse, prior neck surgery or advanced cancer.",
+    "Low transverse incision in a skin crease; raise flaps under the platysma.",
+    "Open the strap muscles in the midline and retract them off the gland.",
+    "Divide the middle thyroid vein; take the superior pole vessels close to the gland to spare the external branch of the superior laryngeal nerve.",
+    "Find and protect the recurrent laryngeal nerve. Nerve monitoring helps but does not replace seeing it.",
+    "Stay on the capsule to keep the parathyroids and their blood supply; autotransplant any gland that can't be kept.",
+    "After a total thyroidectomy, a PTH level helps predict low calcium; watch the neck for a hematoma."
+  ],
+  "anatomy": [
+    "Recurrent laryngeal nerve: in the tracheoesophageal groove, crossing the inferior thyroid artery, entering the larynx near Berry ligament.",
+    "On the right the nerve can be nonrecurrent, usually with an aberrant right subclavian artery.",
+    "Superior parathyroids sit near where the nerve enters the larynx; inferior ones vary more, often near the lower pole."
+  ],
+  "attendingQuestions": [
+    {
+      "q": "One recurrent laryngeal nerve injured versus both?",
+      "a": "One: hoarseness. Both: stridor and airway obstruction."
+    },
+    {
+      "q": "Signs of external branch of the superior laryngeal nerve injury?",
+      "a": "Loss of high pitch and voice fatigue."
+    },
+    {
+      "q": "Neck swelling and trouble breathing in recovery?",
+      "a": "Hematoma: an airway problem first. Call senior help, sit the patient up, and open the wound at the bedside if the airway is at risk."
+    },
+    {
+      "q": "How does low calcium show up, and how is it treated?",
+      "a": "Tingling around the mouth and fingertips, Chvostek and Trousseau signs. Oral calcium first, calcitriol if needed, IV calcium for severe or refractory cases."
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "thyroidectomy surgical technique recurrent laryngeal nerve",
+    "guidelineRefs": [
+      "AAES guidelines for definitive surgical management of thyroid disease in adults 2020"
+    ],
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Superior pole ligation close to the capsule, RLN identification, monitoring, parathyroid autotransplantation, PTH, hematoma and calcium treatment follow AAES 2020 recommendations 25-27, 43, 45, 48, 58 and 61."
+  }
+}

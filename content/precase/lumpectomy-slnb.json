@@ -1,0 +1,51 @@
+{
+  "id": "lumpectomy-slnb",
+  "title": "Lumpectomy and sentinel lymph node biopsy",
+  "topicIds": [
+    "breast-disorders"
+  ],
+  "steps": [
+    "Before the OR, the lesion is localized (wire, seed or other marker) and the mapping tracer is injected.",
+    "Excise the lesion with a rim of normal tissue.",
+    "Orient the specimen with sutures or clips so pathology can name each margin.",
+    "X-ray the specimen to confirm the target and the biopsy clip are in it.",
+    "Sentinel nodes: through a small axillary incision, use the gamma probe and dye to take hot, blue and hard nodes.",
+    "Many surgeons keep going until no node left counts 10% or more of the hottest node.",
+    "Clips in the cavity help the radiation team aim the boost."
+  ],
+  "anatomy": [
+    "Axillary levels: I lateral to pectoralis minor, II behind it, III medial to it.",
+    "Long thoracic nerve on the chest wall (injury: winged scapula); thoracodorsal nerve to latissimus dorsi.",
+    "The intercostobrachial nerve crosses the axilla; cutting it numbs the inner upper arm."
+  ],
+  "attendingQuestions": [
+    {
+      "q": "What margin is enough for invasive cancer with whole-breast radiation?",
+      "a": "No ink on tumor. For DCIS alone, 2 mm."
+    },
+    {
+      "q": "Why orient the specimen?",
+      "a": "So a positive margin can be traced to one side and re-excised without taking more breast than needed."
+    },
+    {
+      "q": "Which tracers find the sentinel node?",
+      "a": "Radioisotope, blue dye or both; using both finds it most reliably."
+    },
+    {
+      "q": "How many sentinel nodes are usual?",
+      "a": "Usually one to three. Taking more than three or four does not improve staging."
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "breast conserving surgery sentinel lymph node biopsy",
+    "guidelineRefs": [
+      "SSO-ASTRO margin guideline for invasive breast cancer 2014",
+      "SSO-ASTRO-ASCO margin guideline for DCIS 2016",
+      "ASBrS consensus statement on sentinel lymph node biopsy",
+      "ASCO guideline on sentinel lymph node biopsy in early breast cancer 2025"
+    ],
+    "highRisk": true,
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. The 10% rule and typical node count are from the ASBrS statement (approved 2014, archived); reviewer: confirm local practice."
+  }
+}

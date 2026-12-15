@@ -1,0 +1,48 @@
+{
+  "id": "lap-appendectomy",
+  "title": "Laparoscopic appendectomy",
+  "topicIds": [
+    "appendicitis"
+  ],
+  "steps": [
+    "IV antibiotics before incision, time-out, and an empty bladder, since a lower port sits close to it.",
+    "Camera at the umbilicus; working ports in the left lower quadrant and above the pubis.",
+    "Find the appendix by following the taeniae coli on the cecum to where they meet.",
+    "Divide the mesoappendix, which carries the appendiceal artery.",
+    "Close the base with endoloops, clips or a stapler, leave a short stump, and divide the appendix.",
+    "Remove it in a bag. If there is pus, suction it rather than irrigating; no drain is needed.",
+    "Normal-looking appendix? Look for another cause; with nothing else found, it is usually still removed."
+  ],
+  "anatomy": [
+    "Appendiceal artery: a branch of the ileocolic artery, running in the mesoappendix.",
+    "The base is fixed where the taeniae meet; the tip moves (retrocecal, pelvic, behind the ileum).",
+    "McBurney point: one-third of the way from the anterior superior iliac spine to the umbilicus."
+  ],
+  "attendingQuestions": [
+    {
+      "q": "Which artery are you dividing in the mesoappendix?",
+      "a": "The appendiceal artery, a branch of the ileocolic artery."
+    },
+    {
+      "q": "Why leave only a short stump?",
+      "a": "A long stump can become inflamed later (stump appendicitis)."
+    },
+    {
+      "q": "Does this patient need antibiotics after surgery?",
+      "a": "Uncomplicated: no, the preoperative dose is enough. Complicated with good source control: a short course, about 3 to 5 days in adults."
+    },
+    {
+      "q": "The appendix looks normal. What else do you check?",
+      "a": "The terminal ileum for a Meckel diverticulum or ileitis, and in women the ovaries and tubes."
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "laparoscopic appendectomy technique",
+    "guidelineRefs": [
+      "WSES Jerusalem guidelines for acute appendicitis 2020"
+    ],
+    "highRisk": true,
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Postoperative antibiotics, stump closure, suction over irrigation, no drains and removing a normal-looking appendix follow WSES 2020 recommendations 7.1-7.2, 4.10, 4.8, 4.12 and 5.3; reviewer: confirm the 2025 WSES edition did not change them."
+  }
+}

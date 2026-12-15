@@ -1,5 +1,5 @@
 import { Page, Card, ReviewBadge, UpToDateButton, List } from '../components/ui';
-import { curriculum, dayByNumber, topicById, oralById } from '../app/content';
+import { curriculum, dayByNumber, topicById, oralById, precaseCards } from '../app/content';
 import { href } from '../app/router';
 import { useState } from 'preact/hooks';
 import { Figures } from '../components/Figures';
@@ -7,6 +7,13 @@ import { Figures } from '../components/Figures';
 export function Curriculum() {
   return (
     <Page title="Curriculum">
+      {precaseCards.length > 0 && (
+        <Card>
+          <h2>Pre-case cards</h2>
+          <p class="muted">Steps, anatomy and likely attending questions for {precaseCards.length} common operations. Read one before you scrub.</p>
+          <a class="btn btn-secondary" href={href('cases')}>Open pre-case cards</a>
+        </Card>
+      )}
       {curriculum.map((w) => (
         <Card>
           <p class="eyebrow">Week {w.week}</p>
@@ -64,7 +71,7 @@ export function DayPage({ n }: { n: number }) {
   );
 }
 
-function FlipCard({ q, a }: { q: string; a: string }) {
+export function FlipCard({ q, a }: { q: string; a: string }) {
   const [open, setOpen] = useState(false);
   return (
     <button class={`flip ${open ? 'open' : ''}`} onClick={() => setOpen(!open)} aria-expanded={open}>
@@ -92,6 +99,14 @@ export function TopicPage({ id }: { id: string }) {
         <div class="flips">{t.pimpQuestions.map((p) => <FlipCard q={p.q} a={p.a} />)}</div>
       </Card>
       <Card><h3>Pearls</h3><List items={t.pearls} /></Card>
+      {precaseCards.some((c) => c.topicIds.includes(t.id)) && (
+        <Card>
+          <h3>Before you scrub</h3>
+          <ul class="links">
+            {precaseCards.filter((c) => c.topicIds.includes(t.id)).map((c) => <li><a href={href('case', c.id)}>Pre-case card: {c.title}</a></li>)}
+          </ul>
+        </Card>
+      )}
       <UpToDateButton query={t.verification.uptodateQuery} />
     </Page>
   );

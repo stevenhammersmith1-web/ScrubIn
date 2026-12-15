@@ -1,0 +1,49 @@
+{
+  "id": "ex-lap-bowel-resection",
+  "title": "Exploratory laparotomy and small bowel resection",
+  "topicIds": [
+    "small-bowel-obstruction"
+  ],
+  "steps": [
+    "Time-out with antibiotic prophylaxis; nasogastric tube and urinary catheter in.",
+    "Midline incision; enter carefully, since bowel may be stuck to an old scar.",
+    "Find the cause, then run the whole small bowel from the ligament of Treitz to the ileocecal valve.",
+    "Divide the band or adhesions causing the obstruction, or reduce a trapped hernia.",
+    "Judge viability after warming: color, peristalsis and mesenteric pulses; Doppler or ICG if unsure.",
+    "Resect dead bowel to healthy ends and join them (stapled or hand-sewn); if the patient is unstable, leave it in discontinuity and come back (damage control).",
+    "Close the mesenteric defect, then the fascia with a continuous small-bites technique."
+  ],
+  "anatomy": [
+    "The ligament of Treitz marks the duodenojejunal junction, where the run starts.",
+    "Jejunum: thicker wall, long vasa recta, few arcades. Ileum: thinner, short vasa recta, more arcades and fat.",
+    "The superior mesenteric artery feeds the small bowel; its ileocolic branch supplies the terminal ileum and cecum."
+  ],
+  "attendingQuestions": [
+    {
+      "q": "How do you judge bowel viability?",
+      "a": "Color, peristalsis and mesenteric pulsation after warming, with Doppler or fluorescein or indocyanine green imaging if unsure."
+    },
+    {
+      "q": "What is damage control surgery?",
+      "a": "Stop bleeding and contamination fast, close the abdomen temporarily, resuscitate in the ICU, and come back to reconnect and close once the patient is stable."
+    },
+    {
+      "q": "Why close the mesenteric defect?",
+      "a": "So bowel can't slip through it later and cause an internal hernia."
+    },
+    {
+      "q": "How should the fascia be closed?",
+      "a": "A continuous, slowly absorbable suture with small bites (about 5 to 8 mm), giving a suture length at least four times the wound length. It lowers incisional hernia rates."
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "small bowel resection exploratory laparotomy adhesive small bowel obstruction",
+    "guidelineRefs": [
+      "WSES Bologna guidelines for adhesive small bowel obstruction 2017",
+      "European Hernia Society guidelines on closure of abdominal wall incisions 2015"
+    ],
+    "highRisk": true,
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Fascial closure (continuous, slowly absorbable monofilament, small bites 5-8 mm, suture-to-wound length at least 4:1) follows EHS 2015."
+  }
+}

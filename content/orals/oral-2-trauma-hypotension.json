@@ -185,7 +185,7 @@
       ],
       "expectedElements": [
         "Performs and documents a tertiary survey to look for missed injuries",
-        "Gives pneumococcal, meningococcal and Haemophilus influenzae type b vaccines (about 14 days after splenectomy, or before discharge if follow-up is uncertain)",
+        "Gives pneumococcal and meningococcal (ACWY and B) vaccines, plus Hib if not previously immunized (about 14 days after splenectomy, or before discharge if follow-up is uncertain), and yearly influenza vaccine",
         "Teaches that fever after splenectomy needs urgent care",
         "Starts or confirms VTE prophylaxis once bleeding is controlled",
         "Pain control and pulmonary toilet for rib fractures",
@@ -216,8 +216,8 @@
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "initial management of trauma in adults",
-    "guidelineRefs": ["ATLS 10th edition", "CRASH-2 trial (tranexamic acid)", "WSES guidelines on splenic trauma 2017", "World Society of the Abdominal Compartment Syndrome consensus definitions 2013"],
+    "guidelineRefs": ["ATLS 11th edition 2025", "CRASH-2 trial (tranexamic acid)", "WSES guidelines on splenic trauma 2017", "World Society of the Abdominal Compartment Syndrome consensus definitions 2013"],
     "highRisk": true,
-    "notes": "Check the hemorrhage class thresholds, the thoracotomy thresholds, the permissive hypotension target with a head injury, the bladder pressure cutoff and the timing of vaccines after splenectomy."
+    "notes": "Check the hemorrhage class thresholds, the thoracotomy thresholds, the permissive hypotension target with a head injury, the bladder pressure cutoff and the timing of vaccines after splenectomy. 2026-12-15: per OpenEvidence review, vaccine element now lists meningococcal ACWY and B and Hib only if not previously immunized (ACIP says vaccinate once stable; the 14-day wording is also acceptable). Thoracotomy follow-up keeps ATLS figures; WSES-AAST 2025 uses more than 1,500 mL in 24 hours or more than 200 mL/h for 3 hours."
   }
 }

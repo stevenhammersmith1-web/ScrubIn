@@ -28,7 +28,7 @@
     "Rib fractures in older adults: multimodal analgesia (including regional blocks), incentive spirometry, early mobilization.",
     "Unstable with a positive FAST: laparotomy. Stable: CT with IV contrast.",
     "Stable splenic and liver injuries: nonoperative management with serial exams, with angioembolization for contrast blush.",
-    "After splenectomy: vaccines against pneumococcus, meningococcus and Haemophilus influenzae type b.",
+    "After splenectomy: pneumococcal and meningococcal (ACWY and B) vaccines, plus Hib if not previously immunized, and yearly influenza vaccine.",
     "Seat-belt sign: look for hollow viscus and mesenteric injury and a Chance fracture of the lumbar spine."
   ],
   "presentation": [
@@ -46,7 +46,7 @@
     "Pelvic radiograph in unstable blunt trauma; retrograde urethrogram if urethral injury is suspected"
   ],
   "management": [
-    "Chest tube (thoracostomy) for pneumothorax or hemothorax in trauma",
+    "Chest tube (thoracostomy) for hemothorax, or for pneumothorax that is large or causes instability or respiratory compromise; a small pneumothorax in a stable patient can be observed",
     "ED thoracotomy for penetrating chest trauma with recent loss of signs of life",
     "Laparotomy for unstable patients, peritonitis, evisceration or most gunshot wounds to the abdomen",
     "Selective nonoperative management of stab wounds in stable patients without peritonitis",
@@ -87,7 +87,7 @@
     },
     {
       "q": "Which vaccines are given after splenectomy?",
-      "a": "Pneumococcal, meningococcal and Haemophilus influenzae type b vaccines."
+      "a": "Pneumococcal and meningococcal (ACWY and B) vaccines, Hib if not previously immunized, and yearly influenza vaccine."
     }
   ],
   "pearls": [
@@ -99,12 +99,14 @@
     "status": "needs_review",
     "uptodateQuery": "initial evaluation and management of blunt thoracic trauma in adults",
     "guidelineRefs": [
-      "ATLS 10th edition",
+      "ATLS 11th edition 2025",
       "EAST practice management guideline for nonoperative management of blunt splenic injury 2012",
       "WSES guidelines on splenic trauma 2017",
-      "EAST guideline on pain management in blunt thoracic trauma 2016"
+      "EAST guideline on pain management in blunt thoracic trauma 2016",
+      "WSES-AAST thoracic trauma guidelines 2025",
+      "CDC/ACIP general best practice guidelines, altered immunocompetence 2024"
     ],
     "highRisk": true,
-    "notes": "Check the needle decompression site, the hemothorax volume thresholds and the bladder pressure cutoff for abdominal compartment syndrome."
+    "notes": "Check the needle decompression site, the hemothorax volume thresholds and the bladder pressure cutoff for abdominal compartment syndrome. 2026-12-15: per OpenEvidence review, post-splenectomy vaccines are pneumococcal, meningococcal ACWY and B, Hib only if not previously immunized, and yearly influenza; small pneumothoraces in stable patients can be observed. Thoracotomy: ATLS figures are kept; WSES-AAST 2025 uses more than 1,500 mL in 24 hours or more than 200 mL/h for 3 consecutive hours and stresses physiology over volume."
   }
 }

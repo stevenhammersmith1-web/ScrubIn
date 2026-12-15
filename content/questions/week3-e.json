@@ -49,7 +49,7 @@
       "status": "needs_review",
       "uptodateQuery": "initial management of trauma in adults",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -103,7 +103,7 @@
       "status": "needs_review",
       "uptodateQuery": "tranexamic acid in trauma",
       "guidelineRefs": [
-        "ATLS 10th edition",
+        "ATLS 11th edition 2025",
         "CRASH-2 trial (tranexamic acid)"
       ],
       "highRisk": true
@@ -159,7 +159,7 @@
       "status": "needs_review",
       "uptodateQuery": "initial evaluation and management of blunt abdominal trauma in adults",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -170,7 +170,7 @@
     "options": [
       {
         "key": "A",
-        "text": "Vaccines against pneumococcus, meningococcus and Haemophilus influenzae type b"
+        "text": "Additional pneumococcal and meningococcal vaccines (Hib if not already immunized)"
       },
       {
         "key": "B",
@@ -190,12 +190,12 @@
       }
     ],
     "answer": "A",
-    "explanation": "Loss of the spleen raises the risk of overwhelming infection with encapsulated bacteria, especially Streptococcus pneumoniae. Asplenic patients get pneumococcal, meningococcal (including serogroup B) and Haemophilus influenzae type b vaccines, ideally about 14 days after emergency splenectomy, and yearly influenza vaccine. Fever needs urgent medical review.",
+    "explanation": "Loss of the spleen raises the risk of overwhelming infection with encapsulated bacteria, especially Streptococcus pneumoniae. Asplenic patients need pneumococcal and meningococcal (ACWY and B) vaccines beyond the routine schedule, with meningococcal boosters, and yearly influenza vaccine; Hib is added only if the childhood series was not completed, so this boy does not need it. Vaccines are given once he is stable, often about 14 days after emergency splenectomy. Daily oral penicillin prophylaxis is considered for children after splenectomy, typically for at least 1 to 3 years. Fever needs urgent medical review.",
     "distractorRationale": {
       "B": "Asplenic patients need additional doses and vaccines beyond the routine schedule.",
       "C": "Routine imaging has no role after splenectomy.",
       "D": "Travel restriction is not needed, though he should know to seek care quickly for fever.",
-      "E": "Ciprofloxacin is not used for prophylaxis after splenectomy."
+      "E": "Ciprofloxacin is not the agent used; prophylaxis, when given, is daily oral penicillin for a limited period, not lifelong."
     },
     "contentCategoryId": "cv",
     "blueprintTopicId": "cv-shock-hypovolemic",
@@ -215,9 +215,11 @@
       "uptodateQuery": "prevention of infection in patients with impaired splenic function",
       "guidelineRefs": [
         "WSES guidelines on splenic trauma 2017",
-        "CDC adult and child immunization schedules"
+        "CDC adult and child immunization schedules",
+        "CDC/ACIP general best practice guidelines, altered immunocompetence 2024"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, option A reworded (Hib only if not already immunized) with key unchanged; explanation adds ACWY and B, boosters and penicillin prophylaxis for children."
     }
   },
   {
@@ -269,7 +271,7 @@
       "status": "needs_review",
       "uptodateQuery": "tension pneumothorax",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -324,9 +326,10 @@
       "status": "needs_review",
       "uptodateQuery": "acute traumatic spinal cord injury",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, steroids kept as not recommended (AANS/CNS); newer guidance allows a 24-hour methylprednisolone infusion within 8 hours as an option, so sources differ."
     }
   },
   {
@@ -378,7 +381,7 @@
       "status": "needs_review",
       "uptodateQuery": "cardiac tamponade",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -432,7 +435,7 @@
       "status": "needs_review",
       "uptodateQuery": "cardiac tamponade",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -486,9 +489,11 @@
       "status": "needs_review",
       "uptodateQuery": "initial evaluation and management of penetrating thoracic trauma in adults",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025",
+        "WSES-AAST thoracic trauma guidelines 2025"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, ATLS thresholds kept; WSES-AAST 2025 uses more than 1,500 mL in 24 hours or more than 200 mL/h for 3 consecutive hours and stresses physiology."
     }
   },
   {
@@ -540,7 +545,7 @@
       "status": "needs_review",
       "uptodateQuery": "tension pneumothorax",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -571,7 +576,7 @@
       }
     ],
     "answer": "A",
-    "explanation": "On a supine film, air in the pleural space rises to the front and bottom of the chest, producing a deep, lucent costophrenic angle (deep sulcus sign) rather than the usual apical line. Supine films miss many pneumothoraces; eFAST and CT are more sensitive. Most traumatic pneumothoraces are treated with a chest tube.",
+    "explanation": "On a supine film, air in the pleural space rises to the front and bottom of the chest, producing a deep, lucent costophrenic angle (deep sulcus sign) rather than the usual apical line. Supine films miss many pneumothoraces; eFAST and CT are more sensitive. A chest tube is needed for an unstable patient, respiratory compromise or a large pneumothorax; a small pneumothorax (35 mm or less on CT, or 2 cm or less in the WSES-AAST guideline) in a stable patient can be observed.",
     "distractorRationale": {
       "B": "Blood layers behind the lung on a supine film and causes a hazy hemithorax.",
       "C": "Contusion causes patchy opacity of the lung, not a lucent deep sulcus.",
@@ -594,9 +599,11 @@
       "status": "needs_review",
       "uptodateQuery": "imaging of pneumothorax",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025",
+        "WSES-AAST thoracic trauma guidelines 2025"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, last sentence no longer says most traumatic pneumothoraces get a chest tube."
     }
   },
   {
@@ -702,7 +709,7 @@
       "status": "needs_review",
       "uptodateQuery": "flail chest",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -757,7 +764,7 @@
       "uptodateQuery": "intracranial epidural hematoma in adults",
       "guidelineRefs": [
         "Brain Trauma Foundation guidelines for severe traumatic brain injury, 4th edition 2016",
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -813,7 +820,7 @@
       "uptodateQuery": "management of acute moderate and severe traumatic brain injury",
       "guidelineRefs": [
         "Brain Trauma Foundation guidelines for severe traumatic brain injury, 4th edition 2016",
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -922,7 +929,7 @@
       "status": "needs_review",
       "uptodateQuery": "acute traumatic spinal cord injury",
       "guidelineRefs": [
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -1033,7 +1040,7 @@
       "uptodateQuery": "emergency care of moderate and severe thermal burns in adults",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -1069,7 +1076,7 @@
       "A": "Superficial burns of the arms do not threaten the airway.",
       "B": "Hand blisters are a partial-thickness burn, not an airway sign.",
       "D": "A normal reading is unreliable, as oximetry cannot detect carbon monoxide.",
-      "E": "Pain shows the burns are not full thickness but says nothing about the airway."
+      "E": "Pain reflects partial-thickness areas and does not exclude full-thickness burn elsewhere; it says nothing about the airway."
     },
     "contentCategoryId": "derm",
     "blueprintTopicId": "derm-burns",
@@ -1089,9 +1096,10 @@
       "uptodateQuery": "inhalation injury from heat smoke or chemical irritants",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: per OpenEvidence review, why-E no longer says pain rules out full-thickness burn."
     }
   },
   {
@@ -1145,7 +1153,7 @@
       "uptodateQuery": "treatment of burns in children",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -1201,7 +1209,7 @@
       "uptodateQuery": "smoke inhalation cyanide poisoning",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }
@@ -1256,7 +1264,7 @@
       "uptodateQuery": "rhabdomyolysis prevention and treatment of acute kidney injury",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
-        "ATLS 10th edition"
+        "ATLS 11th edition 2025"
       ],
       "highRisk": true
     }

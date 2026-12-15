@@ -48,7 +48,7 @@
     "Direct pressure or a tourniquet for exsanguinating limb bleeding",
     "Hemorrhage control: operating room, angioembolization or pelvic binder, depending on the source",
     "Damage control surgery for the cold, acidotic, coagulopathic patient",
-    "TBI: keep systolic pressure at or above about 100 to 110 mm Hg and SpO2 above 90%; neurosurgery for mass lesions",
+    "TBI: keep systolic pressure at or above about 100 to 110 mm Hg, never let SpO2 fall below 90%, and aim for SpO2 of 94% or higher; neurosurgery for mass lesions",
     "Spine: immobilize, maintain perfusion; keep MAP high in acute cord injury per local protocol",
     "Secondary survey with AMPLE history (allergies, medications, past history, last meal, events), then a tertiary survey within 24 hours"
   ],
@@ -97,12 +97,13 @@
     "status": "needs_review",
     "uptodateQuery": "initial management of trauma in adults",
     "guidelineRefs": [
-      "ATLS 10th edition",
+      "ATLS 11th edition 2025",
       "Brain Trauma Foundation guidelines for severe traumatic brain injury, 4th edition 2016",
       "CRASH-2 trial (tranexamic acid)",
-      "ACS TQIP best practices guidelines in imaging"
+      "ACS TQIP best practices guidelines in imaging",
+      "ACS TQIP best practices guidelines in the management of traumatic brain injury 2024"
     ],
     "highRisk": true,
-    "notes": "Check the TXA dose and window, the crystalloid volume, the hemorrhage class thresholds and the blood pressure targets in TBI. An 11th edition of ATLS may have changed details; confirm against current UpToDate."
+    "notes": "Check the TXA dose and window, the crystalloid volume, the hemorrhage class thresholds and the blood pressure targets in TBI. 2026-12-15: per OpenEvidence review, ATLS 11th edition (2025) is current and formally adopts xABCDE. TBI oxygen: avoid SpO2 below 90% and aim for 94% or higher (ACS 2024, WSES 2023); the Brain Trauma Foundation prehospital guideline still says above 90%, so sources differ. Steroids in cord injury: not recommended per AANS/CNS, but newer guidance allows a 24-hour methylprednisolone infusion started within 8 hours as an option, so sources differ. Cord injury MAP: traditionally 85 to 90 mm Hg for 7 days; newer guidance ranges from 75-80 to 90-95 mm Hg for 3 to 7 days, so local protocol wording stays."
   }
 }

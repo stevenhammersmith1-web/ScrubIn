@@ -16,7 +16,7 @@
     "OR"
   ],
   "pediatric": true,
-  "summary": "Start with the airway: facial burns, singed nasal hair, soot in the mouth, hoarseness or stridor mean inhalation injury, and early intubation is safer than late. Estimate the size of partial- and full-thickness burns with the rule of nines (the patient's palm is about 1%); superficial burns are not counted. Adults with burns over about 20% of the body need IV lactated Ringer solution, starting at 2 mL/kg per percent burned over 24 hours (Parkland uses 4 mL), half in the first 8 hours. Then titrate to urine output. Full-thickness burns are leathery and painless; circumferential ones may need escharotomy. Treat carbon monoxide with 100% oxygen. Refer major burns to a burn center.",
+  "summary": "Start with the airway: facial burns, singed nasal hair, soot in the mouth, hoarseness or stridor mean inhalation injury, and early intubation is safer than late. Estimate the size of partial- and full-thickness burns with the rule of nines (the patient's palm including the fingers is about 1%); superficial burns are not counted. Adults with burns over about 20% of the body need IV lactated Ringer solution, starting at 2 mL/kg per percent burned over 24 hours (Parkland uses 4 mL), half in the first 8 hours. Then titrate to urine output. Full-thickness burns are leathery and painless; circumferential ones may need escharotomy. Treat carbon monoxide with 100% oxygen. Refer major burns to a burn center.",
   "keyPoints": [
     "Inhalation injury signs: facial burns, singed nasal hair, carbonaceous sputum, hoarseness, stridor; intubate early.",
     "Pulse oximetry reads falsely normal in carbon monoxide poisoning; check carboxyhemoglobin and give 100% oxygen.",
@@ -27,7 +27,7 @@
     "Titrate fluid to urine output: about 0.5 mL/kg/h in adults and 1 mL/kg/h in small children.",
     "Circumferential full-thickness burns of the chest or limbs: escharotomy for restricted breathing or perfusion.",
     "Electrical injury: cardiac monitoring, look for deep muscle injury, rhabdomyolysis and compartment syndrome.",
-    "Chemical burns: remove clothing and irrigate with large volumes of water; do not try to neutralize."
+    "Chemical burns: remove clothing, brush off dry powder, then irrigate with large volumes of water; do not try to neutralize. Exceptions include elemental metals (no water), phenol and hydrofluoric acid; call poison control for agent-specific treatment."
   ],
   "presentation": [
     "Superficial: red, painful, no blisters (sunburn)",
@@ -96,9 +96,10 @@
     "guidelineRefs": [
       "American Burn Association guidelines for burn shock resuscitation 2023",
       "ABA burn center referral criteria",
-      "ATLS 10th edition"
+      "ATLS 11th edition 2025",
+      "AHA and American Red Cross first aid guidelines 2024"
     ],
     "highRisk": true,
-    "notes": "Check the TBSA threshold for formula resuscitation, the formula itself (the ABA allows 2 to 4 mL/kg/%TBSA) and the urine output targets. Pediatric thresholds differ. Dec 2026: starting volume changed from Parkland 4 mL to the ABA 2023 adult start of 2 mL/kg/%TBSA."
+    "notes": "Check the TBSA threshold for formula resuscitation, the formula itself (the ABA allows 2 to 4 mL/kg/%TBSA) and the urine output targets. Pediatric thresholds differ. Dec 2026: starting volume changed from Parkland 4 mL to the ABA 2023 adult start of 2 mL/kg/%TBSA. 2026-12-15: per OpenEvidence review, palm method now says palm including fingers; chemical burn exceptions added. Burn center referral pimp keeps the legacy ABA criteria; updated consensus recommends consultation for full-thickness burns of 5% TBSA or more and deep partial-thickness burns of 10% or more."
   }
 }

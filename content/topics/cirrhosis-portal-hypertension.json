@@ -23,7 +23,7 @@
     "Do a diagnostic paracentesis for new ascites and in every patient with ascites who is admitted or has a GI bleed; a serum-ascites albumin gradient of 1.1 g/dL or more points to portal hypertension.",
     "Spontaneous bacterial peritonitis: ascitic neutrophils of 250 cells/mm3 or more; treat with a third-generation cephalosporin, and add IV albumin when creatinine, BUN or bilirubin is raised.",
     "Ascites management: sodium restriction to about 2 g a day and spironolactone with furosemide (about 100 to 40 mg); give albumin, about 6 to 8 g per liter removed, after paracentesis of more than 5 liters.",
-    "Hepatic encephalopathy usually has a trigger: GI bleeding, infection, constipation, dehydration, low potassium or sedatives; treat with lactulose and add rifaximin to prevent recurrence.",
+    "Hepatic encephalopathy usually has a trigger: GI bleeding, infection, constipation, dehydration, low potassium or sedatives; treat with lactulose; rifaximin may be added to lactulose in the acute episode and is continued to prevent recurrence, but is not used alone first.",
     "Primary prevention of variceal bleeding uses a nonselective beta-blocker (carvedilol preferred) or band ligation for high-risk varices.",
     "In acute variceal bleeding, start a vasoactive drug and antibiotic prophylaxis, transfuse restrictively, and band within 12 hours.",
     "INR does not predict bleeding in cirrhosis; don't give plasma just to correct the INR before a procedure."
@@ -45,7 +45,7 @@
     "Before elective surgery: hepatology input, optimize ascites, nutrition, encephalopathy and kidney function; consider whether the operation is truly needed",
     "Umbilical hernia in cirrhosis: control the ascites first, then repair electively; emergency repair for incarceration, rupture or skin breakdown",
     "SBP: ceftriaxone or cefotaxime, plus albumin 1.5 g/kg on day 1 and 1 g/kg on day 3 when creatinine is above 1 mg/dL, BUN above 30 mg/dL or bilirubin above 4 mg/dL; long-term prophylaxis after an episode",
-    "Encephalopathy: treat the trigger, lactulose titrated to 2 to 3 soft stools a day, rifaximin added for recurrence",
+    "Encephalopathy: treat the trigger, lactulose titrated to 2 to 3 soft stools a day, rifaximin added to lactulose in the acute episode and to prevent recurrence",
     "Avoid NSAIDs, aminoglycosides and benzodiazepines; use acetaminophen at reduced doses for pain",
     "Refractory ascites or recurrent variceal bleeding: TIPS evaluation and referral for transplant assessment"
   ],
@@ -103,8 +103,9 @@
       "AGA clinical practice update on surgical risk assessment and perioperative management in cirrhosis 2019",
       "AGA clinical practice guideline on the management of coagulation disorders in patients with cirrhosis (Gastroenterology 2021)",
       "AASLD/EASL practice guideline on hepatic encephalopathy 2014",
+      "ACG clinical guideline: hepatic encephalopathy (Am J Gastroenterol 2026)",
       "ACG clinical guideline: preventive care for patients with cirrhosis (2026)"
     ],
-    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; reviewed by OpenEvidence 2026-12-15. Reviewer: confirm the SBP albumin doses and thresholds, the post-paracentesis albumin dose, the diuretic ratio, the Baveno VII screening cut-offs, the 12-hour banding window and the surgical risk wording. 2026-12-15: per OpenEvidence review, AGA 2021 coagulation title corrected; ACG 2025 perioperative and ACG 2026 preventive care guidelines added. No item text changed."
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; reviewed by OpenEvidence 2026-12-15. Reviewer: confirm the SBP albumin doses and thresholds, the post-paracentesis albumin dose, the diuretic ratio, the Baveno VII screening cut-offs, the 12-hour banding window and the surgical risk wording. 2026-12-15: per OpenEvidence review, AGA 2021 coagulation title corrected; ACG 2025 perioperative and ACG 2026 preventive care guidelines added. No item text changed. 2026-12-15: per OpenEvidence question review, rifaximin wording updated to the ACG 2026 hepatic encephalopathy guideline (added to lactulose in the acute episode as well as for prevention)."
   }
 }

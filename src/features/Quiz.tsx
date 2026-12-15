@@ -1,7 +1,10 @@
 import { useState } from 'preact/hooks';
 import { Page, Card, ReviewBadge, UpToDateButton } from '../components/ui';
 import { EmailProgressButton } from '../components/EmailProgress';
-import { questions, questionById, categoryName } from '../app/content';
+import { questions, questionById, categoryName, dayByNumber, topicById } from '../app/content';
+import { useSettings } from '../app/settings';
+import { parseLocalDate, rotationDay, TOTAL_DAYS } from '../lib/rotation';
+import { dayQuizQuestions } from '../lib/dayQuiz';
 import { newSession, recordAnswer, saveSession, getSessions, getAnswers, missedQuestionIds, type QuizSession } from '../lib/records';
 import type { Letter, Question } from '../../schemas/index.ts';
 import { examDefs } from './Exam';
@@ -17,8 +20,11 @@ const knownIds = new Set(questions.map((q) => q.id));
 
 // Tutor mode over the whole bank, or over missed questions only. Missed questions come back with
 // their answers in a new random order each time, shown as A to E by position; answers are still
-// recorded by the option's own key, so saved progress and the answer key are unaffected. Daily/custom/spaced modes come in Phase 7.
-export function Quiz() {
+// recorded by the option's own key, so saved progress and the answer key are unaffected. A day's quiz
+// (#/quiz/day/<n>, or today's day when no day is given) draws on that day's topics, unseen questions first.
+// Custom and spaced modes come in Phase 7.
+export function Quiz({ day: dayArg }: { day?: number } = {}) {
+  const settings = useSettings();
   const [i, setI] = useState<number | null>(null);
   const [list, setList] = useState<Question[]>(questions);
   const [order, setOrder] = useState<Map<string, Letter[]> | null>(null);
@@ -47,18 +53,33 @@ export function Quiz() {
     );
   }
 
-  const start = (qs: Question[], title: string, shuffle = false) => {
+  const start = (qs: Question[], title: string, shuffle = false, kind: QuizSession['kind'] = 'practice') => {
     setList(qs);
     setOrder(shuffle ? new Map(qs.map((q): [string, Letter[]] => [q.id, shuffledKeys(q.options.map((o) => o.key), q.answer)])) : null);
-    setSession(newSession(title, 'practice'));
+    setSession(newSession(title, kind));
     setI(0);
   };
 
   if (i === null || !session) {
     const missed = missedQuestionIds(getAnswers(), knownIds).map((id) => questionById.get(id)!);
     const recent = getSessions().filter((s) => s.total > 0).slice(-5).reverse();
+    const startDate = settings.startDate ? parseLocalDate(settings.startDate) : null;
+    const todayN = startDate ? rotationDay(startDate, new Date()) : 0;
+    const dayN = dayArg ?? (todayN >= 1 && todayN <= TOTAL_DAYS ? todayN : undefined);
+    const qDay = dayN !== undefined ? dayByNumber.get(dayN) : undefined;
+    const dayQs = qDay ? dayQuizQuestions(qDay, topicById, questions, getAnswers()) : [];
     return (
       <Page title="Quiz">
+        {qDay && dayQs.length > 0 && (
+          <Card class="card-accent">
+            <h2>Day {qDay.day} quiz</h2>
+            <p class="muted">
+              {qDay.title}: {dayQs.length} questions, on the day's new topics first, then spiral review. Questions you haven't
+              answered come first, so take it again to see the rest.
+            </p>
+            <button class="btn" onClick={() => start(dayQs, `Day ${qDay.day} quiz`, false, 'daily')}>Start Day {qDay.day} quiz</button>
+          </Card>
+        )}
         <Card>
           <h2>Practice (tutor mode)</h2>
           <p class="muted">{questions.length} questions in the bank. Explanations show after each answer.</p>
@@ -96,7 +117,7 @@ export function Quiz() {
         )}
         <Card>
           <h3>Coming in Phase 7</h3>
-          <p class="muted">Daily quiz, custom filters and spaced review.</p>
+          <p class="muted">Custom filters and spaced review.</p>
         </Card>
       </Page>
     );

@@ -2,7 +2,7 @@
   "id": "gi-bleeding",
   "title": "Upper and lower GI bleeding",
   "week": 2,
-  "days": [10, 19],
+  "days": [10, 18],
   "blueprintTopicIds": ["gi-gastrointestinal-bleeding", "gi-varices", "gi-mallory-weiss-tear"],
   "setting": ["ED", "inpatient", "OR"],
   "pediatric": false,

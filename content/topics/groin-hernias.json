@@ -2,7 +2,7 @@
   "id": "groin-hernias",
   "title": "Groin hernias: inguinal and femoral",
   "week": 2,
-  "days": [9, 18],
+  "days": [9],
   "blueprintTopicIds": ["gi-hernias"],
   "setting": ["outpatient", "ED", "OR"],
   "pediatric": true,

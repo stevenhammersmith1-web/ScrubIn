@@ -2,7 +2,7 @@
   "id": "trauma-initial-assessment",
   "title": "Trauma: primary survey, shock, head and spine injury",
   "week": 3,
-  "days": [15, 17],
+  "days": [15],
   "blueprintTopicIds": [
     "cv-shock-hypovolemic",
     "cv-shock-distributive",

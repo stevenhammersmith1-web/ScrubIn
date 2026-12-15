@@ -1,11 +1,12 @@
 // Builds the plain-text progress summary a student emails to the preceptor. Pure, so it can be unit tested.
 import type { AnswerLog, QuizSession } from './records';
 import type { OralResult } from './orals';
+import { TOTAL_DAYS } from './rotation';
 
 export interface ProgressInput {
   studentName: string;
   startDate: string | null;
-  rotationDay: number; // 0 = not started, > 20 = finished
+  rotationDay: number; // 0 = not started, > TOTAL_DAYS = finished
   answers: AnswerLog;
   sessions: QuizSession[];
   orals?: OralResult[];
@@ -46,7 +47,7 @@ export function progressEmail(
   checkpoint?: string,
 ): { subject: string; body: string } {
   const name = input.studentName.trim() || 'Student (name not set)';
-  const dayText = input.rotationDay === 0 ? 'not started' : input.rotationDay > 20 ? 'rotation complete' : `day ${input.rotationDay} of 20`;
+  const dayText = input.rotationDay === 0 ? 'not started' : input.rotationDay > TOTAL_DAYS ? 'rotation complete' : `day ${input.rotationDay} of ${TOTAL_DAYS}`;
   const subject = `${input.appName} progress: ${name}${checkpoint ? ` (${checkpoint})` : ''}`;
   const lines = [
     `${input.appName} progress report`,
@@ -89,5 +90,5 @@ export const CHECKPOINTS = [
   { id: 'week1', day: 5, label: 'End of Week 1' },
   { id: 'week2', day: 10, label: 'End of Week 2' },
   { id: 'week3', day: 15, label: 'End of Week 3' },
-  { id: 'final', day: 20, label: 'Final' },
+  { id: 'final', day: TOTAL_DAYS, label: 'Final' },
 ];

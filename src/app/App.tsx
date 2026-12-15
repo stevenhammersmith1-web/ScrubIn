@@ -17,7 +17,7 @@ function Screen({ route }: { route: string[] }) {
     case 'curriculum': return <Curriculum />;
     case 'day': return <DayPage n={Number(arg)} />;
     case 'topic': return <TopicPage id={arg} />;
-    case 'quiz': return <Quiz />;
+    case 'quiz': return <Quiz day={arg === 'day' ? Number(route[2]) : undefined} />;
     case 'exam': return <ExamPage id={arg} />;
     case 'orals': return <Orals />;
     case 'oral': return <OralRunner id={arg} />;

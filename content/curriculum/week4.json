@@ -1,21 +1,21 @@
 {
   "week": 4,
-  "title": "Complications, Critical Care & Integration",
+  "title": "Complications, Critical Care & Integration (Mon to Wed, plus Thursday on your own)",
   "days": [
     {
       "day": 16,
-      "title": "Post-op complications",
-      "focus": "Anastomotic leak, fascial dehiscence and fistula; post-op pneumonia, urinary retention, delirium and myocardial injury. Spiral review of post-op fever and wound infection, ileus and obstruction, and DVT and PE. Then Mixed review A: 25 timed questions drawn from Weeks 1 to 3.",
+      "title": "Post-op complications & sepsis",
+      "focus": "Monday. Anastomotic leak, fascial dehiscence and fistula; post-op pneumonia, urinary retention, delirium and myocardial injury; sepsis and the four types of shock. Spiral review of post-op fever and wound infection, and DVT and PE. Then the day quiz and Mixed review A: 25 timed questions drawn from Weeks 1 to 3.",
       "topicIds": [
         "leak-dehiscence-fistula",
         "postop-medical-complications",
+        "sepsis-shock",
         "postop-fever-wounds",
-        "small-bowel-obstruction",
         "venous-disease"
       ],
       "readingMinutes": 10,
       "quiz": {
-        "todayCount": 7,
+        "todayCount": 12,
         "spiralCount": 3
       },
       "pimpCount": 5,
@@ -54,17 +54,18 @@
     },
     {
       "day": 17,
-      "title": "Surgical critical care",
-      "focus": "Sepsis and the four types of shock; ARDS, AKI, acid-base, transfusion, anticoagulant reversal and nutrition. Spiral review of fluids, electrolytes and acid-base, and of shock and resuscitation in trauma. Then Mixed review B: 25 timed questions drawn from Weeks 1 to 3.",
+      "title": "Critical care, pediatric & GU emergencies",
+      "focus": "Tuesday. ARDS, AKI, acid-base, transfusion, anticoagulant reversal and nutrition; pyloric stenosis, intussusception and malrotation; testicular torsion, Fournier gangrene, undescended testis, hydrocele and varicocele. Spiral review of fluids, electrolytes and acid-base, and of pediatric appendicitis. Then the day quiz and Mixed review B: 25 timed questions drawn from Weeks 1 to 3.",
       "topicIds": [
-        "sepsis-shock",
         "surgical-critical-care",
+        "pediatric-surgical-emergencies",
+        "scrotal-gu-emergencies",
         "fluids-electrolytes",
-        "trauma-initial-assessment"
+        "appendicitis"
       ],
       "readingMinutes": 10,
       "quiz": {
-        "todayCount": 7,
+        "todayCount": 12,
         "spiralCount": 3
       },
       "pimpCount": 5,
@@ -103,19 +104,17 @@
     },
     {
       "day": 18,
-      "title": "Pediatric & GU emergencies",
-      "focus": "Pyloric stenosis, intussusception and malrotation; testicular torsion, undescended testis, hydrocele and varicocele. Spiral review of pediatric appendicitis and infant hernias, and of necrotizing infection including Fournier gangrene. Then Mixed review C: 25 timed questions drawn from Weeks 1 to 3.",
+      "title": "Foregut, liver & final oral",
+      "focus": "Wednesday, your last day with your preceptor. GERD, achalasia, Zenker, esophageal perforation and bariatric surgery; cirrhosis and portal hypertension. Spiral review of upper GI bleeding; informed consent and capacity (diagrams below). Your preceptor runs Mock Oral #2 in Preceptor mode and grades it. Then the day quiz and Mixed review C. The final practice exam is on Day 19: take it Wednesday evening or Thursday, before your school's exam on Friday.",
       "topicIds": [
-        "pediatric-surgical-emergencies",
-        "scrotal-gu-emergencies",
-        "appendicitis",
-        "groin-hernias",
-        "soft-tissue-infections"
+        "esophagus-bariatrics",
+        "cirrhosis-portal-hypertension",
+        "gi-bleeding"
       ],
       "readingMinutes": 10,
       "quiz": {
-        "todayCount": 7,
-        "spiralCount": 3
+        "todayCount": 13,
+        "spiralCount": 2
       },
       "pimpCount": 5,
       "exam": {
@@ -149,26 +148,9 @@
           "w3-thy-001",
           "w1-fluid-007"
         ]
-      }
-    },
-    {
-      "day": 19,
-      "title": "Foregut, liver & professional practice",
-      "focus": "GERD, achalasia, Zenker, esophageal perforation and bariatric surgery; cirrhosis and portal hypertension. Spiral review of variceal and other upper GI bleeding and of peptic ulcer disease; informed consent and capacity (diagrams below). Repeat Mock Oral #1 as practice for the final oral.",
-      "topicIds": [
-        "esophagus-bariatrics",
-        "cirrhosis-portal-hypertension",
-        "gi-bleeding",
-        "peptic-ulcer-disease"
-      ],
-      "readingMinutes": 10,
-      "quiz": {
-        "todayCount": 7,
-        "spiralCount": 3
       },
-      "pimpCount": 5,
       "oralIds": [
-        "oral-1-ruq-pain"
+        "oral-2-trauma-hypotension"
       ],
       "figures": [
         {
@@ -204,16 +186,16 @@
       ]
     },
     {
-      "day": 20,
-      "title": "Final exam & final oral",
-      "focus": "Final exam: 120 timed questions from all weeks, matched to the PANCE task mix. Final mock oral: your preceptor runs Mock Oral #2 in Preceptor mode and grades it.",
+      "day": 19,
+      "title": "Final practice exam (on your own)",
+      "focus": "Thursday, on your own before your school's exam on Friday. Final practice exam: 120 timed questions from all weeks, matched to the PANCE task mix, about 2 hours. You can also take it Wednesday evening. Afterward, redo your missed questions on the Quiz page.",
       "topicIds": [],
-      "readingMinutes": 10,
+      "readingMinutes": 0,
       "quiz": {
         "todayCount": 0,
         "spiralCount": 0
       },
-      "pimpCount": 5,
+      "pimpCount": 0,
       "exam": {
         "id": "final-exam",
         "title": "Final exam",
@@ -340,10 +322,7 @@
           "w2-cholang-004",
           "w2-cholang-001"
         ]
-      },
-      "oralIds": [
-        "oral-2-trauma-hypotension"
-      ]
+      }
     }
   ]
 }

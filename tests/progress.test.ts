@@ -29,7 +29,7 @@ describe('progress summary', () => {
     );
     expect(subject).toBe('Scrub In progress: Pat Lee (End of Week 1)');
     expect(body).toContain('Student: Pat Lee');
-    expect(body).toContain('day 5 of 20');
+    expect(body).toContain('day 5 of 19');
     expect(body).toContain('Practice: 7/10 (70%)');
     expect(body).toContain('Correct on first try: 1 (50%)');
   });

@@ -62,9 +62,10 @@ export function DayPage({ n }: { n: number }) {
           {d.tools.map((t) => <a class="btn btn-secondary tool-btn" href={href(t)}>{TOOL_LABELS[t]}</a>)}
         </Card>
       )}
-      {(d.exam?.questionIds || d.oralIds?.length) && (
+      {(d.exam?.questionIds || d.oralIds?.length || d.quiz.todayCount + d.quiz.spiralCount > 0) && (
         <Card>
           <h3>Test yourself</h3>
+          {d.quiz.todayCount + d.quiz.spiralCount > 0 && <a class="btn" href={href('quiz', 'day', d.day)}>Day {d.day} quiz</a>}
           {d.exam?.questionIds && <a class="btn" href={href('exam', d.exam.id)}>{d.exam.title}</a>}
           {d.oralIds?.map((id) => <a class="btn btn-secondary" href={href('oral', id)}>{oralById.get(id)?.title ?? id}</a>)}
         </Card>

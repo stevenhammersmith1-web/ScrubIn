@@ -18,7 +18,7 @@ const isWeekday = (d: Date) => d.getDay() !== 0 && d.getDay() !== 6;
 /**
  * Rotation day for `today` given `start` (both local dates).
  * Returns 0 before the rotation starts. Day 1 is the first weekday on or after `start`.
- * On a weekend, returns the most recent weekday's number. Values above 20 mean the rotation is over.
+ * On a weekend, returns the most recent weekday's number. Values above TOTAL_DAYS mean the rotation is over.
  */
 export function rotationDay(start: Date, today: Date): number {
   const s = new Date(start.getFullYear(), start.getMonth(), start.getDate());
@@ -29,5 +29,7 @@ export function rotationDay(start: Date, today: Date): number {
   return count;
 }
 
-export const TOTAL_DAYS = 20;
+// Weeks 1 to 3 run Monday to Friday. Week 4 is short: Monday to Wednesday with the preceptor, then
+// Thursday (Day 19) on the student's own for the final practice exam; the school's exam is on Friday.
+export const TOTAL_DAYS = 19;
 export const weekOfDay = (day: number) => Math.min(4, Math.max(1, Math.ceil(day / 5)));

@@ -56,7 +56,7 @@ export function Today() {
     return (
       <Page title="Rotation complete">
         <Card>
-          <p>You've finished all {TOTAL_DAYS} days. Keep reviewing missed questions in Quiz, and export your results from More.</p>
+          <p>You've finished all {TOTAL_DAYS} days. Good luck on your school's exam. Keep reviewing missed questions in Quiz, and export your results from More.</p>
         </Card>
       </Page>
     );
@@ -83,6 +83,7 @@ export function Today() {
             <h2>{day.title}</h2>
             <p class="muted">{day.focus}</p>
           </Card>
+          {day.topicIds.length > 0 && (
           <Card>
             <h3>Read (~{day.readingMinutes} min)</h3>
             {day.topicIds.length ? (
@@ -95,6 +96,7 @@ export function Today() {
               <p class="muted">Readings for this day arrive with its content phase.</p>
             )}
           </Card>
+          )}
           {day.figures && day.figures.length > 0 && (
             <Card>
               <h3>Diagrams</h3>
@@ -105,11 +107,13 @@ export function Today() {
               </ul>
             </Card>
           )}
-          <Card>
-            <h3>Quiz</h3>
-            <p class="muted">{day.quiz.todayCount} on today's topics + {day.quiz.spiralCount} spiral review.</p>
-            <a class="btn" href={href('quiz')}>Go to Quiz</a>
-          </Card>
+          {day.quiz.todayCount + day.quiz.spiralCount > 0 && (
+            <Card>
+              <h3>Quiz</h3>
+              <p class="muted">{day.quiz.todayCount} on today's topics + {day.quiz.spiralCount} spiral review.</p>
+              <a class="btn" href={href('quiz', 'day', day.day)}>Start Day {day.day} quiz</a>
+            </Card>
+          )}
           {day.exam && (
             <Card class="card-accent">
               <h3>{day.exam.title}</h3>

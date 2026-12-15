@@ -61,3 +61,14 @@ export function logExamAnswers(sessionId: string, qs: readonly Question[], answe
   }
   save('answers', log);
 }
+
+/**
+ * Questions whose most recent answer was wrong, from quizzes and exams alike.
+ * Answering one correctly (in any mode) takes it off the list. Ids not in `known` (retired questions) are skipped.
+ */
+export function missedQuestionIds(log: AnswerLog, known?: ReadonlySet<string>): string[] {
+  return Object.entries(log)
+    .filter(([qid, entries]) => entries.length > 0 && !entries[entries.length - 1].correct && (!known || known.has(qid)))
+    .sort(([, a], [, b]) => a[a.length - 1].at.localeCompare(b[b.length - 1].at))
+    .map(([qid]) => qid);
+}

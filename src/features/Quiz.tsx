@@ -1,18 +1,21 @@
 import { useState } from 'preact/hooks';
 import { Page, Card, ReviewBadge, UpToDateButton } from '../components/ui';
 import { EmailProgressButton } from '../components/EmailProgress';
-import { questions, categoryName } from '../app/content';
-import { newSession, recordAnswer, saveSession, getSessions, type QuizSession } from '../lib/records';
-import type { Letter } from '../../schemas/index.ts';
+import { questions, questionById, categoryName } from '../app/content';
+import { newSession, recordAnswer, saveSession, getSessions, getAnswers, missedQuestionIds, type QuizSession } from '../lib/records';
+import type { Letter, Question } from '../../schemas/index.ts';
 import { examDefs } from './Exam';
 import { href } from '../app/router';
 import { getExamProgress } from '../lib/exams';
 
 const pct = (c: number, t: number) => (t ? Math.round((100 * c) / t) : 0);
 
-// Phase 0–2: tutor mode over the whole bank. Daily/custom/missed/spaced/exam modes come in Phase 7.
+const knownIds = new Set(questions.map((q) => q.id));
+
+// Tutor mode over the whole bank, or over missed questions only. Daily/custom/spaced modes come in Phase 7.
 export function Quiz() {
   const [i, setI] = useState<number | null>(null);
+  const [list, setList] = useState<Question[]>(questions);
   const [chosen, setChosen] = useState<Letter | null>(null);
   const [session, setSession] = useState<QuizSession | null>(null);
   const [done, setDone] = useState<QuizSession | null>(null);
@@ -38,14 +41,32 @@ export function Quiz() {
     );
   }
 
+  const start = (qs: Question[], title: string) => {
+    setList(qs);
+    setSession(newSession(title, 'practice'));
+    setI(0);
+  };
+
   if (i === null || !session) {
+    const missed = missedQuestionIds(getAnswers(), knownIds).map((id) => questionById.get(id)!);
     const recent = getSessions().filter((s) => s.total > 0).slice(-5).reverse();
     return (
       <Page title="Quiz">
         <Card>
           <h2>Practice (tutor mode)</h2>
           <p class="muted">{questions.length} questions in the bank. Explanations show after each answer.</p>
-          <button class="btn" disabled={!questions.length} onClick={() => { setSession(newSession('Practice', 'practice')); setI(0); }}>Start</button>
+          <button class="btn" disabled={!questions.length} onClick={() => start(questions, 'Practice')}>Start</button>
+        </Card>
+        <Card>
+          <h2>Missed questions</h2>
+          <p class="muted">
+            {missed.length
+              ? `${missed.length} question${missed.length > 1 ? 's' : ''} you last answered wrong, in quizzes or exams. Get one right and it leaves the list.`
+              : 'Nothing to redo yet. Questions you answer wrong in quizzes or exams show up here.'}
+          </p>
+          <button class="btn" disabled={!missed.length} onClick={() => start(missed, 'Missed questions')}>
+            Redo missed questions
+          </button>
         </Card>
         {examDefs.length > 0 && (
           <Card>
@@ -68,15 +89,15 @@ export function Quiz() {
         )}
         <Card>
           <h3>Coming in Phase 7</h3>
-          <p class="muted">Daily quiz, custom filters, missed questions, spaced review, and the blueprint-weighted final exam.</p>
+          <p class="muted">Daily quiz, custom filters and spaced review.</p>
         </Card>
       </Page>
     );
   }
 
-  const q = questions[i];
+  const q = list[i];
   const answered = chosen !== null;
-  const last = i + 1 >= questions.length;
+  const last = i + 1 >= list.length;
   const next = () => {
     setChosen(null);
     if (!last) return setI(i + 1);
@@ -88,7 +109,7 @@ export function Quiz() {
   };
 
   return (
-    <Page title={`Question ${i + 1} of ${questions.length}`}>
+    <Page title={`Question ${i + 1} of ${list.length}`}>
       <div class="row">
         <span class="chip">{categoryName.get(q.contentCategoryId) ?? q.contentCategoryId}</span>
         <ReviewBadge v={q.verification} />

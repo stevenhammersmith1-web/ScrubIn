@@ -83,17 +83,17 @@
   "pearls": [
     "New atrial fibrillation or confusion a few days after a bowel anastomosis can be the leak talking; look before you rate-control and move on.",
     "Drain fluid that looks like stool or bile, or a drain amylase far above serum, points to a leak.",
-    "Small-bites fascial closure (stitches about 5 to 8 mm apart, a suture-to-wound length ratio of at least 4 to 1) lowers incisional hernia and may lower dehiscence."
+    "Small-bites fascial closure (bites about 5 to 8 mm from the fascial edge, placed about 5 mm apart, with a suture-to-wound length ratio of at least 4 to 1) lowers incisional hernia; it has not been shown to lower dehiscence."
   ],
   "verification": {
     "status": "needs_review",
     "uptodateQuery": "anastomotic leak after colorectal surgery",
     "highRisk": true,
     "guidelineRefs": [
-      "ASPEN-FSSAR clinical guidelines: nutrition support of adult patients with enterocutaneous fistula 2017",
-      "European Hernia Society guidelines on closure of abdominal wall incisions 2015",
+      "ASPEN-FELANPE clinical guidelines: nutrition support of adult patients with enterocutaneous fistula (JPEN 2017)",
+      "Updated guideline for closure of abdominal wall incisions from the European and American Hernia Societies (Br J Surg 2022)",
       "STITCH trial (Lancet 2015)"
     ],
-    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: confirm the leak timing window, the dehiscence day range, the fistula output cut-offs and the delay before definitive fistula repair; No single society guideline covers anastomotic leak; those items rest on standard surgical teaching."
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; reviewed by OpenEvidence 2026-12-15. Reviewer: confirm the leak timing window, the dehiscence day range, the fistula output cut-offs and the delay before definitive fistula repair; No single society guideline covers anastomotic leak; those items rest on standard surgical teaching. 2026-12-15: per OpenEvidence review, small-bites pearl now separates bite width from spacing and drops the dehiscence claim; guideline titles corrected."
   }
 }

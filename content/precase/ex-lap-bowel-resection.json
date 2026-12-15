@@ -33,7 +33,7 @@
     },
     {
       "q": "How should the fascia be closed?",
-      "a": "A continuous, slowly absorbable suture with small bites (about 5 to 8 mm), giving a suture length at least four times the wound length. It lowers incisional hernia rates."
+      "a": "A continuous, slowly absorbable suture with small bites (about 5 to 8 mm from the fascial edge, about 5 mm apart), giving a suture length at least four times the wound length. It lowers incisional hernia rates."
     }
   ],
   "verification": {
@@ -41,9 +41,9 @@
     "uptodateQuery": "small bowel resection exploratory laparotomy adhesive small bowel obstruction",
     "guidelineRefs": [
       "WSES Bologna guidelines for adhesive small bowel obstruction 2017",
-      "European Hernia Society guidelines on closure of abdominal wall incisions 2015"
+      "Updated guideline for closure of abdominal wall incisions from the European and American Hernia Societies (Br J Surg 2022)"
     ],
     "highRisk": true,
-    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Fascial closure (continuous, slowly absorbable monofilament, small bites 5-8 mm, suture-to-wound length at least 4:1) follows EHS 2015."
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Fascial closure (continuous, slowly absorbable monofilament, small bites 5 to 8 mm from the edge, about 5 mm apart, suture-to-wound length at least 4:1) follows the EHS/AHS 2022 guideline. 2026-12-15: per OpenEvidence review, closure guideline updated to EHS/AHS 2022 and bite width separated from spacing."
   }
 }

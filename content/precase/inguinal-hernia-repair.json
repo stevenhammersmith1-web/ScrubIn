@@ -39,10 +39,10 @@
     "status": "needs_review",
     "uptodateQuery": "open inguinal hernia repair Lichtenstein technique",
     "guidelineRefs": [
-      "HerniaSurge international guidelines for groin hernia management 2018",
-      "American Hernia Society description of the Lichtenstein technique"
+      "HerniaSurge international guidelines for groin hernia management 2018, with the 2023 update (Stabilini et al., BJS Open 2023)",
+      "Amid PK. Lichtenstein tension-free hernioplasty: its inception, evolution, and principles (Hernia 2004)"
     ],
     "highRisk": true,
-    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Mesh overlap of 1.5 to 2 cm past the pubic tubercle is from the American Hernia Society technique description."
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Mesh overlap of 1.5 to 2 cm past the pubic tubercle is from the American Hernia Society technique description. 2026-12-15: per OpenEvidence review, HerniaSurge 2023 update added and the Lichtenstein technique reference corrected to Amid 2004."
   }
 }

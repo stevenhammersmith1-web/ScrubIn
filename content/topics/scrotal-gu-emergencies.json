@@ -17,7 +17,7 @@
     "OR"
   ],
   "pediatric": true,
-  "summary": "Acute scrotal pain is testicular torsion until proven otherwise, because the testis survives only a few hours without blood flow. Suspect it with sudden severe pain, nausea and vomiting, a high-riding testis and a missing cremasteric reflex; a classic case goes to the OR without waiting for imaging. Fournier gangrene is a necrotizing infection of the perineum and genitals that needs emergency debridement and broad antibiotics. An undescended testis that has not come down by 6 months of age should be referred, with orchiopexy by 18 months. Hydroceles transilluminate; most in infants close by themselves. A varicocele that is right-sided or appears suddenly needs imaging for a mass.",
+  "summary": "Acute scrotal pain is testicular torsion until proven otherwise, because the testis survives only a few hours without blood flow. Suspect it with sudden severe pain, nausea and vomiting, a high-riding testis and a missing cremasteric reflex; a classic case goes to the OR without waiting for imaging. Fournier gangrene is a necrotizing infection of the perineum and genitals that needs emergency debridement and broad antibiotics. An undescended testis that has not come down by 6 months of age should be referred, with orchiopexy by 18 months. Hydroceles transilluminate; most in infants close by themselves. A new, large or non-emptying varicocele needs abdominal imaging for a mass.",
   "keyPoints": [
     "Testicular torsion peaks in newborns and adolescents; sudden severe unilateral pain with nausea and vomiting is typical.",
     "Exam findings: a high-riding testis with a horizontal lie, an absent cremasteric reflex, and diffuse tenderness.",
@@ -28,7 +28,7 @@
     "Fournier gangrene is a necrotizing infection of the perineum and genitals, more common with diabetes, obesity, alcohol use and immunosuppression; it needs emergency radical debridement, broad-spectrum antibiotics and planned repeat debridement.",
     "Undescended testis (AUA): refer if the testis has not descended by 6 months of age (corrected for prematurity), and perform orchiopexy within the next year, ideally by 18 months.",
     "Don't order ultrasound or other imaging before referral for an undescended testis, and don't use hormone therapy to bring it down; bilateral nonpalpable testes in a newborn need urgent evaluation for a disorder of sex development such as congenital adrenal hyperplasia.",
-    "Hydrocele transilluminates; a communicating hydrocele changes size and is repaired like a hernia. A varicocele is a 'bag of worms', usually on the left, and a right-sided or sudden varicocele needs imaging for a retroperitoneal mass."
+    "Hydrocele transilluminates; a communicating hydrocele changes size and is repaired like a hernia. A varicocele is a 'bag of worms', usually on the left; image the abdomen for a new, large or non-emptying varicocele, but not routinely for an isolated small or moderate right-sided one."
   ],
   "presentation": [
     "Torsion: sudden severe testicular pain, often waking the patient, nausea and vomiting, high-riding horizontal testis, absent cremasteric reflex",
@@ -42,12 +42,12 @@
     "Epididymitis: urinalysis, urine culture, and nucleic acid amplification testing for gonorrhea and chlamydia in sexually active patients",
     "Fournier gangrene: a clinical diagnosis; CT only if it won't delay the OR; labs for sepsis",
     "Undescended testis: physical exam by a specialist; no routine imaging",
-    "Varicocele that is right-sided, sudden or doesn't empty lying down: ultrasound and abdominal imaging"
+    "Varicocele that is new in onset or doesn't empty lying down, especially a large one: ultrasound and abdominal imaging; an isolated small or moderate right-sided varicocele needs no routine abdominal imaging"
   ],
   "management": [
     "Torsion: emergency exploration with detorsion and bilateral orchiopexy; manual detorsion (rotating the testis outward, like opening a book) may buy time but does not replace surgery",
     "Epididymitis: antibiotics directed at sexually transmitted organisms (ceftriaxone plus doxycycline per CDC 2021) or enteric organisms by risk, scrotal support and analgesia",
-    "Fournier gangrene: resuscitation, broad-spectrum antibiotics with anaerobic and MRSA cover, emergency radical debridement, return to the OR within about 24 to 48 hours, later reconstruction; fecal diversion when stool contaminates the wound",
+    "Fournier gangrene: resuscitation, broad-spectrum antibiotics with anaerobic and MRSA cover, emergency radical debridement, return to the OR within about 24 hours and again until no more debridement is needed, later reconstruction; fecal diversion when stool contaminates the wound",
     "Undescended testis: orchiopexy (inguinal or scrotal for palpable testes, laparoscopy for nonpalpable)",
     "Infant hydrocele: observe noncommunicating hydroceles, which usually resolve; repair communicating or persistent ones"
   ],
@@ -97,12 +97,13 @@
     "uptodateQuery": "acute scrotal pain in adolescents testicular torsion",
     "highRisk": true,
     "guidelineRefs": [
-      "AUA guideline on evaluation and treatment of cryptorchidism 2014 (amended 2018)",
+      "AUA guideline: evaluation and treatment of cryptorchidism (2014; reviewed and validity confirmed 2025)",
       "EAU/ESPU guidelines on paediatric urology (acute scrotum)",
+      "AUA/ASRM guideline: diagnosis and treatment of infertility in men (2020, amended 2024)",
       "CDC sexually transmitted infections treatment guidelines 2021 (epididymitis)",
       "WSES/GAIS/SIS-E/WSIS/AAST global clinical pathways for skin and soft-tissue infections 2022",
       "IDSA practice guidelines for skin and soft tissue infections 2014"
     ],
-    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: confirm the 6-hour salvage window wording, the AUA timing for referral and orchiopexy, the repeat debridement interval for Fournier gangrene and the epididymitis regimen."
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; reviewed by OpenEvidence 2026-12-15. Reviewer: confirm the 6-hour salvage window wording, the AUA timing for referral and orchiopexy, the repeat debridement interval for Fournier gangrene and the epididymitis regimen. 2026-12-15: per OpenEvidence review, varicocele imaging follows AUA/ASRM statement 24 (no routine abdominal imaging for an isolated small or moderate right varicocele); Fournier re-look within about 24 hours (WSES 12 to 24, IDSA 24 to 36). The attending question on a new right varicocele at 50 stands, because new onset still warrants imaging."
   }
 }

@@ -25,7 +25,7 @@
     "For hypoperfusion or shock, give at least 30 mL/kg of IV crystalloid in the first 3 hours, using adjusted or ideal body weight when BMI is over 30, and reassess often.",
     "Balanced crystalloids such as lactated Ringer's are preferred over normal saline; albumin is not routinely added.",
     "Guide further fluid with dynamic measures such as a passive leg raise or a fluid challenge with stroke volume or pulse pressure change, rather than the exam or CVP alone.",
-    "Target an initial MAP above 65 mm Hg; a target of 60 to 65 mm Hg is suggested for patients aged 65 and older.",
+    "Target an initial MAP of 65 mm Hg rather than a higher target; for patients aged 65 and older, an initial range of 60 to 65 mm Hg is suggested.",
     "Norepinephrine is the first vasopressor; vasopressin is the usual second agent, epinephrine can be added, and dobutamine is added for cardiac dysfunction with poor perfusion.",
     "IV corticosteroids are suggested for septic shock that needs ongoing vasopressor support.",
     "Source control (drain the abscess, debride necrotic tissue, remove the infected line, resect the dead bowel) should happen as soon as it is practical."
@@ -92,7 +92,7 @@
   ],
   "pearls": [
     "In a postoperative patient with sepsis, assume the operation is the source until proven otherwise.",
-    "The SSC guidelines are under review and grades change; check the current edition before teaching a number.",
+    "The 2026 Surviving Sepsis Campaign guidelines are the current edition; recommendation grades change between editions, so check which edition a number comes from.",
     "Lactate can be raised by epinephrine, liver failure and seizures, not only by poor perfusion."
   ],
   "verification": {
@@ -103,6 +103,6 @@
       "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)",
       "Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA 2016"
     ],
-    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Written from published summaries of the SSC 2026 adult guideline (antibiotic timing, 30 mL/kg, balanced crystalloids, MAP above 65 and 60 to 65 at age 65 or older, norepinephrine then vasopressin, steroids suggested, anaerobic cover only with risk factors, no routine antifungals, de-resuscitation). Reviewer: confirm each against the full guideline text; the SSC 2026 summary did not state a hydrocortisone dose, so none is given."
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; reviewed by OpenEvidence 2026-12-15. Written from published summaries of the SSC 2026 adult guideline (antibiotic timing, 30 mL/kg, balanced crystalloids, MAP of 65 and 60 to 65 at age 65 or older, norepinephrine then vasopressin, steroids suggested, anaerobic cover only with risk factors, no routine antifungals, de-resuscitation). Reviewer: confirm each against the full guideline text; the SSC 2026 summary did not state a hydrocortisone dose, so none is given. 2026-12-15: per OpenEvidence review, MAP target reworded to 65 mm Hg (not above 65) and the edition pearl updated to SSC 2026."
   }
 }

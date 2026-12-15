@@ -290,7 +290,7 @@
     "answer": "A",
     "explanation": "Fever, purulent sputum, leukocytosis, hypoxemia and a new focal infiltrate more than 48 hours after admission define hospital-acquired pneumonia. Upper abdominal surgery, older age and limited mobility increase the risk.",
     "distractorRationale": {
-      "B": "Atelectasis does not usually cause productive cough, fever this high and a lobar consolidation.",
+      "B": "Atelectasis does not cause productive cough or a lobar consolidation, and it is not an established cause of fever.",
       "C": "PE causes hypoxemia and tachycardia but not productive cough with focal crackles and consolidation.",
       "D": "ARDS causes bilateral infiltrates and severe hypoxemia, not a single lobar consolidation.",
       "E": "Edema produces bilateral findings, not a focal lobar infiltrate with purulent sputum."
@@ -310,7 +310,8 @@
     "verification": {
       "status": "needs_review",
       "uptodateQuery": "clinical presentation and diagnostic evaluation of hospital-acquired pneumonia",
-      "highRisk": true
+      "highRisk": true,
+      "notes": "2026-12-15: rationale no longer implies atelectasis causes fever (OpenEvidence review of the postoperative page)."
     }
   },
   {

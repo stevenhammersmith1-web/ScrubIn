@@ -22,13 +22,13 @@
   "keyPoints": [
     "ARDS (Berlin definition): onset within a week of an insult, bilateral opacities not explained by effusion or collapse, respiratory failure not fully explained by heart failure or fluid, and PaO2/FiO2 of 300 or less on PEEP of at least 5; mild 201 to 300, moderate 101 to 200, severe 100 or less.",
     "Lung-protective ventilation uses tidal volumes of 4 to 8 mL/kg of predicted body weight (start at 6) and a plateau pressure below 30 cm H2O.",
-    "For severe ARDS, prone positioning for at least 12 hours a day is suggested, along with corticosteroids; higher PEEP is suggested without prolonged recruitment maneuvers, and ECMO is for selected patients.",
+    "For severe ARDS, prone positioning for more than 12 hours a day is recommended, and early neuromuscular blockade and VV-ECMO for selected patients are suggested. Corticosteroids are suggested for ARDS, and higher PEEP without prolonged recruitment maneuvers for moderate to severe ARDS.",
     "KDIGO acute kidney injury: creatinine up by 0.3 mg/dL or more within 48 hours, or to 1.5 times baseline within 7 days, or urine output below 0.5 mL/kg/h for 6 hours.",
     "Sort AKI as prerenal (low perfusion), intrinsic (for example acute tubular necrosis, contrast or drugs) or postrenal (obstruction, including a blocked catheter).",
     "Urgent dialysis indications (AEIOU): refractory acidosis, refractory hyperkalemia, certain intoxications, volume overload not responding to diuretics, and uremic complications such as pericarditis or encephalopathy.",
     "Anion gap = sodium minus (chloride plus bicarbonate), normally about 8 to 12; a high gap suggests lactic acidosis, ketoacidosis, renal failure or toxins, and a normal gap suggests saline, diarrhea or fistula losses.",
     "Restrictive red cell transfusion (AABB 2023): hemoglobin below 7 g/dL for most hospitalized adults, 7.5 for cardiac surgery, and 8 for orthopedic surgery or pre-existing cardiovascular disease.",
-    "Major bleeding on warfarin: 4-factor prothrombin complex concentrate plus IV vitamin K; dabigatran: idarucizumab; apixaban or rivaroxaban: andexanet alfa or 4-factor PCC; heparin: protamine.",
+    "Major bleeding on warfarin: 4-factor prothrombin complex concentrate plus IV vitamin K; dabigatran: idarucizumab; apixaban or rivaroxaban: hold the drug, give supportive care and 4-factor PCC (off-label), since andexanet alfa was withdrawn from the US market in December 2025; heparin: protamine.",
     "Start enteral nutrition within 24 to 48 hours in critically ill patients who can't eat; in those at risk of refeeding syndrome, start at about 10 to 20 kcal/kg for the first day, give thiamine first, and check phosphate, potassium and magnesium closely."
   ],
   "presentation": [
@@ -82,7 +82,7 @@
     },
     {
       "q": "Major bleeding on apixaban. Reversal?",
-      "a": "Andexanet alfa, or 4-factor PCC if andexanet isn't available."
+      "a": "Hold the apixaban, give supportive care and 4-factor PCC (off-label). Andexanet alfa was withdrawn from the US market in December 2025."
     },
     {
       "q": "Which electrolyte is the hallmark of refeeding syndrome?",
@@ -104,10 +104,12 @@
       "ATS clinical practice guideline update on management of ARDS 2024",
       "KDIGO clinical practice guideline for acute kidney injury 2012 (2026 AKI/AKD update in draft)",
       "Red blood cell transfusion: 2023 AABB international guidelines (JAMA 2023)",
-      "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
+      "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants (its andexanet advice is out of date)",
+      "Direct oral anticoagulants in primary and secondary prevention of thrombotic events: 2026 ACC scientific statement (JACC 2026)",
       "ASPEN consensus recommendations for refeeding syndrome 2020",
-      "ASPEN/SCCM guidelines for nutrition support in the adult critically ill patient 2022 update"
+      "ASPEN guidelines for the provision of nutrition support therapy in the adult critically ill patient (JPEN 2022)",
+      "SCCM/ASPEN guidelines for the provision and assessment of nutrition support therapy in the adult critically ill patient 2016"
     ],
-    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: KDIGO's 2026 AKI/AKD guideline was out for public review in 2026; check whether the final version changed the AKI criteria. Confirm the AABB thresholds, the ATS 2024 conditional recommendations, the reversal agents (andexanet versus PCC) and the refeeding starting rate."
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; reviewed by OpenEvidence 2026-12-15. Reviewer: KDIGO's 2026 AKI/AKD guideline was out for public review in 2026; check whether the final version changed the AKI criteria. Confirm the AABB thresholds, the ATS 2024 conditional recommendations, the reversal agents and the refeeding starting rate. 2026-12-15: per OpenEvidence review, andexanet alfa removed as a reversal option (US withdrawal December 2025, confirmed via FDA and AABB) and 4F-PCC given instead; ARDS key point reworded to ATS 2024 strengths (prone recommended; steroids for ARDS generally; higher PEEP for moderate to severe); nutrition guideline titles corrected; 2026 ACC DOAC statement added. Re-check the KDIGO draft label at each export."
   }
 }

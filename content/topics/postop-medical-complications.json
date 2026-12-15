@@ -29,7 +29,7 @@
     "Alcohol withdrawal can start 6 to 24 hours after the last drink, seizures are most likely at 12 to 48 hours, and delirium tremens usually appears 48 to 96 hours after."
   ],
   "presentation": [
-    "Atelectasis: low-grade fever, reduced breath sounds at the bases, mild hypoxemia",
+    "Atelectasis: reduced breath sounds at the bases and mild hypoxemia, often with no symptoms; it is not an established cause of fever, so look for another cause",
     "Pneumonia: fever, cough, purulent sputum, rising oxygen needs, new infiltrate",
     "Urinary retention: lower abdominal discomfort, inability to void or frequent small voids, a palpable bladder, restlessness in a confused patient",
     "Delirium: inattention, disorganized thinking, altered level of consciousness, often worse at night; may look quiet and withdrawn",
@@ -93,8 +93,9 @@
       "ESAIC guideline on postoperative delirium in adult patients, 2024 update",
       "2024 ACC/AHA guideline for perioperative cardiovascular management for noncardiac surgery",
       "IDSA/ATS hospital-acquired and ventilator-associated pneumonia guideline 2016",
-      "CDC/HICPAC guideline for prevention of catheter-associated urinary tract infections 2009"
+      "CDC/HICPAC guideline for prevention of catheter-associated urinary tract infections 2009",
+      "Mavros MN et al. Atelectasis as a cause of postoperative fever: where is the clinical evidence? (Chest 2011)"
     ],
-    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: confirm the alcohol withdrawal time windows, the catheter removal timing and the troponin surveillance wording."
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; reviewed by OpenEvidence 2026-12-15. Reviewer: confirm the alcohol withdrawal time windows, the catheter removal timing and the troponin surveillance wording. 2026-12-15: per OpenEvidence review, fever removed from the atelectasis presentation."
   }
 }

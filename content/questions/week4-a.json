@@ -1,0 +1,2751 @@
+[
+  {
+    "id": "w4-leak-001",
+    "stem": "A 64-year-old man is on postoperative day 4 after a low anterior resection with a primary colorectal anastomosis and no diverting stoma. He had been tolerating liquids but now has new lower abdominal pain. Temperature is 38.4°C (101.1°F), pulse 118/min and blood pressure 124/76 mm Hg. The abdomen is mildly tender below the umbilicus without guarding or rigidity. Leukocyte count is 16,800/mm³. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chest radiograph and incentive spirometry every hour"
+      },
+      {
+        "key": "B",
+        "text": "CT of the abdomen and pelvis with IV contrast and rectal water-soluble contrast"
+      },
+      {
+        "key": "C",
+        "text": "Colonoscopy to inspect the anastomosis"
+      },
+      {
+        "key": "D",
+        "text": "Advance to a regular diet and recheck the leukocyte count tomorrow"
+      },
+      {
+        "key": "E",
+        "text": "Immediate return to the OR for a diverting ileostomy"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Tachycardia, fever and new pain a few days after a colorectal anastomosis suggest an anastomotic leak. In a stable patient without peritonitis, CT of the abdomen and pelvis with IV contrast, with rectal water-soluble contrast for a low anastomosis, shows the leak and any collection and guides treatment.",
+    "distractorRationale": {
+      "A": "Atelectasis does not explain new abdominal pain, fever and tachycardia after a colorectal anastomosis; a leak has to be ruled out.",
+      "C": "Insufflating a fresh anastomosis that may be leaking can make the leak worse; CT is the test.",
+      "D": "Waiting delays the diagnosis of a leak in a patient who is getting worse.",
+      "E": "He is hemodynamically stable without peritonitis, so imaging comes first to define the problem."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "dx-studies",
+    "topicId": "leak-dehiscence-fistula",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "anastomotic leak",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "anastomotic leak after colorectal surgery",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-leak-002",
+    "stem": "A 59-year-old woman is on postoperative day 6 after a sigmoid colectomy with primary anastomosis. CT shows a 4-cm rim-enhancing pelvic collection beside the anastomosis with a small amount of extraluminal rectal contrast. Temperature is 38.2°C (100.8°F), pulse 102/min and blood pressure 130/78 mm Hg. The abdomen is soft with mild left lower quadrant tenderness and no peritonitis. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency laparotomy with resection and end colostomy"
+      },
+      {
+        "key": "B",
+        "text": "Oral antibiotics and discharge with clinic follow-up in 1 week"
+      },
+      {
+        "key": "C",
+        "text": "Repeat CT in 1 week without other treatment"
+      },
+      {
+        "key": "D",
+        "text": "Parenteral nutrition alone with bowel rest"
+      },
+      {
+        "key": "E",
+        "text": "IV antibiotics and CT-guided percutaneous drainage of the collection"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A small, contained anastomotic leak with a drainable abscess in a stable patient is treated with IV antibiotics and percutaneous drainage, with close watching. Peritonitis, sepsis or failure of drainage would mean a return to the OR.",
+    "distractorRationale": {
+      "A": "A stable patient with a small contained leak and a drainable collection can usually avoid an operation.",
+      "B": "An undrained collection in a febrile patient needs inpatient treatment and drainage.",
+      "C": "An infected collection needs antibiotics and drainage now.",
+      "D": "Nutrition support does not treat the infected collection."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "clin-int",
+    "topicId": "leak-dehiscence-fistula",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "anastomotic leak",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "anastomotic leak after colorectal surgery",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-leak-003",
+    "stem": "A 71-year-old man with COPD is on postoperative day 6 after an emergency midline laparotomy for a perforated ulcer. He has been coughing hard. The nurse reports a large amount of thin, pink, serosanguinous fluid soaking the dressing. The skin staples are intact and there is no redness around the wound. Temperature is 37.4°C (99.3°F). Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Superficial incisional surgical site infection"
+      },
+      {
+        "key": "B",
+        "text": "Wound hematoma"
+      },
+      {
+        "key": "C",
+        "text": "Fascial dehiscence"
+      },
+      {
+        "key": "D",
+        "text": "Enterocutaneous fistula"
+      },
+      {
+        "key": "E",
+        "text": "Seroma"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A sudden gush of salmon-colored serosanguinous fluid from an intact-looking wound around days 5 to 8 is the classic warning of fascial dehiscence. Coughing, COPD and emergency surgery all raise the risk. Probe the wound with a sterile gloved finger and plan a return to the OR.",
+    "distractorRationale": {
+      "A": "Infection would bring redness, warmth and purulent drainage, not a gush of thin pink fluid.",
+      "B": "A hematoma drains dark blood or clot early after surgery, not thin pink fluid on day 6.",
+      "D": "A fistula drains enteric contents such as bile or stool, not serosanguinous fluid.",
+      "E": "A seroma drains clear yellow fluid and does not carry the timing and risk factors of fascial failure."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "dx",
+    "topicId": "leak-dehiscence-fistula",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "dehiscence",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "wound dehiscence",
+      "guidelineRefs": [
+        "Updated guideline for closure of abdominal wall incisions from the European and American Hernia Societies (Br J Surg 2022)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-leak-004",
+    "stem": "A 68-year-old woman is on postoperative day 7 after a midline laparotomy for small bowel obstruction. After a bout of vomiting, she calls the nurse because loops of small bowel are visible through the separated wound. Pulse is 96/min and blood pressure 134/80 mm Hg. Which of the following is the most appropriate immediate step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Moist sterile saline dressings over the bowel and an urgent return to the OR"
+      },
+      {
+        "key": "B",
+        "text": "Push the bowel back into the abdomen and close the skin with staples at the bedside"
+      },
+      {
+        "key": "C",
+        "text": "Apply a dry gauze dressing and an abdominal binder and reassess in the morning"
+      },
+      {
+        "key": "D",
+        "text": "Obtain CT of the abdomen with contrast before calling the surgical team back"
+      },
+      {
+        "key": "E",
+        "text": "Pack the wound with povidone-iodine gauze and plan a delayed closure in 1 week"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Evisceration is a surgical emergency. Protect the bowel with sterile saline-moistened dressings, keep the patient lying flat and NPO, start IV fluids and take her back to the OR for fascial closure.",
+    "distractorRationale": {
+      "B": "Bedside reduction and skin closure risk injury and contamination and do not repair the fascia.",
+      "C": "Dry gauze sticks to and dries the bowel, and evisceration cannot wait until morning.",
+      "D": "Evisceration is a clinical diagnosis; imaging delays the operation.",
+      "E": "Exposed bowel needs moist protection and an urgent operation, not delayed closure."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "clin-int",
+    "topicId": "leak-dehiscence-fistula",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "evisceration",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "wound dehiscence",
+      "guidelineRefs": [
+        "Updated guideline for closure of abdominal wall incisions from the European and American Hernia Societies (Br J Surg 2022)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-leak-005",
+    "stem": "A 55-year-old man is 10 days out from a small bowel resection. Bilious fluid has drained from the lower end of his midline wound for 4 days, measuring 800 mL a day. A perianastomotic abscess was drained and he is now afebrile with normal vital signs. He has lost 6 kg since surgery and cannot meet his needs by mouth. Which of the following is the most appropriate nutrition plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A regular oral diet with no supplements or fluid replacement"
+      },
+      {
+        "key": "B",
+        "text": "IV 5% dextrose alone until the fistula closes"
+      },
+      {
+        "key": "C",
+        "text": "Immediate operative closure of the fistula this week"
+      },
+      {
+        "key": "D",
+        "text": "Parenteral nutrition with fluid and electrolyte replacement"
+      },
+      {
+        "key": "E",
+        "text": "Clear liquids only for 2 weeks, then reassess"
+      }
+    ],
+    "answer": "D",
+    "explanation": "At 800 mL a day this is a high-output fistula (above 500 mL). After sepsis control, the next priorities are fluid and electrolyte replacement and nutrition. Enteral feeding is used when the gut allows, but a high-output or proximal fistula in a patient who cannot meet needs by mouth usually needs parenteral nutrition.",
+    "distractorRationale": {
+      "A": "He cannot meet his needs by mouth, and a high-output proximal fistula worsens with unrestricted intake.",
+      "B": "Dextrose alone does not meet protein and calorie needs, and malnutrition slows fistula healing.",
+      "C": "Early operation in a hostile abdomen is dangerous; definitive repair waits months.",
+      "E": "This gives no meaningful nutrition to a patient who is already losing weight."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "clin-int",
+    "topicId": "leak-dehiscence-fistula",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "enterocutaneous fistula",
+      "nutrition"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "enterocutaneous fistula management",
+      "guidelineRefs": [
+        "ASPEN-FELANPE clinical guidelines: nutrition support of adult patients with enterocutaneous fistula (JPEN 2017)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-leak-006",
+    "stem": "A 47-year-old woman has an enterocutaneous fistula 3 weeks after an operation for adhesive small bowel obstruction. Sepsis is controlled, output has fallen to 150 mL a day on enteral feeds and her skin is protected with a pouch. She asks when the fistula will be repaired if it does not close on its own. Which of the following is the most appropriate answer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Within the next 48 hours, before adhesions form"
+      },
+      {
+        "key": "B",
+        "text": "After several months, once sepsis has cleared and nutrition is restored"
+      },
+      {
+        "key": "C",
+        "text": "At about 4 weeks, when the adhesions are at their softest"
+      },
+      {
+        "key": "D",
+        "text": "As soon as the daily fistula output rises above 500 mL"
+      },
+      {
+        "key": "E",
+        "text": "Repair is not done, because every fistula eventually closes"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Enterocutaneous fistula care follows SNAP: sepsis control, nutrition, defining the anatomy, then a planned procedure. Many low-output fistulas close with good care. Definitive repair of a persistent fistula is delayed for months, often 3 to 6 or more, until sepsis has cleared, nutrition is restored and the abdomen has softened.",
+    "distractorRationale": {
+      "A": "Adhesions are already dense at 3 weeks; operating now risks more bowel injury and new fistulas.",
+      "C": "The period from about 2 weeks to 3 months after surgery is when adhesions are most dense and vascular.",
+      "D": "Rising output changes fluid and nutrition management, not the timing of definitive repair.",
+      "E": "Many fistulas close without surgery, but those that persist need planned repair."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-abscess-fistula",
+    "taskCategoryId": "health-maint",
+    "topicId": "leak-dehiscence-fistula",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "enterocutaneous fistula",
+      "timing of repair"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "enterocutaneous fistula management",
+      "guidelineRefs": [
+        "ASPEN-FELANPE clinical guidelines: nutrition support of adult patients with enterocutaneous fistula (JPEN 2017)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-postop-001",
+    "stem": "A 74-year-old man with benign prostatic hyperplasia had an open right inguinal hernia repair under spinal anesthesia this morning. Six hours later he has not voided and reports lower abdominal discomfort. He received 2.5 L of IV fluid and oral oxycodone. Vital signs are normal and the suprapubic area is dull and tender. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV furosemide to increase urine output"
+      },
+      {
+        "key": "B",
+        "text": "Oral oxybutynin to relax the bladder"
+      },
+      {
+        "key": "C",
+        "text": "Renal ultrasound with Doppler of both kidneys"
+      },
+      {
+        "key": "D",
+        "text": "Wait another 12 hours for spontaneous voiding"
+      },
+      {
+        "key": "E",
+        "text": "Bladder scan, then catheterize for a large volume"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Older age, prostate enlargement, spinal anesthesia, opioids, generous IV fluids and groin surgery all raise the risk of postoperative urinary retention. Confirm it with a bladder scan and drain the bladder with a catheter when the volume passes the local threshold or the patient is uncomfortable.",
+    "distractorRationale": {
+      "A": "The problem is emptying the bladder, not producing urine; a diuretic adds volume to a bladder that cannot empty.",
+      "B": "An anticholinergic relaxes the bladder and makes retention worse.",
+      "C": "The kidneys are not the issue; a bedside bladder scan answers the question.",
+      "D": "An overdistended bladder can be injured, and he is already uncomfortable."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-benign-prostatic-hyperplasia",
+    "taskCategoryId": "clin-int",
+    "topicId": "postop-medical-complications",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "urinary retention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "postoperative urinary retention",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-postop-002",
+    "stem": "An 82-year-old woman is on postoperative day 2 after a right hemicolectomy. Her daughter says she is 'not herself': she sleeps most of the day, answers slowly, cannot count backward from 20 and loses track of the conversation. In the afternoon she seems clearer. She had no memory problems before surgery. She has no focal neurologic deficit. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Major depressive disorder"
+      },
+      {
+        "key": "B",
+        "text": "Progression of an underlying dementia"
+      },
+      {
+        "key": "C",
+        "text": "Hypoactive delirium"
+      },
+      {
+        "key": "D",
+        "text": "Expected postoperative fatigue"
+      },
+      {
+        "key": "E",
+        "text": "Acute ischemic stroke"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Delirium is an acute, fluctuating disturbance of attention and awareness. The hypoactive form, with drowsiness and slowness, is the most common and the most often missed. Screen with a tool such as the CAM or 4AT and look for a cause.",
+    "distractorRationale": {
+      "A": "Depression does not cause an acute, fluctuating loss of attention over a day.",
+      "B": "She had no memory problems before surgery, and dementia does not fluctuate over hours.",
+      "D": "Fatigue does not cause inattention and disorganized thinking; calling it fatigue is how hypoactive delirium is missed.",
+      "E": "She has no focal deficit, and stroke does not wax and wane through the day."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-delirium",
+    "taskCategoryId": "dx",
+    "topicId": "postop-medical-complications",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "delirium",
+      "diagnosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "postoperative delirium in older adults",
+      "guidelineRefs": [
+        "American Geriatrics Society clinical practice guideline for postoperative delirium in older adults 2015",
+        "ESAIC guideline on postoperative delirium in adult patients, 2024 update"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-postop-003",
+    "stem": "A 79-year-old man is on postoperative day 3 after an open repair of an incarcerated ventral hernia. Overnight he became confused and tried to pull out his IV line, but he settles when his wife talks to him. He drinks one glass of wine a week. Workup finds no infection, hypoxia or electrolyte problem; a bladder scan shows 120 mL. His glasses and hearing aids are in a bag in the closet. Which of the following is the most appropriate initial management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reorientation, glasses and hearing aids, sleep and pain care"
+      },
+      {
+        "key": "B",
+        "text": "IV lorazepam at bedtime to help him settle"
+      },
+      {
+        "key": "C",
+        "text": "Soft wrist restraints overnight to protect the IV line"
+      },
+      {
+        "key": "D",
+        "text": "Scheduled IV haloperidol every 6 hours for 3 days"
+      },
+      {
+        "key": "E",
+        "text": "Diphenhydramine at night to help him sleep"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Non-drug measures are first-line for postoperative delirium: reorientation, sensory aids, a normal sleep-wake cycle, mobilization, family presence and treating pain, while stopping deliriogenic drugs. Avoid benzodiazepines except for withdrawal, and keep antipsychotics for dangerous agitation.",
+    "distractorRationale": {
+      "B": "Benzodiazepines worsen delirium and are kept for alcohol or benzodiazepine withdrawal.",
+      "C": "Restraints increase agitation and injury and are a last resort.",
+      "D": "Antipsychotics are kept for severe agitation that endangers the patient or staff, and scheduled use is not first-line.",
+      "E": "Anticholinergic drugs are a common cause of delirium in older adults."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-delirium",
+    "taskCategoryId": "clin-int",
+    "topicId": "postop-medical-complications",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "delirium",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "postoperative delirium in older adults",
+      "guidelineRefs": [
+        "American Geriatrics Society clinical practice guideline for postoperative delirium in older adults 2015",
+        "ESAIC guideline on postoperative delirium in adult patients, 2024 update"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-postop-004",
+    "stem": "A 52-year-old man is on postoperative day 3 after an open cholecystectomy. His wife says he drinks about a fifth of vodka a day. He is now agitated, tremulous, sweating and seeing insects on the wall. Temperature is 38.3°C (100.9°F), pulse 132/min and blood pressure 168/98 mm Hg. Glucose is 112 mg/dL. Which of the following is the most appropriate treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV haloperidol alone for the hallucinations"
+      },
+      {
+        "key": "B",
+        "text": "IV naloxone followed by an infusion"
+      },
+      {
+        "key": "C",
+        "text": "Oral clonidine alone for the autonomic signs"
+      },
+      {
+        "key": "D",
+        "text": "IV benzodiazepine by a withdrawal scale, plus IV thiamine"
+      },
+      {
+        "key": "E",
+        "text": "IV dextrose now, with thiamine the next morning"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Agitation, tremor, hallucinations, fever and autonomic overactivity about 2 to 4 days after the last drink fit delirium tremens. Treat with benzodiazepines guided by a withdrawal scale, give thiamine before glucose, and replace electrolytes.",
+    "distractorRationale": {
+      "A": "An antipsychotic alone does not treat withdrawal and can lower the seizure threshold.",
+      "B": "Naloxone reverses opioids and does not treat alcohol withdrawal.",
+      "C": "Clonidine can blunt the adrenergic signs but does not prevent seizures or delirium tremens.",
+      "E": "Thiamine should come before or with glucose to avoid precipitating Wernicke encephalopathy."
+    },
+    "contentCategoryId": "neuro",
+    "blueprintTopicId": "neuro-delirium",
+    "taskCategoryId": "pharm",
+    "topicId": "postop-medical-complications",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "alcohol withdrawal",
+      "delirium tremens"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of moderate and severe alcohol withdrawal syndromes",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-postop-005",
+    "stem": "A 73-year-old man with diabetes and peripheral artery disease is on postoperative day 2 after an open colectomy. Troponin surveillance shows a rise from a normal preoperative value to above the 99th percentile. He has no chest pain. ECG shows sinus tachycardia at 112/min without ST elevation. Hemoglobin is 7.4 g/dL, down from 10.2 g/dL yesterday. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "No action, because he has no chest pain"
+      },
+      {
+        "key": "B",
+        "text": "Involve cardiology and treat the anemia and tachycardia"
+      },
+      {
+        "key": "C",
+        "text": "IV thrombolytic therapy with alteplase now"
+      },
+      {
+        "key": "D",
+        "text": "Full-dose IV heparin and urgent coronary angiography"
+      },
+      {
+        "key": "E",
+        "text": "Stop all monitoring and discharge when eating"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Myocardial injury after noncardiac surgery is usually silent and is found by troponin surveillance in high-risk patients. Treat the triggers that strain the heart, such as anemia, hypotension, tachycardia and hypoxia, involve cardiology, and start aspirin and a statin when appropriate and the bleeding risk allows.",
+    "distractorRationale": {
+      "A": "Most myocardial injury after noncardiac surgery is painless and still carries a higher risk of death.",
+      "C": "He has no ST elevation and has just had major surgery; thrombolysis would risk major bleeding.",
+      "D": "Without ST elevation or instability, the first step is to correct the supply-demand mismatch; full anticoagulation is risky after surgery with a falling hemoglobin.",
+      "E": "A troponin rise in a high-risk patient needs workup and follow-up, not discharge."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-acute-coronary-syndrome",
+    "taskCategoryId": "clin-int",
+    "topicId": "postop-medical-complications",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "myocardial injury after noncardiac surgery"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "perioperative myocardial infarction or injury after noncardiac surgery",
+      "guidelineRefs": [
+        "2024 ACC/AHA guideline for perioperative cardiovascular management for noncardiac surgery"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-postop-006",
+    "stem": "A 66-year-old woman who smokes is scheduled for an open upper abdominal operation. The team discusses how to lower her risk of postoperative pneumonia and atelectasis. Which of the following measures is most likely to help?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Routine prophylactic antibiotics for 5 days after surgery"
+      },
+      {
+        "key": "B",
+        "text": "Bed rest until bowel function returns"
+      },
+      {
+        "key": "C",
+        "text": "A daily chest radiograph for the first 3 days"
+      },
+      {
+        "key": "D",
+        "text": "High-dose opioids so she stays sedated and comfortable"
+      },
+      {
+        "key": "E",
+        "text": "Multimodal pain control with early walking and deep breathing exercises"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Good pain control that lets the patient breathe deeply and cough, early mobilization and lung expansion exercises are the core of preventing postoperative pulmonary complications. Incentive spirometry is an adjunct. Stopping smoking before surgery also helps.",
+    "distractorRationale": {
+      "A": "Prolonged prophylactic antibiotics do not prevent pneumonia and promote resistance.",
+      "B": "Immobility increases atelectasis, pneumonia and clots.",
+      "C": "Routine films do not prevent complications.",
+      "D": "Oversedation reduces deep breathing and coughing and raises aspiration risk."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-pneumonias",
+    "taskCategoryId": "health-maint",
+    "topicId": "postop-medical-complications",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "pulmonary complications",
+      "prevention"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "strategies to reduce postoperative pulmonary complications in adults",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-sepsis-001",
+    "stem": "A 67-year-old man is on postoperative day 5 after a Whipple procedure. He has a fever of 38.9°C (102.0°F), pulse 124/min and new confusion. After 30 mL/kg of IV crystalloid, blood pressure is 82/48 mm Hg, and norepinephrine is needed to keep the mean arterial pressure at 65 mm Hg. Lactate is 3.4 mmol/L. Which of the following best describes his condition?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sepsis without shock"
+      },
+      {
+        "key": "B",
+        "text": "Systemic inflammatory response syndrome without infection"
+      },
+      {
+        "key": "C",
+        "text": "Septic shock"
+      },
+      {
+        "key": "D",
+        "text": "Hypovolemic shock"
+      },
+      {
+        "key": "E",
+        "text": "Cardiogenic shock"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Under Sepsis-3, sepsis is infection with organ dysfunction. Septic shock adds a vasopressor requirement to hold a MAP of 65 mm Hg and a lactate above 2 mmol/L despite adequate fluid. Septic shock carries a much higher mortality.",
+    "distractorRationale": {
+      "A": "He needs a vasopressor to hold the MAP at 65 mm Hg and has a lactate above 2 mmol/L despite fluids, which defines shock.",
+      "B": "A febrile postoperative patient with organ dysfunction is treated as infected, and SIRS is no longer used to define sepsis.",
+      "D": "He stayed hypotensive after an adequate fluid challenge, which points away from simple volume loss.",
+      "E": "Fever after a major abdominal operation points to infection, not primary pump failure."
+    },
+    "contentCategoryId": "id",
+    "blueprintTopicId": "id-sepsis-systemic-inflammatory-response-syndrome",
+    "taskCategoryId": "dx",
+    "topicId": "sepsis-shock",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sepsis",
+      "definitions"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "sepsis syndromes in adults",
+      "guidelineRefs": [
+        "Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA 2016"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-sepsis-002",
+    "stem": "A 58-year-old woman weighing 70 kg comes to the emergency department 9 days after a laparoscopic sigmoid colectomy with fever, abdominal pain and lightheadedness. Temperature is 39.1°C (102.4°F), pulse 126/min and blood pressure 84/50 mm Hg. Lactate is 4.6 mmol/L. Blood cultures are drawn and broad-spectrum antibiotics are started. Which of the following is the most appropriate initial fluid plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "About 2.1 L of balanced crystalloid within 3 hours"
+      },
+      {
+        "key": "B",
+        "text": "500 mL of normal saline, then wait for the CT result"
+      },
+      {
+        "key": "C",
+        "text": "25 g of 5% albumin as the only first fluid"
+      },
+      {
+        "key": "D",
+        "text": "Vasopressin infusion before any fluid"
+      },
+      {
+        "key": "E",
+        "text": "1 L of 5% dextrose in water over 2 hours"
+      }
+    ],
+    "answer": "A",
+    "explanation": "For sepsis with hypoperfusion or shock, give at least 30 mL/kg of IV crystalloid in the first 3 hours (about 2.1 L for 70 kg), preferring a balanced crystalloid such as lactated Ringer solution. Reassess often, using dynamic measures where possible, and look for the source.",
+    "distractorRationale": {
+      "B": "This falls well short of the volume recommended for hypoperfusion and delays resuscitation.",
+      "C": "Crystalloid is the first-line fluid; albumin is not routinely added.",
+      "D": "Fluid comes first in hypoperfusion; norepinephrine, not vasopressin, is the first vasopressor.",
+      "E": "Dextrose in water leaves the vessels quickly and does not resuscitate."
+    },
+    "contentCategoryId": "id",
+    "blueprintTopicId": "id-sepsis-systemic-inflammatory-response-syndrome",
+    "taskCategoryId": "clin-int",
+    "topicId": "sepsis-shock",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "sepsis",
+      "fluid resuscitation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
+      "guidelineRefs": [
+        "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-sepsis-003",
+    "stem": "A 61-year-old man with septic shock from cholangitis has received 30 mL/kg of lactated Ringer solution and IV antibiotics. His mean arterial pressure remains 56 mm Hg and lactate is 3.8 mmol/L. Bedside ultrasound shows normal heart function. Which of the following is the most appropriate vasopressor to start?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dopamine"
+      },
+      {
+        "key": "B",
+        "text": "Phenylephrine"
+      },
+      {
+        "key": "C",
+        "text": "Dobutamine"
+      },
+      {
+        "key": "D",
+        "text": "Norepinephrine"
+      },
+      {
+        "key": "E",
+        "text": "Vasopressin as the only agent"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Norepinephrine is the first-line vasopressor for septic shock. Vasopressin is the usual second agent, epinephrine can be added, and dobutamine is for cardiac dysfunction with poor perfusion. Norepinephrine can be started through a good peripheral line.",
+    "distractorRationale": {
+      "A": "Dopamine causes more arrhythmias than norepinephrine and is not first-line.",
+      "B": "Phenylephrine is not recommended as first-line in septic shock.",
+      "C": "Dobutamine is an inotrope that can lower blood pressure; it is added for cardiac dysfunction, which he does not have.",
+      "E": "Vasopressin is usually added as the second agent, not started alone."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-distributive",
+    "taskCategoryId": "pharm",
+    "topicId": "sepsis-shock",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "septic shock",
+      "vasopressors"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
+      "guidelineRefs": [
+        "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-sepsis-004",
+    "stem": "A 70-year-old woman is on postoperative day 3 after an open colectomy. She suddenly becomes short of breath and lightheaded. Pulse is 128/min, blood pressure 78/50 mm Hg and oxygen saturation 86% on room air. The neck veins are distended and the lungs are clear. A bedside echocardiogram shows a dilated right ventricle with a small, underfilled left ventricle. Which type of shock is most likely?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hypovolemic shock"
+      },
+      {
+        "key": "B",
+        "text": "Obstructive shock"
+      },
+      {
+        "key": "C",
+        "text": "Distributive shock"
+      },
+      {
+        "key": "D",
+        "text": "Cardiogenic shock from left ventricular failure"
+      },
+      {
+        "key": "E",
+        "text": "Neurogenic shock"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Distended neck veins with clear lungs point to obstructive shock: massive pulmonary embolism, tension pneumothorax or cardiac tamponade. A dilated right ventricle and an underfilled left ventricle after surgery suggest a massive pulmonary embolism.",
+    "distractorRationale": {
+      "A": "Hypovolemia gives flat neck veins and an underfilled right heart, not a dilated right ventricle.",
+      "C": "Distributive shock comes with warm extremities and no right heart strain.",
+      "D": "Left heart failure brings crackles and a large, poorly contracting left ventricle, not clear lungs and a small one.",
+      "E": "Neurogenic shock follows spinal cord injury and comes with bradycardia and warm skin."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-obstructive",
+    "taskCategoryId": "dx",
+    "topicId": "sepsis-shock",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "shock",
+      "classification"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "definition, classification, etiology, and pathophysiology of shock in adults",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-sepsis-005",
+    "stem": "A 63-year-old man is on postoperative day 5 after a right hemicolectomy. He has septic shock on norepinephrine after fluid resuscitation and broad-spectrum antibiotics. He has diffuse abdominal tenderness with guarding. CT shows free fluid and extraluminal gas around the anastomosis. Which of the following is the most important next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Add an empiric antifungal agent"
+      },
+      {
+        "key": "B",
+        "text": "Switch to oral antibiotics"
+      },
+      {
+        "key": "C",
+        "text": "Repeat CT in 48 hours"
+      },
+      {
+        "key": "D",
+        "text": "IV hydrocortisone as the main treatment"
+      },
+      {
+        "key": "E",
+        "text": "Urgent return to the OR for source control"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Generalized peritonitis from an anastomotic leak in a patient in septic shock needs an operation for source control as soon as it is practical, alongside antibiotics and resuscitation. Antibiotics alone cannot clear an ongoing leak.",
+    "distractorRationale": {
+      "A": "Empiric antifungal therapy is not routine and does not control a leaking anastomosis.",
+      "B": "Oral antibiotics are not appropriate in septic shock with peritonitis.",
+      "C": "Waiting allows ongoing contamination; source control is needed as soon as practical.",
+      "D": "Steroids may be added for ongoing vasopressor needs, but they do not replace source control."
+    },
+    "contentCategoryId": "id",
+    "blueprintTopicId": "id-sepsis-systemic-inflammatory-response-syndrome",
+    "taskCategoryId": "clin-int",
+    "topicId": "sepsis-shock",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "septic shock",
+      "source control"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
+      "guidelineRefs": [
+        "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-sepsis-006",
+    "stem": "A 78-year-old woman with septic shock from a perforated diverticulitis has had source control in the OR. She is on norepinephrine in the ICU. The team discusses the initial blood pressure target. Which of the following is the most appropriate initial mean arterial pressure target?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Above 85 mm Hg"
+      },
+      {
+        "key": "B",
+        "text": "75 to 80 mm Hg"
+      },
+      {
+        "key": "C",
+        "text": "60 to 65 mm Hg"
+      },
+      {
+        "key": "D",
+        "text": "50 to 55 mm Hg"
+      },
+      {
+        "key": "E",
+        "text": "A systolic pressure of 140 mm Hg"
+      }
+    ],
+    "answer": "C",
+    "explanation": "The Surviving Sepsis Campaign 2026 guideline advises an initial MAP of 65 mm Hg rather than higher targets, and suggests an initial range of 60 to 65 mm Hg for patients aged 65 and older. Perfusion markers such as lactate, capillary refill and urine output guide further changes.",
+    "distractorRationale": {
+      "A": "Higher targets need more vasopressor without better survival and raise the risk of arrhythmia.",
+      "B": "A target above 65 mm Hg has not been shown to help and adds vasopressor exposure.",
+      "D": "This is below the recommended range and risks organ hypoperfusion.",
+      "E": "Septic shock is managed by mean arterial pressure, and this target is far too high."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-shock-distributive",
+    "taskCategoryId": "clin-int",
+    "topicId": "sepsis-shock",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "septic shock",
+      "MAP target"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
+      "guidelineRefs": [
+        "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-icu-001",
+    "stem": "A 56-year-old man with severe gallstone pancreatitis develops worsening hypoxemia on day 3. He is intubated. On PEEP of 8 cm H2O and FiO2 0.6, PaO2 is 90 mm Hg. Chest radiograph shows bilateral opacities. Echocardiogram shows normal heart function. Which of the following best describes his condition?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Moderate ARDS"
+      },
+      {
+        "key": "B",
+        "text": "Mild ARDS"
+      },
+      {
+        "key": "C",
+        "text": "Severe ARDS"
+      },
+      {
+        "key": "D",
+        "text": "Cardiogenic pulmonary edema"
+      },
+      {
+        "key": "E",
+        "text": "Bilateral lobar pneumonia without ARDS"
+      }
+    ],
+    "answer": "A",
+    "explanation": "His PaO2/FiO2 ratio is 90 divided by 0.6, or 150, on PEEP of at least 5 cm H2O. By the Berlin definition, a ratio of 101 to 200 is moderate ARDS. Pancreatitis is a common trigger.",
+    "distractorRationale": {
+      "B": "Mild ARDS has a PaO2/FiO2 ratio of 201 to 300; his ratio is 150.",
+      "C": "Severe ARDS has a PaO2/FiO2 ratio of 100 or less.",
+      "D": "His heart function is normal, so the edema is not explained by heart failure.",
+      "E": "Bilateral opacities with severe hypoxemia within a week of pancreatitis and a normal heart meet the ARDS definition."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-acute-respiratory-distress-syndrome",
+    "taskCategoryId": "dx",
+    "topicId": "surgical-critical-care",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ARDS",
+      "severity"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute respiratory distress syndrome: clinical features, diagnosis, and complications in adults",
+      "guidelineRefs": [
+        "ARDS Definition Task Force, Berlin definition (JAMA 2012)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-icu-002",
+    "stem": "A 49-year-old man is intubated for ARDS after an operation for perforated diverticulitis. He is 178 cm (5 ft 10 in) tall and weighs 120 kg (265 lb); his predicted body weight is about 73 kg. Which of the following is the most appropriate initial tidal volume?",
+    "options": [
+      {
+        "key": "A",
+        "text": "About 960 mL"
+      },
+      {
+        "key": "B",
+        "text": "About 730 mL"
+      },
+      {
+        "key": "C",
+        "text": "About 880 mL"
+      },
+      {
+        "key": "D",
+        "text": "About 440 mL"
+      },
+      {
+        "key": "E",
+        "text": "About 1200 mL"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Lung-protective ventilation uses about 6 mL/kg of predicted body weight (here 73 kg x 6 = about 440 mL), within a range of 4 to 8 mL/kg, with a plateau pressure below 30 cm H2O. Predicted body weight comes from height and sex, not actual weight.",
+    "distractorRationale": {
+      "A": "This is 8 mL/kg of actual body weight; tidal volume is set from predicted body weight.",
+      "B": "This is 10 mL/kg of predicted body weight, which is too large for ARDS.",
+      "C": "This is 12 mL/kg of predicted body weight, the high tidal volume that raised mortality in trials.",
+      "E": "This is 10 mL/kg of actual body weight and would injure the lungs."
+    },
+    "contentCategoryId": "pulm",
+    "blueprintTopicId": "pulm-acute-respiratory-distress-syndrome",
+    "taskCategoryId": "clin-int",
+    "topicId": "surgical-critical-care",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ARDS",
+      "ventilation"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute respiratory distress syndrome: ventilatory management strategies for adults",
+      "guidelineRefs": [
+        "ATS clinical practice guideline update on management of ARDS 2024"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-icu-003",
+    "stem": "A 69-year-old man is on postoperative day 1 after an open abdominal aortic aneurysm repair. His urine output through an indwelling urinary catheter has been 5 mL/h for the last 3 hours, after 60 mL/h earlier in the day. Pulse is 88/min and blood pressure 132/76 mm Hg. He reports lower abdominal discomfort. Which of the following is the most appropriate first step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV furosemide 40 mg to restart urine flow"
+      },
+      {
+        "key": "B",
+        "text": "Flush or replace the urinary catheter"
+      },
+      {
+        "key": "C",
+        "text": "Urgent hemodialysis through a new line"
+      },
+      {
+        "key": "D",
+        "text": "CT of the abdomen with IV contrast"
+      },
+      {
+        "key": "E",
+        "text": "A 2-L lactated Ringer fluid bolus"
+      }
+    ],
+    "answer": "B",
+    "explanation": "A sudden drop in urine output in a catheterized patient, especially with lower abdominal discomfort, is a blocked catheter until proven otherwise. Flush or replace the catheter, or do a bladder scan, before calling the oliguria renal.",
+    "distractorRationale": {
+      "A": "A diuretic will not help if the catheter is blocked, and it can deplete volume.",
+      "C": "There is no dialysis indication, and the cause has not been looked for.",
+      "D": "Contrast adds kidney risk, and the simplest cause has not been ruled out.",
+      "E": "He is hemodynamically stable; a sudden fall in output with discomfort suggests an outflow problem first."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-acute-kidney-postrenal",
+    "taskCategoryId": "clin-int",
+    "topicId": "surgical-critical-care",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "oliguria",
+      "AKI"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation of acute kidney injury among hospitalized adult patients",
+      "guidelineRefs": [
+        "KDIGO clinical practice guideline for acute kidney injury 2012"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-icu-004",
+    "stem": "A 61-year-old woman with a small bowel obstruction has had 3 L of nasogastric output over 2 days. Her creatinine has risen from 0.9 to 1.5 mg/dL in 36 hours. Pulse is 110/min and blood pressure 98/62 mm Hg. The BUN:creatinine ratio is 28 and the fractional excretion of sodium is 0.4%. She has had no contrast and no diuretics. Which of the following is the most likely cause of her acute kidney injury?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acute tubular necrosis"
+      },
+      {
+        "key": "B",
+        "text": "Postrenal obstruction"
+      },
+      {
+        "key": "C",
+        "text": "Contrast-associated nephropathy"
+      },
+      {
+        "key": "D",
+        "text": "Acute glomerulonephritis"
+      },
+      {
+        "key": "E",
+        "text": "Prerenal injury from volume depletion"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A creatinine rise of 0.3 mg/dL or more within 48 hours meets the KDIGO definition of AKI. Heavy NG losses, tachycardia and low blood pressure with a fractional excretion of sodium below 1% and a high BUN:creatinine ratio point to prerenal injury. Restore volume and recheck.",
+    "distractorRationale": {
+      "A": "ATN usually gives a fractional excretion of sodium above 2% and a lower BUN:creatinine ratio.",
+      "B": "Nothing suggests urinary obstruction, and the urine indices point to a prerenal cause.",
+      "C": "She has had no contrast.",
+      "D": "There is no hematuria, proteinuria or hypertension to suggest a glomerular process."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-acute-kidney-prerenal",
+    "taskCategoryId": "dx",
+    "topicId": "surgical-critical-care",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "AKI",
+      "prerenal"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation of acute kidney injury among hospitalized adult patients",
+      "guidelineRefs": [
+        "KDIGO clinical practice guideline for acute kidney injury 2012"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-icu-005",
+    "stem": "A 34-year-old man received 9 L of 0.9% sodium chloride during resuscitation after a motor vehicle crash and splenectomy. The next morning he is warm and well perfused, with a pulse of 84/min. Sodium is 141 mEq/L, chloride 117 mEq/L, bicarbonate 16 mEq/L and lactate 1.1 mmol/L. Which of the following is the most likely cause of his acidosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lactic acidosis from ongoing hypoperfusion"
+      },
+      {
+        "key": "B",
+        "text": "Diabetic ketoacidosis"
+      },
+      {
+        "key": "C",
+        "text": "Hyperchloremic acidosis from large-volume saline"
+      },
+      {
+        "key": "D",
+        "text": "Acute kidney injury with uremic acidosis"
+      },
+      {
+        "key": "E",
+        "text": "Contraction alkalosis"
+      }
+    ],
+    "answer": "C",
+    "explanation": "The anion gap is 141 minus (117 + 16), or 8, which is normal. A normal anion gap acidosis after large-volume saline is hyperchloremic and is not a sign of ongoing hypoperfusion. Switch to a balanced fluid.",
+    "distractorRationale": {
+      "A": "His lactate is normal and he is well perfused; the anion gap is normal.",
+      "B": "Ketoacidosis gives a high anion gap; his gap is 8.",
+      "D": "Uremia gives a high anion gap, and nothing here suggests renal failure.",
+      "E": "His bicarbonate is low, so this is an acidosis."
+    },
+    "contentCategoryId": "renal",
+    "blueprintTopicId": "renal-acid-base",
+    "taskCategoryId": "dx-studies",
+    "topicId": "surgical-critical-care",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "acid-base",
+      "anion gap"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "approach to the adult with metabolic acidosis",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-icu-006",
+    "stem": "An 83-year-old woman with heart failure is receiving her second unit of red cells on postoperative day 2 after a hip fracture repair. One hour into the transfusion she becomes short of breath. Blood pressure has risen from 132/70 to 178/94 mm Hg, pulse is 104/min and oxygen saturation 87%. She has distended neck veins, bilateral crackles and leg edema. She is afebrile. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Transfusion-associated circulatory overload"
+      },
+      {
+        "key": "B",
+        "text": "Transfusion-related acute lung injury"
+      },
+      {
+        "key": "C",
+        "text": "Acute hemolytic transfusion reaction"
+      },
+      {
+        "key": "D",
+        "text": "Anaphylaxis"
+      },
+      {
+        "key": "E",
+        "text": "Febrile nonhemolytic transfusion reaction"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Hypoxemia with hypertension, distended neck veins and edema during a transfusion in an older patient with heart failure fits transfusion-associated circulatory overload. Stop the transfusion, sit her up, give oxygen and a diuretic, and transfuse more slowly in future.",
+    "distractorRationale": {
+      "B": "TRALI often comes with fever and low or normal blood pressure, without signs of volume overload.",
+      "C": "Hemolysis brings fever, flank pain, hypotension and dark urine.",
+      "D": "Anaphylaxis causes hypotension, wheeze and urticaria, not hypertension and edema.",
+      "E": "She is afebrile, and that reaction does not cause respiratory failure."
+    },
+    "contentCategoryId": "heme",
+    "blueprintTopicId": "heme-transfusion-reaction",
+    "taskCategoryId": "dx",
+    "topicId": "surgical-critical-care",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "transfusion reaction",
+      "TACO"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "transfusion-associated circulatory overload",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-icu-007",
+    "stem": "A 63-year-old man weighing 47 kg has eaten little for 3 weeks because of a gastric outlet obstruction. Parenteral nutrition is started at his full calculated needs. On day 2 he is weak and short of breath, and telemetry shows frequent ventricular ectopic beats. Which of the following laboratory findings is most likely?",
+    "options": [
+      {
+        "key": "A",
+        "text": "High serum potassium"
+      },
+      {
+        "key": "B",
+        "text": "High serum phosphate"
+      },
+      {
+        "key": "C",
+        "text": "High serum magnesium"
+      },
+      {
+        "key": "D",
+        "text": "Low serum phosphate"
+      },
+      {
+        "key": "E",
+        "text": "High serum sodium"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Refeeding syndrome follows feeding after starvation. Insulin drives phosphate, potassium and magnesium into cells; low phosphate is the hallmark and can cause weakness, respiratory failure and arrhythmia. Start at about 10 to 20 kcal/kg in at-risk patients, give thiamine first and check electrolytes closely.",
+    "distractorRationale": {
+      "A": "Insulin released with feeding drives potassium into cells, so it falls.",
+      "B": "Phosphate shifts into cells and is used up, so it falls.",
+      "C": "Magnesium falls in refeeding syndrome.",
+      "E": "Refeeding causes sodium and fluid retention with edema, not a high sodium."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-refeeding-syndrome",
+    "taskCategoryId": "dx-studies",
+    "topicId": "surgical-critical-care",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "refeeding syndrome"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "refeeding syndrome",
+      "guidelineRefs": [
+        "ASPEN consensus recommendations for refeeding syndrome 2020"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-icu-008",
+    "stem": "A 76-year-old woman taking apixaban for a deep venous thrombosis comes to the emergency department with hematemesis. Her last dose was 4 hours ago. Pulse is 118/min and blood pressure 86/54 mm Hg despite 2 units of red cells. Endoscopy is being arranged. Which of the following is the most appropriate agent to reverse her anticoagulant?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Andexanet alfa"
+      },
+      {
+        "key": "B",
+        "text": "4-factor prothrombin complex"
+      },
+      {
+        "key": "C",
+        "text": "IV vitamin K (phytonadione)"
+      },
+      {
+        "key": "D",
+        "text": "IV idarucizumab"
+      },
+      {
+        "key": "E",
+        "text": "IV protamine sulfate"
+      }
+    ],
+    "answer": "B",
+    "explanation": "For life-threatening bleeding on apixaban or rivaroxaban, hold the drug, give supportive care and resuscitation, and use 4-factor prothrombin complex concentrate, which is off-label in the United States. Andexanet alfa was withdrawn from the US market in December 2025.",
+    "distractorRationale": {
+      "A": "Andexanet alfa was withdrawn from the US market in December 2025.",
+      "C": "Vitamin K reverses warfarin and has no effect on apixaban.",
+      "D": "Idarucizumab reverses dabigatran, a direct thrombin inhibitor, not apixaban.",
+      "E": "Protamine reverses heparin, not factor Xa inhibitors."
+    },
+    "contentCategoryId": "cv",
+    "blueprintTopicId": "cv-deep-venous-thrombosis",
+    "taskCategoryId": "pharm",
+    "topicId": "surgical-critical-care",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "anticoagulant reversal",
+      "DOAC"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of bleeding in patients receiving direct oral anticoagulants",
+      "guidelineRefs": [
+        "Direct oral anticoagulants in primary and secondary prevention of thrombotic events: 2026 ACC scientific statement (JACC 2026)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-peds-001",
+    "stem": "A 4-week-old boy, the family's first child, has vomited forcefully after every feed for 4 days. The vomit is milky and never green. He seems hungry right after vomiting. He has had fewer wet diapers. Which of the following sets of laboratory findings is most likely?",
+    "options": [
+      {
+        "key": "A",
+        "text": "High chloride, low potassium and low bicarbonate"
+      },
+      {
+        "key": "B",
+        "text": "Low sodium, high potassium and low bicarbonate"
+      },
+      {
+        "key": "C",
+        "text": "Normal chloride, high potassium and high bicarbonate"
+      },
+      {
+        "key": "D",
+        "text": "Low glucose, high ammonia and low bicarbonate"
+      },
+      {
+        "key": "E",
+        "text": "Low chloride, low potassium and high bicarbonate"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Projectile nonbilious vomiting in a hungry infant of 2 to 8 weeks suggests pyloric stenosis. Loss of gastric hydrochloric acid causes hypochloremic, hypokalemic metabolic alkalosis. Ultrasound confirms the diagnosis.",
+    "distractorRationale": {
+      "A": "This is a normal anion gap acidosis, as with diarrhea, not the loss of gastric acid.",
+      "B": "This pattern suggests adrenal insufficiency, such as congenital adrenal hyperplasia.",
+      "C": "Vomiting gastric contents lowers both chloride and potassium.",
+      "D": "This suggests an inborn error of metabolism, not pyloric stenosis."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-pyloric-stenosis",
+    "taskCategoryId": "dx-studies",
+    "topicId": "pediatric-surgical-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "pyloric stenosis",
+      "electrolytes"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "infantile hypertrophic pyloric stenosis",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-peds-002",
+    "stem": "A 5-week-old girl has ultrasound-confirmed pyloric stenosis. She is lethargic with a sunken fontanelle. Chloride is 86 mEq/L, potassium 3.0 mEq/L and bicarbonate 35 mEq/L. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency pyloromyotomy tonight before the electrolytes are corrected"
+      },
+      {
+        "key": "B",
+        "text": "Endoscopic balloon dilation of the pylorus"
+      },
+      {
+        "key": "C",
+        "text": "IV fluid resuscitation and correction of electrolytes before pyloromyotomy"
+      },
+      {
+        "key": "D",
+        "text": "Thickened feeds and a proton pump inhibitor"
+      },
+      {
+        "key": "E",
+        "text": "Oral rehydration solution at home"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pyloric stenosis is a medical emergency but not a surgical one. Stop feeds, give IV fluid boluses, then maintenance fluid with dextrose and potassium once she is passing urine, and perform pyloromyotomy once the electrolytes are normal.",
+    "distractorRationale": {
+      "A": "Operating with uncorrected alkalosis risks apnea after anesthesia; this is a medical emergency, not a surgical one.",
+      "B": "Dilation is not the standard treatment for infantile pyloric stenosis.",
+      "D": "This treats reflux, not a fixed outlet obstruction.",
+      "E": "A lethargic, dehydrated infant needs IV fluids in hospital."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-pyloric-stenosis",
+    "taskCategoryId": "clin-int",
+    "topicId": "pediatric-surgical-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "pyloric stenosis",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "infantile hypertrophic pyloric stenosis",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-peds-003",
+    "stem": "A 6-day-old boy who had been feeding well has vomited bright green fluid three times in the last 2 hours. He is fussy, the abdomen is soft and not distended, and vital signs are normal. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Urgent upper GI contrast study"
+      },
+      {
+        "key": "B",
+        "text": "Abdominal ultrasound of the pylorus"
+      },
+      {
+        "key": "C",
+        "text": "Change to a hydrolyzed formula and review in 2 days"
+      },
+      {
+        "key": "D",
+        "text": "Contrast enema"
+      },
+      {
+        "key": "E",
+        "text": "Stool culture and observation"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Bilious vomiting in an infant is malrotation with midgut volvulus until proven otherwise. An urgent upper GI contrast study looks for an abnormally placed duodenojejunal junction or a corkscrew duodenum. A child with peritonitis or shock goes straight to the OR.",
+    "distractorRationale": {
+      "B": "Pyloric stenosis causes nonbilious vomiting; bilious vomiting points beyond the pylorus.",
+      "C": "Bilious vomiting in a newborn may be volvulus, which can kill the midgut within hours.",
+      "D": "An enema looks at the colon and does not show the duodenojejunal junction.",
+      "E": "This delays the diagnosis of a surgical emergency."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "dx-studies",
+    "topicId": "pediatric-surgical-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "malrotation",
+      "bilious vomiting"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "intestinal malrotation in children",
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria: vomiting in infants"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-peds-004",
+    "stem": "A 3-week-old girl with bilious vomiting has an upper GI contrast study showing the duodenojejunal junction to the right of the spine and a corkscrew appearance of the duodenum. She is taken to the OR. Which of the following operations is most appropriate?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pyloromyotomy"
+      },
+      {
+        "key": "B",
+        "text": "Duodenoduodenostomy"
+      },
+      {
+        "key": "C",
+        "text": "Nissen fundoplication"
+      },
+      {
+        "key": "D",
+        "text": "Ladd procedure"
+      },
+      {
+        "key": "E",
+        "text": "Kasai portoenterostomy"
+      }
+    ],
+    "answer": "D",
+    "explanation": "The Ladd procedure untwists the bowel counterclockwise, divides Ladd bands, widens the mesentery, removes the appendix, and places the small bowel on the right and the colon on the left. Only clearly dead bowel is resected, with a second look when viability is uncertain.",
+    "distractorRationale": {
+      "A": "Pyloromyotomy treats pyloric stenosis, not malrotation.",
+      "B": "This bypasses duodenal atresia; it does not untwist the bowel or divide Ladd bands.",
+      "C": "Fundoplication treats reflux.",
+      "E": "The Kasai procedure treats biliary atresia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-small-intestine-obstruction",
+    "taskCategoryId": "clin-int",
+    "topicId": "pediatric-surgical-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "malrotation",
+      "Ladd procedure"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "intestinal malrotation in children",
+      "guidelineRefs": [
+        "ACR Appropriateness Criteria: vomiting in infants"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-peds-005",
+    "stem": "A 15-month-old boy has had episodes of crying and drawing up his legs every 15 to 20 minutes since this morning. Between episodes he is unusually sleepy. He vomited twice. His diaper has a small amount of dark red, mucoid stool. Vital signs are normal and there is no peritonitis. Which of the following is the most appropriate initial imaging study?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT of the abdomen with IV contrast"
+      },
+      {
+        "key": "B",
+        "text": "Abdominal ultrasound"
+      },
+      {
+        "key": "C",
+        "text": "Barium swallow with small bowel follow-through"
+      },
+      {
+        "key": "D",
+        "text": "MRI of the abdomen"
+      },
+      {
+        "key": "E",
+        "text": "Upright chest radiograph only"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Colicky pain with lethargy between attacks and currant-jelly stool in a child aged 6 months to 3 years suggests intussusception. Ultrasound is the first test and shows a target or doughnut sign.",
+    "distractorRationale": {
+      "A": "CT adds radiation and is not needed; ultrasound is accurate for intussusception.",
+      "C": "This does not show an ileocolic intussusception well and delays treatment.",
+      "D": "MRI is slow, needs sedation and is not used for this.",
+      "E": "A chest film can show free air but does not diagnose intussusception."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-intussusception",
+    "taskCategoryId": "dx-studies",
+    "topicId": "pediatric-surgical-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "intussusception",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "intussusception in children",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-peds-006",
+    "stem": "A 2-year-old girl has an ileocolic intussusception on ultrasound. She has had 12 hours of intermittent pain. She is alert between episodes, with a pulse of 120/min and normal blood pressure. The abdomen is soft without guarding, and there is no free air on a plain film. IV access is placed and fluids are started. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency laparotomy and manual reduction"
+      },
+      {
+        "key": "B",
+        "text": "Observation, because most cases reduce on their own"
+      },
+      {
+        "key": "C",
+        "text": "Colonoscopy to reduce the intussusception"
+      },
+      {
+        "key": "D",
+        "text": "CT of the abdomen before any treatment"
+      },
+      {
+        "key": "E",
+        "text": "Image-guided air or contrast enema reduction"
+      }
+    ],
+    "answer": "E",
+    "explanation": "In a stable child without peritonitis or perforation, an air or hydrostatic enema under image guidance is first-line and reduces most intussusceptions. A surgeon should be available, and failure or perforation leads to operative reduction or resection.",
+    "distractorRationale": {
+      "A": "Surgery is for peritonitis, perforation, shock or a failed enema reduction.",
+      "B": "An ileocolic intussusception needs reduction; waiting risks bowel ischemia.",
+      "C": "Image-guided enema is the standard way to reduce it.",
+      "D": "The diagnosis is already made, and CT delays reduction."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-intussusception",
+    "taskCategoryId": "clin-int",
+    "topicId": "pediatric-surgical-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "intussusception",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "intussusception in children",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-gu-001",
+    "stem": "A 14-year-old boy wakes at 5 a.m. with sudden severe pain in the left testis and vomits twice. On examination 1 hour later the left testis lies high with a horizontal lie, is diffusely tender, and the left cremasteric reflex is absent. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Scrotal Doppler ultrasound before calling urology"
+      },
+      {
+        "key": "B",
+        "text": "Oral antibiotics for epididymitis"
+      },
+      {
+        "key": "C",
+        "text": "Emergency scrotal exploration by urology"
+      },
+      {
+        "key": "D",
+        "text": "Analgesia and clinic follow-up in the morning"
+      },
+      {
+        "key": "E",
+        "text": "Urinalysis and observation for 2 hours"
+      }
+    ],
+    "answer": "C",
+    "explanation": "A classic presentation of testicular torsion goes straight to the OR for detorsion and fixation of both testes, without waiting for imaging. Salvage is highest when flow is restored within about 6 hours. Doppler ultrasound helps when the diagnosis is uncertain.",
+    "distractorRationale": {
+      "A": "With a classic history and examination, imaging only delays surgery and the testis is losing time.",
+      "B": "Sudden severe pain with vomiting, a high-riding testis and an absent cremasteric reflex point to torsion.",
+      "D": "Testicular salvage falls steeply after about 6 hours.",
+      "E": "Observation wastes the window for saving the testis."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-testicular-torsion",
+    "taskCategoryId": "clin-int",
+    "topicId": "scrotal-gu-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "testicular torsion",
+      "management"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute scrotal pain in adolescents testicular torsion",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-gu-002",
+    "stem": "A 9-year-old boy has had right scrotal pain for 1 day that came on gradually. He has not vomited. There is a small tender nodule at the upper pole of the right testis with a bluish spot seen through the skin. The testis itself is not tender and lies normally, and the cremasteric reflex is present. Doppler ultrasound shows normal blood flow to the testis. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Torsion of the appendix testis"
+      },
+      {
+        "key": "B",
+        "text": "Testicular torsion"
+      },
+      {
+        "key": "C",
+        "text": "Incarcerated inguinal hernia"
+      },
+      {
+        "key": "D",
+        "text": "Communicating hydrocele"
+      },
+      {
+        "key": "E",
+        "text": "Right-sided varicocele"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Torsion of a testicular appendage causes localized upper-pole pain and sometimes a 'blue dot', with a normal cremasteric reflex and normal testicular blood flow. It is treated with rest and analgesia.",
+    "distractorRationale": {
+      "B": "Normal flow on Doppler, a normal lie and a present cremasteric reflex argue against torsion of the testis.",
+      "C": "A hernia gives a groin bulge extending into the scrotum, not a tender upper-pole nodule.",
+      "D": "A hydrocele is painless and transilluminates.",
+      "E": "A varicocele is a painless or aching bag of veins, usually on the left."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-testicular-torsion",
+    "taskCategoryId": "dx",
+    "topicId": "scrotal-gu-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "torsion of appendix testis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "acute scrotal pain in children",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-gu-003",
+    "stem": "A 7-month-old boy born at term is seen for a well-child visit. The left testis has never been felt in the scrotum. Today it is palpable in the left groin and cannot be brought down into the scrotum. The right testis is normal. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Scrotal and inguinal ultrasound before referral"
+      },
+      {
+        "key": "B",
+        "text": "A course of hormone therapy to bring the testis down"
+      },
+      {
+        "key": "C",
+        "text": "Re-examine at age 3 years"
+      },
+      {
+        "key": "D",
+        "text": "Refer to a pediatric urologist or surgeon for orchiopexy"
+      },
+      {
+        "key": "E",
+        "text": "Observe until puberty"
+      }
+    ],
+    "answer": "D",
+    "explanation": "An undescended testis that has not come down by 6 months of age (corrected for prematurity) should be referred to a specialist, with orchiopexy within the next year, ideally by 18 months. Ultrasound and hormone therapy are not recommended.",
+    "distractorRationale": {
+      "A": "Imaging before referral is not recommended and does not change management.",
+      "B": "Hormone therapy is not recommended to bring an undescended testis down.",
+      "C": "Testes that have not descended by 6 months rarely descend later, and delay raises the risk to fertility.",
+      "E": "Waiting this long increases the risks of infertility and missed cancer."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-cryptorchidism",
+    "taskCategoryId": "health-maint",
+    "topicId": "scrotal-gu-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "undescended testis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "undescended testes cryptorchidism",
+      "guidelineRefs": [
+        "AUA guideline: evaluation and treatment of cryptorchidism (2014; reviewed and validity confirmed 2025)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-gu-004",
+    "stem": "A 58-year-old man with poorly controlled diabetes has 2 days of severe perineal and scrotal pain. Temperature is 38.9°C (102.0°F), pulse 122/min and blood pressure 92/58 mm Hg. The scrotal skin is dusky with patches of black, and there is crepitus over the perineum. The pain is far worse than the skin findings suggest. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "CT of the pelvis and a decision about surgery the next day"
+      },
+      {
+        "key": "B",
+        "text": "IV antibiotics and emergency surgical debridement"
+      },
+      {
+        "key": "C",
+        "text": "Oral antibiotics and outpatient review in 2 days"
+      },
+      {
+        "key": "D",
+        "text": "Bedside incision and drainage of the scrotum"
+      },
+      {
+        "key": "E",
+        "text": "Hyperbaric oxygen before any surgery"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fournier gangrene is a necrotizing infection of the perineum and genitals. Pain out of proportion, dusky skin, crepitus and sepsis call for resuscitation, broad-spectrum antibiotics with anaerobic and MRSA cover, and emergency radical debridement, with a return to the OR within about 24 hours.",
+    "distractorRationale": {
+      "A": "Fournier gangrene is a clinical diagnosis, and delaying debridement raises mortality.",
+      "C": "A septic patient with necrotizing infection needs admission and an operation.",
+      "D": "Necrotizing infection needs radical debridement of all dead tissue in the OR, not simple drainage.",
+      "E": "Hyperbaric oxygen is at most an adjunct and must not delay debridement."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-fournier-gangrene",
+    "taskCategoryId": "clin-int",
+    "topicId": "scrotal-gu-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "Fournier gangrene"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Fournier gangrene",
+      "guidelineRefs": [
+        "IDSA practice guidelines for skin and soft tissue infections 2014",
+        "WSES/GAIS/SIS-E/WSIS/AAST global clinical pathways for skin and soft-tissue infections 2022"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-gu-005",
+    "stem": "A 3-month-old boy has had painless swelling of the right scrotum since birth. The swelling does not change in size with crying or through the day. It transilluminates, and the testis is felt normally within it. There is no groin swelling. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Urgent surgical repair this week"
+      },
+      {
+        "key": "B",
+        "text": "Needle aspiration of the fluid"
+      },
+      {
+        "key": "C",
+        "text": "A 7-day course of oral antibiotics"
+      },
+      {
+        "key": "D",
+        "text": "Emergency Doppler ultrasound for torsion"
+      },
+      {
+        "key": "E",
+        "text": "Observation, since most resolve on their own"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A noncommunicating hydrocele in an infant is painless, transilluminates and does not change size. Most close by themselves in the first year or two and are observed. A communicating hydrocele, which changes in size, or one that persists, is repaired like a hernia.",
+    "distractorRationale": {
+      "A": "A noncommunicating hydrocele in an infant usually resolves and is not urgent.",
+      "B": "Aspiration risks infection and bleeding, and the fluid comes back.",
+      "C": "A hydrocele is not an infection.",
+      "D": "Painless, long-standing, transilluminating swelling does not suggest torsion."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-hydrocele-varicocele",
+    "taskCategoryId": "health-maint",
+    "topicId": "scrotal-gu-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": true,
+    "surgical": true,
+    "tags": [
+      "hydrocele"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hydrocele in children",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-gu-006",
+    "stem": "A 52-year-old man notices a new swelling above his right testis over the past month. Examination standing shows a large 'bag of worms' that does not empty when he lies down. He has also lost 5 kg without trying. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reassurance and no further testing"
+      },
+      {
+        "key": "B",
+        "text": "Semen analysis and hormone levels only"
+      },
+      {
+        "key": "C",
+        "text": "Abdominal imaging for a renal or retroperitoneal mass"
+      },
+      {
+        "key": "D",
+        "text": "Scrotal support and NSAIDs, with review in 6 months"
+      },
+      {
+        "key": "E",
+        "text": "Elective microsurgical varicocele repair"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Most varicoceles are on the left and empty when the patient lies down. A varicocele that is new in onset or does not empty lying down, especially a large one, should prompt abdominal imaging for a mass such as a renal cell carcinoma. An isolated small or moderate right-sided varicocele does not need routine abdominal imaging.",
+    "distractorRationale": {
+      "A": "A new, large varicocele that does not empty lying down needs imaging for a cause.",
+      "B": "This does not address the possible mass behind a new, non-emptying varicocele.",
+      "D": "Waiting could delay the diagnosis of a renal or retroperitoneal tumor.",
+      "E": "The cause of a new, non-emptying varicocele has to be found before any repair."
+    },
+    "contentCategoryId": "gu",
+    "blueprintTopicId": "gu-hydrocele-varicocele",
+    "taskCategoryId": "dx-studies",
+    "topicId": "scrotal-gu-emergencies",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "varicocele",
+      "imaging"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "varicocele",
+      "guidelineRefs": [
+        "AUA/ASRM guideline: diagnosis and treatment of infertility in men (2020, amended 2024)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-foregut-001",
+    "stem": "A 41-year-old woman has 1 year of progressive difficulty swallowing both solids and liquids, regurgitation of undigested food at night and a 6-kg weight loss. A barium swallow shows a dilated esophagus that narrows smoothly to a 'bird's beak' at the gastroesophageal junction. Upper endoscopy shows no mass. Which of the following tests confirms the diagnosis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "High-resolution esophageal manometry"
+      },
+      {
+        "key": "B",
+        "text": "Ambulatory esophageal pH monitoring"
+      },
+      {
+        "key": "C",
+        "text": "CT of the chest"
+      },
+      {
+        "key": "D",
+        "text": "Gastric emptying study"
+      },
+      {
+        "key": "E",
+        "text": "Serum anti-tissue transglutaminase antibodies"
+      }
+    ],
+    "answer": "A",
+    "explanation": "High-resolution manometry diagnoses achalasia by showing failed relaxation of the lower esophageal sphincter and absent normal peristalsis. Endoscopy is still needed to exclude a cancer at the gastroesophageal junction, which can mimic achalasia.",
+    "distractorRationale": {
+      "B": "pH monitoring measures acid reflux and does not diagnose a motility disorder.",
+      "C": "CT can show a dilated esophagus but does not measure sphincter relaxation.",
+      "D": "This assesses the stomach, not the esophagus.",
+      "E": "This tests for celiac disease."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-motility-disorders",
+    "taskCategoryId": "dx-studies",
+    "topicId": "esophagus-bariatrics",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "achalasia"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "achalasia: diagnosis",
+      "guidelineRefs": [
+        "ACG clinical guidelines: diagnosis and management of achalasia 2020"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-foregut-002",
+    "stem": "A 76-year-old man has 6 months of regurgitating undigested food hours after meals, bad breath and a gurgling sound in his neck when he swallows. He has had two episodes of aspiration pneumonia. Which of the following is the most appropriate initial test?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Blind placement of a nasogastric tube to decompress the pouch"
+      },
+      {
+        "key": "B",
+        "text": "Esophageal manometry"
+      },
+      {
+        "key": "C",
+        "text": "Ambulatory pH monitoring"
+      },
+      {
+        "key": "D",
+        "text": "Barium swallow"
+      },
+      {
+        "key": "E",
+        "text": "Abdominal ultrasound"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Regurgitation of undigested food, halitosis, neck gurgling and aspiration in an older adult suggest a Zenker diverticulum, which pushes out through the back of the hypopharynx above the cricopharyngeus. A barium swallow shows it. Treatment is cricopharyngeal myotomy, endoscopic or open.",
+    "distractorRationale": {
+      "A": "Blind passage of a tube or scope risks perforating the diverticulum.",
+      "B": "Manometry does not show the pouch and catheter passage can be risky.",
+      "C": "This measures acid reflux and does not show a pouch.",
+      "E": "The problem is in the neck, not the abdomen."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-zenker-diverticulum",
+    "taskCategoryId": "dx-studies",
+    "topicId": "esophagus-bariatrics",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "Zenker diverticulum"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "Zenker diverticulum",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-foregut-003",
+    "stem": "A 45-year-old man has had heartburn and regurgitation for 5 years. A once-daily proton pump inhibitor helps the heartburn but not the regurgitation, and he asks about surgery. Upper endoscopy shows a normal esophagus with no erosions and a small hiatal hernia. Which of the following tests best confirms reflux before antireflux surgery?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Barium swallow with upright films"
+      },
+      {
+        "key": "B",
+        "text": "Ambulatory pH monitoring off the proton pump inhibitor"
+      },
+      {
+        "key": "C",
+        "text": "Fasting serum gastrin level"
+      },
+      {
+        "key": "D",
+        "text": "CT of the abdomen and chest"
+      },
+      {
+        "key": "E",
+        "text": "A repeat upper endoscopy on a double-dose proton pump inhibitor"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Before antireflux surgery, reflux must be confirmed: endoscopy showing severe erosive esophagitis or Barrett esophagus, or ambulatory pH monitoring off a proton pump inhibitor. Manometry is also done to rule out achalasia or absent peristalsis.",
+    "distractorRationale": {
+      "A": "A barium swallow shows anatomy but does not confirm abnormal acid exposure.",
+      "C": "Gastrin is checked for gastrinoma, not to confirm reflux.",
+      "D": "CT does not measure reflux.",
+      "E": "A normal endoscopy on therapy cannot confirm reflux."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-gastroesophageal-reflux-disease",
+    "taskCategoryId": "dx-studies",
+    "topicId": "esophagus-bariatrics",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "GERD",
+      "preoperative workup"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "surgical management of gastroesophageal reflux in adults",
+      "guidelineRefs": [
+        "ACG clinical guideline for diagnosis and management of gastroesophageal reflux disease 2022",
+        "SAGES guidelines for the surgical treatment of gastroesophageal reflux disease 2021"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-foregut-004",
+    "stem": "A 63-year-old woman with long-standing untreated heartburn has 3 months of slowly worsening difficulty swallowing solid food. She has not lost weight. Upper endoscopy shows a smooth, short narrowing in the distal esophagus with surrounding esophagitis. Which of the following is the most appropriate management?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Transhiatal esophagectomy"
+      },
+      {
+        "key": "B",
+        "text": "Laparoscopic Heller myotomy"
+      },
+      {
+        "key": "C",
+        "text": "A liquid diet only, with no further treatment"
+      },
+      {
+        "key": "D",
+        "text": "Endoscopic botulinum toxin injection"
+      },
+      {
+        "key": "E",
+        "text": "Biopsy, dilation and a proton pump inhibitor"
+      }
+    ],
+    "answer": "E",
+    "explanation": "A peptic stricture comes from long-standing reflux. Biopsy to exclude cancer and eosinophilic esophagitis, dilate it endoscopically, and treat the reflux with a proton pump inhibitor to lower the chance of recurrence.",
+    "distractorRationale": {
+      "A": "A benign-appearing peptic stricture is managed endoscopically.",
+      "B": "Myotomy treats achalasia, not a peptic stricture.",
+      "C": "This does not treat the stricture or the reflux causing it.",
+      "D": "Botulinum toxin is used for achalasia in poor surgical candidates."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-esophageal-strictures",
+    "taskCategoryId": "clin-int",
+    "topicId": "esophagus-bariatrics",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "peptic stricture"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "benign esophageal strictures",
+      "guidelineRefs": [
+        "ACG clinical guideline for diagnosis and management of gastroesophageal reflux disease 2022"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-foregut-005",
+    "stem": "A 39-year-old woman is on postoperative day 2 after a laparoscopic sleeve gastrectomy. She has mild epigastric pain and says she feels anxious. Pulse is 126/min, blood pressure 128/80 mm Hg, temperature 37.8°C (100.0°F) and respiratory rate 22/min. Her abdomen is difficult to examine. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oral anxiolytic and reassurance"
+      },
+      {
+        "key": "B",
+        "text": "IV metoprolol to slow the heart rate"
+      },
+      {
+        "key": "C",
+        "text": "CT with oral contrast to look for a staple-line leak"
+      },
+      {
+        "key": "D",
+        "text": "Discharge home with clinic follow-up in 1 week"
+      },
+      {
+        "key": "E",
+        "text": "Chest radiograph and incentive spirometry only"
+      }
+    ],
+    "answer": "C",
+    "explanation": "After bariatric surgery the abdomen is hard to examine, and persistent tachycardia above about 120/min can be the only sign of a leak. A stable patient gets CT with oral contrast; an unstable one goes back to the OR.",
+    "distractorRationale": {
+      "A": "Persistent tachycardia after bariatric surgery can be the only sign of a leak and should not be put down to anxiety.",
+      "B": "Treating the heart rate hides the warning sign without finding the cause.",
+      "D": "An unexplained tachycardia this early needs investigation before discharge.",
+      "E": "A chest film cannot rule out a leak, the dangerous cause of her tachycardia."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-obesity",
+    "taskCategoryId": "dx-studies",
+    "topicId": "esophagus-bariatrics",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "bariatric surgery",
+      "leak"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "bariatric surgery: postoperative complications",
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-foregut-006",
+    "stem": "A 38-year-old woman has a BMI of 36 kg/m². She has no diabetes, hypertension or sleep apnea. She has tried structured diet and exercise programs for several years without lasting weight loss and asks whether she qualifies for bariatric surgery. Which of the following is the most accurate answer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "She qualifies, because the threshold is a BMI of 35"
+      },
+      {
+        "key": "B",
+        "text": "She does not qualify unless her BMI reaches 40"
+      },
+      {
+        "key": "C",
+        "text": "She qualifies only if she develops type 2 diabetes"
+      },
+      {
+        "key": "D",
+        "text": "Surgery is reserved for patients older than 50"
+      },
+      {
+        "key": "E",
+        "text": "She must first lose 10% of her weight with medication"
+      }
+    ],
+    "answer": "A",
+    "explanation": "The 2022 ASMBS/IFSO statement recommends metabolic and bariatric surgery for a BMI of 35 or more, whatever the metabolic disease, and suggests considering it for a BMI of 30 to 34.9 with metabolic disease. Lower thresholds apply to Asian patients.",
+    "distractorRationale": {
+      "B": "The 2022 ASMBS/IFSO statement lowered the threshold to a BMI of 35 regardless of other disease.",
+      "C": "At a BMI of 35 or more, metabolic disease is not required.",
+      "D": "There is no such age minimum.",
+      "E": "This is not a requirement in the guideline."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-obesity",
+    "taskCategoryId": "health-maint",
+    "topicId": "esophagus-bariatrics",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "bariatric surgery",
+      "indications"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "bariatric surgery for management of obesity: indications and preoperative preparation",
+      "guidelineRefs": [
+        "2022 ASMBS/IFSO indications for metabolic and bariatric surgery"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-liver-001",
+    "stem": "A 57-year-old man with alcohol-related cirrhosis and ascites has fever and diffuse abdominal tenderness. Diagnostic paracentesis shows 620 neutrophils/mm³. Creatinine is 1.6 mg/dL and bilirubin 3.1 mg/dL. Blood pressure is 104/62 mm Hg. Which of the following is the most appropriate treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Exploratory laparotomy"
+      },
+      {
+        "key": "B",
+        "text": "Large-volume paracentesis without antibiotics"
+      },
+      {
+        "key": "C",
+        "text": "IV vancomycin alone"
+      },
+      {
+        "key": "D",
+        "text": "IV ceftriaxone plus IV albumin"
+      },
+      {
+        "key": "E",
+        "text": "Oral ciprofloxacin and discharge home"
+      }
+    ],
+    "answer": "D",
+    "explanation": "An ascitic neutrophil count of 250/mm³ or more diagnoses spontaneous bacterial peritonitis. Treat with a third-generation cephalosporin. Because his creatinine is above 1 mg/dL, add IV albumin, 1.5 g/kg on day 1 and 1 g/kg on day 3, to reduce kidney failure and death.",
+    "distractorRationale": {
+      "A": "Spontaneous bacterial peritonitis is treated medically; surgery is for secondary peritonitis from a perforation.",
+      "B": "Removing fluid does not treat the infection.",
+      "C": "The usual organisms are gram-negative enteric bacteria, which vancomycin does not cover.",
+      "E": "A febrile patient with kidney impairment needs inpatient IV treatment and albumin."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cirrhosis",
+    "taskCategoryId": "pharm",
+    "topicId": "cirrhosis-portal-hypertension",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "spontaneous bacterial peritonitis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "spontaneous bacterial peritonitis in adults: treatment and prophylaxis",
+      "guidelineRefs": [
+        "AASLD practice guidance on diagnosis, evaluation and management of ascites, SBP and hepatorenal syndrome 2021"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-liver-002",
+    "stem": "A 60-year-old woman has new abdominal swelling. Diagnostic paracentesis shows ascitic albumin of 1.2 g/dL with serum albumin of 2.9 g/dL. Ascitic total protein is 1.4 g/dL. Which of the following is the most likely cause of her ascites?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Peritoneal carcinomatosis"
+      },
+      {
+        "key": "B",
+        "text": "Portal hypertension from cirrhosis"
+      },
+      {
+        "key": "C",
+        "text": "Tuberculous peritonitis"
+      },
+      {
+        "key": "D",
+        "text": "Nephrotic syndrome with low albumin"
+      },
+      {
+        "key": "E",
+        "text": "Pancreatic duct leak with ascites"
+      }
+    ],
+    "answer": "B",
+    "explanation": "The serum-ascites albumin gradient is 2.9 minus 1.2, or 1.7 g/dL. A gradient of 1.1 g/dL or more points to portal hypertension, and a low ascitic protein with a high gradient fits cirrhosis rather than heart failure.",
+    "distractorRationale": {
+      "A": "Peritoneal carcinomatosis gives a serum-ascites albumin gradient below 1.1 g/dL.",
+      "C": "Tuberculous peritonitis gives a low gradient and a high ascitic protein.",
+      "D": "Nephrotic syndrome gives a low gradient.",
+      "E": "Pancreatic ascites gives a low gradient and a high amylase."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-portal-hypertension",
+    "taskCategoryId": "dx-studies",
+    "topicId": "cirrhosis-portal-hypertension",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "ascites",
+      "SAAG"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "evaluation of adults with ascites",
+      "guidelineRefs": [
+        "AASLD practice guidance on diagnosis, evaluation and management of ascites, SBP and hepatorenal syndrome 2021"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-liver-003",
+    "stem": "A 54-year-old man with cirrhosis vomits a large amount of bright red blood. Pulse is 112/min and blood pressure 94/60 mm Hg. Hemoglobin is 7.6 g/dL and INR 1.8. Two large-bore IV lines are placed. Which of the following is the most appropriate next step?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Transfuse to a hemoglobin of 10 g/dL and give plasma to normalize the INR"
+      },
+      {
+        "key": "B",
+        "text": "IV propranolol now to lower portal pressure"
+      },
+      {
+        "key": "C",
+        "text": "TIPS placement before any endoscopy"
+      },
+      {
+        "key": "D",
+        "text": "Balloon tamponade as the first treatment"
+      },
+      {
+        "key": "E",
+        "text": "Octreotide and ceftriaxone, then banding within 12 hours"
+      }
+    ],
+    "answer": "E",
+    "explanation": "In acute variceal bleeding, start a vasoactive drug such as octreotide and antibiotic prophylaxis such as ceftriaxone, transfuse restrictively to about 7 g/dL, and perform endoscopic band ligation within 12 hours.",
+    "distractorRationale": {
+      "A": "Liberal transfusion raises portal pressure and rebleeding; transfuse to about 7 g/dL and do not chase the INR.",
+      "B": "A beta-blocker lowers blood pressure in active bleeding; it is used for prevention.",
+      "C": "TIPS is for bleeding that endoscopy cannot control or for selected high-risk patients, not first-line before endoscopy.",
+      "D": "Balloon tamponade is a short-term bridge for uncontrolled bleeding."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-varices",
+    "taskCategoryId": "clin-int",
+    "topicId": "cirrhosis-portal-hypertension",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "variceal bleeding"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "management of acute variceal hemorrhage",
+      "guidelineRefs": [
+        "AASLD practice guidance on risk stratification and management of portal hypertension and varices in cirrhosis 2024",
+        "Baveno VII renewing consensus in portal hypertension 2022"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-liver-004",
+    "stem": "A 62-year-old woman with cirrhosis has a symptomatic umbilical hernia. She has tense ascites despite a low-sodium diet. The hernia is soft and reducible, and the overlying skin is thin but intact without ulceration or leakage. She has no pain or vomiting. Which of the following is the most appropriate plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emergency repair today"
+      },
+      {
+        "key": "B",
+        "text": "Repair now without treating the ascites"
+      },
+      {
+        "key": "C",
+        "text": "Control the ascites first, then plan an elective repair"
+      },
+      {
+        "key": "D",
+        "text": "Needle aspiration of the hernia sac"
+      },
+      {
+        "key": "E",
+        "text": "No treatment, because hernias in cirrhosis are not repaired"
+      }
+    ],
+    "answer": "C",
+    "explanation": "In cirrhosis, an umbilical hernia is repaired electively once the ascites is controlled, with hepatology input. Emergency repair is needed for incarceration, rupture or skin breakdown.",
+    "distractorRationale": {
+      "A": "Emergency repair is for incarceration, rupture or skin breakdown, which she does not have.",
+      "B": "Repair with uncontrolled ascites carries high rates of recurrence, leak and infection.",
+      "D": "Aspiration through thin skin risks a persistent ascitic leak and infection.",
+      "E": "Elective repair after ascites control avoids the higher risk of emergency surgery later."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cirrhosis",
+    "taskCategoryId": "clin-int",
+    "topicId": "cirrhosis-portal-hypertension",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "umbilical hernia",
+      "cirrhosis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "umbilical hernia in patients with cirrhosis",
+      "guidelineRefs": [
+        "ACG clinical guideline: perioperative risk assessment and management in patients with cirrhosis (Am J Gastroenterol 2025)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-liver-005",
+    "stem": "A 58-year-old man with cirrhosis is admitted with worsening ascites and confusion. A diagnostic paracentesis is planned. INR is 2.0 and platelet count 68,000/mm³. He has no bleeding. Which of the following is the most appropriate approach before the paracentesis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Proceed without giving plasma or platelets"
+      },
+      {
+        "key": "B",
+        "text": "Give fresh frozen plasma until the INR is below 1.5"
+      },
+      {
+        "key": "C",
+        "text": "Give IV vitamin K and wait 3 days"
+      },
+      {
+        "key": "D",
+        "text": "Transfuse platelets to above 100,000/mm³"
+      },
+      {
+        "key": "E",
+        "text": "Cancel the paracentesis until the INR normalizes"
+      }
+    ],
+    "answer": "A",
+    "explanation": "INR does not predict bleeding in cirrhosis, and paracentesis has a low bleeding risk. Routine plasma or platelets before the procedure are not recommended. Do the tap promptly to look for spontaneous bacterial peritonitis.",
+    "distractorRationale": {
+      "B": "INR does not predict bleeding in cirrhosis, and plasma adds volume and delays the procedure.",
+      "C": "Delay is harmful when infection must be ruled out, and vitamin K does little here.",
+      "D": "Routine platelet transfusion is not needed before paracentesis.",
+      "E": "His INR will not normalize, and he needs the tap to rule out infection."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cirrhosis",
+    "taskCategoryId": "clin-int",
+    "topicId": "cirrhosis-portal-hypertension",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "coagulation",
+      "procedures"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hemostatic abnormalities in patients with liver disease",
+      "guidelineRefs": [
+        "AASLD practice guidance on diagnosis, evaluation and management of ascites, SBP and hepatorenal syndrome 2021",
+        "AGA clinical practice guideline on the management of coagulation disorders in patients with cirrhosis (Gastroenterology 2021)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-liver-006",
+    "stem": "A 63-year-old woman with cirrhosis is brought in by her husband for 2 days of drowsiness and confusion. She has been constipated for 5 days. She has asterixis. Vital signs are normal, glucose is 108 mg/dL and there is no focal deficit. Which of the following is the most appropriate initial drug treatment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "IV lorazepam for agitation"
+      },
+      {
+        "key": "B",
+        "text": "A protein-free diet until she is alert"
+      },
+      {
+        "key": "C",
+        "text": "Treatment guided by a repeat ammonia level"
+      },
+      {
+        "key": "D",
+        "text": "Lactulose to 2 to 3 soft stools a day"
+      },
+      {
+        "key": "E",
+        "text": "Rifaximin alone as first-line"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Hepatic encephalopathy usually has a trigger, here constipation. Treat the trigger and start lactulose titrated to 2 to 3 soft stools a day. Rifaximin is added to prevent recurrence.",
+    "distractorRationale": {
+      "A": "Benzodiazepines can trigger or worsen hepatic encephalopathy.",
+      "B": "Protein restriction worsens malnutrition and is not recommended.",
+      "C": "Ammonia levels do not guide therapy; treat the clinical picture and the trigger.",
+      "E": "Rifaximin is added to lactulose to prevent recurrence, not used alone first."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-cirrhosis",
+    "taskCategoryId": "pharm",
+    "topicId": "cirrhosis-portal-hypertension",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "hepatic encephalopathy"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "hepatic encephalopathy in adults: treatment",
+      "guidelineRefs": [
+        "AASLD/EASL practice guideline on hepatic encephalopathy 2014"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  },
+  {
+    "id": "w4-liver-007",
+    "stem": "A 55-year-old man with compensated cirrhosis has screening endoscopy that shows large esophageal varices with red wale signs. He has never bled. Blood pressure is 128/78 mm Hg and pulse 82/min. He has no asthma. Which of the following is the most appropriate medication to prevent a first bleed?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Omeprazole"
+      },
+      {
+        "key": "B",
+        "text": "Carvedilol"
+      },
+      {
+        "key": "C",
+        "text": "Isosorbide mononitrate alone"
+      },
+      {
+        "key": "D",
+        "text": "Metoprolol"
+      },
+      {
+        "key": "E",
+        "text": "Furosemide"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Primary prevention of variceal bleeding in high-risk varices uses a nonselective beta-blocker, with carvedilol preferred, or endoscopic band ligation. Nonselective beta-blockers lower portal pressure; cardioselective ones do not.",
+    "distractorRationale": {
+      "A": "A proton pump inhibitor does not lower portal pressure.",
+      "C": "A nitrate alone does not prevent variceal bleeding.",
+      "D": "A cardioselective beta-blocker does not lower portal pressure enough.",
+      "E": "A diuretic treats ascites, not varices."
+    },
+    "contentCategoryId": "gi",
+    "blueprintTopicId": "gi-varices",
+    "taskCategoryId": "pharm",
+    "topicId": "cirrhosis-portal-hypertension",
+    "week": 4,
+    "difficulty": 2,
+    "pediatric": false,
+    "surgical": true,
+    "tags": [
+      "varices",
+      "primary prophylaxis"
+    ],
+    "verification": {
+      "status": "needs_review",
+      "uptodateQuery": "primary prevention of bleeding from esophageal varices",
+      "guidelineRefs": [
+        "AASLD practice guidance on risk stratification and management of portal hypertension and varices in cirrhosis 2024",
+        "Baveno VII renewing consensus in portal hypertension 2022",
+        "ACG clinical guideline: preventive care for patients with cirrhosis (2026)"
+      ],
+      "highRisk": true,
+      "notes": "Written 2026-12-15 for the Week 4 topic page; not yet reviewed."
+    }
+  }
+]

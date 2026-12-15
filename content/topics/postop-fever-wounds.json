@@ -2,7 +2,7 @@
   "id": "postop-fever-wounds",
   "title": "Postoperative fever, wound classes and surgical site infection",
   "week": 1,
-  "days": [5],
+  "days": [5, 16],
   "blueprintTopicIds": ["derm-infectious-bacterial", "pulm-pneumonias", "gu-cystitis", "cv-deep-venous-thrombosis"],
   "setting": ["inpatient"],
   "pediatric": false,

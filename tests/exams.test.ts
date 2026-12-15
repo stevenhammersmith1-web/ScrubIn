@@ -63,6 +63,52 @@ describe('Week 3 exam', () => {
   });
 });
 
+describe('Week 4 mixed reviews and final exam', () => {
+  const days = bundle.curriculum.flatMap((w) => w.days);
+  const exam = (id: string) => days.find((d) => d.exam?.id === id)!.exam!;
+  const reviews = ['review-a', 'review-b', 'review-c'].map(exam);
+  const final = exam('final-exam');
+  const weekly = [week1, week2, exam('week3-exam')].flatMap((e) => e.questionIds!);
+
+  it('has three 25-question reviews from Weeks 1 to 3 with no overlap', () => {
+    const all = reviews.flatMap((r) => r.questionIds!);
+    expect(reviews.map((r) => r.questionIds!.length)).toEqual([25, 25, 25]);
+    expect(new Set(all).size).toBe(75);
+    for (const r of reviews) {
+      const weeks = new Set(r.questionIds!.map((id) => byId.get(id)!.week));
+      expect([...weeks].sort()).toEqual([1, 2, 3]);
+    }
+  });
+
+  it('has a 120-question final that repeats no mixed-review question', () => {
+    expect(new Set(final.questionIds).size).toBe(120);
+    const inReviews = new Set(reviews.flatMap((r) => r.questionIds!));
+    expect(final.questionIds!.filter((id) => inReviews.has(id))).toEqual([]);
+    // Most of the final is new to the student's exams; some weekly exam questions return as review.
+    expect(final.questionIds!.filter((id) => weekly.includes(id)).length).toBeLessThan(40);
+  });
+
+  it("matches the blueprint task mix within the final exam tolerance", () => {
+    const fq = final.questionIds!.map((id) => byId.get(id)!);
+    const tol = bundle.targets.finalExamTaskTolerancePct;
+    for (const t of bundle.blueprint.taskCategories) {
+      const share = (100 * fq.filter((q) => q.taskCategoryId === t.id).length) / fq.length;
+      expect(Math.abs(share - t.weightPct), t.id).toBeLessThanOrEqual(tol);
+    }
+    const prof = (100 * fq.filter((q) => !q.taskCategoryId).length) / fq.length;
+    expect(Math.abs(prof - bundle.blueprint.professionalPractice.weightPct)).toBeLessThanOrEqual(tol);
+  });
+
+  it('spreads correct answers on the final across A–E (16–24% each)', () => {
+    const fq = final.questionIds!.map((id) => byId.get(id)!);
+    for (const L of 'ABCDE') {
+      const share = (100 * fq.filter((q) => q.answer === L).length) / fq.length;
+      expect(share, L).toBeGreaterThanOrEqual(16);
+      expect(share, L).toBeLessThanOrEqual(24);
+    }
+  });
+});
+
 describe('exam scoring and clock', () => {
   it('counts unanswered questions as wrong and scores by category', () => {
     const [a, b, c] = qs;

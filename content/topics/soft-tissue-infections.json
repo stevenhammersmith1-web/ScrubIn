@@ -2,7 +2,7 @@
   "id": "soft-tissue-infections",
   "title": "Skin abscess, cellulitis and necrotizing soft-tissue infection",
   "week": 3,
-  "days": [12],
+  "days": [12, 18],
   "blueprintTopicIds": ["derm-infectious-bacterial", "id-methicillin-resistant-staphylococcus-aureus-infections", "id-sepsis-systemic-inflammatory-response-syndrome"],
   "setting": ["ED", "outpatient", "inpatient", "OR"],
   "pediatric": false,

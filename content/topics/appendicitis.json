@@ -2,7 +2,7 @@
   "id": "appendicitis",
   "title": "Acute appendicitis (adult and pediatric)",
   "week": 2,
-  "days": [6],
+  "days": [6, 18],
   "blueprintTopicIds": ["gi-appendicitis"],
   "setting": ["ED", "OR", "inpatient"],
   "pediatric": true,

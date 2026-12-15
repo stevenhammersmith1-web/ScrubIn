@@ -2,7 +2,7 @@
   "id": "small-bowel-obstruction",
   "title": "Small bowel obstruction and ileus",
   "week": 2,
-  "days": [8],
+  "days": [8, 16],
   "blueprintTopicIds": ["gi-small-intestine-obstruction", "gi-ileus"],
   "setting": ["ED", "inpatient", "OR"],
   "pediatric": false,

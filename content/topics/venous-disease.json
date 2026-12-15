@@ -2,7 +2,7 @@
   "id": "venous-disease",
   "title": "DVT, pulmonary embolism, thrombophlebitis and venous insufficiency",
   "week": 3,
-  "days": [14],
+  "days": [14, 16],
   "blueprintTopicIds": ["cv-deep-venous-thrombosis", "pulm-pulmonary-embolism", "cv-phlebitis-thrombophlebitis", "cv-varicose-veins", "cv-venous-insufficiency"],
   "setting": ["inpatient", "ED", "outpatient"],
   "pediatric": false,

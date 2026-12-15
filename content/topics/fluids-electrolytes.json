@@ -2,7 +2,7 @@
   "id": "fluids-electrolytes",
   "title": "Perioperative fluids and electrolytes",
   "week": 1,
-  "days": [5],
+  "days": [5, 17],
   "blueprintTopicIds": ["renal-fluid-imbalances", "renal-electrolyte"],
   "setting": ["inpatient", "OR"],
   "pediatric": false,

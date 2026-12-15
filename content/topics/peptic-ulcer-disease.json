@@ -2,7 +2,7 @@
   "id": "peptic-ulcer-disease",
   "title": "Peptic ulcer disease and perforation",
   "week": 2,
-  "days": [10],
+  "days": [10, 19],
   "blueprintTopicIds": ["gi-peptic-ulcer-disease"],
   "setting": ["outpatient", "ED", "OR"],
   "pediatric": false,

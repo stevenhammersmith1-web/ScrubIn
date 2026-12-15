@@ -1,0 +1,113 @@
+{
+  "id": "surgical-critical-care",
+  "title": "Surgical critical care: ARDS, acute kidney injury, acid-base, transfusion, anticoagulant reversal and nutrition",
+  "week": 4,
+  "days": [
+    17
+  ],
+  "blueprintTopicIds": [
+    "pulm-acute-respiratory-distress-syndrome",
+    "renal-acute-kidney-prerenal",
+    "renal-acute-kidney-intrinsic",
+    "renal-acute-kidney-postrenal",
+    "renal-acid-base",
+    "heme-transfusion-reaction",
+    "gi-refeeding-syndrome"
+  ],
+  "setting": [
+    "inpatient"
+  ],
+  "pediatric": false,
+  "summary": "Surgical ICU patients share a handful of problems. ARDS is noncardiogenic lung edema with severe hypoxemia, treated with low tidal volume ventilation and, when severe, prone positioning. Acute kidney injury is defined by a creatinine rise or low urine output; sort it into prerenal, intrinsic or postrenal and fix the cause. The anion gap sorts metabolic acidosis. Blood is given at restrictive thresholds, and each anticoagulant has its own reversal plan. Feed the gut early in patients who can't eat, and start slowly in malnourished patients to avoid refeeding syndrome.",
+  "keyPoints": [
+    "ARDS (Berlin definition): onset within a week of an insult, bilateral opacities not explained by effusion or collapse, respiratory failure not fully explained by heart failure or fluid, and PaO2/FiO2 of 300 or less on PEEP of at least 5; mild 201 to 300, moderate 101 to 200, severe 100 or less.",
+    "Lung-protective ventilation uses tidal volumes of 4 to 8 mL/kg of predicted body weight (start at 6) and a plateau pressure below 30 cm H2O.",
+    "For severe ARDS, prone positioning for at least 12 hours a day is suggested, along with corticosteroids; higher PEEP is suggested without prolonged recruitment maneuvers, and ECMO is for selected patients.",
+    "KDIGO acute kidney injury: creatinine up by 0.3 mg/dL or more within 48 hours, or to 1.5 times baseline within 7 days, or urine output below 0.5 mL/kg/h for 6 hours.",
+    "Sort AKI as prerenal (low perfusion), intrinsic (for example acute tubular necrosis, contrast or drugs) or postrenal (obstruction, including a blocked catheter).",
+    "Urgent dialysis indications (AEIOU): refractory acidosis, refractory hyperkalemia, certain intoxications, volume overload not responding to diuretics, and uremic complications such as pericarditis or encephalopathy.",
+    "Anion gap = sodium minus (chloride plus bicarbonate), normally about 8 to 12; a high gap suggests lactic acidosis, ketoacidosis, renal failure or toxins, and a normal gap suggests saline, diarrhea or fistula losses.",
+    "Restrictive red cell transfusion (AABB 2023): hemoglobin below 7 g/dL for most hospitalized adults, 7.5 for cardiac surgery, and 8 for orthopedic surgery or pre-existing cardiovascular disease.",
+    "Major bleeding on warfarin: 4-factor prothrombin complex concentrate plus IV vitamin K; dabigatran: idarucizumab; apixaban or rivaroxaban: andexanet alfa or 4-factor PCC; heparin: protamine.",
+    "Start enteral nutrition within 24 to 48 hours in critically ill patients who can't eat; in those at risk of refeeding syndrome, start at about 10 to 20 kcal/kg for the first day, give thiamine first, and check phosphate, potassium and magnesium closely."
+  ],
+  "presentation": [
+    "ARDS: rising oxygen needs, bilateral infiltrates, low compliance on the ventilator, after sepsis, pneumonia, aspiration, pancreatitis, trauma or massive transfusion",
+    "AKI: falling urine output, rising creatinine, hyperkalemia, fluid overload",
+    "Transfusion reactions: fever, hypotension, flank pain and dark urine (acute hemolytic); hypoxemia within 6 hours (TRALI); hypertension and edema (TACO); urticaria or anaphylaxis",
+    "Refeeding syndrome: low phosphate, potassium and magnesium within days of starting feeds, with weakness, arrhythmia, respiratory or heart failure and edema"
+  ],
+  "workup": [
+    "Arterial blood gas with PaO2/FiO2 ratio; chest imaging; echocardiogram if heart failure is possible",
+    "AKI: review drugs and contrast exposure, urinalysis and sediment, urine electrolytes (fractional excretion of sodium below 1% suggests prerenal, unreliable after diuretics), bladder scan or catheter flush, renal ultrasound",
+    "Acid-base: blood gas, anion gap, expected PaCO2 by Winter formula (1.5 x bicarbonate + 8, plus or minus 2), lactate, ketones",
+    "Suspected transfusion reaction: stop the transfusion, check the patient and unit identity, send the bag and a fresh sample to the blood bank",
+    "Before feeding a malnourished patient: phosphate, potassium, magnesium, glucose"
+  ],
+  "management": [
+    "ARDS: lung-protective ventilation, conservative fluids once shock resolves, treat the cause, prone positioning for severe ARDS",
+    "AKI: restore volume and pressure, relieve obstruction, stop nephrotoxins (NSAIDs, aminoglycosides, unnecessary contrast), dose drugs for kidney function, treat hyperkalemia, dialysis for AEIOU indications",
+    "Metabolic acidosis: treat the cause (perfusion for lactic acidosis, insulin and fluid for ketoacidosis); switch saline to balanced fluid for hyperchloremic acidosis",
+    "Transfusion: one unit at a time in stable patients, recheck hemoglobin; balanced ratios with plasma and platelets in massive hemorrhage",
+    "Anticoagulant reversal per agent; resume anticoagulation once bleeding is controlled and the thrombotic risk warrants it",
+    "Nutrition: enteral over parenteral when the gut works; refeeding risk: slow start, thiamine, replace electrolytes before and during feeding, advance over several days"
+  ],
+  "complications": [
+    "Ventilator-associated pneumonia, barotrauma, long ICU stay",
+    "Chronic kidney disease after AKI",
+    "Hyperkalemic arrhythmia",
+    "Thrombosis after anticoagulant reversal",
+    "Arrhythmia, heart failure and death from refeeding syndrome"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What tidal volume do you set for a patient with ARDS?",
+      "a": "About 6 mL/kg of predicted body weight (range 4 to 8), keeping plateau pressure below 30 cm H2O."
+    },
+    {
+      "q": "What PaO2/FiO2 ratio defines severe ARDS?",
+      "a": "100 or less on PEEP of at least 5 cm H2O."
+    },
+    {
+      "q": "Give the KDIGO creatinine criteria for AKI.",
+      "a": "A rise of 0.3 mg/dL or more within 48 hours, or to 1.5 times baseline within 7 days."
+    },
+    {
+      "q": "What are the urgent dialysis indications?",
+      "a": "AEIOU: acidosis, electrolytes (hyperkalemia), intoxications, overload, uremia, each when refractory to medical treatment."
+    },
+    {
+      "q": "Transfusion threshold for a stable postoperative general surgery patient without heart disease?",
+      "a": "Hemoglobin below 7 g/dL."
+    },
+    {
+      "q": "Major bleeding on apixaban. Reversal?",
+      "a": "Andexanet alfa, or 4-factor PCC if andexanet isn't available."
+    },
+    {
+      "q": "Which electrolyte is the hallmark of refeeding syndrome?",
+      "a": "Low phosphate, usually with low potassium and magnesium."
+    }
+  ],
+  "pearls": [
+    "Predicted body weight comes from height and sex, not actual weight; measure the height.",
+    "Before calling oliguria renal, flush or replace the urinary catheter.",
+    "A big saline resuscitation makes a normal anion gap acidosis; it is not a sign of ongoing hypoperfusion."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute respiratory distress syndrome ventilator management",
+    "highRisk": true,
+    "guidelineRefs": [
+      "ARDS Definition Task Force, Berlin definition (JAMA 2012)",
+      "Global definition of ARDS (Am J Respir Crit Care Med 2024)",
+      "ATS clinical practice guideline update on management of ARDS 2024",
+      "KDIGO clinical practice guideline for acute kidney injury 2012 (2026 AKI/AKD update in draft)",
+      "Red blood cell transfusion: 2023 AABB international guidelines (JAMA 2023)",
+      "2020 ACC expert consensus decision pathway on management of bleeding in patients on oral anticoagulants",
+      "ASPEN consensus recommendations for refeeding syndrome 2020",
+      "ASPEN/SCCM guidelines for nutrition support in the adult critically ill patient 2022 update"
+    ],
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: KDIGO's 2026 AKI/AKD guideline was out for public review in 2026; check whether the final version changed the AKI criteria. Confirm the AABB thresholds, the ATS 2024 conditional recommendations, the reversal agents (andexanet versus PCC) and the refeeding starting rate."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "leak-dehiscence-fistula",
+  "title": "Anastomotic leak, fascial dehiscence and enterocutaneous fistula",
+  "week": 4,
+  "days": [
+    16
+  ],
+  "blueprintTopicIds": [
+    "gi-abscess-fistula",
+    "id-sepsis-systemic-inflammatory-response-syndrome"
+  ],
+  "setting": [
+    "inpatient",
+    "OR"
+  ],
+  "pediatric": false,
+  "summary": "Anastomotic leak, fascial dehiscence and enterocutaneous fistula are the complications a surgical team watches for after abdominal operations. A leak most often shows itself in the first postoperative week, frequently around days 5 to 8, as tachycardia, fever, ileus, worsening pain or a patient who stops progressing. CT with contrast confirms it. A small contained leak may settle with antibiotics and percutaneous drainage, while peritonitis or sepsis means a return to the OR. Fascial dehiscence also tends to appear about a week after surgery, often after a gush of pink fluid from the wound; evisceration is an emergency. A fistula is managed by controlling sepsis, restoring nutrition, protecting the skin and delaying definitive repair for months.",
+  "keyPoints": [
+    "Unexplained tachycardia is often the first sign of an anastomotic leak; a patient who stops progressing after bowel surgery needs a leak ruled out.",
+    "Leak risk rises with a low colorectal anastomosis, emergency surgery, contamination, malnutrition, smoking, steroids, and tension or poor blood supply at the anastomosis.",
+    "CT of the abdomen and pelvis with IV contrast, and luminal contrast where it helps, is the usual test; a water-soluble contrast enema can show a low colorectal leak.",
+    "A stable patient with a small contained leak and a drainable collection can be managed with antibiotics and percutaneous drainage.",
+    "Generalized peritonitis, sepsis or failure of drainage means a return to the OR for washout and usually diversion or taking down the anastomosis.",
+    "Fascial dehiscence usually appears around days 5 to 8, often heralded by a sudden gush of serosanguinous (pink, 'salmon-colored') fluid from an intact-looking wound.",
+    "Evisceration is a surgical emergency: cover the bowel with sterile saline-moistened dressings, keep the patient lying flat and NPO, and arrange an urgent return to the OR.",
+    "Dehiscence risk factors include deep wound infection, raised intra-abdominal pressure (ileus, coughing, obesity), malnutrition, steroids, emergency surgery and technical closure failure.",
+    "Enterocutaneous fistula care follows SNAP: sepsis control, nutrition, defining the anatomy, then a planned procedure.",
+    "Fistula output is called low below 200 mL a day, moderate at 200 to 500 mL, and high above 500 mL; high output brings dehydration, electrolyte loss and skin breakdown."
+  ],
+  "presentation": [
+    "Leak: tachycardia, fever, rising white count, ileus, new or worsening abdominal pain, feculent or bilious drain output, new atrial fibrillation or confusion",
+    "Leak with peritonitis: diffuse tenderness, rigidity, hypotension, septic shock",
+    "Dehiscence: serosanguinous wound drainage, a palpable gap in the fascia, or bowel visible in the wound (evisceration)",
+    "Fistula: bowel contents draining from the wound or a drain site, often after a leak or abscess was drained"
+  ],
+  "workup": [
+    "CBC, lactate, electrolytes and blood cultures if septic",
+    "CT abdomen and pelvis with IV contrast; add oral or rectal water-soluble contrast to show the leak",
+    "Probe the wound with a sterile gloved finger when dehiscence is suspected",
+    "For a fistula: measure daily output, check electrolytes and nutrition markers, and define the tract with a fistulogram or CT once sepsis is controlled"
+  ],
+  "management": [
+    "Leak, stable and contained: NPO or limited diet, IV antibiotics, percutaneous drainage of any collection, close watch",
+    "Leak with peritonitis or sepsis: resuscitate, broad-spectrum antibiotics, return to the OR for washout and diversion or resection",
+    "Evisceration: saline-moistened sterile dressing, supine, NPO, emergency return to the OR for closure",
+    "Dehiscence without evisceration: usually return to the OR for closure; a frail patient with a contained defect may be managed with dressings and a planned hernia",
+    "Fistula: control sepsis, replace fluid and electrolytes, nutrition by gut if possible or parenteral nutrition for high-output or proximal fistulas, protect the skin with pouching, and consider octreotide to reduce output",
+    "Definitive fistula surgery is usually delayed for months, often 3 to 6 or more, until sepsis has cleared, nutrition is restored and the abdomen has softened"
+  ],
+  "complications": [
+    "Sepsis and multiorgan failure",
+    "Intra-abdominal abscess",
+    "Enterocutaneous fistula after a leak",
+    "Incisional hernia after dehiscence",
+    "Malnutrition, dehydration and skin breakdown with high-output fistula"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What is often the earliest sign of an anastomotic leak?",
+      "a": "Unexplained tachycardia, often before fever or abdominal findings."
+    },
+    {
+      "q": "When does fascial dehiscence classically appear, and what warns of it?",
+      "a": "Around postoperative days 5 to 8, often after a sudden gush of pink serosanguinous fluid from the wound."
+    },
+    {
+      "q": "The patient's bowel is in the wound. What do you do right now?",
+      "a": "Cover it with sterile saline-moistened dressings, keep the patient flat and NPO, call the attending and plan an urgent return to the OR."
+    },
+    {
+      "q": "What does SNAP stand for in fistula care?",
+      "a": "Sepsis control, Nutrition, Anatomy (define the tract), and Procedure (planned repair later)."
+    },
+    {
+      "q": "What factors keep a fistula from closing on its own?",
+      "a": "FRIENDS: foreign body, radiation, inflammation or infection (including Crohn disease), epithelialized tract, neoplasm, distal obstruction, and a short tract."
+    },
+    {
+      "q": "How do you classify fistula output?",
+      "a": "Low below 200 mL a day, moderate 200 to 500 mL, high above 500 mL."
+    }
+  ],
+  "pearls": [
+    "New atrial fibrillation or confusion a few days after a bowel anastomosis can be the leak talking; look before you rate-control and move on.",
+    "Drain fluid that looks like stool or bile, or a drain amylase far above serum, points to a leak.",
+    "Small-bites fascial closure (stitches about 5 to 8 mm apart, a suture-to-wound length ratio of at least 4 to 1) lowers incisional hernia and may lower dehiscence."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "anastomotic leak after colorectal surgery",
+    "highRisk": true,
+    "guidelineRefs": [
+      "ASPEN-FSSAR clinical guidelines: nutrition support of adult patients with enterocutaneous fistula 2017",
+      "European Hernia Society guidelines on closure of abdominal wall incisions 2015",
+      "STITCH trial (Lancet 2015)"
+    ],
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: confirm the leak timing window, the dehiscence day range, the fistula output cut-offs and the delay before definitive fistula repair; No single society guideline covers anastomotic leak; those items rest on standard surgical teaching."
+  }
+}

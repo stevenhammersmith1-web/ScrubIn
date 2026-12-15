@@ -1,0 +1,113 @@
+{
+  "id": "esophagus-bariatrics",
+  "title": "Esophageal disorders and bariatric surgery: GERD, achalasia, Zenker diverticulum, strictures, perforation and weight-loss operations",
+  "week": 4,
+  "days": [
+    19
+  ],
+  "blueprintTopicIds": [
+    "gi-gastroesophageal-reflux-disease",
+    "gi-motility-disorders",
+    "gi-zenker-diverticulum",
+    "gi-esophageal-strictures",
+    "gi-mallory-weiss-tear",
+    "gi-obesity"
+  ],
+  "setting": [
+    "outpatient",
+    "inpatient",
+    "OR"
+  ],
+  "pediatric": false,
+  "summary": "Foregut surgery covers reflux, swallowing disorders and weight-loss operations. Typical reflux without alarm features gets a PPI trial; alarm features or a poor response need endoscopy, and pH monitoring and manometry come before antireflux surgery. Achalasia causes dysphagia to solids and liquids from a lower esophageal sphincter that won't relax; manometry diagnoses it and dilation, Heller myotomy or POEM treat it. Zenker diverticulum causes regurgitation of old food in older adults. Vomiting followed by chest pain and neck crepitus is Boerhaave perforation, an emergency. Bariatric surgery is the most effective treatment for severe obesity, and its complications include leaks, internal hernias, ulcers and vitamin deficiencies.",
+  "keyPoints": [
+    "Classic heartburn and regurgitation without alarm features: an 8-week once-daily PPI trial; alarm features (dysphagia, weight loss, bleeding, anemia, persistent vomiting) need endoscopy.",
+    "Before antireflux surgery, confirm reflux with endoscopy and ambulatory pH monitoring off PPI, and do manometry to rule out achalasia or absent peristalsis.",
+    "Surgical options for reflux include laparoscopic fundoplication (full or partial) and magnetic sphincter augmentation; gastric bypass is preferred for reflux in a patient with obesity.",
+    "Achalasia causes dysphagia to both solids and liquids, regurgitation and weight loss; barium swallow shows a dilated esophagus with a 'bird's beak'.",
+    "High-resolution manometry diagnoses achalasia; endoscopy is needed to exclude cancer at the gastroesophageal junction (pseudoachalasia).",
+    "Achalasia treatment: pneumatic dilation, laparoscopic Heller myotomy with partial fundoplication, or peroral endoscopic myotomy (POEM, which causes more reflux); botulinum toxin is for poor procedural candidates.",
+    "Zenker diverticulum pushes out through the back of the hypopharynx above the cricopharyngeus; it causes regurgitation of undigested food, bad breath and aspiration, and is treated by cricopharyngeal myotomy, endoscopic or open.",
+    "Mallory-Weiss is a mucosal tear after retching that usually stops bleeding on its own; Boerhaave is a full-thickness rupture with vomiting, chest pain and subcutaneous emphysema that needs urgent surgical care.",
+    "Metabolic and bariatric surgery is recommended for BMI 35 or more, and considered for BMI 30 to 34.9 with metabolic disease (lower thresholds in Asian patients).",
+    "After bariatric surgery, persistent tachycardia can be the only sign of a leak; abdominal pain after gastric bypass needs a low threshold for CT or diagnostic laparoscopy for internal hernia."
+  ],
+  "presentation": [
+    "GERD: heartburn, regurgitation, chronic cough or hoarseness",
+    "Achalasia: slowly progressive dysphagia to solids and liquids, regurgitation of undigested food, weight loss",
+    "Zenker: older adult with dysphagia, gurgling in the neck, regurgitation of old food, halitosis, aspiration pneumonia",
+    "Stricture or ring: solid-food dysphagia; a Schatzki ring causes intermittent dysphagia to meat; eosinophilic esophagitis causes food impaction in young adults",
+    "Boerhaave: forceful vomiting, then severe chest or upper abdominal pain, subcutaneous emphysema in the neck, sepsis",
+    "After bariatric surgery: tachycardia, pain, vomiting, dysphagia, dumping, or neurologic symptoms from thiamine deficiency"
+  ],
+  "workup": [
+    "Endoscopy for alarm features, failed PPI trial, or before surgery",
+    "Ambulatory pH monitoring off PPI to confirm reflux before surgery",
+    "High-resolution manometry for dysphagia without an obstructing lesion, and before fundoplication",
+    "Barium swallow for Zenker diverticulum and achalasia; avoid blind passage of an endoscope or NG tube with a known Zenker",
+    "Suspected perforation: CT chest with oral water-soluble contrast, or a water-soluble contrast esophagram",
+    "After bariatric surgery: CT with oral contrast for suspected leak or internal hernia; laboratory checks for iron, B12, folate, vitamin D, calcium and thiamine"
+  ],
+  "management": [
+    "GERD: weight loss, raise the head of the bed, avoid late meals, PPI; surgery for refractory regurgitation, large hiatal hernia or patient preference with confirmed reflux",
+    "Achalasia: dilation, Heller myotomy with partial fundoplication, or POEM",
+    "Zenker: endoscopic or open cricopharyngeal myotomy, with or without diverticulectomy",
+    "Strictures: endoscopic dilation plus PPI for peptic strictures; biopsy to exclude cancer and eosinophilic esophagitis",
+    "Boerhaave: NPO, broad-spectrum antibiotics, resuscitation, urgent surgical and endoscopic input for repair, drainage or stenting",
+    "Bariatric complications: return to the OR or endoscopic therapy for leak; laparoscopy for internal hernia; PPI and stop smoking and NSAIDs for marginal ulcer; lifelong vitamin supplements; thiamine before glucose in a vomiting post-bypass patient"
+  ],
+  "complications": [
+    "Barrett esophagus, peptic stricture and adenocarcinoma from chronic reflux",
+    "Aspiration pneumonia from achalasia or Zenker diverticulum",
+    "Mediastinitis and sepsis after esophageal perforation",
+    "Leak, bleeding, stricture, internal hernia, marginal ulcer, dumping and nutritional deficiencies after bariatric surgery"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What test must you do before a fundoplication?",
+      "a": "Esophageal manometry, to rule out achalasia or absent peristalsis, along with confirmation of reflux by pH monitoring or endoscopy."
+    },
+    {
+      "q": "Dysphagia to both solids and liquids from the start. What do you suspect?",
+      "a": "A motility disorder such as achalasia."
+    },
+    {
+      "q": "Why do endoscopy in suspected achalasia?",
+      "a": "To exclude pseudoachalasia from a tumor at the gastroesophageal junction."
+    },
+    {
+      "q": "Where does a Zenker diverticulum form?",
+      "a": "At Killian triangle, between the thyropharyngeus and cricopharyngeus muscles at the back of the hypopharynx."
+    },
+    {
+      "q": "Vomiting after a large meal, then chest pain and neck crepitus. Diagnosis and test?",
+      "a": "Boerhaave syndrome; CT chest with oral water-soluble contrast or a contrast esophagram."
+    },
+    {
+      "q": "What BMI qualifies for metabolic and bariatric surgery under the 2022 ASMBS/IFSO statement?",
+      "a": "BMI 35 or more regardless of other disease; consider at 30 to 34.9 with metabolic disease."
+    },
+    {
+      "q": "A patient two years after gastric bypass has crampy pain. What can't you miss?",
+      "a": "An internal hernia, which can strangulate the small bowel."
+    }
+  ],
+  "pearls": [
+    "Heartburn that doesn't respond to a PPI is often not reflux; confirm before anyone operates.",
+    "In a vomiting patient after bariatric surgery, give thiamine before dextrose to avoid Wernicke encephalopathy.",
+    "A normal CT does not rule out internal hernia after gastric bypass; if the pain persists, the surgeon may still look."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "achalasia diagnosis and management",
+    "highRisk": true,
+    "guidelineRefs": [
+      "ACG clinical guideline for diagnosis and management of gastroesophageal reflux disease 2022",
+      "ACG clinical guidelines: diagnosis and management of achalasia 2020",
+      "SAGES guidelines for the surgical treatment of gastroesophageal reflux disease 2021",
+      "2022 ASMBS/IFSO indications for metabolic and bariatric surgery",
+      "Esophageal emergencies: WSES guidelines 2019"
+    ],
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: confirm the PPI trial length, the bariatric BMI thresholds and the Asian threshold, and the perforation imaging;"
+  }
+}

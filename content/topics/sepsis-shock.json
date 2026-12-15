@@ -1,0 +1,108 @@
+{
+  "id": "sepsis-shock",
+  "title": "Sepsis, septic shock and the four types of shock",
+  "week": 4,
+  "days": [
+    17
+  ],
+  "blueprintTopicIds": [
+    "id-sepsis-systemic-inflammatory-response-syndrome",
+    "cv-shock-distributive",
+    "cv-shock-hypovolemic",
+    "cv-shock-cardiogenic",
+    "cv-shock-obstructive"
+  ],
+  "setting": [
+    "ED",
+    "inpatient"
+  ],
+  "pediatric": false,
+  "summary": "Sepsis is life-threatening organ dysfunction caused by a dysregulated response to infection. Septic shock is sepsis that needs vasopressors to hold a mean arterial pressure of 65 mm Hg and has a lactate above 2 mmol/L despite adequate fluids. Recognize it early, give antibiotics fast, resuscitate with balanced crystalloid, start norepinephrine for persistent hypotension and, in surgical patients above all, control the source. Shock in general is inadequate tissue perfusion and comes in four types: hypovolemic, distributive, cardiogenic and obstructive. The exam, the neck veins, a bedside ultrasound and the response to fluid tell them apart.",
+  "keyPoints": [
+    "Sepsis-3: sepsis is infection with organ dysfunction (an acute rise of 2 or more points in the SOFA score); septic shock adds vasopressors needed for a MAP of at least 65 mm Hg and lactate above 2 mmol/L despite adequate fluid.",
+    "Use a standard sepsis screening tool; qSOFA alone should not be the screening tool because it misses many patients.",
+    "Give antimicrobials within 1 hour of recognizing probable or definite sepsis, or possible sepsis with shock; for possible sepsis without shock, a rapid workup is reasonable, with antibiotics within 3 hours if infection is still suspected.",
+    "For hypoperfusion or shock, give at least 30 mL/kg of IV crystalloid in the first 3 hours, using adjusted or ideal body weight when BMI is over 30, and reassess often.",
+    "Balanced crystalloids such as lactated Ringer's are preferred over normal saline; albumin is not routinely added.",
+    "Guide further fluid with dynamic measures such as a passive leg raise or a fluid challenge with stroke volume or pulse pressure change, rather than the exam or CVP alone.",
+    "Target an initial MAP above 65 mm Hg; a target of 60 to 65 mm Hg is suggested for patients aged 65 and older.",
+    "Norepinephrine is the first vasopressor; vasopressin is the usual second agent, epinephrine can be added, and dobutamine is added for cardiac dysfunction with poor perfusion.",
+    "IV corticosteroids are suggested for septic shock that needs ongoing vasopressor support.",
+    "Source control (drain the abscess, debride necrotic tissue, remove the infected line, resect the dead bowel) should happen as soon as it is practical."
+  ],
+  "presentation": [
+    "Fever or hypothermia, tachycardia, tachypnea, altered mental status, low urine output",
+    "Warm, flushed skin early in distributive shock; cold, mottled skin and slow capillary refill as perfusion fails",
+    "Hypovolemic: flat neck veins, tachycardia, cool skin, history of bleeding or fluid loss",
+    "Cardiogenic: distended neck veins, crackles, cool extremities, recent MI or arrhythmia",
+    "Obstructive: distended neck veins with clear lungs; tension pneumothorax, cardiac tamponade or massive pulmonary embolism",
+    "Neurogenic (a distributive form): hypotension with bradycardia and warm extremities after spinal cord injury"
+  ],
+  "workup": [
+    "Lactate, repeated to see whether resuscitation is working, along with capillary refill time",
+    "Blood cultures (two sets) before antibiotics if this causes no meaningful delay, plus cultures from the likely source",
+    "CBC, chemistry, creatinine, bilirubin, coagulation studies, blood gas",
+    "Imaging aimed at the source: CT abdomen and pelvis for an abdominal source after surgery, chest radiograph, ultrasound",
+    "Bedside ultrasound (heart, IVC, lungs, abdomen) to sort the type of shock"
+  ],
+  "management": [
+    "Broad-spectrum antibiotics chosen for the likely source and local resistance; add anaerobic cover for intra-abdominal, gynecologic, necrotizing soft-tissue, head and neck or CNS sources",
+    "Give beta-lactams as prolonged infusions after the loading dose where possible, and narrow therapy once cultures return",
+    "Empiric antifungal therapy is not routine; consider it with specific risk factors",
+    "Crystalloid boluses with frequent reassessment, then norepinephrine through peripheral or central access; arterial line when vasopressor needs are moderate to high or several pressors run",
+    "Source control as early as practical",
+    "Once the patient is stable and fluid overloaded, active fluid removal with diuretics is suggested",
+    "Cardiogenic shock: cardiology, inotropes, revascularization for MI; obstructive shock: needle or finger thoracostomy, pericardiocentesis or reperfusion for PE; hypovolemic shock: stop the loss and replace it"
+  ],
+  "complications": [
+    "Acute kidney injury, ARDS, disseminated intravascular coagulation",
+    "Multiorgan failure and death",
+    "Fluid overload from excess resuscitation",
+    "Long-term weakness and cognitive impairment after critical illness"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What defines septic shock?",
+      "a": "Sepsis needing vasopressors to keep MAP at 65 mm Hg or more, with lactate above 2 mmol/L despite adequate fluid resuscitation."
+    },
+    {
+      "q": "How much fluid for sepsis with hypoperfusion, and how fast?",
+      "a": "At least 30 mL/kg of crystalloid in the first 3 hours, preferably balanced crystalloid, with frequent reassessment."
+    },
+    {
+      "q": "What is the first-line vasopressor in septic shock?",
+      "a": "Norepinephrine."
+    },
+    {
+      "q": "When should antibiotics start in septic shock?",
+      "a": "Within 1 hour of recognition."
+    },
+    {
+      "q": "Hypotension, distended neck veins and clear lungs: which kind of shock?",
+      "a": "Obstructive: think tension pneumothorax, cardiac tamponade or massive PE."
+    },
+    {
+      "q": "Hypotension with bradycardia and warm skin after a spinal cord injury?",
+      "a": "Neurogenic shock, a form of distributive shock."
+    },
+    {
+      "q": "Why does an anastomotic leak in septic shock need surgery and not just antibiotics?",
+      "a": "Without source control the contamination continues, and antibiotics and pressors alone will not reverse the shock."
+    }
+  ],
+  "pearls": [
+    "In a postoperative patient with sepsis, assume the operation is the source until proven otherwise.",
+    "The SSC guidelines are under review and grades change; check the current edition before teaching a number.",
+    "Lactate can be raised by epinephrine, liver failure and seizures, not only by poor perfusion."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
+    "highRisk": true,
+    "guidelineRefs": [
+      "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)",
+      "Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA 2016"
+    ],
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Written from published summaries of the SSC 2026 adult guideline (antibiotic timing, 30 mL/kg, balanced crystalloids, MAP above 65 and 60 to 65 at age 65 or older, norepinephrine then vasopressin, steroids suggested, anaerobic cover only with risk factors, no routine antifungals, de-resuscitation). Reviewer: confirm each against the full guideline text; the SSC 2026 summary did not state a hydrocortisone dose, so none is given."
+  }
+}

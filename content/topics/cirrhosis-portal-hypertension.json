@@ -1,0 +1,108 @@
+{
+  "id": "cirrhosis-portal-hypertension",
+  "title": "Cirrhosis and portal hypertension in the surgical patient: surgical risk, ascites, encephalopathy and varices",
+  "week": 4,
+  "days": [
+    19
+  ],
+  "blueprintTopicIds": [
+    "gi-cirrhosis",
+    "gi-portal-hypertension",
+    "gi-varices"
+  ],
+  "setting": [
+    "inpatient",
+    "outpatient"
+  ],
+  "pediatric": false,
+  "summary": "Patients with cirrhosis tolerate surgery poorly, so a surgical team needs to judge risk and manage the complications of portal hypertension. Child-Turcotte-Pugh class and MELD score estimate surgical risk; decompensated patients are rarely offered elective surgery outside specialist centers. Ascites is tapped for diagnosis when new or when a patient with ascites is admitted, and spontaneous bacterial peritonitis is diagnosed by a neutrophil count of 250 cells/mm3 or more. Hepatic encephalopathy has a trigger that needs finding. Varices are screened for and prevented with a nonselective beta-blocker or banding; acute variceal bleeding is covered on the GI bleeding page. An abnormal INR does not mean the patient will bleed.",
+  "keyPoints": [
+    "Common causes of cirrhosis are alcohol, metabolic dysfunction-associated steatotic liver disease and chronic hepatitis B or C.",
+    "Child-Turcotte-Pugh scoring uses bilirubin, albumin, INR, ascites and encephalopathy; MELD uses bilirubin, INR, creatinine and sodium (MELD 3.0 adds sex and albumin).",
+    "Elective surgery is usually reasonable in compensated (Child A) cirrhosis, needs careful selection in Child B, and is generally avoided in Child C or decompensated patients outside transplant centers; tools such as VOCAL-Penn estimate the risk.",
+    "Do a diagnostic paracentesis for new ascites and in every patient with ascites who is admitted or has a GI bleed; a serum-ascites albumin gradient of 1.1 g/dL or more points to portal hypertension.",
+    "Spontaneous bacterial peritonitis: ascitic neutrophils of 250 cells/mm3 or more; treat with a third-generation cephalosporin, and add IV albumin when creatinine, BUN or bilirubin is raised.",
+    "Ascites management: sodium restriction to about 2 g a day and spironolactone with furosemide (about 100 to 40 mg); give albumin, about 6 to 8 g per liter removed, after paracentesis of more than 5 liters.",
+    "Hepatic encephalopathy usually has a trigger: GI bleeding, infection, constipation, dehydration, low potassium or sedatives; treat with lactulose and add rifaximin to prevent recurrence.",
+    "Primary prevention of variceal bleeding uses a nonselective beta-blocker (carvedilol preferred) or band ligation for high-risk varices.",
+    "In acute variceal bleeding, start a vasoactive drug and antibiotic prophylaxis, transfuse restrictively, and band within 12 hours.",
+    "INR does not predict bleeding in cirrhosis; don't give plasma just to correct the INR before a procedure."
+  ],
+  "presentation": [
+    "Jaundice, spider angiomas, palmar erythema, gynecomastia, testicular atrophy, caput medusae",
+    "Ascites, splenomegaly, thrombocytopenia",
+    "Confusion, sleep reversal, asterixis (hepatic encephalopathy)",
+    "Hematemesis or melena from varices",
+    "Umbilical hernia with tense ascites; skin thinning or leakage over it is urgent"
+  ],
+  "workup": [
+    "Liver panel, albumin, INR, CBC with platelets, creatinine, sodium; calculate Child-Turcotte-Pugh class and MELD",
+    "Diagnostic paracentesis: cell count with differential, albumin, total protein, culture in blood culture bottles at the bedside",
+    "Ultrasound with Doppler for liver nodules, ascites and portal vein patency",
+    "Variceal screening by endoscopy, or skipped when liver stiffness is below 20 kPa and platelets are above 150,000 (Baveno VII)"
+  ],
+  "management": [
+    "Before elective surgery: hepatology input, optimize ascites, nutrition, encephalopathy and kidney function; consider whether the operation is truly needed",
+    "Umbilical hernia in cirrhosis: control the ascites first, then repair electively; emergency repair for incarceration, rupture or skin breakdown",
+    "SBP: ceftriaxone or cefotaxime, plus albumin 1.5 g/kg on day 1 and 1 g/kg on day 3 when creatinine is above 1 mg/dL, BUN above 30 mg/dL or bilirubin above 4 mg/dL; long-term prophylaxis after an episode",
+    "Encephalopathy: treat the trigger, lactulose titrated to 2 to 3 soft stools a day, rifaximin added for recurrence",
+    "Avoid NSAIDs, aminoglycosides and benzodiazepines; use acetaminophen at reduced doses for pain",
+    "Refractory ascites or recurrent variceal bleeding: TIPS evaluation and referral for transplant assessment"
+  ],
+  "complications": [
+    "Hepatorenal syndrome and acute kidney injury",
+    "Postoperative liver decompensation and death",
+    "Hepatocellular carcinoma (screen with ultrasound every 6 months)",
+    "Encephalopathy after TIPS",
+    "Variceal hemorrhage"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What ascitic fluid finding diagnoses SBP?",
+      "a": "A neutrophil count of 250 cells/mm3 or more."
+    },
+    {
+      "q": "What does a SAAG of 1.1 g/dL or more tell you?",
+      "a": "The ascites is from portal hypertension."
+    },
+    {
+      "q": "What are the five parts of the Child-Turcotte-Pugh score?",
+      "a": "Bilirubin, albumin, INR, ascites and encephalopathy."
+    },
+    {
+      "q": "How much albumin after a 6-liter paracentesis?",
+      "a": "About 6 to 8 g per liter removed, so roughly 36 to 48 g."
+    },
+    {
+      "q": "Name four triggers of hepatic encephalopathy.",
+      "a": "Any of: GI bleeding, infection, constipation, dehydration or diuretics, low potassium, sedatives or opioids."
+    },
+    {
+      "q": "Should you give plasma to correct an INR of 2.0 before a paracentesis in cirrhosis?",
+      "a": "No. INR doesn't predict procedural bleeding in cirrhosis, and paracentesis is safe without correction."
+    },
+    {
+      "q": "A Child C patient has a symptomatic gallbladder. Elective cholecystectomy?",
+      "a": "Generally avoided; discuss with hepatology and consider nonoperative options or a transplant center."
+    }
+  ],
+  "pearls": [
+    "Every admitted patient with ascites gets a diagnostic tap; SBP is often silent.",
+    "Don't let a low platelet count or high INR alone stop a needed paracentesis.",
+    "A ruptured umbilical hernia in a patient with ascites is an emergency."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "assessing surgical risk in patients with cirrhosis",
+    "highRisk": true,
+    "guidelineRefs": [
+      "AASLD practice guidance on diagnosis, evaluation and management of ascites, SBP and hepatorenal syndrome 2021",
+      "AASLD practice guidance on risk stratification and management of portal hypertension and varices in cirrhosis 2024",
+      "Baveno VII renewing consensus in portal hypertension 2022",
+      "AGA clinical practice update on surgical risk assessment and perioperative management in cirrhosis 2019",
+      "AGA clinical practice update on coagulation in cirrhosis 2021",
+      "AASLD/EASL practice guideline on hepatic encephalopathy 2014"
+    ],
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: confirm the SBP albumin doses and thresholds, the post-paracentesis albumin dose, the diuretic ratio, the Baveno VII screening cut-offs, the 12-hour banding window and the surgical risk wording."
+  }
+}

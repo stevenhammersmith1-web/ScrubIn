@@ -1,0 +1,94 @@
+{
+  "id": "pediatric-surgical-emergencies",
+  "title": "Pediatric surgical emergencies: pyloric stenosis, intussusception and malrotation with volvulus",
+  "week": 4,
+  "days": [
+    18
+  ],
+  "blueprintTopicIds": [
+    "gi-pyloric-stenosis",
+    "gi-intussusception",
+    "gi-small-intestine-obstruction"
+  ],
+  "setting": [
+    "ED",
+    "inpatient",
+    "OR"
+  ],
+  "pediatric": true,
+  "summary": "Three abdominal emergencies of infancy are high-yield. Hypertrophic pyloric stenosis causes projectile, nonbilious vomiting in a hungry infant a few weeks old, with a hypochloremic, hypokalemic metabolic alkalosis; ultrasound confirms it and pyloromyotomy follows once fluids and electrolytes are corrected. Intussusception causes episodes of colicky pain, often with vomiting and lethargy, in children from about 6 months to 3 years; ultrasound shows a target sign and an air or contrast enema usually reduces it. Bilious vomiting in an infant is malrotation with midgut volvulus until proven otherwise: an upper GI series is the test and a Ladd procedure the treatment, as an emergency.",
+  "keyPoints": [
+    "Pyloric stenosis usually presents at about 2 to 8 weeks of age (peak 3 to 6), more often in first-born boys, with projectile nonbilious vomiting after feeds and a hungry baby.",
+    "The classic electrolyte picture is hypochloremic, hypokalemic metabolic alkalosis; paradoxical aciduria appears late.",
+    "Ultrasound is the test for pyloric stenosis; a thickened, elongated pyloric muscle confirms it, and an olive-like mass may be felt in a calm infant.",
+    "Pyloric stenosis is a medical emergency but not a surgical one: correct dehydration and electrolytes first, then perform pyloromyotomy.",
+    "Intussusception peaks between about 6 months and 3 years; most are ileocolic with no lead point.",
+    "The classic triad of colicky pain, a sausage-shaped mass and currant-jelly stool is present in a minority; lethargy between attacks is a clue.",
+    "Ultrasound is the first test for intussusception and shows a target or doughnut sign.",
+    "Enema reduction with air or contrast under image guidance is first-line in a stable child without peritonitis or perforation; surgery is for peritonitis, perforation, shock or failed reduction.",
+    "Bilious vomiting in an infant needs an urgent upper GI contrast study to rule out malrotation with midgut volvulus, which can kill the whole midgut within hours.",
+    "The Ladd procedure: untwist the bowel counterclockwise, divide Ladd bands, widen the mesentery, remove the appendix, and place the small bowel on the right and colon on the left."
+  ],
+  "presentation": [
+    "Pyloric stenosis: projectile nonbilious vomiting, hunger after vomiting, dehydration, weight loss, visible peristalsis, palpable olive",
+    "Intussusception: sudden bouts of crying with legs drawn up, vomiting, lethargy or pallor between bouts, right-sided sausage mass, late bloody 'currant-jelly' stool",
+    "Malrotation with volvulus: sudden bilious vomiting in a previously well infant, often in the first month; later abdominal distension, bloody stool and shock"
+  ],
+  "workup": [
+    "Pyloric stenosis: abdominal ultrasound; electrolytes, blood gas or bicarbonate, glucose",
+    "Intussusception: abdominal ultrasound; plain films if perforation or obstruction is suspected",
+    "Bilious vomiting: urgent upper GI contrast study looking for an abnormal duodenojejunal junction position or a corkscrew duodenum; go straight to the OR if the child is peritonitic or in shock",
+    "Pediatric surgery consult early for all three"
+  ],
+  "management": [
+    "Pyloric stenosis: stop feeds, IV fluid boluses for dehydration, then maintenance fluid with dextrose and potassium once urine output is established, pyloromyotomy (laparoscopic or open) once electrolytes are normal",
+    "Intussusception: IV access and fluids, air or hydrostatic enema reduction with a surgeon available; operative reduction or resection if enema fails or is unsafe",
+    "Malrotation with volvulus: NG decompression, fluids, antibiotics, emergency Ladd procedure; resect only clearly dead bowel and plan a second look when viability is uncertain",
+    "Groin hernias in infants are covered on the groin hernia page"
+  ],
+  "complications": [
+    "Pyloric stenosis: dehydration, apnea after anesthesia if alkalosis is not corrected, mucosal perforation during pyloromyotomy",
+    "Intussusception: bowel ischemia, perforation during enema, recurrence after enema reduction",
+    "Malrotation with volvulus: midgut necrosis, short bowel syndrome, death"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What electrolyte disturbance does pyloric stenosis cause?",
+      "a": "Hypochloremic, hypokalemic metabolic alkalosis."
+    },
+    {
+      "q": "Is pyloromyotomy done tonight?",
+      "a": "No. Correct dehydration and electrolytes first; the alkalosis raises the risk of apnea after anesthesia."
+    },
+    {
+      "q": "A 9-month-old has bouts of screaming with legs drawn up and is sleepy in between. First test?",
+      "a": "Abdominal ultrasound, looking for a target sign of intussusception."
+    },
+    {
+      "q": "When should an intussusception go straight to surgery instead of enema reduction?",
+      "a": "Peritonitis, perforation, shock, or a failed enema reduction."
+    },
+    {
+      "q": "A 2-week-old has green vomiting. What must you rule out and how?",
+      "a": "Malrotation with midgut volvulus, with an urgent upper GI contrast study."
+    },
+    {
+      "q": "Which way do you untwist a midgut volvulus?",
+      "a": "Counterclockwise ('turn back time')."
+    }
+  ],
+  "pearls": [
+    "Green vomit in a baby is a surgical emergency until proven otherwise; don't wait for the morning.",
+    "Exposure to erythromycin or azithromycin in the first weeks of life raises the risk of pyloric stenosis.",
+    "An older child with intussusception is more likely to have a lead point such as a Meckel diverticulum, polyp or lymphoma."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "intussusception in children",
+    "highRisk": true,
+    "guidelineRefs": [
+      "ACR Appropriateness Criteria: vomiting in infants"
+    ],
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: confirm the age windows, whether to state ultrasound size cut-offs for pyloric stenosis (left out on purpose), and the ACR document year. No single society guideline covers intussusception or malrotation; those items rest on standard pediatric surgical teaching."
+  }
+}

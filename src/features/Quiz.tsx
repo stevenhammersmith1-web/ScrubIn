@@ -7,15 +7,21 @@ import type { Letter, Question } from '../../schemas/index.ts';
 import { examDefs } from './Exam';
 import { href } from '../app/router';
 import { getExamProgress } from '../lib/exams';
+import { shuffledKeys } from '../lib/shuffle';
+
+const LETTERS: Letter[] = ['A', 'B', 'C', 'D', 'E'];
 
 const pct = (c: number, t: number) => (t ? Math.round((100 * c) / t) : 0);
 
 const knownIds = new Set(questions.map((q) => q.id));
 
-// Tutor mode over the whole bank, or over missed questions only. Daily/custom/spaced modes come in Phase 7.
+// Tutor mode over the whole bank, or over missed questions only. Missed questions come back with
+// their answers in a new random order each time, shown as A to E by position; answers are still
+// recorded by the option's own key, so saved progress and the answer key are unaffected. Daily/custom/spaced modes come in Phase 7.
 export function Quiz() {
   const [i, setI] = useState<number | null>(null);
   const [list, setList] = useState<Question[]>(questions);
+  const [order, setOrder] = useState<Map<string, Letter[]> | null>(null);
   const [chosen, setChosen] = useState<Letter | null>(null);
   const [session, setSession] = useState<QuizSession | null>(null);
   const [done, setDone] = useState<QuizSession | null>(null);
@@ -41,8 +47,9 @@ export function Quiz() {
     );
   }
 
-  const start = (qs: Question[], title: string) => {
+  const start = (qs: Question[], title: string, shuffle = false) => {
     setList(qs);
+    setOrder(shuffle ? new Map(qs.map((q): [string, Letter[]] => [q.id, shuffledKeys(q.options.map((o) => o.key), q.answer)])) : null);
     setSession(newSession(title, 'practice'));
     setI(0);
   };
@@ -61,10 +68,10 @@ export function Quiz() {
           <h2>Missed questions</h2>
           <p class="muted">
             {missed.length
-              ? `${missed.length} question${missed.length > 1 ? 's' : ''} you last answered wrong, in quizzes or exams. Get one right and it leaves the list.`
+              ? `${missed.length} question${missed.length > 1 ? 's' : ''} you last answered wrong, in quizzes or exams. Get one right and it leaves the list. Answers come back in a new order each time.`
               : 'Nothing to redo yet. Questions you answer wrong in quizzes or exams show up here.'}
           </p>
-          <button class="btn" disabled={!missed.length} onClick={() => start(missed, 'Missed questions')}>
+          <button class="btn" disabled={!missed.length} onClick={() => start(missed, 'Missed questions', true)}>
             Redo missed questions
           </button>
         </Card>
@@ -96,6 +103,9 @@ export function Quiz() {
   }
 
   const q = list[i];
+  const keys = order?.get(q.id);
+  const shown = keys ? keys.map((k) => q.options.find((o) => o.key === k)!) : q.options;
+  const label = (key: Letter) => (keys ? LETTERS[keys.indexOf(key)] : key);
   const answered = chosen !== null;
   const last = i + 1 >= list.length;
   const next = () => {
@@ -116,7 +126,7 @@ export function Quiz() {
       </div>
       <Card><p class="stem">{q.stem}</p></Card>
       <div class="options" role="group" aria-label="Answer options">
-        {q.options.map((o) => {
+        {shown.map((o) => {
           const state = !answered ? '' : o.key === q.answer ? 'correct' : o.key === chosen ? 'wrong' : 'dim';
           return (
             <button
@@ -127,7 +137,7 @@ export function Quiz() {
                 setSession(recordAnswer(session, q, o.key));
               }}
             >
-              <span class="opt-key">{o.key}</span> {o.text}
+              <span class="opt-key">{label(o.key)}</span> {o.text}
             </button>
           );
         })}
@@ -135,15 +145,15 @@ export function Quiz() {
       {answered && (
         <>
           <Card class={chosen === q.answer ? 'card-good' : 'card-bad'}>
-            <h3>{chosen === q.answer ? 'Correct' : `Incorrect. The answer is ${q.answer}.`}</h3>
+            <h3>{chosen === q.answer ? 'Correct' : `Incorrect. The answer is ${label(q.answer)}.`}</h3>
             <p>{q.explanation}</p>
           </Card>
           <Card>
             <h3>Why the others are wrong</h3>
             <dl class="rationale">
-              {q.options.filter((o) => o.key !== q.answer).map((o) => (
+              {shown.filter((o) => o.key !== q.answer).map((o) => (
                 <>
-                  <dt>{o.key}. {o.text}</dt>
+                  <dt>{label(o.key)}. {o.text}</dt>
                   <dd>{q.distractorRationale[o.key]}</dd>
                 </>
               ))}

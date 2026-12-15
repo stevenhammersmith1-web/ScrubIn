@@ -5,8 +5,10 @@
     {
       "day": 16,
       "title": "Post-op complications",
-      "focus": "Spiral review of post-op fever and wound infection, ileus and obstruction, and DVT and PE. Then Mixed review A: 25 timed questions drawn from Weeks 1 to 3.",
+      "focus": "Anastomotic leak, fascial dehiscence and fistula; post-op pneumonia, urinary retention, delirium and myocardial injury. Spiral review of post-op fever and wound infection, ileus and obstruction, and DVT and PE. Then Mixed review A: 25 timed questions drawn from Weeks 1 to 3.",
       "topicIds": [
+        "leak-dehiscence-fistula",
+        "postop-medical-complications",
         "postop-fever-wounds",
         "small-bowel-obstruction",
         "venous-disease"
@@ -53,8 +55,10 @@
     {
       "day": 17,
       "title": "Surgical critical care",
-      "focus": "Spiral review of fluids, electrolytes and acid-base, and of shock and resuscitation in trauma. Then Mixed review B: 25 timed questions drawn from Weeks 1 to 3.",
+      "focus": "Sepsis and the four types of shock; ARDS, AKI, acid-base, transfusion, anticoagulant reversal and nutrition. Spiral review of fluids, electrolytes and acid-base, and of shock and resuscitation in trauma. Then Mixed review B: 25 timed questions drawn from Weeks 1 to 3.",
       "topicIds": [
+        "sepsis-shock",
+        "surgical-critical-care",
         "fluids-electrolytes",
         "trauma-initial-assessment"
       ],
@@ -100,8 +104,10 @@
     {
       "day": 18,
       "title": "Pediatric & GU emergencies",
-      "focus": "Spiral review of pediatric appendicitis and infant hernias, and of necrotizing infection including Fournier gangrene. Then Mixed review C: 25 timed questions drawn from Weeks 1 to 3.",
+      "focus": "Pyloric stenosis, intussusception and malrotation; testicular torsion, undescended testis, hydrocele and varicocele. Spiral review of pediatric appendicitis and infant hernias, and of necrotizing infection including Fournier gangrene. Then Mixed review C: 25 timed questions drawn from Weeks 1 to 3.",
       "topicIds": [
+        "pediatric-surgical-emergencies",
+        "scrotal-gu-emergencies",
         "appendicitis",
         "groin-hernias",
         "soft-tissue-infections"
@@ -148,8 +154,10 @@
     {
       "day": 19,
       "title": "Foregut, liver & professional practice",
-      "focus": "Spiral review of variceal and other upper GI bleeding and of peptic ulcer disease; informed consent and capacity (diagrams below). Repeat Mock Oral #1 as practice for the final oral.",
+      "focus": "GERD, achalasia, Zenker, esophageal perforation and bariatric surgery; cirrhosis and portal hypertension. Spiral review of variceal and other upper GI bleeding and of peptic ulcer disease; informed consent and capacity (diagrams below). Repeat Mock Oral #1 as practice for the final oral.",
       "topicIds": [
+        "esophagus-bariatrics",
+        "cirrhosis-portal-hypertension",
         "gi-bleeding",
         "peptic-ulcer-disease"
       ],

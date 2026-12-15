@@ -1,0 +1,100 @@
+{
+  "id": "postop-medical-complications",
+  "title": "Postoperative atelectasis, pneumonia, urinary retention, delirium and myocardial injury",
+  "week": 4,
+  "days": [
+    16
+  ],
+  "blueprintTopicIds": [
+    "pulm-pneumonias",
+    "neuro-delirium",
+    "cv-acute-coronary-syndrome",
+    "gu-benign-prostatic-hyperplasia"
+  ],
+  "setting": [
+    "inpatient"
+  ],
+  "pediatric": false,
+  "summary": "Many postoperative problems are medical rather than surgical. Atelectasis and pneumonia follow abdominal and chest operations, especially with poor pain control and little movement. Urinary retention is common after spinal anesthesia, hernia and anorectal surgery, and in older men. Delirium is an acute, fluctuating loss of attention that is often hypoactive and missed; it has a cause that needs finding. Myocardial injury after surgery is usually silent and shows up only as a troponin rise. Venous thromboembolism is covered with venous disease. Prevention through pain control, early walking, removing catheters early and avoiding deliriogenic drugs does most of the work.",
+  "keyPoints": [
+    "Atelectasis is common after abdominal and thoracic surgery; good pain control, early mobilization and deep breathing help prevent it.",
+    "Postoperative pneumonia is a hospital-acquired pneumonia: new infiltrate plus fever, purulent sputum, leukocytosis or worsening oxygenation; choose antibiotics by the local antibiogram and MRSA and Pseudomonas risk.",
+    "Urinary retention risk factors include older male sex, prostate enlargement, spinal or epidural anesthesia, opioids, anticholinergics, large IV fluid volumes, and hernia or anorectal surgery.",
+    "Confirm retention with a bladder scan and catheterize when the volume passes the local protocol threshold or the patient is uncomfortable.",
+    "Remove urinary catheters as soon as they are not needed, ideally within 24 hours after surgery, to prevent catheter-associated infection.",
+    "Delirium is an acute, fluctuating disturbance of attention and awareness; the hypoactive form is the most common and the most often missed.",
+    "Screen for delirium with a validated tool such as the Confusion Assessment Method (CAM) or the 4AT, and look for the cause: drugs, infection, hypoxia, pain, urinary retention, constipation, electrolytes and withdrawal.",
+    "Treat delirium first with non-drug measures; avoid benzodiazepines except for alcohol or benzodiazepine withdrawal, and keep antipsychotics for severe agitation that endangers the patient or staff.",
+    "Most myocardial injury after noncardiac surgery causes no chest pain; troponin surveillance is reasonable in patients at high cardiac risk.",
+    "Alcohol withdrawal can start 6 to 24 hours after the last drink, seizures are most likely at 12 to 48 hours, and delirium tremens usually appears 48 to 96 hours after."
+  ],
+  "presentation": [
+    "Atelectasis: low-grade fever, reduced breath sounds at the bases, mild hypoxemia",
+    "Pneumonia: fever, cough, purulent sputum, rising oxygen needs, new infiltrate",
+    "Urinary retention: lower abdominal discomfort, inability to void or frequent small voids, a palpable bladder, restlessness in a confused patient",
+    "Delirium: inattention, disorganized thinking, altered level of consciousness, often worse at night; may look quiet and withdrawn",
+    "Myocardial injury: often silent; may show tachycardia, hypotension, new arrhythmia or heart failure"
+  ],
+  "workup": [
+    "Chest radiograph and blood or sputum cultures for suspected pneumonia",
+    "Bladder scan for suspected retention",
+    "For delirium: review the medication list, vital signs, oxygen saturation, glucose, electrolytes, CBC, urinalysis when indicated, and a bladder scan; image the head only with a focal deficit, a fall or anticoagulation",
+    "ECG and serial troponin for suspected myocardial injury or ischemia"
+  ],
+  "management": [
+    "Pulmonary: multimodal analgesia, early walking, deep breathing and coughing, incentive spirometry as an adjunct, head of bed raised, early antibiotics for pneumonia",
+    "Urinary retention: straight or indwelling catheter, review drugs, consider an alpha-blocker such as tamsulosin in men, trial of voiding",
+    "Delirium: reorient, glasses and hearing aids on, sleep at night, daytime light and activity, family presence, treat pain, stop deliriogenic drugs",
+    "Alcohol withdrawal: symptom-triggered benzodiazepines guided by a withdrawal scale, thiamine before glucose, electrolyte replacement",
+    "Myocardial injury: cardiology input, treat the trigger (anemia, hypotension, tachycardia, hypoxia), aspirin and statin when appropriate and bleeding risk allows"
+  ],
+  "complications": [
+    "Respiratory failure and sepsis from pneumonia",
+    "Bladder overdistension injury and urinary infection",
+    "Falls, aspiration, longer stay and later cognitive decline after delirium",
+    "Death after myocardial injury, which carries a higher 30-day mortality"
+  ],
+  "pimpQuestions": [
+    {
+      "q": "What is the most common form of delirium after surgery?",
+      "a": "Hypoactive delirium, which is easy to miss because the patient is quiet."
+    },
+    {
+      "q": "Name four reversible causes of postoperative delirium.",
+      "a": "Any of: drugs (benzodiazepines, anticholinergics, opioids), infection, hypoxia, pain, urinary retention, constipation, electrolyte or glucose problems, alcohol withdrawal."
+    },
+    {
+      "q": "When is delirium tremens most likely after the last drink?",
+      "a": "Usually 48 to 96 hours after."
+    },
+    {
+      "q": "Who is at risk of urinary retention after an inguinal hernia repair?",
+      "a": "Older men, especially with prostate enlargement, and patients who had spinal anesthesia, opioids, anticholinergics or a lot of IV fluid."
+    },
+    {
+      "q": "Why remove a urinary catheter early?",
+      "a": "Catheter-associated urinary infection risk rises with every day the catheter stays in."
+    },
+    {
+      "q": "How does myocardial injury after noncardiac surgery usually present?",
+      "a": "Silently, as a troponin rise without chest pain."
+    }
+  ],
+  "pearls": [
+    "A confused older patient pulling at lines: check oxygen, glucose and the bladder before reaching for a sedative.",
+    "Give thiamine before glucose in anyone at risk of alcohol use disorder or malnutrition."
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "postoperative delirium in older adults",
+    "highRisk": true,
+    "guidelineRefs": [
+      "American Geriatrics Society clinical practice guideline for postoperative delirium in older adults 2015",
+      "ESAIC guideline on postoperative delirium in adult patients, 2024 update",
+      "2024 ACC/AHA guideline for perioperative cardiovascular management for noncardiac surgery",
+      "IDSA/ATS hospital-acquired and ventilator-associated pneumonia guideline 2016",
+      "CDC/HICPAC guideline for prevention of catheter-associated urinary tract infections 2009"
+    ],
+    "notes": "Topic page added 2026-12-15 for Week 4. Written in original wording from the cited guidelines; not yet through the OpenEvidence review. Reviewer: confirm the alcohol withdrawal time windows, the catheter removal timing and the troponin surveillance wording."
+  }
+}

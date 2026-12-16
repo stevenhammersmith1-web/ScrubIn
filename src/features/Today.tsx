@@ -1,6 +1,6 @@
 import { Page, Card } from '../components/ui';
 import { useSettings, updateSettings } from '../app/settings';
-import { parseLocalDate, rotationDay, TOTAL_DAYS, toIsoDate } from '../lib/rotation';
+import { parseLocalDate, rotationDay, TOTAL_DAYS } from '../lib/rotation';
 import { dayByNumber, topicById, oralById } from '../app/content';
 import { href } from '../app/router';
 import { EmailProgressButton } from '../components/EmailProgress';
@@ -15,27 +15,9 @@ export function Today() {
     return (
       <Page title="Welcome">
         <Card>
-          <h2>Let's set up your rotation</h2>
-          <p>Your name goes on the progress reports you send your preceptor. The start date lets the app count weekdays to show each day's plan.</p>
-          <label class="field">
-            Your name
-            <input id="name" autocomplete="name" value={s.studentName} />
-          </label>
-          <label class="field">
-            Rotation start date
-            <input type="date" value={toIsoDate(new Date())} id="start" />
-          </label>
-          <button
-            class="btn"
-            onClick={() =>
-              updateSettings({
-                studentName: (document.getElementById('name') as HTMLInputElement).value.trim(),
-                startDate: (document.getElementById('start') as HTMLInputElement).value || null,
-              })
-            }
-          >
-            Save
-          </button>
+          <h2>Set up your rotation</h2>
+          <p>Add your rotation start date so the app can show each day's plan.</p>
+          <button class="btn" onClick={() => updateSettings({ setupDone: false })}>Set up</button>
         </Card>
       </Page>
     );

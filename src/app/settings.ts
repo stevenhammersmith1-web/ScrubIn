@@ -4,14 +4,18 @@ import { PRECEPTOR_EMAIL } from './config';
 
 export interface Settings {
   studentName: string;
+  school: string; // PA program the student is from
   preceptorEmail: string;
   startDate: string | null; // YYYY-MM-DD
   theme: 'system' | 'light' | 'dark';
   textSize: 'normal' | 'large' | 'larger';
   disclaimerAccepted: boolean;
+  setupDone: boolean; // first-time screen (name, school, start date) finished
 }
 
-const DEFAULTS: Settings = { studentName: '', preceptorEmail: PRECEPTOR_EMAIL, startDate: null, theme: 'system', textSize: 'normal', disclaimerAccepted: false };
+const DEFAULTS: Settings = {
+  studentName: '', school: '', preceptorEmail: PRECEPTOR_EMAIL, startDate: null, theme: 'system', textSize: 'normal', disclaimerAccepted: false, setupDone: false,
+};
 // A blank saved email falls back to the configured preceptor address.
 const fromStorage = (): Settings => {
   const s = { ...DEFAULTS, ...load<Partial<Settings>>('settings', {}) };

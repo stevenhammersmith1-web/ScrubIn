@@ -23,12 +23,13 @@ describe('progress summary', () => {
   it('builds an email with name, checkpoint and session scores', () => {
     const sessions: QuizSession[] = [{ id: 's1', at: '2027-01-05T10:00:00Z', title: 'Practice', kind: 'practice', total: 10, correct: 7, finished: true, byCategory: {} }];
     const { subject, body } = progressEmail(
-      { studentName: 'Pat Lee', startDate: '2027-01-04', rotationDay: 5, answers, sessions, categoryName: names, appName: 'Scrub In', now: new Date('2027-01-08T12:00:00Z') },
+      { studentName: 'Pat Lee', school: 'Ohio State PA Program', startDate: '2027-01-04', rotationDay: 5, answers, sessions, categoryName: names, appName: 'Scrub In', now: new Date('2027-01-08T12:00:00Z') },
       summarize(answers, cat, names),
       'End of Week 1',
     );
     expect(subject).toBe('Scrub In progress: Pat Lee (End of Week 1)');
     expect(body).toContain('Student: Pat Lee');
+    expect(body).toContain('School: Ohio State PA Program');
     expect(body).toContain('day 5 of 19');
     expect(body).toContain('Practice: 7/10 (70%)');
     expect(body).toContain('Correct on first try: 1 (50%)');

@@ -40,7 +40,7 @@ export function EmailProgressButton({ checkpoint, checkpointId, label = 'Email p
     const summary = summarize(answers, (id) => questionById.get(id)?.contentCategoryId, (id) => categoryName.get(id) ?? id);
     const { subject, body } = progressEmail(
       {
-        studentName: s.studentName, startDate: s.startDate, rotationDay: start ? rotationDay(start, new Date()) : 0,
+        studentName: s.studentName, school: s.school, startDate: s.startDate, rotationDay: start ? rotationDay(start, new Date()) : 0,
         answers, sessions: getSessions(), orals: getOralResults(), categoryName: (id) => categoryName.get(id) ?? id, appName: APP_NAME, now: new Date(),
       },
       summary,

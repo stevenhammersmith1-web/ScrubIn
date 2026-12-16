@@ -10,6 +10,7 @@ import { More } from '../features/More';
 import { ExamPage } from '../features/Exam';
 import { Instruments, InstrumentPage, Flashcards, Sutures } from '../features/Instruments';
 import { PreCaseList, PreCasePage } from '../features/PreCase';
+import { SetupGate } from '../components/Setup';
 
 function Screen({ route }: { route: string[] }) {
   const [name, arg] = route;
@@ -46,6 +47,7 @@ export function App() {
           </div>
         </div>
       )}
+      {s.disclaimerAccepted && !s.setupDone && <SetupGate />}
       <Screen route={route} />
       <TabBar route={route[0]} />
     </>

@@ -5,6 +5,7 @@ import { TOTAL_DAYS } from './rotation';
 
 export interface ProgressInput {
   studentName: string;
+  school?: string;
   startDate: string | null;
   rotationDay: number; // 0 = not started, > TOTAL_DAYS = finished
   answers: AnswerLog;
@@ -52,6 +53,7 @@ export function progressEmail(
   const lines = [
     `${input.appName} progress report`,
     `Student: ${name}`,
+    ...(input.school?.trim() ? [`School: ${input.school.trim()}`] : []),
     `Rotation start: ${input.startDate ?? 'not set'} (${dayText})`,
     `Sent: ${input.now.toLocaleString()}`,
     checkpoint ? `Checkpoint: ${checkpoint}` : '',

@@ -33,3 +33,15 @@ export function rotationDay(start: Date, today: Date): number {
 // Thursday (Day 19) on the student's own for the final practice exam; the school's exam is on Friday.
 export const TOTAL_DAYS = 19;
 export const weekOfDay = (day: number) => Math.min(4, Math.max(1, Math.ceil(day / 5)));
+
+/** One line for the setup screen saying what the chosen start date means for today. */
+export function startDateNote(start: Date, today: Date): string {
+  const n = rotationDay(start, today);
+  if (n === 0) {
+    const first = new Date(start.getFullYear(), start.getMonth(), start.getDate());
+    while (!isWeekday(first)) first.setDate(first.getDate() + 1);
+    return `Day 1 will be ${first.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}.`;
+  }
+  if (n > TOTAL_DAYS) return 'That date is more than 4 weeks ago, so the app would show the rotation as finished. Check the date.';
+  return `Today is Day ${n} of ${TOTAL_DAYS}. Weekends are skipped.`;
+}

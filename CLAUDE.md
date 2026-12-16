@@ -339,7 +339,7 @@ Bottom tab bar: **Today · Curriculum · Quiz · Orals · More**
 
 ### Student name and progress emails (added 2026-12-10)
 - The welcome screen asks for the student's name and start date; the name goes on every report.
-- **Email progress:** builds a plain-text summary and opens the student's mail app via `mailto:`. It contains the name, rotation day, % correct on first try overall and by system, and the last 15 quiz/exam scores. No backend, nothing is sent automatically.
+- **Email progress:** builds a plain-text summary and opens the student's mail app via `mailto:`. It contains the name, school, rotation day, % correct on first try overall and by system, and the last 15 quiz/exam scores. No backend, nothing is sent automatically.
 - **Checkpoints:** on days 5, 10, 15 and 20, Today shows a card prompting the student to send progress until they tap it. The end-of-quiz screen also offers to email the score.
 - The preceptor address is `PRECEPTOR_EMAIL` in `src/app/config.ts` (public once deployed) or typed by the student in Settings.
 

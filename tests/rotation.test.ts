@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { rotationDay, parseLocalDate } from '../src/lib/rotation.ts';
+import { rotationDay, parseLocalDate, startDateNote } from '../src/lib/rotation.ts';
 
 const d = (s: string) => parseLocalDate(s)!;
 
@@ -16,4 +16,13 @@ describe('rotationDay', () => {
     expect(rotationDay(d('2027-01-02'), d('2027-01-04'))).toBe(1); // Monday
   });
   it('rejects malformed dates', () => expect(parseLocalDate('01/04/2027')).toBeNull());
+});
+
+describe('startDateNote', () => {
+  it('names today\'s day number during the rotation', () =>
+    expect(startDateNote(d('2027-01-04'), d('2027-01-12'))).toBe('Today is Day 7 of 19. Weekends are skipped.'));
+  it('names the first weekday when the start is ahead', () =>
+    expect(startDateNote(d('2027-01-09'), d('2027-01-05'))).toContain('Day 1 will be'));
+  it('warns when the date makes the rotation already finished', () =>
+    expect(startDateNote(d('2026-11-02'), d('2027-01-05'))).toContain('Check the date'));
 });

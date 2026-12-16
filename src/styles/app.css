@@ -140,6 +140,8 @@ p { margin: 0.4rem 0; }
 
 .disclaimer { font-size: 0.9rem; }
 .gate { position: fixed; inset: 0; z-index: 20; background: rgb(0 0 0 / 0.55); display: flex; align-items: flex-end; justify-content: center; padding: 1rem; }
+.gate-setup { align-items: center; overflow-y: auto; }
+.gate-setup .gate-box { max-height: 100%; overflow-y: auto; }
 .gate-box { background: var(--surface); border-radius: var(--radius); padding: 1.25rem; max-width: 560px; width: 100%; margin-bottom: env(safe-area-inset-bottom); }
 
 .tabbar {

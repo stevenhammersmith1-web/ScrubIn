@@ -25,6 +25,10 @@ export function More() {
           <input value={s.studentName} autocomplete="name" onChange={(e) => updateSettings({ studentName: e.currentTarget.value.trim() })} />
         </label>
         <label class="field">
+          Your PA school
+          <input value={s.school} autocomplete="organization" onChange={(e) => updateSettings({ school: e.currentTarget.value.trim() })} />
+        </label>
+        <label class="field">
           Preceptor email
           <input type="email" value={s.preceptorEmail} onChange={(e) => updateSettings({ preceptorEmail: e.currentTarget.value.trim() })} />
         </label>

@@ -29,7 +29,7 @@
     },
     {
       "q": "Does this patient need antibiotics after surgery?",
-      "a": "Uncomplicated: no, the preoperative dose is enough. Complicated with good source control: a short course, about 3 to 5 days in adults."
+      "a": "Uncomplicated: no, the preoperative dose is enough. Complicated with good source control: a short course of about 2 to 3 days in adults."
     },
     {
       "q": "The appendix looks normal. What else do you check?",
@@ -40,9 +40,10 @@
     "status": "needs_review",
     "uptodateQuery": "laparoscopic appendectomy technique",
     "guidelineRefs": [
-      "WSES Jerusalem guidelines for acute appendicitis 2020"
+      "WSES Jerusalem guidelines for acute appendicitis 2020",
+      "Surgical Infection Society guideline update on intra-abdominal infection 2024"
     ],
     "highRisk": true,
-    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Postoperative antibiotics, stump closure, suction over irrigation, no drains and removing a normal-looking appendix follow WSES 2020 recommendations 7.1-7.2, 4.10, 4.8, 4.12 and 5.3; reviewer: confirm the 2025 WSES edition did not change them."
+    "notes": "Pre-case card added 2026-12-15. Steps and anatomy are standard teaching drawn from the linked topic pages; guideline points checked against the sources listed. Postoperative antibiotics, stump closure, suction over irrigation, no drains and removing a normal-looking appendix follow WSES 2020 recommendations 7.1-7.2, 4.10, 4.8, 4.12 and 5.3; reviewer: confirm the 2025 WSES edition did not change them. 2026-12-16: per OpenEvidence review, the postoperative antibiotic course for complicated appendicitis with good source control is now about 2 to 3 days, not 3 to 5."
   }
 }

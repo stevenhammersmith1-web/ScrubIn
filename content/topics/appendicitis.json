@@ -11,7 +11,7 @@
     "Pain typically starts periumbilical (visceral) and migrates to the right lower quadrant (parietal) over hours.",
     "Anorexia is common; a hungry patient makes appendicitis less likely but does not exclude it.",
     "McBurney point tenderness, Rovsing, psoas and obturator signs support the diagnosis but are not sensitive enough alone.",
-    "Scoring tools such as the Alvarado score and the Pediatric Appendicitis Score help sort low, intermediate and high risk.",
+    "Validated risk scores sort low, intermediate and high risk: the AIR score or the Adult Appendicitis Score in adults, and the Pediatric Appendicitis Score in children; the older Alvarado score is less specific in adults.",
     "CT abdomen/pelvis with IV contrast is the usual imaging test in nonpregnant adults.",
     "Ultrasound is first-line in children and in pregnancy; MRI is the next step in pregnancy if ultrasound is nondiagnostic.",
     "Give antibiotics before incision; laparoscopic appendectomy is the standard operation for uncomplicated disease.",
@@ -64,6 +64,6 @@
     "status": "needs_review",
     "uptodateQuery": "acute appendicitis in adults management",
     "guidelineRefs": ["WSES Jerusalem guidelines, 2025 edition (JAMA Surgery 2026)", "WSES Jerusalem guidelines 2020", "ACR Appropriateness Criteria: right lower quadrant pain"],
-    "notes": "Phase 0 sample topic. Check the antibiotics-only option wording and the pregnancy imaging sequence. 2026-12-14: per OpenEvidence review, the abscess advice (summary sentence 7 and management) is now age-stratified (under 35 versus 35 or older) per the WSES 2025 edition, with a pearl that drainage first remains common US practice; management 5 split into two items."
+    "notes": "Phase 0 sample topic. Check the antibiotics-only option wording and the pregnancy imaging sequence. 2026-12-14: per OpenEvidence review, the abscess advice (summary sentence 7 and management) is now age-stratified (under 35 versus 35 or older) per the WSES 2025 edition, with a pearl that drainage first remains common US practice; management 5 split into two items. 2026-12-16: per OpenEvidence review, the risk-score key point now names the AIR score and Adult Appendicitis Score for adults and notes the Alvarado score is less specific in adults."
   }
 }

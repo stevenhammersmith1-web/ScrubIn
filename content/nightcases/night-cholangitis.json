@@ -1,0 +1,146 @@
+{
+  "id": "night-cholangitis",
+  "title": "Night case: Fever, jaundice and right upper quadrant pain",
+  "condition": "Acute cholangitis",
+  "topicIds": [
+    "choledocholithiasis-cholangitis",
+    "sepsis-shock",
+    "gallstones-cholecystitis"
+  ],
+  "patient": "A 71-year-old man comes to the ED with a day of right upper quadrant pain, shaking chills and yellow eyes. You are the surgical PA asked to see him.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask him, and what do you look for on exam?",
+      "modelAnswer": [
+        "Right upper quadrant or epigastric pain with jaundice, dark urine, pale stools or itching",
+        "Fever and rigors, which point to cholangitis rather than a stone alone",
+        "Known gallstones, earlier biliary pain, and whether he still has his gallbladder",
+        "Painless jaundice with weight loss, which points to malignant obstruction instead",
+        "Exam: jaundice and right upper quadrant tenderness",
+        "Blood pressure and mental status: hypotension or confusion means severe disease",
+        "A palpable, nontender gallbladder with jaundice (Courvoisier sign) suggests cancer rather than a stone"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "Known gallstones; he had two attacks of biliary pain last year and put off surgery.",
+        "Temperature 39.2°C (102.6°F), pulse 112/min, blood pressure 102/64 mm Hg. Awake and oriented.",
+        "Yellow sclerae. Tender right upper quadrant; no palpable gallbladder."
+      ],
+      "prompt": "What is your differential, and what do you order?",
+      "modelAnswer": [
+        "Differential: cholangitis from a duct stone first; also acute cholecystitis, gallstone pancreatitis and malignant obstruction",
+        "CBC, liver tests with direct bilirubin, lipase, metabolic panel, coagulation tests and lactate",
+        "Blood cultures, because cholangitis is suspected",
+        "Right upper quadrant ultrasound for stones and duct dilation",
+        "A common duct over about 6 mm is dilated; it is wider with age and after cholecystectomy",
+        "Ultrasound often misses the stone itself, so a dilated duct matters even without a visible stone"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "WBC 18,500/µL. Total bilirubin 5.8 mg/dL (direct 4.6), alkaline phosphatase 410 U/L, AST 160 U/L, ALT 190 U/L. Lipase normal. INR 1.6. Lactate 3.1 mmol/L.",
+        "Ultrasound: gallstones, common duct 11 mm, no stone seen in the duct."
+      ],
+      "prompt": "What is the diagnosis, and how do you explain it to the attending?",
+      "modelAnswer": [
+        "Acute cholangitis from a common bile duct stone (choledocholithiasis)",
+        "He has Charcot triad: fever, right upper quadrant pain and jaundice; many patients lack one of the three",
+        "Cholestatic pattern: direct bilirubin and alkaline phosphatase raised more than AST and ALT",
+        "The problem is an obstructed duct that has become infected: pus under pressure",
+        "Usual organisms are enteric: Escherichia coli, Klebsiella and Enterococcus",
+        "The raised INR matters: cholestasis and sepsis both prolong it, so check it before ERCP"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "He gets worse",
+      "findings": [
+        "Blood pressure 84/50 mm Hg after the first liter of fluid. He is now confused about where he is."
+      ],
+      "prompt": "An hour later his blood pressure is 84/50 mm Hg and he is confused. What does that mean, and what do you do now?",
+      "modelAnswer": [
+        "Reynolds pentad: Charcot triad plus hypotension and altered mental status, which signals severe cholangitis",
+        "Antibiotics within 1 hour, covering enteric gram-negative organisms, and anaerobes when indicated",
+        "At least 30 mL/kg of IV crystalloid in the first 3 hours for hypoperfusion, preferably a balanced crystalloid, reassessing often",
+        "Norepinephrine if the MAP stays under 65 mm Hg after fluid; for patients 65 and older an initial 60 to 65 mm Hg is suggested",
+        "ICU care",
+        "Urgent biliary drainage once he is resuscitated: antibiotics alone do not work well against pus under pressure"
+      ]
+    },
+    {
+      "id": "procedure",
+      "title": "Draining the duct",
+      "prompt": "How is the duct drained, and what if that fails? What might the attending ask?",
+      "modelAnswer": [
+        "ERCP with sphincterotomy and stone extraction, or stent placement",
+        "In shock or with coagulopathy: a stent without sphincterotomy, and the stones removed at a second ERCP",
+        "If ERCP fails or the anatomy prevents it: percutaneous transhepatic or endoscopic ultrasound-guided drainage",
+        "The common bile duct and pancreatic duct usually join at the ampulla of Vater, which opens into the second part of the duodenum",
+        "Complications of ERCP: pancreatitis (the most common), bleeding and perforation"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "The next morning",
+      "findings": [
+        "Off norepinephrine since 3 AM. Temperature 37.6°C (99.7°F), pulse 92/min. Oriented.",
+        "Bilirubin down to 3.1 mg/dL. A stent was placed; stones remain in the duct.",
+        "New epigastric pain going through to his back. Lipase 4 times the upper limit of normal."
+      ],
+      "prompt": "What do you make of this, and what is your plan for today?",
+      "modelAnswer": [
+        "His sepsis is improving now that the duct is drained",
+        "Liver tests that fall quickly fit a cleared or decompressed duct",
+        "New epigastric pain to the back with lipase over 3 times normal: post-ERCP pancreatitis, the most common ERCP complication",
+        "Treat it like any acute pancreatitis: moderate goal-directed lactated Ringer solution, analgesia, early feeding as tolerated",
+        "Narrow the antibiotics once the blood cultures return",
+        "Watch for complications: recurrent sepsis, liver abscess and gallstone pancreatitis"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "Two other jaundiced patients",
+      "prompt": "(1) A 50-year-old woman had right upper quadrant pain and jaundice yesterday; today she has no fever, her liver tests are falling and her duct is mildly dilated. (2) A 68-year-old man has painless jaundice, weight loss and a palpable nontender gallbladder. How do you handle each?",
+      "modelAnswer": [
+        "Patient 1: liver tests that fall quickly suggest the stone has passed",
+        "With an intermediate probability of a duct stone, use MRCP or endoscopic ultrasound, not ERCP",
+        "ERCP treats; it is used when a stone or cholangitis is already likely, not as a screening test",
+        "Patient 2: painless jaundice with weight loss suggests malignant obstruction",
+        "Courvoisier sign (palpable, nontender gallbladder with jaundice) points to cancer rather than a stone",
+        "Painless jaundice plus a pancreatic head mass is cancer until proven otherwise"
+      ]
+    },
+    {
+      "id": "discharge",
+      "title": "Before he goes home",
+      "prompt": "What does he still need before and after discharge?",
+      "modelAnswer": [
+        "A second ERCP to clear the stones left behind the stent",
+        "Laparoscopic cholecystectomy in the same admission, after the duct is cleared, to lower the risk of another episode",
+        "Alternative: cholecystectomy with an intraoperative cholangiogram and duct exploration",
+        "At the operation: no clipping until the critical view of safety is seen",
+        "Warning signs after a cholecystectomy: pain, fever or rising bilirubin a few days later suggest a bile leak or duct injury",
+        "Long-standing obstruction can cause secondary biliary cirrhosis, one reason the duct must not stay blocked"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
+    "guidelineRefs": [
+      "Tokyo Guidelines 2018",
+      "ASGE guideline on choledocholithiasis 2019",
+      "ASGE guideline on cholangitis 2021",
+      "Surviving Sepsis Campaign guidelines 2026"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (choledocholithiasis-cholangitis, sepsis-shock, gallstones-cholecystitis, pancreatitis, lap-chole pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Fluid, MAP and vasopressor points are taken from the sepsis page, not from a cholangitis guideline."
+  }
+}

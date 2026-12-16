@@ -1,0 +1,128 @@
+{
+  "id": "night-necrotizing-infection",
+  "title": "Night case: A red leg with pain that morphine won't touch",
+  "condition": "Necrotizing soft-tissue infection",
+  "topicIds": [
+    "soft-tissue-infections",
+    "sepsis-shock"
+  ],
+  "patient": "A 58-year-old man with diabetes comes to the ED with a painful, swollen left lower leg. He scraped his shin in the garden 2 days ago. You are the surgical PA called to see him.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask him, and what do you look for on exam?",
+      "modelAnswer": [
+        "How fast it is spreading and how bad the pain is compared with how the skin looks",
+        "The injury, any recent surgery or injection drug use",
+        "Seawater exposure or raw shellfish, especially with liver disease (Vibrio)",
+        "Diabetes, immunosuppression and liver disease",
+        "Tetanus immunization status",
+        "Exam: tense swelling beyond the redness, bullae, gray or dusky skin, crepitus and numbness",
+        "Signs of systemic toxicity and shock; mark the edge of the redness with the time"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "Temperature 38.9°C (102.0°F), pulse 124/min, blood pressure 96/58 mm Hg.",
+        "Only mildly red skin over the shin, but tense swelling extends past the redness to the knee. Two blisters. The skin over the scrape is numb.",
+        "He says the pain is the worst of his life; IV morphine has barely touched it."
+      ],
+      "prompt": "What is your differential, and what do you order?",
+      "modelAnswer": [
+        "Necrotizing soft-tissue infection must be excluded before you settle on cellulitis",
+        "Differential also includes nonpurulent cellulitis and an abscess",
+        "CBC, metabolic panel, lactate, CK and blood cultures",
+        "Glucose and HbA1c",
+        "An immediate surgical consult",
+        "CT can show gas or fascial fluid, but it must not delay the operating room",
+        "A normal CT or a low LRINEC score does not exclude necrotizing infection"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "WBC 24,000/µL. Sodium 129 mmol/L. Creatinine 1.9 mg/dL. Glucose 380 mg/dL. Lactate 3.4 mmol/L. CK 900 U/L."
+      ],
+      "prompt": "What is the diagnosis, and how is it confirmed?",
+      "modelAnswer": [
+        "Necrotizing soft-tissue infection with sepsis",
+        "Diagnosis is clinical and confirmed in the operating room",
+        "The skin is the last layer to show it; the fascia underneath dies first",
+        "Type I is polymicrobial (diabetes, perineum); type II is group A streptococcus with or without S. aureus",
+        "Contrast: nonpurulent cellulitis is usually streptococcal and treated with an oral beta-lactam; an abscess needs incision and drainage"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "Plan right now",
+      "prompt": "What do you start before he goes to the OR?",
+      "modelAnswer": [
+        "At least 30 mL/kg of IV balanced crystalloid in the first 3 hours for hypoperfusion, reassessing often",
+        "Antibiotics within 1 hour: vancomycin plus piperacillin-tazobactam (or a carbapenem) plus clindamycin",
+        "Clindamycin stops bacterial protein synthesis, which suppresses toxin production by streptococci and clostridia",
+        "Norepinephrine if the MAP stays under 65 mm Hg after fluid",
+        "Emergency operating room: antibiotics alone fail",
+        "Tetanus immunization if not up to date"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "The operation",
+      "prompt": "What happens in the OR, and what findings confirm the diagnosis?",
+      "modelAnswer": [
+        "Emergency wide debridement of all dead tissue",
+        "Confirming findings: gray, dead fascia that separates easily with a finger, little bleeding, and thin 'dishwater' fluid",
+        "Gas gangrene adds crepitus and a brownish 'dishwater' discharge after trauma or surgery",
+        "Planned return to the OR within about 24 hours, and again until no dead tissue remains"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "After the first debridement",
+      "findings": [
+        "Post-op: on norepinephrine at a moderate dose. The fascia was dead from ankle to mid-calf and was removed; the wound is packed open."
+      ],
+      "prompt": "What is your plan for the next 24 hours, and what complications are you watching for?",
+      "modelAnswer": [
+        "Back to the OR within about 24 hours for a re-look",
+        "MAP of at least 65 mm Hg, norepinephrine first, vasopressin as the usual second",
+        "IV corticosteroids are suggested for septic shock that needs ongoing vasopressor support",
+        "Narrow the antibiotics once cultures return",
+        "Complications: septic shock, multiorgan failure and streptococcal toxic shock syndrome",
+        "Limb loss and large wounds needing reconstruction"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "Two simpler skin infections",
+      "prompt": "(1) A healthy 30-year-old has a 3 cm fluctuant, tender lump on the thigh. (2) A 60-year-old has a warm, red, tender shin with no pus, no blisters and normal vital signs. How do you treat each?",
+      "modelAnswer": [
+        "Patient 1: incision and drainage with breakup of loculations; culture the pus; packing is optional for a small abscess",
+        "Offer an anti-MRSA antibiotic after drainage (trimethoprim-sulfamethoxazole or clindamycin; doxycycline is an alternative); drainage alone is reasonable for a small abscess in a healthy patient",
+        "Patient 2: nonpurulent cellulitis, usually streptococcal: an oral beta-lactam such as cephalexin",
+        "Elevate the limb and treat tinea or edema",
+        "Mark the edge with the time; some redness often extends in the first 24 to 48 hours",
+        "Add MRSA cover for penetrating trauma, injection drug use, purulence or MRSA colonization",
+        "In either patient, pain out of proportion, tense swelling or rapid spread means thinking of necrotizing infection again"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "necrotizing soft tissue infections",
+    "guidelineRefs": [
+      "Surgical Infection Society guideline on complicated skin and soft tissue infections 2020",
+      "WSES/SIS-E guidelines for skin and soft-tissue infections 2018",
+      "IDSA practice guidelines for skin and soft tissue infections 2014",
+      "Trimethoprim-sulfamethoxazole versus placebo for uncomplicated skin abscess (NEJM 2016)",
+      "Placebo-controlled trial of antibiotics for smaller skin abscesses (NEJM 2017)",
+      "Surviving Sepsis Campaign guidelines 2026"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (soft-tissue-infections, sepsis-shock) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Wound care and reconstruction after debridement are not covered in detail; the topic pages don't cover them."
+  }
+}

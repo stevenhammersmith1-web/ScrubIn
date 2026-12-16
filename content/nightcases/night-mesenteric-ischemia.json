@@ -1,0 +1,129 @@
+{
+  "id": "night-mesenteric-ischemia",
+  "title": "Night case: Pain out of proportion to the exam",
+  "condition": "Acute mesenteric ischemia",
+  "topicIds": [
+    "colitis-ischemia-volvulus",
+    "sepsis-shock",
+    "small-bowel-obstruction"
+  ],
+  "patient": "A 74-year-old woman comes to the ED with sudden severe abdominal pain that began 3 hours ago. She has atrial fibrillation. You are the surgical PA called to see her.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask her, and what do you look for on exam?",
+      "modelAnswer": [
+        "Sudden, severe pain with vomiting and an urge to defecate",
+        "Atrial fibrillation and any earlier clots, which suggest an embolus",
+        "Earlier pain 15 to 60 minutes after meals, fear of eating and weight loss, which suggest chronic disease from narrowed arteries",
+        "Recent low blood pressure or heart failure, which suggest nonocclusive ischemia from low flow",
+        "Exam: pain out of proportion to a soft abdomen",
+        "Peritonitis appears late, once bowel is dying"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "She stopped her blood thinner a month ago and hasn't restarted it. No pain with meals before this.",
+        "Pulse 118/min and irregular, blood pressure 136/82 mm Hg, temperature 37.4°C (99.3°F).",
+        "She is writhing. Morphine 4 mg IV barely helped. The abdomen is soft and only mildly tender."
+      ],
+      "prompt": "What is your differential, and what do you order?",
+      "modelAnswer": [
+        "Pain out of proportion to the exam with atrial fibrillation is mesenteric ischemia until proven otherwise",
+        "Differential also includes pancreatitis, a perforated ulcer and bowel obstruction",
+        "CBC, metabolic panel, lactate, lipase, and type and crossmatch",
+        "CT angiography is the first test for suspected acute mesenteric ischemia",
+        "A normal lactate does not exclude it"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "WBC 19,000/µL. Lactate 2.1 mmol/L. Lipase normal. ECG: atrial fibrillation.",
+        "CT angiography: a filling defect in the SMA beyond its origin. The small bowel enhances poorly."
+      ],
+      "prompt": "What is the diagnosis? Name the four causes of this condition.",
+      "modelAnswer": [
+        "Acute mesenteric ischemia from a superior mesenteric artery (SMA) embolus",
+        "Arterial embolus and in-situ arterial thrombosis are now about equally common, each roughly a third",
+        "The other two causes: nonocclusive ischemia from low flow, and mesenteric venous thrombosis",
+        "The SMA feeds the small bowel; its ileocolic branch supplies the terminal ileum and cecum",
+        "Time matters: fast revascularization saves bowel"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "Plan right now",
+      "prompt": "What do you start in the ED?",
+      "modelAnswer": [
+        "IV fluids with frequent reassessment",
+        "Broad-spectrum antibiotics",
+        "IV heparin",
+        "Type and crossmatch",
+        "Call for fast revascularization: open embolectomy or an endovascular procedure",
+        "Plan to resect dead bowel and to come back for a second look"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "The operation",
+      "prompt": "Walk through the operation. How do you decide what bowel to remove?",
+      "modelAnswer": [
+        "Revascularize first: embolectomy or endovascular revascularization",
+        "Run the whole small bowel from the ligament of Treitz to the ileocecal valve",
+        "Judge viability after warming: color, peristalsis and mesenteric pulses, with Doppler or indocyanine green if unsure",
+        "Resect dead bowel back to healthy ends",
+        "If she is unstable: damage control, leaving the bowel in discontinuity and closing temporarily, then reconnecting once she is stable",
+        "A planned second-look operation to recheck bowel that was doubtful"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "Night one in the ICU",
+      "findings": [
+        "Post-op night: on norepinephrine at a low dose. Lactate 3.0 mmol/L. Abdomen left open with a temporary closure; 60 cm of small bowel was removed and some bowel looked doubtful."
+      ],
+      "prompt": "What are your goals overnight, and when does she go back to the OR?",
+      "modelAnswer": [
+        "Target an initial MAP of 60 to 65 mm Hg, since she is 65 or older",
+        "Norepinephrine is the first vasopressor; vasopressin is the usual second",
+        "Guide further fluid with dynamic measures such as a passive leg raise, not the exam or CVP alone",
+        "Balanced crystalloids rather than normal saline",
+        "The second-look operation to recheck the doubtful bowel and reconnect once she is stable",
+        "Rising lactate or vasopressor needs mean more dead bowel until proven otherwise",
+        "Long term, extensive resection risks short bowel syndrome"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "Two other ischemia patients",
+      "prompt": "(1) A 70-year-old man has months of pain 30 minutes after meals, fear of eating and weight loss. (2) A 76-year-old woman has crampy left-sided pain and then bloody diarrhea the day after an aortic aneurysm repair. What does each have, and how do you handle it?",
+      "modelAnswer": [
+        "Patient 1: chronic mesenteric ischemia",
+        "Patient 2: ischemic colitis, likely from loss of the inferior mesenteric artery",
+        "Ischemic colitis affects watershed areas: the splenic flexure (Griffiths point) and rectosigmoid (Sudeck point)",
+        "CT with IV contrast, then colonoscopy with biopsy, generally within 48 hours with minimal air, if there is no peritonitis",
+        "Bowel rest, fluids and stopping vasoconstrictors; antibiotics for moderate or severe disease",
+        "Surgery for gangrene or peritonitis",
+        "Most ischemic colitis recovers with supportive care; a stricture can follow"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "overview of intestinal ischemia in adults",
+    "guidelineRefs": [
+      "ESVS guidelines on diseases of the mesenteric arteries and veins 2017",
+      "ESC guidelines on peripheral arterial and aortic diseases 2024",
+      "Incidence and outcomes of acute mesenteric ischaemia, meta-analysis (BMJ Open 2022)",
+      "ACG clinical guideline on colon ischemia 2015",
+      "Surviving Sepsis Campaign guidelines 2026"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (colitis-ischemia-volvulus, sepsis-shock, small-bowel-obstruction, ex-lap-bowel-resection pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. The ICU line that rising lactate or vasopressor needs mean more dead bowel is general care; check it. Long-term anticoagulation for her atrial fibrillation is deliberately not stated; no topic page covers it."
+  }
+}

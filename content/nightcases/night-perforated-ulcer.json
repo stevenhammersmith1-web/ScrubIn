@@ -1,0 +1,140 @@
+{
+  "id": "night-perforated-ulcer",
+  "title": "Night case: Sudden epigastric pain and a rigid abdomen",
+  "condition": "Perforated peptic ulcer",
+  "topicIds": [
+    "peptic-ulcer-disease",
+    "sepsis-shock",
+    "postop-fever-wounds"
+  ],
+  "patient": "A 67-year-old man comes to the ED 4 hours after sudden, severe upper abdominal pain began while he was watching TV. You are the surgical PA called to see him.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask him, and what do you look for on exam?",
+      "modelAnswer": [
+        "Sudden severe epigastric pain that became diffuse, and pain in the shoulder",
+        "NSAID use, earlier ulcers or H. pylori, and smoking",
+        "Earlier burning epigastric pain and how it relates to meals",
+        "Older adults with NSAID ulcers may have no pain before they bleed or perforate",
+        "Any sign of bleeding too, since bleeding is the most common ulcer complication",
+        "Exam: he lies completely still, with a rigid abdomen",
+        "Vital signs for sepsis: fever, heart rate, blood pressure, breathing rate"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "He takes ibuprofen most days for knee arthritis. Smokes half a pack a day. No earlier ulcer that he knows of.",
+        "Temperature 37.9°C (100.2°F), pulse 118/min, blood pressure 104/66 mm Hg, respiratory rate 24/min.",
+        "He lies still and doesn't want to move. The abdomen is board-like and diffusely tender."
+      ],
+      "prompt": "What is your differential, and what do you order?",
+      "modelAnswer": [
+        "Differential: perforated peptic ulcer first; also acute pancreatitis, mesenteric ischemia and another perforated viscus",
+        "CBC, metabolic panel, lipase, lactate and type and screen",
+        "CT for suspected perforation",
+        "An upright chest film comes first only when CT is not promptly available, and a negative film does not exclude perforation"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "WBC 15,200/µL. Lipase normal. Lactate 2.6 mmol/L.",
+        "CT: free air under the diaphragm and fluid around the first part of the duodenum."
+      ],
+      "prompt": "What is the diagnosis, and how do you explain it?",
+      "modelAnswer": [
+        "Perforated duodenal ulcer with peritonitis",
+        "Anterior duodenal ulcers perforate; posterior ones bleed from the gastroduodenal artery",
+        "H. pylori and NSAIDs cause most peptic ulcers; smoking slows healing",
+        "NSAIDs block COX-1, lowering the prostaglandins that keep up mucus, bicarbonate and mucosal blood flow",
+        "Free air may be missing on a plain film; CT finds smaller amounts",
+        "A normal lipase helps argue against pancreatitis"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "Plan before the OR",
+      "prompt": "What do you order now?",
+      "modelAnswer": [
+        "NPO and a nasogastric tube",
+        "IV fluids, preferably a balanced crystalloid, with frequent reassessment",
+        "Broad-spectrum IV antibiotics, within 1 hour if this is probable sepsis",
+        "IV proton pump inhibitor",
+        "Stop the ibuprofen",
+        "Urgent laparoscopic or open repair: source control as soon as it is practical"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "The operation",
+      "prompt": "What operation is done, and what will the attending ask?",
+      "modelAnswer": [
+        "Graham patch for most perforated duodenal ulcers: a tongue of omentum sutured over the perforation to seal it",
+        "It can be done laparoscopically or open",
+        "A perforated gastric ulcer is biopsied or resected, because gastric ulcers may be malignant",
+        "Duodenal ulcers are rarely malignant, so they aren't routinely biopsied",
+        "A vagotomy lowers acid secretion by removing vagal stimulation of parietal cells, usually at the cost of slower gastric emptying",
+        "This is a dirty-infected (class IV) wound because of the perforated viscus, which raises the infection risk"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "After the operation",
+      "findings": [
+        "Post-op day 1: pulse 96/min, blood pressure 122/74 mm Hg, temperature 37.6°C (99.7°F). Pain controlled."
+      ],
+      "prompt": "Write his post-op plan, and say what would worry you over the next week.",
+      "modelAnswer": [
+        "Continue the PPI",
+        "Test for H. pylori: every perforated ulcer needs it, because treating it prevents recurrence",
+        "PPIs can make a breath or stool test falsely negative (stop them for 2 weeks before testing), so biopsy or a later test off the PPI is used",
+        "Narrow the antibiotics once cultures return",
+        "Look at the wound yourself every day",
+        "Fever around day 5 or later: think intra-abdominal abscess or a leak from the repair, and image",
+        "Assume the operation is the source of any new sepsis until proven otherwise"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "Other ulcer complications",
+      "prompt": "(1) Another patient vomits blood from a posterior duodenal ulcer. (2) Another has weeks of vomiting undigested food and a succussion splash. (3) Another has multiple recurrent ulcers in the distal duodenum. What do you think of in each?",
+      "modelAnswer": [
+        "Bleeding is the most common ulcer complication; a posterior duodenal ulcer bleeds from the gastroduodenal artery",
+        "Bleeding: endoscopic treatment first, then embolization or surgery if it fails",
+        "Vomiting undigested food and a succussion splash: gastric outlet obstruction",
+        "Its acid-base result: hypochloremic, hypokalemic metabolic alkalosis",
+        "Replace nasogastric losses mL for mL with an isotonic fluid plus potassium",
+        "Multiple, recurrent or distal ulcers suggest Zollinger-Ellison syndrome: check a fasting gastrin off PPIs"
+      ]
+    },
+    {
+      "id": "discharge",
+      "title": "Going home",
+      "prompt": "What does he go home on, and what follow-up does he need?",
+      "modelAnswer": [
+        "A PPI for 4 to 8 weeks",
+        "Stop NSAIDs and stop smoking",
+        "If an NSAID must continue: PPI co-therapy, and a COX-2 selective drug when cardiovascular risk allows",
+        "If H. pylori is positive: bismuth quadruple therapy for 14 days is now first line in the US, unless susceptibility results guide another regimen",
+        "Confirm eradication at least 4 weeks after treatment",
+        "For a gastric ulcer, endoscopy to confirm healing when cancer is a concern"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "peptic ulcer disease treatment and secondary prevention",
+    "guidelineRefs": [
+      "ACG guideline on Helicobacter pylori 2024",
+      "WSES guidelines for perforated and bleeding peptic ulcer 2020",
+      "Surviving Sepsis Campaign guidelines 2026"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (peptic-ulcer-disease, sepsis-shock, postop-fever-wounds, fluids-electrolytes) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. The post-op points on testing H. pylori while on a PPI, and the leak warning after a patch repair, apply the topic pages' general rules to this operation; check them."
+  }
+}

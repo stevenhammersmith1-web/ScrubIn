@@ -1,0 +1,143 @@
+{
+  "id": "night-pancreatitis",
+  "title": "Night case: Epigastric pain going through to the back",
+  "condition": "Acute pancreatitis",
+  "topicIds": [
+    "pancreatitis",
+    "gallstones-cholecystitis",
+    "fluids-electrolytes"
+  ],
+  "patient": "A 48-year-old woman comes to the ED with 8 hours of severe upper abdominal pain and vomiting. You are the surgical PA called to see her.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask her, and what do you look for on exam?",
+      "modelAnswer": [
+        "Pain: severe, steady epigastric pain radiating to the back, eased by leaning forward",
+        "Nausea and vomiting",
+        "Known gallstones or earlier biliary pain",
+        "Alcohol use",
+        "Medicines that can cause it, such as azathioprine, valproic acid, thiazides and furosemide; recent ERCP",
+        "Exam: epigastric tenderness with few bowel sounds, and jaundice",
+        "Flank (Grey Turner) or periumbilical (Cullen) bruising: rare, and they suggest retroperitoneal bleeding"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "Gallstones were seen on an ultrasound 2 years ago. She drinks about two glasses of wine a week. No new medicines.",
+        "Temperature 37.8°C (100.0°F), pulse 108/min, blood pressure 128/80 mm Hg, oxygen saturation 97% on room air.",
+        "Epigastric tenderness, quiet bowel sounds, no peritonitis. No jaundice and no bruising."
+      ],
+      "prompt": "What is your differential, and what do you order?",
+      "modelAnswer": [
+        "Differential: acute pancreatitis first; also acute cholecystitis, a duct stone with cholangitis, and a perforated ulcer",
+        "Lipase, which is more specific and lasts longer than amylase",
+        "CBC, metabolic panel with BUN, calcium, liver tests and triglycerides",
+        "Right upper quadrant ultrasound, which every first episode needs",
+        "No early CT when the diagnosis is clear; keep it for doubt or for failure to improve after 48 to 72 hours"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "Lipase 1,850 U/L (upper limit 60). ALT 280 U/L, AST 210 U/L, total bilirubin 1.1 mg/dL. Triglycerides 150 mg/dL. Calcium 9.0 mg/dL. BUN 22 mg/dL. Hematocrit 44%. WBC 13,000/µL.",
+        "Ultrasound: gallstones, no gallbladder wall thickening, common duct 5 mm."
+      ],
+      "prompt": "What is the diagnosis, how sure are you, and what caused it?",
+      "modelAnswer": [
+        "Acute pancreatitis: she meets two of three criteria (typical pain, lipase at least 3 times the upper limit of normal), so imaging isn't needed to make it",
+        "Gallstone pancreatitis: gallstones on ultrasound and an ALT over 3 times normal support a gallstone cause",
+        "Gallstones and alcohol cause most cases; hypertriglyceridemia over 1,000 mg/dL, drugs, ERCP and hypercalcemia cause others",
+        "No organ failure so far; most cases are mild and settle",
+        "The lipase level does not track severity or recovery, so it isn't repeated daily",
+        "A normal-sized duct, normal bilirubin and no fever make cholangitis unlikely right now"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "Admission orders",
+      "prompt": "Write her admission plan.",
+      "modelAnswer": [
+        "Moderate goal-directed IV fluid, preferably lactated Ringer solution, reassessed often to avoid fluid overload",
+        "Opioid analgesia as needed and antiemetics",
+        "Early oral low-fat diet as tolerated, rather than keeping her NPO",
+        "No prophylactic antibiotics",
+        "Watch the BUN, hematocrit and creatinine over 48 hours; rising values suggest worsening",
+        "Urgent ERCP only if she develops cholangitis",
+        "Plan a cholecystectomy during this admission"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "The operation",
+      "prompt": "By day 2 she is eating and the pain is settling. Which operation, when, and what is the key safety step?",
+      "modelAnswer": [
+        "Laparoscopic cholecystectomy during the same admission for mild gallstone pancreatitis",
+        "Delay it if the pancreatitis is necrotizing",
+        "Pull the infundibulum out to the side to open the hepatocystic triangle",
+        "Confirm the critical view of safety before anything is clipped: triangle cleared, lower gallbladder off the liver bed, only two structures entering the gallbladder",
+        "Keep the dissection above Rouvière sulcus, which marks the level of the common bile duct",
+        "If the critical view can't be reached: cholangiogram, call another surgeon, or a subtotal cholecystectomy"
+      ]
+    },
+    {
+      "id": "worse",
+      "title": "If she had not improved",
+      "findings": [
+        "Day 3: pulse 124/min, respiratory rate 28/min, oxygen saturation 91% on 2 L. Temperature 38.4°C (101.1°F).",
+        "BUN 38 mg/dL and creatinine 1.8 mg/dL, both rising. Hematocrit 49%. Calcium 7.6 mg/dL."
+      ],
+      "prompt": "Different course: on day 3 she is worse. What do you think is happening, and what do you do?",
+      "modelAnswer": [
+        "This is moderate to severe disease with organ dysfunction: ARDS and acute kidney injury are known complications",
+        "Contrast CT now, because she has failed to improve after 48 to 72 hours: look for necrosis and fluid collections",
+        "Fever in the first few days is usually inflammation, not infection; no prophylactic antibiotics for sterile necrosis",
+        "Gas within necrosis on CT suggests infected necrosis: antibiotics and a step-up approach, drainage first, later minimally invasive necrosectomy",
+        "If she can't eat: nasogastric or nasojejunal feeding rather than parenteral nutrition",
+        "Low calcium is partly from free fatty acids binding calcium in fat necrosis",
+        "Cholecystectomy waits when the disease is necrotizing"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "Late problems",
+      "prompt": "(1) Six weeks after a bout of necrotizing pancreatitis, a patient who feels well has a 6 cm walled-off fluid collection. (2) A man with years of heavy drinking has recurrent pain, oily stools and new diabetes. How do you handle each?",
+      "modelAnswer": [
+        "Patient 1: a pseudocyst is a collection that has walled off, after about 4 weeks",
+        "Drain it only if it causes symptoms, infection, bleeding or obstruction, usually by endoscopy; size alone is not a reason",
+        "Splenic vein thrombosis can follow pancreatitis and cause isolated gastric varices",
+        "Patient 2: chronic pancreatitis; calcifications, steatorrhea and diabetes are usually late findings",
+        "CT or MRCP for calcifications and duct changes; fecal elastase for exocrine insufficiency",
+        "Treatment: stop alcohol and tobacco, analgesia, pancreatic enzymes with meals, and treat the diabetes",
+        "Chronic pancreatitis raises the risk of pancreatic cancer and fat-soluble vitamin deficiency"
+      ]
+    },
+    {
+      "id": "discharge",
+      "title": "Going home",
+      "prompt": "She is going home the day after her cholecystectomy. What do you tell her?",
+      "modelAnswer": [
+        "Removing the gallbladder treats the cause and is meant to prevent another attack",
+        "Warning signs: pain, fever or yellowing of the skin or eyes in the next few days can mean a bile leak or duct injury, so she should call",
+        "Return for fever, wound redness, or vomiting and pain that keep her from eating",
+        "If alcohol had been the cause, stopping alcohol would be the key advice"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "management of acute pancreatitis",
+    "guidelineRefs": [
+      "ACG guideline on acute pancreatitis 2024",
+      "AGA guideline on initial management of acute pancreatitis 2018",
+      "ACG guideline on chronic pancreatitis 2020",
+      "Multi-society practice guideline on safe cholecystectomy (SAGES and partner societies) 2020"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (pancreatitis, gallstones-cholecystitis, fluids-electrolytes, lap-chole pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. The 'moderate to severe' label in the day 3 step and the discharge return advice are general care; the topic page does not define severity grades. Check them."
+  }
+}

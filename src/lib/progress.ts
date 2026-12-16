@@ -94,3 +94,18 @@ export const CHECKPOINTS = [
   { id: 'week3', day: 15, label: 'End of Week 3' },
   { id: 'final', day: TOTAL_DAYS, label: 'Final' },
 ];
+
+/** The "I've started" email a student sends the preceptor from the first-time screen. */
+export function startedEmail(input: { studentName: string; school: string; startDate: string; appName: string }): { subject: string; body: string } {
+  const name = input.studentName.trim();
+  return {
+    subject: `${input.appName}: ${name} started the surgery rotation`,
+    body: [
+      `Student: ${name}`,
+      `School: ${input.school.trim()}`,
+      `Rotation start: ${input.startDate}`,
+      '',
+      'Sent from the student\'s own email app. Contains no patient information.',
+    ].join('\n'),
+  };
+}

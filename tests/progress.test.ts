@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { summarize, progressEmail, mailtoUrl } from '../src/lib/progress.ts';
+import { summarize, progressEmail, mailtoUrl, startedEmail } from '../src/lib/progress.ts';
 import type { AnswerLog, QuizSession } from '../src/lib/records.ts';
 
 const answers: AnswerLog = {
@@ -49,5 +49,13 @@ describe('progress summary', () => {
   it('encodes subject and body in the mailto link', () => {
     const url = mailtoUrl('preceptor@example.com', 'A & B', 'line 1\nline 2');
     expect(url).toBe('mailto:preceptor@example.com?subject=A%20%26%20B&body=line%201%0Aline%202');
+  });
+});
+
+describe('started email', () => {
+  it('carries name, school and start date', () => {
+    const { subject, body } = startedEmail({ studentName: ' Pat Lee ', school: 'Ohio State PA Program', startDate: '2027-01-04', appName: 'Scrub In' });
+    expect(subject).toBe('Scrub In: Pat Lee started the surgery rotation');
+    expect(body).toContain('Student: Pat Lee\nSchool: Ohio State PA Program\nRotation start: 2027-01-04');
   });
 });

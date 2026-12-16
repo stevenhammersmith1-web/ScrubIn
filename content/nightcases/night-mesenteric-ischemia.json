@@ -89,8 +89,8 @@
       ],
       "prompt": "What are your goals overnight, and when does she go back to the OR?",
       "modelAnswer": [
-        "Target an initial MAP of 60 to 65 mm Hg, since she is 65 or older",
-        "Norepinephrine is the first vasopressor; vasopressin is the usual second",
+        "Restore volume first, then use the lowest vasopressor dose that keeps her perfused; a MAP of about 65 mm Hg is the usual start, and the 60 to 65 mm Hg range for older adults comes from septic shock guidance, so the target is set with the ICU and surgical team",
+        "Norepinephrine is the usual first agent; vasopressin constricts the splanchnic circulation, so in mesenteric ischemia it is not added by default as it is in septic shock",
         "Guide further fluid with dynamic measures such as a passive leg raise, not the exam or CVP alone",
         "Balanced crystalloids rather than normal saline",
         "The second-look operation to recheck the doubtful bowel and reconnect once she is stable",
@@ -117,13 +117,15 @@
     "status": "needs_review",
     "uptodateQuery": "overview of intestinal ischemia in adults",
     "guidelineRefs": [
-      "ESVS guidelines on diseases of the mesenteric arteries and veins 2017",
+      "ESVS clinical practice guidelines on the management of diseases of the mesenteric and renal arteries and veins 2025",
+      "WSES guidelines on acute mesenteric ischemia 2022",
+      "ESTES guidelines on acute mesenteric ischemia 2016",
       "ESC guidelines on peripheral arterial and aortic diseases 2024",
       "Incidence and outcomes of acute mesenteric ischaemia, meta-analysis (BMJ Open 2022)",
       "ACG clinical guideline on colon ischemia 2015",
       "Surviving Sepsis Campaign guidelines 2026"
     ],
     "highRisk": true,
-    "notes": "Night case built only from the app's topic pages (colitis-ischemia-volvulus, sepsis-shock, small-bowel-obstruction, ex-lap-bowel-resection pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. The ICU line that rising lactate or vasopressor needs mean more dead bowel is general care; check it. Long-term anticoagulation for her atrial fibrillation is deliberately not stated; no topic page covers it."
+    "notes": "Night case built only from the app's topic pages (colitis-ischemia-volvulus, sepsis-shock, small-bowel-obstruction, ex-lap-bowel-resection pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. The ICU line that rising lactate or vasopressor needs mean more dead bowel is general care; check it. Long-term anticoagulation for her atrial fibrillation is deliberately not stated; no topic page covers it. 2026-12-16: per OpenEvidence review, the ICU MAP and vasopressor points no longer copy the septic shock targets: vasopressors only after volume, lowest effective dose, and no vasopressin by default because it worsens splanchnic perfusion. ESVS 2017 replaced by the 2025 edition; WSES 2022 added."
   }
 }

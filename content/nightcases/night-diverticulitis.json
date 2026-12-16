@@ -76,7 +76,7 @@
         "Purulent or feculent peritonitis (Hinchey III or IV) needs emergency surgery",
         "Emergency options: Hartmann procedure (sigmoid resection, end colostomy, closed rectal stump), or resection with primary anastomosis with or without a diverting ileostomy",
         "Fistula or stricture: elective resection once the inflammation settles",
-        "Elective sigmoid colectomy is decided case by case (persistent symptoms, complicated disease, immunosuppression), not by counting attacks"
+        "Elective sigmoid colectomy is decided case by case (persistent symptoms, complicated disease, immunosuppression), not by counting attacks; after a first episode with an abscess, as here, the 2026 EAES-SAGES update conditionally favors resection"
       ]
     },
     {
@@ -114,7 +114,7 @@
         "Colonoscopy about 6 to 8 weeks after the episode, because it was complicated, to exclude cancer",
         "A new diverticulitis with weight loss or anemia is cancer until colonoscopy says otherwise",
         "No need to avoid nuts, seeds or popcorn",
-        "Discuss elective sigmoid colectomy case by case at a clinic visit",
+        "Discuss elective sigmoid colectomy at a clinic visit; after his abscess, the 2026 EAES-SAGES update conditionally favors resection over surveillance",
         "Return for fever, worsening pain, pneumaturia or fecaluria"
       ]
     }
@@ -125,9 +125,10 @@
     "guidelineRefs": [
       "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2026",
       "AGA clinical practice update on diverticulitis 2021",
-      "WSES guidelines for left colon acute diverticulitis 2020"
+      "WSES guidelines for left colon acute diverticulitis 2020",
+      "EAES-SAGES diverticulitis guideline update 2026"
     ],
     "highRisk": true,
-    "notes": "Night case built only from the app's topic pages (diverticular-disease, acute-abdomen) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Hospital day 3 points (drain review, oral switch) are general care, not stated on the topic page; check them."
+    "notes": "Night case built only from the app's topic pages (diverticular-disease, acute-abdomen) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Hospital day 3 points (drain review, oral switch) are general care, not stated on the topic page; check them. 2026-12-16: per OpenEvidence review, the elective colectomy points now add that the 2026 EAES-SAGES update conditionally suggests resection after a first episode with an abscess; ASCRS 2026 says case by case."
   }
 }

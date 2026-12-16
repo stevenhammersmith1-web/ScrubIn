@@ -119,9 +119,9 @@
     "uptodateQuery": "groin hernia incarcerated strangulated management",
     "guidelineRefs": [
       "HerniaSurge international guidelines for groin hernia management 2018",
-      "HIP trial (JAMA 2024)"
+      "HerniaSurge guidelines update 2023"
     ],
     "highRisk": true,
-    "notes": "Night case built only from the app's topic pages (groin-hernias, small-bowel-obstruction, postop-medical-complications, inguinal-hernia-repair pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Mesh use in a contaminated emergency field is deliberately not stated; the topic page does not cover it."
+    "notes": "Night case built only from the app's topic pages (groin-hernias, small-bowel-obstruction, postop-medical-complications, inguinal-hernia-repair pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Mesh use in a contaminated emergency field is deliberately not stated; the topic page does not cover it. 2026-12-16: per OpenEvidence review, HerniaSurge 2023 update added; the HIP trial was removed because it studied preterm infants and supports nothing in this adult case."
   }
 }

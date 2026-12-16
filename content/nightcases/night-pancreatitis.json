@@ -94,7 +94,7 @@
       "prompt": "Different course: on day 3 she is worse. What do you think is happening, and what do you do?",
       "modelAnswer": [
         "This is moderate to severe disease with organ dysfunction: ARDS and acute kidney injury are known complications",
-        "Contrast CT now, because she has failed to improve after 48 to 72 hours: look for necrosis and fluid collections",
+        "Contrast CT now, because she has failed to improve after 48 to 72 hours: look for necrosis and fluid collections, weighing the contrast against her rising creatinine",
         "Fever in the first few days is usually inflammation, not infection; no prophylactic antibiotics for sterile necrosis",
         "Gas within necrosis on CT suggests infected necrosis: antibiotics and a step-up approach, drainage first, later minimally invasive necrosectomy",
         "If she can't eat: nasogastric or nasojejunal feeding rather than parenteral nutrition",
@@ -107,7 +107,7 @@
       "title": "Late problems",
       "prompt": "(1) Six weeks after a bout of necrotizing pancreatitis, a patient who feels well has a 6 cm walled-off fluid collection. (2) A man with years of heavy drinking has recurrent pain, oily stools and new diabetes. How do you handle each?",
       "modelAnswer": [
-        "Patient 1: a pseudocyst is a collection that has walled off, after about 4 weeks",
+        "Patient 1 has walled-off necrosis: fluid and necrotic debris that wall off about 4 weeks after necrotizing pancreatitis; a pseudocyst is the fluid-only collection after non-necrotizing (interstitial edematous) pancreatitis",
         "Drain it only if it causes symptoms, infection, bleeding or obstruction, usually by endoscopy; size alone is not a reason",
         "Splenic vein thrombosis can follow pancreatitis and cause isolated gastric varices",
         "Patient 2: chronic pancreatitis; calcifications, steatorrhea and diabetes are usually late findings",
@@ -135,9 +135,10 @@
       "ACG guideline on acute pancreatitis 2024",
       "AGA guideline on initial management of acute pancreatitis 2018",
       "ACG guideline on chronic pancreatitis 2020",
-      "Multi-society practice guideline on safe cholecystectomy (SAGES and partner societies) 2020"
+      "Multi-society practice guideline on safe cholecystectomy (SAGES and partner societies) 2020",
+      "Revised Atlanta classification of acute pancreatitis 2012"
     ],
     "highRisk": true,
-    "notes": "Night case built only from the app's topic pages (pancreatitis, gallstones-cholecystitis, fluids-electrolytes, lap-chole pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. The 'moderate to severe' label in the day 3 step and the discharge return advice are general care; the topic page does not define severity grades. Check them."
+    "notes": "Night case built only from the app's topic pages (pancreatitis, gallstones-cholecystitis, fluids-electrolytes, lap-chole pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. The 'moderate to severe' label in the day 3 step and the discharge return advice are general care; the topic page does not define severity grades. Check them. 2026-12-16: per OpenEvidence review, the 6-week collection after necrotizing pancreatitis is now called walled-off necrosis, not a pseudocyst (revised Atlanta 2012), and the day 3 CT point weighs contrast against her kidney injury."
   }
 }

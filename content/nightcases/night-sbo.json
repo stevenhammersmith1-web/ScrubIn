@@ -93,7 +93,7 @@
         "Limit opioids and use multimodal analgesia to help the gut recover",
         "Correct potassium and magnesium",
         "Get her walking",
-        "Nasogastric tube until bowel function returns, then advance the diet",
+        "Reassess the nasogastric tube every day and remove it as early as her condition allows, then start oral intake early; keep or replace it for persistent vomiting, marked distension or ileus",
         "VTE prophylaxis once hemostasis is secure, matched to her risk",
         "Watch for a leak: unexplained tachycardia is often the first sign"
       ]
@@ -128,9 +128,10 @@
     "guidelineRefs": [
       "WSES Bologna guidelines for adhesive small bowel obstruction 2017",
       "EAST guideline on small bowel obstruction 2012",
-      "WSES position paper on small bowel obstruction in the virgin abdomen 2021"
+      "WSES position paper on small bowel obstruction in the virgin abdomen 2021",
+      "Nasogastric tubes review (JAMA Surgery 2026)"
     ],
     "highRisk": true,
-    "notes": "Night case built only from the app's topic pages (small-bowel-obstruction, fluids-electrolytes, leak-dehiscence-fistula, postop-orders-pain, periop-prophylaxis, ex-lap-bowel-resection pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Post-op day 2 points on NG tube timing are general care; check them."
+    "notes": "Night case built only from the app's topic pages (small-bowel-obstruction, fluids-electrolytes, leak-dehiscence-fistula, postop-orders-pain, periop-prophylaxis, ex-lap-bowel-resection pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Post-op day 2 points on NG tube timing are general care; check them. 2026-12-16: per OpenEvidence review, the post-op day 2 nasogastric point no longer keeps the tube routinely until bowel function returns; routine decompression does not reduce leaks and delays recovery (most data are from elective surgery)."
   }
 }

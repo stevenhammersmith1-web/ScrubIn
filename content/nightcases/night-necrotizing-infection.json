@@ -115,14 +115,14 @@
     "status": "needs_review",
     "uptodateQuery": "necrotizing soft tissue infections",
     "guidelineRefs": [
-      "Surgical Infection Society guideline on complicated skin and soft tissue infections 2020",
-      "WSES/SIS-E guidelines for skin and soft-tissue infections 2018",
+      "Surgical Infection Society 2020 updated guidelines on complicated skin and soft tissue infections (published 2021)",
+      "Global clinical pathways for skin and soft-tissue infections (WSES, SIS-E and partner societies) 2022",
       "IDSA practice guidelines for skin and soft tissue infections 2014",
       "Trimethoprim-sulfamethoxazole versus placebo for uncomplicated skin abscess (NEJM 2016)",
       "Placebo-controlled trial of antibiotics for smaller skin abscesses (NEJM 2017)",
       "Surviving Sepsis Campaign guidelines 2026"
     ],
     "highRisk": true,
-    "notes": "Night case built only from the app's topic pages (soft-tissue-infections, sepsis-shock) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Wound care and reconstruction after debridement are not covered in detail; the topic pages don't cover them."
+    "notes": "Night case built only from the app's topic pages (soft-tissue-infections, sepsis-shock) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Wound care and reconstruction after debridement are not covered in detail; the topic pages don't cover them. 2026-12-16: per OpenEvidence review, guideline list updated: the Surgical Infection Society guideline was published in 2021, and the WSES/SIS-E 2018 recommendations were replaced by the 2022 global clinical pathways."
   }
 }

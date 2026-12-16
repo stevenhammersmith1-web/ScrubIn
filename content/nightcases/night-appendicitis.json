@@ -38,8 +38,8 @@
         "Pregnancy test before any imaging",
         "CBC: leukocytosis with a left shift is common but not required",
         "Urinalysis: mild pyuria can occur when an inflamed appendix lies near the ureter or bladder",
-        "A score such as the Alvarado score to sort low, intermediate and high risk",
-        "CT abdomen and pelvis with IV contrast, because she is a nonpregnant adult",
+        "A validated risk score, such as the AIR score or the Adult Appendicitis Score in adults, to sort low, intermediate and high risk; the older Alvarado score is less specific in adults",
+        "CT abdomen and pelvis with IV contrast in a nonpregnant adult, as the ACR criteria advise; the 2025 WSES algorithm favors ultrasound first in young patients, so the two sources differ for her",
         "If she were pregnant: ultrasound first, then MRI if the ultrasound is nondiagnostic"
       ]
     },
@@ -82,7 +82,7 @@
         "Divide the mesoappendix, which carries the appendiceal artery, a branch of the ileocolic artery",
         "Close the base with endoloops, clips or a stapler and leave a short stump, so stump appendicitis can't develop later",
         "Remove it in a bag; suction any pus rather than irrigating; no drain is needed",
-        "If the appendix looks normal: check the terminal ileum for a Meckel diverticulum or ileitis, and the ovaries and tubes"
+        "If the appendix looks normal: check the terminal ileum for a Meckel diverticulum or ileitis, and the ovaries and tubes; the 2025 WSES edition suggests removing it when no other cause is found"
       ]
     },
     {
@@ -112,7 +112,7 @@
         "Then interval appendectomy at 6 to 12 weeks",
         "The reason: up to about 14% of these patients have an appendiceal neoplasm",
         "Under 35 and in children, early laparoscopic appendectomy is suggested where expertise exists (a conditional recommendation); drainage first remains common US practice",
-        "After an operation for complicated disease with good source control: a short antibiotic course, about 3 to 5 days in adults"
+        "After an operation for complicated appendicitis with adequate source control: a short antibiotic course of 2 to 3 days, not 5 to 7"
       ]
     },
     {
@@ -133,9 +133,10 @@
     "uptodateQuery": "acute appendicitis in adults management",
     "guidelineRefs": [
       "WSES Jerusalem guidelines, 2025 edition (JAMA Surgery 2026)",
-      "ACR Appropriateness Criteria: right lower quadrant pain"
+      "ACR Appropriateness Criteria: right lower quadrant pain",
+      "Surgical Infection Society guideline update on intra-abdominal infection 2024"
     ],
     "highRisk": true,
-    "notes": "Night case built only from the app's topic pages (appendicitis, acute-abdomen, postop-orders-pain, periop-prophylaxis, lap-appendectomy pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance."
+    "notes": "Night case built only from the app's topic pages (appendicitis, acute-abdomen, postop-orders-pain, periop-prophylaxis, lap-appendectomy pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. 2026-12-16: per OpenEvidence review, the risk score now names the AIR and Adult Appendicitis scores, the post-op antibiotic course for complicated disease is 2 to 3 days (WSES 2025 recommendation 19.1; the Surgical Infection Society 2024 update suggests 24 to 48 hours), and two points now note where WSES 2025 differs: ultrasound first in young patients, and removing a normal-looking appendix."
   }
 }

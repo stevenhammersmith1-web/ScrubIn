@@ -1,0 +1,127 @@
+{
+  "id": "night-incarcerated-hernia",
+  "title": "Night case: A painful groin lump that won't go back",
+  "condition": "Incarcerated hernia",
+  "topicIds": [
+    "groin-hernias",
+    "small-bowel-obstruction",
+    "postop-medical-complications"
+  ],
+  "patient": "A 78-year-old woman comes to the ED with vomiting and a painful lump in her right groin that appeared yesterday.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask her, and what do you look for on exam?",
+      "modelAnswer": [
+        "How long the lump has been stuck, and whether it used to go back in",
+        "Pain: constant, severe pain suggests strangulation",
+        "Vomiting, distension, and when she last passed gas or stool (bowel obstruction)",
+        "Fever and how unwell she feels",
+        "Exam both groins: whether the lump is above or below the inguinal ligament, and if it reduces",
+        "Skin over the lump: redness or dusky color; tenderness; peritonitis"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "She noticed the lump yesterday and it hurts constantly. Vomited four times. No flatus today.",
+        "Temperature 38.2°C (100.8°F), pulse 112/min, blood pressure 118/70 mm Hg.",
+        "A firm, very tender, irreducible lump below the right inguinal ligament. The skin over it is red. Abdomen distended."
+      ],
+      "prompt": "Where is this hernia likely coming from, and what tests do you order?",
+      "modelAnswer": [
+        "A lump below the inguinal ligament, medial to the femoral vein, in an older woman suggests a femoral hernia",
+        "Femoral hernias are more common in women and strangulate often; small ones are easily missed",
+        "CBC, metabolic panel and lactate",
+        "CT when bowel obstruction or strangulation is a concern"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "WBC 17,000/µL. Lactate raised. Potassium 3.3 mEq/L.",
+        "CT: small bowel obstruction with a loop of bowel trapped in a right femoral hernia."
+      ],
+      "prompt": "What is the diagnosis? Is it incarcerated, strangulated, or both?",
+      "modelAnswer": [
+        "Incarcerated right femoral hernia causing small bowel obstruction",
+        "Signs of strangulation: fever, red skin, severe tenderness, leukocytosis and a rising lactate",
+        "Reducible goes back; incarcerated is stuck; strangulated has lost its blood supply",
+        "A Richter hernia traps only part of the bowel wall, so it can strangulate without obstructing"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "What now?",
+      "prompt": "Should you try to push it back in? Write your plan.",
+      "modelAnswer": [
+        "Do not reduce it: strangulation signs mean an operation",
+        "Reducing a hernia that contains dead bowel hides the problem inside the abdomen",
+        "NPO, nasogastric tube, isotonic IV fluids and potassium replacement",
+        "Emergency surgery"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "The operation",
+      "prompt": "What happens in the OR, and what is the attending likely to ask?",
+      "modelAnswer": [
+        "Emergency repair of the hernia",
+        "Judge the trapped bowel after warming: color, peristalsis, mesenteric pulsation; Doppler or ICG if unsure",
+        "Resect the bowel if it is not viable",
+        "Femoral hernia: below the inguinal ligament, medial to the femoral vein",
+        "Hesselbach triangle (direct hernias): rectus sheath edge medially, inferior epigastric vessels laterally, inguinal ligament inferiorly",
+        "Indirect hernias pass lateral to the inferior epigastric vessels, through the internal ring"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "Post-op day 1",
+      "prompt": "What do you watch for after this repair, and what is in her plan?",
+      "modelAnswer": [
+        "Urinary retention, more likely after hernia surgery; bladder scan and catheter if needed",
+        "Seroma or hematoma at the repair",
+        "If bowel was resected, watch for ileus and anastomotic leak",
+        "Multimodal analgesia with opioids only for breakthrough pain, plus a bowel regimen",
+        "Delirium screening in an older patient, and early walking"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "A different patient",
+      "prompt": "A 45-year-old man has a right inguinal hernia that got stuck 3 hours ago. No fever, normal skin, mild tenderness. What do you do?",
+      "modelAnswer": [
+        "No strangulation signs, recent incarceration: gentle reduction (taxis) with analgesia",
+        "Then early repair",
+        "Elective repair is with mesh, open (Lichtenstein) or laparoscopic (TEP or TAPP)",
+        "If it won't reduce, or signs of strangulation develop, he goes to the OR",
+        "A scrotal swelling you can't get above is a hernia, not a hydrocele"
+      ]
+    },
+    {
+      "id": "discharge",
+      "title": "Going home and follow-up",
+      "prompt": "What do you tell her about recovery, and what problems can come later?",
+      "modelAnswer": [
+        "Chronic groin pain, often from nerve injury or entrapment",
+        "Recurrence",
+        "Injury to the ilioinguinal, iliohypogastric or genital branch of the genitofemoral nerve can cause numbness or lasting pain",
+        "Femoral hernias should be repaired because of their strangulation risk; men with minimal symptoms from an inguinal hernia may choose watchful waiting",
+        "Return for fever, wound redness, a new lump or vomiting"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "groin hernia incarcerated strangulated management",
+    "guidelineRefs": [
+      "HerniaSurge international guidelines for groin hernia management 2018",
+      "HIP trial (JAMA 2024)"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (groin-hernias, small-bowel-obstruction, postop-medical-complications, inguinal-hernia-repair pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Mesh use in a contaminated emergency field is deliberately not stated; the topic page does not cover it."
+  }
+}

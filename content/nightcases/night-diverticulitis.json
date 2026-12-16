@@ -1,0 +1,133 @@
+{
+  "id": "night-diverticulitis",
+  "title": "Night case: Left lower quadrant pain and fever",
+  "condition": "Diverticulitis",
+  "topicIds": [
+    "diverticular-disease",
+    "acute-abdomen",
+    "colorectal-cancer-polyps"
+  ],
+  "patient": "A 63-year-old man comes to the ED with 3 days of left lower quadrant pain and fever.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask him, and what do you look for on exam?",
+      "modelAnswer": [
+        "Onset and course of the left lower quadrant pain over hours to days",
+        "Fever, anorexia, nausea and change in bowel habit",
+        "Urinary symptoms, and pneumaturia, fecaluria or recurrent UTIs that suggest a colovesical fistula",
+        "Earlier attacks, earlier colonoscopy, weight loss or anemia (cancer must be excluded)",
+        "Immunosuppression, which can mute the signs",
+        "Exam: left lower quadrant tenderness, a tender mass, and signs of generalized peritonitis or shock"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "First episode. Colonoscopy 9 years ago was normal. No weight loss. Takes lisinopril only.",
+        "Temperature 38.6°C (101.5°F), pulse 102/min, blood pressure 138/84 mm Hg.",
+        "Tender left lower quadrant with a tender fullness. No generalized rigidity."
+      ],
+      "prompt": "What is your differential, and what do you order?",
+      "modelAnswer": [
+        "Differential: diverticulitis first; also colon cancer, colitis, and a ureteral stone",
+        "CBC, metabolic panel and urinalysis",
+        "CT of the abdomen and pelvis with IV contrast: wall thickening, fat stranding, abscess, free air",
+        "No colonoscopy now: insufflation can turn a sealed perforation into a free one"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "WBC 16,800/µL. Creatinine and urinalysis normal.",
+        "CT: sigmoid wall thickening with fat stranding and a 5 cm pericolic abscess. No free air."
+      ],
+      "prompt": "What is the diagnosis, and how do you classify it?",
+      "modelAnswer": [
+        "Complicated sigmoid diverticulitis with a pericolic abscess",
+        "Hinchey I: pericolic abscess (II distant or pelvic abscess, III purulent peritonitis, IV feculent peritonitis)",
+        "Diverticulitis is inflammation from a small perforation of a diverticulum",
+        "Diverticula are false diverticula: mucosa and submucosa pushed through the muscle where the vasa recta enter",
+        "Left-sided disease is typical in Western patients; Asian patients more often have right-sided disease"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "Admission plan",
+      "prompt": "Does he need admission? Write your plan.",
+      "modelAnswer": [
+        "Admit: he has an abscess, fever and complicated disease",
+        "IV antibiotics covering gram-negative and anaerobic bacteria",
+        "Bowel rest and IV fluids",
+        "CT-guided percutaneous drainage, because the abscess is larger than 4 cm",
+        "Under 3 cm, an abscess usually resolves with antibiotics alone",
+        "Watch for clinical worsening, which is also a reason to drain or operate"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "Does he need an operation?",
+      "prompt": "The radiologist drains the abscess. When would he need an operation, and which one?",
+      "modelAnswer": [
+        "Not now: drainage and antibiotics control this abscess",
+        "Purulent or feculent peritonitis (Hinchey III or IV) needs emergency surgery",
+        "Emergency options: Hartmann procedure (sigmoid resection, end colostomy, closed rectal stump), or resection with primary anastomosis with or without a diverting ileostomy",
+        "Fistula or stricture: elective resection once the inflammation settles",
+        "Elective sigmoid colectomy is decided case by case (persistent symptoms, complicated disease, immunosuppression), not by counting attacks"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "Hospital day 3",
+      "findings": [
+        "Hospital day 3: afebrile, pain much less, WBC 10,200/µL. The drain put out 40 mL of thin pus yesterday. He wants to eat."
+      ],
+      "prompt": "He is better. What do you check, and how do you move him toward home?",
+      "modelAnswer": [
+        "Daily exam, temperature and WBC trend to confirm he is responding",
+        "Drain output and character; repeat imaging if he stops improving",
+        "Advance the diet as tolerated",
+        "Change to oral antibiotics when he is improving and eating",
+        "Feculent drain output or a new urinary symptom would suggest a fistula"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "What if he had peritonitis?",
+      "prompt": "Same man, but he arrives with a rigid abdomen, a blood pressure of 86/50 mm Hg and free air on CT. What do you do?",
+      "modelAnswer": [
+        "Generalized peritonitis and shock suggest free perforation",
+        "Resuscitate with IV fluids and start broad-spectrum IV antibiotics",
+        "Emergency operation: Hinchey III or IV",
+        "Hartmann procedure, or resection with primary anastomosis with or without a diverting ileostomy",
+        "A Hartmann can be reversed later to restore continuity"
+      ]
+    },
+    {
+      "id": "discharge",
+      "title": "Going home and follow-up",
+      "prompt": "What follow-up does he need, and what do you tell him about diet and the future?",
+      "modelAnswer": [
+        "Colonoscopy about 6 to 8 weeks after the episode, because it was complicated, to exclude cancer",
+        "A new diverticulitis with weight loss or anemia is cancer until colonoscopy says otherwise",
+        "No need to avoid nuts, seeds or popcorn",
+        "Discuss elective sigmoid colectomy case by case at a clinic visit",
+        "Return for fever, worsening pain, pneumaturia or fecaluria"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute colonic diverticulitis medical management",
+    "guidelineRefs": [
+      "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2026",
+      "AGA clinical practice update on diverticulitis 2021",
+      "WSES guidelines for left colon acute diverticulitis 2020"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (diverticular-disease, acute-abdomen) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Hospital day 3 points (drain review, oral switch) are general care, not stated on the topic page; check them."
+  }
+}

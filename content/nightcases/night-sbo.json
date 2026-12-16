@@ -1,0 +1,136 @@
+{
+  "id": "night-sbo",
+  "title": "Night case: Vomiting and distension after old surgery",
+  "condition": "Small bowel obstruction",
+  "topicIds": [
+    "small-bowel-obstruction",
+    "fluids-electrolytes",
+    "leak-dehiscence-fistula"
+  ],
+  "patient": "A 68-year-old woman who had a hysterectomy 20 years ago comes to the ED with a day of crampy abdominal pain and vomiting.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask her, and what do you look for on exam?",
+      "modelAnswer": [
+        "Pattern of the pain: crampy and intermittent fits obstruction; constant, severe pain suggests strangulation",
+        "Vomiting: early with a proximal blockage; feculent later with a distal one",
+        "When she last passed gas or stool (passing stool does not rule out obstruction)",
+        "Earlier abdominal surgery (adhesions), a known hernia, cancer history",
+        "Exam: distension, surgical scars, peritonitis, and both groins and the abdominal wall for a hernia",
+        "Vital signs: fever and tachycardia are strangulation signs"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Tests",
+      "findings": [
+        "Bilious vomiting six times. No flatus since this morning. Pain comes in waves.",
+        "Temperature 37.4°C (99.3°F), pulse 96/min, blood pressure 128/78 mm Hg.",
+        "Distended, mildly tender, no peritonitis. Low transverse scar. No groin or abdominal wall hernia."
+      ],
+      "prompt": "What tests do you order, and what do you expect them to show?",
+      "modelAnswer": [
+        "CBC, metabolic panel and lactate",
+        "Hypokalemic, hypochloremic metabolic alkalosis from vomiting, and prerenal kidney injury",
+        "Abdominal radiographs: dilated small bowel over 3 cm with air-fluid levels",
+        "CT abdomen and pelvis with IV contrast: transition point, cause, closed loop, ischemia",
+        "No single sign or lab test excludes strangulation"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "Potassium 3.1 mEq/L, chloride 94 mEq/L, bicarbonate 31 mEq/L, creatinine 1.4 mg/dL (baseline 0.9). WBC 11,000/µL. Lactate normal.",
+        "CT: dilated small bowel with a transition point in the pelvis and collapsed bowel beyond it. No closed loop, no signs of ischemia."
+      ],
+      "prompt": "What is your diagnosis, and does she have any sign that she needs an operation now?",
+      "modelAnswer": [
+        "Adhesive small bowel obstruction, the most common cause in adults, from her earlier surgery",
+        "No strangulation signs now: no fever, constant pain, peritonitis, rising lactate or CT ischemia",
+        "Not a closed loop: a loop blocked at two points cannot decompress and is a surgical emergency",
+        "Labs fit vomiting: low potassium and chloride, metabolic alkalosis, dehydration",
+        "Ileus would show diffuse dilation of small bowel and colon with no transition point"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "Admission plan",
+      "prompt": "Write her admission plan.",
+      "modelAnswer": [
+        "NPO and a nasogastric tube; check that it is working",
+        "Isotonic IV fluids and potassium replacement, with magnesium if it is low",
+        "Urine output monitoring",
+        "Serial exams for strangulation signs",
+        "Water-soluble contrast challenge: contrast in the colon within 24 hours predicts success without surgery",
+        "Trial of nonoperative care for up to about 72 hours if she stays stable"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "She gets worse",
+      "findings": [
+        "Hospital day 2: the pain is now constant. Temperature 38.4°C (101.1°F), pulse 118/min, new rebound tenderness.",
+        "Lactate has risen. The contrast has not reached the colon."
+      ],
+      "prompt": "What has changed, and what happens next? Walk through the operation.",
+      "modelAnswer": [
+        "Strangulation is now possible: constant pain, fever, tachycardia, peritonitis and rising lactate mean an operation now",
+        "Exploratory laparotomy, entering carefully because bowel may be stuck to the old scar",
+        "Find the cause, then run the whole small bowel from the ligament of Treitz to the ileocecal valve",
+        "Divide the band or adhesions",
+        "Judge viability after warming: color, peristalsis and mesenteric pulses; Doppler or ICG if unsure",
+        "Resect dead bowel and join healthy ends; close the mesenteric defect and the fascia with small bites"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "After the resection",
+      "prompt": "Post-op day 2 after a small bowel resection. What is in your plan?",
+      "modelAnswer": [
+        "Limit opioids and use multimodal analgesia to help the gut recover",
+        "Correct potassium and magnesium",
+        "Get her walking",
+        "Nasogastric tube until bowel function returns, then advance the diet",
+        "VTE prophylaxis once hemostasis is secure, matched to her risk",
+        "Watch for a leak: unexplained tachycardia is often the first sign"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "Two complications",
+      "prompt": "(1) On post-op day 5 she has a pulse of 120 and a fever. (2) On day 6 pink fluid gushes from her wound. What do you think, and what do you do?",
+      "modelAnswer": [
+        "Day 5 fever and tachycardia after a resection: think anastomotic leak or abscess; CT abdomen and pelvis with IV contrast",
+        "Contained leak in a stable patient: antibiotics and percutaneous drainage; peritonitis or sepsis: back to the OR",
+        "Salmon-colored fluid from the wound around days 5 to 8 is the sign of fascial dehiscence",
+        "If bowel is out (evisceration): cover it with saline-moistened sterile dressings, keep her flat and NPO, and return to the OR urgently",
+        "Dehiscence risk factors include deep infection, raised abdominal pressure, malnutrition, steroids and emergency surgery"
+      ]
+    },
+    {
+      "id": "no-surgery",
+      "title": "The patient with no surgical history",
+      "prompt": "Another patient has the same obstruction but has never had surgery. What is different about your approach?",
+      "modelAnswer": [
+        "Examine the groins and abdominal wall first: an incarcerated hernia must be excluded",
+        "Adhesions are still the most common cause once a hernia is excluded",
+        "Malignancy causes roughly 1 in 10 cases, so CT is needed to look for it",
+        "Never let the sun rise or set on a complete obstruction when strangulation is possible"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "small bowel obstruction management",
+    "guidelineRefs": [
+      "WSES Bologna guidelines for adhesive small bowel obstruction 2017",
+      "EAST guideline on small bowel obstruction 2012",
+      "WSES position paper on small bowel obstruction in the virgin abdomen 2021"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (small-bowel-obstruction, fluids-electrolytes, leak-dehiscence-fistula, postop-orders-pain, periop-prophylaxis, ex-lap-bowel-resection pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance. Post-op day 2 points on NG tube timing are general care; check them."
+  }
+}

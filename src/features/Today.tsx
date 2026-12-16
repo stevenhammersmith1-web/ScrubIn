@@ -1,7 +1,7 @@
 import { Page, Card } from '../components/ui';
 import { useSettings, updateSettings } from '../app/settings';
 import { parseLocalDate, rotationDay, TOTAL_DAYS } from '../lib/rotation';
-import { dayByNumber, topicById, oralById } from '../app/content';
+import { dayByNumber, topicById, oralById, nightCases } from '../app/content';
 import { href } from '../app/router';
 import { EmailProgressButton } from '../components/EmailProgress';
 import { CHECKPOINTS } from '../lib/progress';
@@ -114,6 +114,13 @@ export function Today() {
               <a class="btn btn-secondary" href={href('oral', id)}>Open case</a>
             </Card>
           ))}
+          {nightCases.length > 0 && (
+            <Card>
+              <h3>Saw a big case today?</h3>
+              <p class="muted">Work through a similar made-up patient tonight and email your write-up to your preceptor.</p>
+              <a class="btn btn-secondary" href={href('night')}>Open night cases</a>
+            </Card>
+          )}
           {day.verifyTask && (
             <Card>
               <h3>Verify one fact in UpToDate</h3>

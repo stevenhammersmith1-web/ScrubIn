@@ -4,7 +4,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import type { ZodType } from 'zod';
 import {
-  Blueprint, CoverageTargets, Topic, QuestionFile, OralCase, InstrumentFile, CurriculumWeek, SutureGuide, PreCaseCard,
+  Blueprint, CoverageTargets, Topic, QuestionFile, OralCase, InstrumentFile, CurriculumWeek, SutureGuide, PreCaseCard, NightCase,
 } from '../../schemas/index.ts';
 import type { ContentBundle } from '../../src/lib/content-types.ts';
 
@@ -58,13 +58,14 @@ export function loadContent(contentDir = CONTENT): LoadResult {
     .sort((a, b) => a.week - b.week);
 
   const precase = jsonFiles(join(contentDir, 'precase')).flatMap((f) => parse(f, PreCaseCard) ?? []);
+  const nightcases = jsonFiles(join(contentDir, 'nightcases')).flatMap((f) => parse(f, NightCase) ?? []);
 
   if (!blueprint || !targets) {
     errors.push('blueprint or coverage targets failed to load; cross-reference checks skipped');
   }
 
   return {
-    bundle: { blueprint: blueprint!, targets: targets!, topics, questions, orals, instruments, sutureGuide, curriculum, precase },
+    bundle: { blueprint: blueprint!, targets: targets!, topics, questions, orals, instruments, sutureGuide, curriculum, precase, nightcases },
     errors,
     files,
   };

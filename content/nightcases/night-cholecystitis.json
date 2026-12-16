@@ -1,0 +1,135 @@
+{
+  "id": "night-cholecystitis",
+  "title": "Night case: Right upper quadrant pain that won't settle",
+  "condition": "Acute cholecystitis",
+  "topicIds": [
+    "gallstones-cholecystitis",
+    "choledocholithiasis-cholangitis",
+    "acute-abdomen"
+  ],
+  "patient": "A 52-year-old woman comes to the ED with right upper quadrant pain that began after dinner 10 hours ago and has not let up.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you ask her, and what do you look for on exam?",
+      "modelAnswer": [
+        "How long the pain has lasted: biliary colic settles within about 6 hours; longer suggests cholecystitis",
+        "Where it goes: right scapula or shoulder; link to fatty meals; earlier similar attacks",
+        "Fever, nausea and vomiting",
+        "Jaundice, dark urine or pale stools, which point to a common duct stone",
+        "Risk factors: female sex, pregnancy, estrogen therapy, obesity, rapid weight loss, hemolytic disease, increasing age",
+        "Exam: right upper quadrant tenderness, Murphy sign, scleral icterus, peritoneal signs"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "Three shorter attacks in the past year, each gone within 2 hours. No jaundice or dark urine.",
+        "Temperature 38.3°C (100.9°F), pulse 104/min, blood pressure 132/80 mm Hg.",
+        "Tender right upper quadrant; she stops breathing in when you press under the right costal margin. No icterus. No generalized peritonitis."
+      ],
+      "prompt": "What is your differential, and what do you order?",
+      "modelAnswer": [
+        "Differential: acute cholecystitis, biliary colic, choledocholithiasis or cholangitis, pancreatitis, plus causes outside the gallbladder such as a perforated ulcer, hepatitis, pneumonia or myocardial infarction",
+        "CBC, liver tests and lipase",
+        "Pregnancy test when applicable",
+        "Right upper quadrant ultrasound first",
+        "HIDA scan if the ultrasound is nondiagnostic and suspicion remains"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "WBC 15,500/µL. Bilirubin, alkaline phosphatase and lipase normal. Pregnancy test negative.",
+        "Ultrasound: gallstones, a gallbladder wall of 5 mm, pericholecystic fluid and a sonographic Murphy sign. Common duct not dilated."
+      ],
+      "prompt": "What is your diagnosis? Which findings support it, and which make a common duct stone less likely?",
+      "modelAnswer": [
+        "Acute calculous cholecystitis",
+        "Pain beyond about 6 hours, fever, a positive Murphy sign and leukocytosis",
+        "Ultrasound: stones, wall thicker than 3 mm, pericholecystic fluid and a sonographic Murphy sign",
+        "Normal bilirubin and a normal-caliber common duct make choledocholithiasis less likely",
+        "Mechanism: a stone stays stuck in the cystic duct and the gallbladder becomes inflamed",
+        "A HIDA scan would show the gallbladder not filling, because the cystic duct is blocked"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "Admission plan",
+      "prompt": "What do you order on admission, and when should she have her operation?",
+      "modelAnswer": [
+        "NPO, IV fluids and analgesia",
+        "IV antibiotics",
+        "Early laparoscopic cholecystectomy in the same admission, since she is fit for surgery",
+        "If she were too ill for an operation: antibiotics plus percutaneous or endoscopic gallbladder drainage",
+        "Gangrenous, emphysematous or perforated gallbladder: urgent surgery or drainage"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "The operation",
+      "prompt": "Walk through the laparoscopic cholecystectomy. What must you see before anything is clipped?",
+      "modelAnswer": [
+        "Retract the fundus up over the liver and pull the infundibulum out to the side to open the hepatocystic triangle",
+        "Hepatocystic triangle: cystic duct, common hepatic duct and the inferior edge of the liver; the cystic artery usually runs through it",
+        "Critical view of safety: triangle cleared, lower part of the gallbladder off the liver bed, only two structures entering the gallbladder",
+        "Then clip and divide the cystic artery and cystic duct",
+        "Can't get the critical view: don't clip what you can't identify; get a cholangiogram, call another surgeon, or do a subtotal cholecystectomy",
+        "The cystic artery usually arises from the right hepatic artery"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "A problem on post-op day 2",
+      "findings": [
+        "Post-op day 2: new upper abdominal pain, temperature 38.4°C (101.1°F), pulse 108/min.",
+        "Bilirubin has risen from normal to 3.1 mg/dL."
+      ],
+      "prompt": "She has new pain and fever, and her bilirubin is rising. What are you worried about, and what do you do?",
+      "modelAnswer": [
+        "Bile leak or bile duct injury",
+        "Image with ultrasound or CT",
+        "Involve someone experienced in bile duct injury early",
+        "ERCP often treats a leak",
+        "Also consider a stone left in the common duct, with cholangitis if she has fever, pain and jaundice"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "What if the story were different?",
+      "prompt": "Two changes, one at a time. (1) She arrived jaundiced with a dilated common duct. (2) She is 84 and too sick for an operation. What do you do in each case?",
+      "modelAnswer": [
+        "Jaundice or a dilated duct is not simple cholecystitis: look for a common duct stone",
+        "Image the duct with MRCP or endoscopic ultrasound",
+        "Charcot triad (fever, right upper quadrant pain, jaundice) means cholangitis: resuscitation, early antibiotics and duct drainage, usually by ERCP",
+        "Too sick for surgery: antibiotics plus percutaneous or endoscopic gallbladder drainage",
+        "Older or diabetic patients may have few symptoms despite gangrene or perforation"
+      ]
+    },
+    {
+      "id": "discharge",
+      "title": "Going home",
+      "prompt": "She recovers after her operation. What do you prescribe and tell her at discharge?",
+      "modelAnswer": [
+        "Multimodal pain control: acetaminophen and an NSAID if safe",
+        "The smallest opioid supply she is expected to need, if any, with safe storage and disposal",
+        "A bowel regimen if she takes an opioid",
+        "Return for fever, worsening pain or jaundice, which could mean a bile leak or a retained stone",
+        "Clinic follow-up as your service arranges"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute calculous cholecystitis treatment",
+    "guidelineRefs": [
+      "Tokyo Guidelines 2018",
+      "WSES guidelines for acute calculous cholecystitis 2020"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (gallstones-cholecystitis, choledocholithiasis-cholangitis, acute-abdomen, postop-orders-pain, lap-chole pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance."
+  }
+}

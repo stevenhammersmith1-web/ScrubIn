@@ -241,6 +241,36 @@ export const PreCaseCard = z
   .strict();
 export type PreCaseCard = z.infer<typeof PreCaseCard>;
 
+// ---------- Night case ----------
+// A made-up patient with one of the core general surgery conditions, worked through at home the night after the student
+// sees a real case. Each step adds findings, asks the student to write a short answer, then shows the model answer as a
+// checklist. Built only from the app's topic pages, so topicIds name the pages it draws on.
+export const NightCaseStep = z
+  .object({
+    id,
+    title: nonEmpty,
+    findings: z.array(nonEmpty).optional(), // new information shown at the start of the step
+    prompt: nonEmpty,
+    modelAnswer: z.array(nonEmpty).min(2).max(8),
+  })
+  .strict();
+export const NightCase = z
+  .object({
+    id,
+    title: nonEmpty,
+    condition: nonEmpty, // short name shown in lists, e.g. "Acute cholecystitis"
+    topicIds: z.array(id).min(1),
+    patient: nonEmpty, // one or two sentences that open the case
+    steps: z.array(NightCaseStep).min(5).max(9),
+    verification: Verification,
+  })
+  .strict()
+  .superRefine((c, ctx) => {
+    const ids = c.steps.map((s) => s.id);
+    if (new Set(ids).size !== ids.length) ctx.addIssue({ code: 'custom', message: 'step ids must be unique' });
+  });
+export type NightCase = z.infer<typeof NightCase>;
+
 // ---------- Curriculum (§5) ----------
 // An original teaching diagram (SVG in content/figures/), drawn for the app; sourceRefs credit the ideas it adapts.
 export const Figure = z

@@ -1,6 +1,6 @@
 // All content is bundled at build time (validated by `npm run validate` before every build).
 // The app does not parse with zod at runtime, to keep the bundle small.
-import type { Blueprint, Topic, Question, OralCase, Instrument, CurriculumWeek, SutureGuide, PreCaseCard } from '../../schemas/index.ts';
+import type { Blueprint, Topic, Question, OralCase, Instrument, CurriculumWeek, SutureGuide, PreCaseCard, NightCase } from '../../schemas/index.ts';
 import blueprintJson from '../../content/blueprint/pance-2025.json';
 import instrumentsJson from '../../content/instruments/instruments.json';
 
@@ -25,6 +25,10 @@ export const figureSvg = (file: string) => figureSvgs[`../../content/figures/${f
 export const precaseCards = values<PreCaseCard>(import.meta.glob('../../content/precase/*.json', { eager: true, import: 'default' }))
   .sort((a, b) => a.title.localeCompare(b.title));
 export const precaseById = new Map(precaseCards.map((c) => [c.id, c]));
+
+export const nightCases = values<NightCase>(import.meta.glob('../../content/nightcases/*.json', { eager: true, import: 'default' }))
+  .sort((a, b) => a.condition.localeCompare(b.condition));
+export const nightCaseById = new Map(nightCases.map((c) => [c.id, c]));
 
 export const topicById = new Map(topics.map((t) => [t.id, t]));
 export const questionById = new Map(questions.map((q) => [q.id, q]));

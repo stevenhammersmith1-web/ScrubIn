@@ -1,5 +1,5 @@
 import { Page, Card, ReviewBadge, UpToDateButton, List } from '../components/ui';
-import { curriculum, dayByNumber, topicById, oralById, precaseCards } from '../app/content';
+import { curriculum, dayByNumber, topicById, oralById, precaseCards, nightCases } from '../app/content';
 import { href } from '../app/router';
 import { useState } from 'preact/hooks';
 import { Figures } from '../components/Figures';
@@ -12,6 +12,13 @@ export function Curriculum() {
           <h2>Pre-case cards</h2>
           <p class="muted">Steps, anatomy and likely attending questions for {precaseCards.length} common operations. Read one before you scrub.</p>
           <a class="btn btn-secondary" href={href('cases')}>Open pre-case cards</a>
+        </Card>
+      )}
+      {nightCases.length > 0 && (
+        <Card>
+          <h2>Night cases</h2>
+          <p class="muted">Saw a big case today? Work through a similar made-up patient tonight and email your write-up. {nightCases.length} cases, open any day.</p>
+          <a class="btn btn-secondary" href={href('night')}>Open night cases</a>
         </Card>
       )}
       {curriculum.map((w) => (
@@ -108,6 +115,14 @@ export function TopicPage({ id }: { id: string }) {
           <h3>Before you scrub</h3>
           <ul class="links">
             {precaseCards.filter((c) => c.topicIds.includes(t.id)).map((c) => <li><a href={href('case', c.id)}>Pre-case card: {c.title}</a></li>)}
+          </ul>
+        </Card>
+      )}
+      {nightCases.some((c) => c.topicIds.includes(t.id)) && (
+        <Card>
+          <h3>Work a case tonight</h3>
+          <ul class="links">
+            {nightCases.filter((c) => c.topicIds.includes(t.id)).map((c) => <li><a href={href('night', c.id)}>Night case: {c.condition}</a></li>)}
           </ul>
         </Card>
       )}

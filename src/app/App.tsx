@@ -10,6 +10,7 @@ import { More } from '../features/More';
 import { ExamPage } from '../features/Exam';
 import { Instruments, InstrumentPage, Flashcards, Sutures } from '../features/Instruments';
 import { PreCaseList, PreCasePage } from '../features/PreCase';
+import { NightCaseList, NightCasePage } from '../features/NightCases';
 import { SetupGate } from '../components/Setup';
 
 function Screen({ route }: { route: string[] }) {
@@ -29,6 +30,7 @@ function Screen({ route }: { route: string[] }) {
     case 'sutures': return <Sutures />;
     case 'cases': return <PreCaseList />;
     case 'case': return <PreCasePage id={arg} />;
+    case 'night': return arg ? <NightCasePage key={arg} id={arg} /> : <NightCaseList />;
     default: return <Today />;
   }
 }

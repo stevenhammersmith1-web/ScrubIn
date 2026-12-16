@@ -1,0 +1,141 @@
+{
+  "id": "night-appendicitis",
+  "title": "Night case: Right lower quadrant pain in a young woman",
+  "condition": "Appendicitis",
+  "topicIds": [
+    "appendicitis",
+    "acute-abdomen",
+    "postop-orders-pain"
+  ],
+  "patient": "A 26-year-old woman comes to the ED at 10 PM with abdominal pain that started yesterday afternoon. You are the surgical PA called to see her.",
+  "steps": [
+    {
+      "id": "history",
+      "title": "History and exam",
+      "prompt": "What do you want to know from her history, and what do you look for on exam?",
+      "modelAnswer": [
+        "How the pain started and moved: periumbilical first, then the right lower quadrant over hours",
+        "Anorexia, nausea and vomiting, and whether they followed the pain",
+        "Fever: low-grade fits; a high fever raises concern for perforation",
+        "Last menstrual period and any chance of pregnancy",
+        "Urinary symptoms, to weigh a urinary infection or stone",
+        "Exam: McBurney point tenderness, guarding, rebound or rigidity",
+        "Supporting signs: Rovsing, psoas and obturator, which help but are not sensitive enough alone"
+      ]
+    },
+    {
+      "id": "workup",
+      "title": "Differential and tests",
+      "findings": [
+        "The pain began around her umbilicus and moved to the right lower quadrant overnight. No appetite since; she vomited once after the pain started.",
+        "Last menstrual period 2 weeks ago. No urinary symptoms.",
+        "Temperature 38.0°C (100.4°F), pulse 98/min, blood pressure 124/76 mm Hg.",
+        "Tender at McBurney point with guarding. Rovsing sign is positive. No generalized rigidity."
+      ],
+      "prompt": "What is your differential, and which tests do you order?",
+      "modelAnswer": [
+        "Differential: appendicitis first; also ectopic pregnancy, ovarian torsion, terminal ileitis and a ureteral stone",
+        "Pregnancy test before any imaging",
+        "CBC: leukocytosis with a left shift is common but not required",
+        "Urinalysis: mild pyuria can occur when an inflamed appendix lies near the ureter or bladder",
+        "A score such as the Alvarado score to sort low, intermediate and high risk",
+        "CT abdomen and pelvis with IV contrast, because she is a nonpregnant adult",
+        "If she were pregnant: ultrasound first, then MRI if the ultrasound is nondiagnostic"
+      ]
+    },
+    {
+      "id": "diagnosis",
+      "title": "Diagnosis",
+      "findings": [
+        "Pregnancy test negative. WBC 14,000/µL with a left shift. Urinalysis normal.",
+        "CT: dilated, thick-walled appendix with surrounding fat stranding. No abscess and no free air."
+      ],
+      "prompt": "What is your diagnosis, and how do you explain it to the attending in a sentence or two?",
+      "modelAnswer": [
+        "Acute uncomplicated appendicitis",
+        "Uncomplicated because CT shows no perforation, abscess or free air",
+        "Obstruction of the lumen leads to distension, bacterial overgrowth, ischemia and, if untreated, perforation",
+        "Perforation risk rises with time from symptom onset and is higher in young children and older adults",
+        "Early pain is periumbilical because visceral afferents enter the cord at about T10; it moves when the parietal peritoneum is irritated"
+      ]
+    },
+    {
+      "id": "initial",
+      "title": "Plan before the OR",
+      "prompt": "What do you order now, and what are her treatment options?",
+      "modelAnswer": [
+        "NPO and IV fluids",
+        "Analgesia now; it does not mask the diagnosis",
+        "IV antibiotics covering gram-negative and anaerobic organisms, given before incision",
+        "Laparoscopic appendectomy is the standard treatment for uncomplicated appendicitis",
+        "Antibiotics alone is an option for selected uncomplicated cases after shared decision-making, with a meaningful recurrence rate",
+        "An empty bladder before surgery, since a lower port sits close to it"
+      ]
+    },
+    {
+      "id": "operation",
+      "title": "The operation",
+      "prompt": "Walk through a laparoscopic appendectomy. What is the attending likely to ask you?",
+      "modelAnswer": [
+        "Camera at the umbilicus; working ports in the left lower quadrant and above the pubis",
+        "Find the appendix by following the taeniae coli on the cecum to where they meet",
+        "Divide the mesoappendix, which carries the appendiceal artery, a branch of the ileocolic artery",
+        "Close the base with endoloops, clips or a stapler and leave a short stump, so stump appendicitis can't develop later",
+        "Remove it in a bag; suction any pus rather than irrigating; no drain is needed",
+        "If the appendix looks normal: check the terminal ileum for a Meckel diverticulum or ileitis, and the ovaries and tubes"
+      ]
+    },
+    {
+      "id": "postop",
+      "title": "Post-op day 1",
+      "findings": [
+        "Post-op day 1, 7 AM: pain 4/10, walking in the hall, drinking without nausea. Temperature 37.2°C (99.0°F), pulse 82/min."
+      ],
+      "prompt": "Write her post-op day 1 plan: antibiotics, pain control, diet, activity and VTE prevention.",
+      "modelAnswer": [
+        "No more antibiotics: for uncomplicated appendicitis the preoperative dose is enough",
+        "Scheduled acetaminophen, plus an NSAID when safe; a short-acting opioid only for breakthrough pain",
+        "A bowel regimen written with any opioid order",
+        "Advance her diet and keep her walking (enhanced recovery)",
+        "VTE prevention matched to her Caprini score; early walking alone if she is very low risk",
+        "Stop IV fluids once she is drinking adequately",
+        "Look at the wounds yourself rather than trusting the dressing"
+      ]
+    },
+    {
+      "id": "what-if",
+      "title": "What if it were complicated?",
+      "prompt": "Same story, but she is 45, has had 5 days of pain, and the CT shows a perforated appendix with a 5 cm abscess. What changes?",
+      "modelAnswer": [
+        "This is complicated appendicitis: perforation with an abscess",
+        "At 35 or older: antibiotics with percutaneous drainage of the collection first",
+        "Then interval appendectomy at 6 to 12 weeks",
+        "The reason: up to about 14% of these patients have an appendiceal neoplasm",
+        "Under 35 and in children, early laparoscopic appendectomy is suggested where expertise exists (a conditional recommendation); drainage first remains common US practice",
+        "After an operation for complicated disease with good source control: a short antibiotic course, about 3 to 5 days in adults"
+      ]
+    },
+    {
+      "id": "discharge",
+      "title": "Going home",
+      "prompt": "She is ready to go home after her laparoscopic appendectomy. What do you prescribe and tell her?",
+      "modelAnswer": [
+        "The smallest opioid supply she is expected to need, if any, after checking the state prescription monitoring program where required",
+        "Teach safe storage and disposal of any opioids",
+        "Keep using acetaminophen, and an NSAID if safe, with a bowel regimen if she takes an opioid",
+        "Come back for fever, worsening pain, or a red or draining wound, which can mean a wound infection or an abscess",
+        "Clinic follow-up as your service arranges"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "needs_review",
+    "uptodateQuery": "acute appendicitis in adults management",
+    "guidelineRefs": [
+      "WSES Jerusalem guidelines, 2025 edition (JAMA Surgery 2026)",
+      "ACR Appropriateness Criteria: right lower quadrant pain"
+    ],
+    "highRisk": true,
+    "notes": "Night case built only from the app's topic pages (appendicitis, acute-abdomen, postop-orders-pain, periop-prophylaxis, lap-appendectomy pre-case card) and pre-case cards; the patient details and numbers are made up. Check that each model-answer point matches the topic page and current guidance."
+  }
+}

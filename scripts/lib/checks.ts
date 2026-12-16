@@ -66,6 +66,7 @@ export function checkContent(
     ['oral', b.orals.map((o) => o.id)],
     ['instrument', b.instruments.map((i) => i.id)],
     ['pre-case card', (b.precase ?? []).map((c) => c.id)],
+    ['night case', (b.nightcases ?? []).map((c) => c.id)],
   ] as const)
     for (const dup of duplicates(ids)) errors.push(`${type}: duplicate id "${dup}"`);
 
@@ -120,6 +121,9 @@ export function checkContent(
 
   // --- pre-case cards ---
   for (const c of b.precase ?? []) for (const t of c.topicIds) if (!topicById.has(t)) errors.push(`pre-case card ${c.id}: unknown topic "${t}"`);
+
+  // --- night cases ---
+  for (const c of b.nightcases ?? []) for (const t of c.topicIds) if (!topicById.has(t)) errors.push(`night case ${c.id}: unknown topic "${t}"`);
 
   // --- instruments ---
   for (const i of b.instruments) {

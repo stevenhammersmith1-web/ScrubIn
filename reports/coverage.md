@@ -1,6 +1,6 @@
 # General-surgery blueprint coverage
 
-Generated 2026-12-12 · 303 questions · 111 in-scope blueprint topics
+Generated 2026-12-22 · 354 questions · 111 in-scope blueprint topics
 
 **Targets enforced:** no (report only until Phase 6)
 
@@ -8,35 +8,34 @@ Generated 2026-12-12 · 303 questions · 111 in-scope blueprint topics
 
 | Category | History Taking and Performing Physical Examination | Using Diagnostic and Laboratory Studies | Formulating the Most Likely Diagnosis | Health Maintenance, Patient Education, and Preventive Measures | Clinical Intervention | Pharmaceutical Therapeutics | Applying Foundational Scientific Concepts | No task (Prof. Practice) | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Cardiovascular System | 8 | 4 | 6 | 5 | 7 | 5 | 3 | · | 38 |
+| Cardiovascular System | 8 | 4 | 7 | 5 | 9 | 7 | 3 | · | 43 |
 | Dermatologic System | 5 | 1 | 4 | 1 | 6 | 4 | 4 | · | 25 |
 | Endocrine System | 2 | 1 | 3 | 1 | 2 | 4 | 2 | · | 15 |
-| Gastrointestinal System/Nutrition | 23 | 18 | 26 | 21 | 25 | 23 | 12 | · | 148 |
-| Genitourinary System | 2 | · | 2 | · | · | · | · | · | 4 |
-| Hematologic System | 1 | 2 | · | · | · | 1 | · | · | 4 |
-| Infectious Diseases | · | 1 | 1 | 1 | 1 | 1 | · | · | 5 |
+| Gastrointestinal System/Nutrition | 23 | 28 | 27 | 23 | 35 | 26 | 12 | · | 174 |
+| Genitourinary System | 2 | 1 | 3 | 2 | 3 | · | · | · | 11 |
+| Hematologic System | 1 | 2 | 1 | · | · | 1 | · | · | 5 |
+| Infectious Diseases | · | 1 | 2 | 1 | 3 | 1 | · | · | 8 |
 | Musculoskeletal System | 2 | · | · | 1 | 1 | · | · | · | 4 |
-| Neurologic System | 2 | 1 | 2 | · | · | 1 | · | · | 6 |
-| Pulmonary System | · | · | 4 | · | 1 | 1 | 1 | · | 7 |
-| Renal System | 1 | · | 2 | · | 3 | 2 | 2 | · | 10 |
+| Neurologic System | 2 | 1 | 3 | · | 1 | 2 | · | · | 9 |
+| Pulmonary System | · | · | 5 | 1 | 2 | 1 | 1 | · | 10 |
+| Renal System | 1 | 1 | 3 | · | 4 | 2 | 2 | · | 13 |
 | Reproductive System | 3 | 3 | 4 | 2 | 4 | 3 | · | · | 19 |
 | Professional Practice | · | · | · | · | · | · | · | 18 | 18 |
 
 ## Mix
 
-- Pediatric: **13.5%** (target 12–15%)
-- Surgical: **78.2%** (target ≥ 60%)
-- Answer key: A 20.1% · B 20.1% · C 19.5% · D 20.1% · E 20.1% (target 16–24% each)
-- Task mix: History Taking and Performing Physical Examination 17.2% (target 17%) · Using Diagnostic and Laboratory Studies 10.9% (target 10.6%) · Formulating the Most Likely Diagnosis 18.9% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 11.2% (target 11.7%) · Clinical Intervention 17.5% (target 17%) · Pharmaceutical Therapeutics 15.8% (target 16%) · Applying Foundational Scientific Concepts 8.4% (target 8.5%)
+- Pediatric: **14.4%** (target 12–15%)
+- Surgical: **81.4%** (target ≥ 60%)
+- Answer key: A 20.1% · B 20.3% · C 19.5% · D 20.1% · E 20.1% (target 16–24% each)
+- Task mix: History Taking and Performing Physical Examination 14.6% (target 17%) · Using Diagnostic and Laboratory Studies 12.8% (target 10.6%) · Formulating the Most Likely Diagnosis 18.5% (target 19.1%) · Health Maintenance, Patient Education, and Preventive Measures 11% (target 11.7%) · Clinical Intervention 20.8% (target 17%) · Pharmaceutical Therapeutics 15.2% (target 16%) · Applying Foundational Scientific Concepts 7.1% (target 8.5%)
 
-## In-scope topics under 4 questions (83 of 111)
+## In-scope topics under 4 questions (77 of 111)
 
 **Cardiovascular System**
 
-- Coronary artery disease › Acute coronary syndrome — 3 (`cv-acute-coronary-syndrome`, PDF p. 2)
 - ⚠️ Shock › Cardiogenic — 0 (`cv-shock-cardiogenic`, PDF p. 2)
-- Shock › Distributive — 1 (`cv-shock-distributive`, PDF p. 2)
-- Shock › Obstructive — 1 (`cv-shock-obstructive`, PDF p. 2)
+- Shock › Distributive — 3 (`cv-shock-distributive`, PDF p. 2)
+- Shock › Obstructive — 2 (`cv-shock-obstructive`, PDF p. 2)
 - Traumatic, infectious, and inflammatory heart conditions › Cardiac tamponade — 2 (`cv-cardiac-tamponade`, PDF p. 2)
 - Vascular disease › Arterial embolism/thrombosis — 3 (`cv-arterial-embolism-thrombosis`, PDF p. 2)
 - Vascular disease › Peripheral artery disease — 3 (`cv-peripheral-artery-disease`, PDF p. 2)
@@ -75,43 +74,39 @@ Generated 2026-12-12 · 303 questions · 111 in-scope blueprint topics
 - Colorectal disorders › Polyps — 3 (`gi-colorectal-polyps`, PDF p. 7)
 - Colorectal disorders › Rectal prolapse — 1 (`gi-rectal-prolapse`, PDF p. 7)
 - Colorectal disorders › Toxic megacolon — 2 (`gi-toxic-megacolon`, PDF p. 7)
-- ⚠️ Esophageal disorders › Gastroesophageal reflux disease — 0 (`gi-gastroesophageal-reflux-disease`, PDF p. 7)
+- Esophageal disorders › Gastroesophageal reflux disease — 1 (`gi-gastroesophageal-reflux-disease`, PDF p. 7)
 - Esophageal disorders › Mallory-Weiss tear — 1 (`gi-mallory-weiss-tear`, PDF p. 7)
-- ⚠️ Esophageal disorders › Motility disorders — 0 (`gi-motility-disorders`, PDF p. 7)
-- ⚠️ Esophageal disorders › Strictures — 0 (`gi-esophageal-strictures`, PDF p. 7)
-- Esophageal disorders › Varices — 3 (`gi-varices`, PDF p. 7)
-- ⚠️ Esophageal disorders › Zenker diverticulum — 0 (`gi-zenker-diverticulum`, PDF p. 7)
-- ⚠️ Gastric disorders › Pyloric stenosis — 0 (`gi-pyloric-stenosis`, PDF p. 7)
-- ⚠️ Hepatic disorders › Cirrhosis — 0 (`gi-cirrhosis`, PDF p. 7)
-- ⚠️ Hepatic disorders › Portal hypertension — 0 (`gi-portal-hypertension`, PDF p. 7)
+- Esophageal disorders › Motility disorders — 1 (`gi-motility-disorders`, PDF p. 7)
+- Esophageal disorders › Strictures — 1 (`gi-esophageal-strictures`, PDF p. 7)
+- Esophageal disorders › Zenker diverticulum — 1 (`gi-zenker-diverticulum`, PDF p. 7)
+- Gastric disorders › Pyloric stenosis — 2 (`gi-pyloric-stenosis`, PDF p. 7)
+- Hepatic disorders › Portal hypertension — 1 (`gi-portal-hypertension`, PDF p. 7)
 - ⚠️ Neoplasms › Benign — 0 (`gi-neoplasms-benign`, PDF p. 7)
-- ⚠️ Nutrition › Refeeding syndrome — 0 (`gi-refeeding-syndrome`, PDF p. 7)
-- ⚠️ Obesity — 0 (`gi-obesity`, PDF p. 7)
-- ⚠️ Small intestine disorders › Intussusception — 0 (`gi-intussusception`, PDF p. 7)
+- Nutrition › Refeeding syndrome — 1 (`gi-refeeding-syndrome`, PDF p. 7)
+- Obesity — 2 (`gi-obesity`, PDF p. 7)
+- Small intestine disorders › Intussusception — 2 (`gi-intussusception`, PDF p. 7)
 - Small intestine disorders › Polyps — 1 (`gi-small-intestine-polyps`, PDF p. 7)
 
 **Genitourinary System**
 
-- Benign prostatic hyperplasia — 1 (`gu-benign-prostatic-hyperplasia`, PDF p. 8)
-- ⚠️ Congenital and acquired abnormalities › Cryptorchidism — 0 (`gu-cryptorchidism`, PDF p. 8)
+- Benign prostatic hyperplasia — 2 (`gu-benign-prostatic-hyperplasia`, PDF p. 8)
+- Congenital and acquired abnormalities › Cryptorchidism — 1 (`gu-cryptorchidism`, PDF p. 8)
 - Infectious disorders › Cystitis — 1 (`gu-cystitis`, PDF p. 8)
-- ⚠️ Infectious disorders › Fournier gangrene — 0 (`gu-fournier-gangrene`, PDF p. 8)
-- Testicular disorders › Hydrocele/varicocele — 2 (`gu-hydrocele-varicocele`, PDF p. 8)
-- ⚠️ Testicular disorders › Testicular torsion — 0 (`gu-testicular-torsion`, PDF p. 8)
+- Infectious disorders › Fournier gangrene — 1 (`gu-fournier-gangrene`, PDF p. 8)
+- Testicular disorders › Testicular torsion — 2 (`gu-testicular-torsion`, PDF p. 8)
 
 **Hematologic System**
 
 - Coagulation disorders › Clotting factor disorders — 1 (`heme-clotting-factor-disorders`, PDF p. 9)
 - Coagulation disorders › Thrombocytopenias — 2 (`heme-thrombocytopenias`, PDF p. 9)
 - Cytopenias › Anemia — 1 (`heme-anemia`, PDF p. 9)
-- ⚠️ Transfusion reaction — 0 (`heme-transfusion-reaction`, PDF p. 9)
+- Transfusion reaction — 1 (`heme-transfusion-reaction`, PDF p. 9)
 
 **Infectious Diseases**
 
 - Bacterial diseases › Clostridioides difficile infection — 2 (`id-clostridioides-difficile-infection`, PDF p. 10)
 - Bacterial diseases › Methicillin-resistant Staphylococcus aureus infections — 1 (`id-methicillin-resistant-staphylococcus-aureus-infections`, PDF p. 10)
 - Bacterial diseases › Tetanus — 1 (`id-tetanus`, PDF p. 10)
-- Sepsis/systemic inflammatory response syndrome — 1 (`id-sepsis-systemic-inflammatory-response-syndrome`, PDF p. 10)
 
 **Musculoskeletal System**
 
@@ -121,22 +116,21 @@ Generated 2026-12-12 · 303 questions · 111 in-scope blueprint topics
 **Neurologic System**
 
 - Closed head injuries › Traumatic brain injury — 3 (`neuro-traumatic-brain-injury`, PDF p. 12)
-- Neurocognitive disorders › Delirium — 1 (`neuro-delirium`, PDF p. 12)
 - Spinal cord syndromes › Spinal cord injuries — 2 (`neuro-spinal-cord-injuries`, PDF p. 12)
 
 **Pulmonary System**
 
-- ⚠️ Acute respiratory distress syndrome — 0 (`pulm-acute-respiratory-distress-syndrome`, PDF p. 14)
-- Infectious disorders › Pneumonias — 1 (`pulm-pneumonias`, PDF p. 14)
+- Acute respiratory distress syndrome — 2 (`pulm-acute-respiratory-distress-syndrome`, PDF p. 14)
+- Infectious disorders › Pneumonias — 2 (`pulm-pneumonias`, PDF p. 14)
 - Pleural diseases — 3 (`pulm-pleural`, PDF p. 14)
 - Pulmonary circulation › Pulmonary embolism — 3 (`pulm-pulmonary-embolism`, PDF p. 14)
 
 **Renal System**
 
-- Acid-base disorders — 1 (`renal-acid-base`, PDF p. 15)
+- Acid-base disorders — 2 (`renal-acid-base`, PDF p. 15)
 - ⚠️ Acute kidney injury and acute renal failure › Intrinsic — 0 (`renal-acute-kidney-intrinsic`, PDF p. 15)
-- Acute kidney injury and acute renal failure › Prerenal — 1 (`renal-acute-kidney-prerenal`, PDF p. 15)
-- ⚠️ Acute kidney injury and acute renal failure › Postrenal — 0 (`renal-acute-kidney-postrenal`, PDF p. 15)
+- Acute kidney injury and acute renal failure › Prerenal — 2 (`renal-acute-kidney-prerenal`, PDF p. 15)
+- Acute kidney injury and acute renal failure › Postrenal — 1 (`renal-acute-kidney-postrenal`, PDF p. 15)
 - Fluid imbalances — 2 (`renal-fluid-imbalances`, PDF p. 15)
 - Rhabdomyolysis — 1 (`renal-rhabdomyolysis`, PDF p. 15)
 
@@ -155,7 +149,8 @@ Generated 2026-12-12 · 303 questions · 111 in-scope blueprint topics
 
 ## Failed targets
 
-- bank has 303 questions; target ≥ 500
-- 83 of 111 in-scope topics have < 4 questions (22 have none)
+- bank has 354 questions; target ≥ 500
+- task "Clinical Intervention": 20.8% of items; target 17% ± 3
+- 77 of 111 in-scope topics have < 4 questions (6 have none)
 
 _The final exam's task mix (± 2%) is checked by the exam generator tests (Phase 7)._

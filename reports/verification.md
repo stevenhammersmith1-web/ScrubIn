@@ -1,8 +1,8 @@
 # Verification report
 
-Generated 2026-12-12
+Generated 2026-12-22
 
-Status: needs_review 387 · total 387
+Status: needs_review 462 · total 462
 
 | Type | ID | Status | High risk | UpToDate |
 |---|---|---|---|---|
@@ -14,21 +14,29 @@ Status: needs_review 387 · total 387
 | topic | `burns` | needs_review | ⚠️ | [emergency care of moderate and severe thermal burns in adults](https://www.uptodate.com/contents/search?search=emergency%20care%20of%20moderate%20and%20severe%20thermal%20burns%20in%20adults) |
 | topic | `chest-abdominal-trauma` | needs_review | ⚠️ | [initial evaluation and management of blunt thoracic trauma in adults](https://www.uptodate.com/contents/search?search=initial%20evaluation%20and%20management%20of%20blunt%20thoracic%20trauma%20in%20adults) |
 | topic | `choledocholithiasis-cholangitis` | needs_review | ⚠️ | [acute cholangitis clinical manifestations diagnosis and management](https://www.uptodate.com/contents/search?search=acute%20cholangitis%20clinical%20manifestations%20diagnosis%20and%20management) |
+| topic | `cirrhosis-portal-hypertension` | needs_review | ⚠️ | [assessing surgical risk in patients with cirrhosis](https://www.uptodate.com/contents/search?search=assessing%20surgical%20risk%20in%20patients%20with%20cirrhosis) |
 | topic | `colitis-ischemia-volvulus` | needs_review | ⚠️ | [overview of intestinal ischemia in adults](https://www.uptodate.com/contents/search?search=overview%20of%20intestinal%20ischemia%20in%20adults) |
 | topic | `colorectal-cancer-polyps` | needs_review | ⚠️ | [screening for colorectal cancer strategies in patients at average risk](https://www.uptodate.com/contents/search?search=screening%20for%20colorectal%20cancer%20strategies%20in%20patients%20at%20average%20risk) |
 | topic | `diverticular-disease` | needs_review | ⚠️ | [acute colonic diverticulitis medical management](https://www.uptodate.com/contents/search?search=acute%20colonic%20diverticulitis%20medical%20management) |
+| topic | `esophagus-bariatrics` | needs_review | ⚠️ | [achalasia diagnosis and management](https://www.uptodate.com/contents/search?search=achalasia%20diagnosis%20and%20management) |
 | topic | `fluids-electrolytes` | needs_review | ⚠️ | [maintenance and replacement fluid therapy in adults](https://www.uptodate.com/contents/search?search=maintenance%20and%20replacement%20fluid%20therapy%20in%20adults) |
 | topic | `gallstones-cholecystitis` | needs_review | ⚠️ | [acute calculous cholecystitis clinical features and diagnosis](https://www.uptodate.com/contents/search?search=acute%20calculous%20cholecystitis%20clinical%20features%20and%20diagnosis) |
 | topic | `gi-bleeding` | needs_review | ⚠️ | [approach to acute upper gastrointestinal bleeding in adults](https://www.uptodate.com/contents/search?search=approach%20to%20acute%20upper%20gastrointestinal%20bleeding%20in%20adults) |
+| topic | `leak-dehiscence-fistula` | needs_review | ⚠️ | [anastomotic leak after colorectal surgery](https://www.uptodate.com/contents/search?search=anastomotic%20leak%20after%20colorectal%20surgery) |
 | topic | `or-sterile-technique` | needs_review | ⚠️ | [surgical hand antisepsis and sterile technique](https://www.uptodate.com/contents/search?search=surgical%20hand%20antisepsis%20and%20sterile%20technique) |
 | topic | `pancreatitis` | needs_review | ⚠️ | [management of acute pancreatitis](https://www.uptodate.com/contents/search?search=management%20of%20acute%20pancreatitis) |
+| topic | `pediatric-surgical-emergencies` | needs_review | ⚠️ | [intussusception in children](https://www.uptodate.com/contents/search?search=intussusception%20in%20children) |
 | topic | `peptic-ulcer-disease` | needs_review | ⚠️ | [peptic ulcer disease treatment and secondary prevention](https://www.uptodate.com/contents/search?search=peptic%20ulcer%20disease%20treatment%20and%20secondary%20prevention) |
 | topic | `periop-prophylaxis` | needs_review | ⚠️ | [antimicrobial prophylaxis for prevention of surgical site infection in adults](https://www.uptodate.com/contents/search?search=antimicrobial%20prophylaxis%20for%20prevention%20of%20surgical%20site%20infection%20in%20adults) |
 | topic | `postop-fever-wounds` | needs_review | ⚠️ | [fever in the surgical patient](https://www.uptodate.com/contents/search?search=fever%20in%20the%20surgical%20patient) |
+| topic | `postop-medical-complications` | needs_review | ⚠️ | [postoperative delirium in older adults](https://www.uptodate.com/contents/search?search=postoperative%20delirium%20in%20older%20adults) |
 | topic | `preop-assessment` | needs_review | ⚠️ | [preoperative evaluation and perioperative medication management](https://www.uptodate.com/contents/search?search=preoperative%20evaluation%20and%20perioperative%20medication%20management) |
+| topic | `scrotal-gu-emergencies` | needs_review | ⚠️ | [acute scrotal pain in adolescents testicular torsion](https://www.uptodate.com/contents/search?search=acute%20scrotal%20pain%20in%20adolescents%20testicular%20torsion) |
+| topic | `sepsis-shock` | needs_review | ⚠️ | [evaluation and management of suspected sepsis and septic shock in adults](https://www.uptodate.com/contents/search?search=evaluation%20and%20management%20of%20suspected%20sepsis%20and%20septic%20shock%20in%20adults) |
 | topic | `skin-lesions-pressure-injury` | needs_review | ⚠️ | [pilonidal disease](https://www.uptodate.com/contents/search?search=pilonidal%20disease) |
 | topic | `small-bowel-obstruction` | needs_review | ⚠️ | [management of small bowel obstruction in adults](https://www.uptodate.com/contents/search?search=management%20of%20small%20bowel%20obstruction%20in%20adults) |
 | topic | `soft-tissue-infections` | needs_review | ⚠️ | [necrotizing soft tissue infections](https://www.uptodate.com/contents/search?search=necrotizing%20soft%20tissue%20infections) |
+| topic | `surgical-critical-care` | needs_review | ⚠️ | [acute respiratory distress syndrome ventilator management](https://www.uptodate.com/contents/search?search=acute%20respiratory%20distress%20syndrome%20ventilator%20management) |
 | topic | `thyroid-parathyroid` | needs_review | ⚠️ | [diagnostic approach to and treatment of thyroid nodules](https://www.uptodate.com/contents/search?search=diagnostic%20approach%20to%20and%20treatment%20of%20thyroid%20nodules) |
 | topic | `trauma-initial-assessment` | needs_review | ⚠️ | [initial management of trauma in adults](https://www.uptodate.com/contents/search?search=initial%20management%20of%20trauma%20in%20adults) |
 | topic | `venous-disease` | needs_review | ⚠️ | [overview of the treatment of lower extremity deep vein thrombosis](https://www.uptodate.com/contents/search?search=overview%20of%20the%20treatment%20of%20lower%20extremity%20deep%20vein%20thrombosis) |
@@ -269,10 +277,75 @@ Status: needs_review 387 · total 387
 | question | `w3-burn-003` | needs_review | ⚠️ | [treatment of burns in children](https://www.uptodate.com/contents/search?search=treatment%20of%20burns%20in%20children) |
 | question | `w3-burn-004` | needs_review | ⚠️ | [smoke inhalation cyanide poisoning](https://www.uptodate.com/contents/search?search=smoke%20inhalation%20cyanide%20poisoning) |
 | question | `w3-rhabdo-001` | needs_review | ⚠️ | [rhabdomyolysis prevention and treatment of acute kidney injury](https://www.uptodate.com/contents/search?search=rhabdomyolysis%20prevention%20and%20treatment%20of%20acute%20kidney%20injury) |
+| question | `w4-leak-001` | needs_review | ⚠️ | [anastomotic leak after colorectal surgery](https://www.uptodate.com/contents/search?search=anastomotic%20leak%20after%20colorectal%20surgery) |
+| question | `w4-leak-002` | needs_review | ⚠️ | [anastomotic leak after colorectal surgery](https://www.uptodate.com/contents/search?search=anastomotic%20leak%20after%20colorectal%20surgery) |
+| question | `w4-leak-003` | needs_review | ⚠️ | [wound dehiscence](https://www.uptodate.com/contents/search?search=wound%20dehiscence) |
+| question | `w4-leak-004` | needs_review | ⚠️ | [wound dehiscence](https://www.uptodate.com/contents/search?search=wound%20dehiscence) |
+| question | `w4-leak-005` | needs_review | ⚠️ | [enterocutaneous fistula management](https://www.uptodate.com/contents/search?search=enterocutaneous%20fistula%20management) |
+| question | `w4-leak-006` | needs_review | ⚠️ | [enterocutaneous fistula management](https://www.uptodate.com/contents/search?search=enterocutaneous%20fistula%20management) |
+| question | `w4-postop-001` | needs_review | ⚠️ | [postoperative urinary retention](https://www.uptodate.com/contents/search?search=postoperative%20urinary%20retention) |
+| question | `w4-postop-002` | needs_review | ⚠️ | [postoperative delirium in older adults](https://www.uptodate.com/contents/search?search=postoperative%20delirium%20in%20older%20adults) |
+| question | `w4-postop-003` | needs_review | ⚠️ | [postoperative delirium in older adults](https://www.uptodate.com/contents/search?search=postoperative%20delirium%20in%20older%20adults) |
+| question | `w4-postop-004` | needs_review | ⚠️ | [management of moderate and severe alcohol withdrawal syndromes](https://www.uptodate.com/contents/search?search=management%20of%20moderate%20and%20severe%20alcohol%20withdrawal%20syndromes) |
+| question | `w4-postop-005` | needs_review | ⚠️ | [perioperative myocardial infarction or injury after noncardiac surgery](https://www.uptodate.com/contents/search?search=perioperative%20myocardial%20infarction%20or%20injury%20after%20noncardiac%20surgery) |
+| question | `w4-postop-006` | needs_review | ⚠️ | [strategies to reduce postoperative pulmonary complications in adults](https://www.uptodate.com/contents/search?search=strategies%20to%20reduce%20postoperative%20pulmonary%20complications%20in%20adults) |
+| question | `w4-sepsis-001` | needs_review | ⚠️ | [sepsis syndromes in adults](https://www.uptodate.com/contents/search?search=sepsis%20syndromes%20in%20adults) |
+| question | `w4-sepsis-002` | needs_review | ⚠️ | [evaluation and management of suspected sepsis and septic shock in adults](https://www.uptodate.com/contents/search?search=evaluation%20and%20management%20of%20suspected%20sepsis%20and%20septic%20shock%20in%20adults) |
+| question | `w4-sepsis-003` | needs_review | ⚠️ | [evaluation and management of suspected sepsis and septic shock in adults](https://www.uptodate.com/contents/search?search=evaluation%20and%20management%20of%20suspected%20sepsis%20and%20septic%20shock%20in%20adults) |
+| question | `w4-sepsis-004` | needs_review | ⚠️ | [definition, classification, etiology, and pathophysiology of shock in adults](https://www.uptodate.com/contents/search?search=definition%2C%20classification%2C%20etiology%2C%20and%20pathophysiology%20of%20shock%20in%20adults) |
+| question | `w4-sepsis-005` | needs_review | ⚠️ | [evaluation and management of suspected sepsis and septic shock in adults](https://www.uptodate.com/contents/search?search=evaluation%20and%20management%20of%20suspected%20sepsis%20and%20septic%20shock%20in%20adults) |
+| question | `w4-sepsis-006` | needs_review | ⚠️ | [evaluation and management of suspected sepsis and septic shock in adults](https://www.uptodate.com/contents/search?search=evaluation%20and%20management%20of%20suspected%20sepsis%20and%20septic%20shock%20in%20adults) |
+| question | `w4-icu-001` | needs_review | ⚠️ | [acute respiratory distress syndrome: clinical features, diagnosis, and complications in adults](https://www.uptodate.com/contents/search?search=acute%20respiratory%20distress%20syndrome%3A%20clinical%20features%2C%20diagnosis%2C%20and%20complications%20in%20adults) |
+| question | `w4-icu-002` | needs_review | ⚠️ | [acute respiratory distress syndrome: ventilatory management strategies for adults](https://www.uptodate.com/contents/search?search=acute%20respiratory%20distress%20syndrome%3A%20ventilatory%20management%20strategies%20for%20adults) |
+| question | `w4-icu-003` | needs_review | ⚠️ | [evaluation of acute kidney injury among hospitalized adult patients](https://www.uptodate.com/contents/search?search=evaluation%20of%20acute%20kidney%20injury%20among%20hospitalized%20adult%20patients) |
+| question | `w4-icu-004` | needs_review | ⚠️ | [evaluation of acute kidney injury among hospitalized adult patients](https://www.uptodate.com/contents/search?search=evaluation%20of%20acute%20kidney%20injury%20among%20hospitalized%20adult%20patients) |
+| question | `w4-icu-005` | needs_review | ⚠️ | [approach to the adult with metabolic acidosis](https://www.uptodate.com/contents/search?search=approach%20to%20the%20adult%20with%20metabolic%20acidosis) |
+| question | `w4-icu-006` | needs_review | ⚠️ | [transfusion-associated circulatory overload](https://www.uptodate.com/contents/search?search=transfusion-associated%20circulatory%20overload) |
+| question | `w4-icu-007` | needs_review | ⚠️ | [refeeding syndrome](https://www.uptodate.com/contents/search?search=refeeding%20syndrome) |
+| question | `w4-icu-008` | needs_review | ⚠️ | [management of bleeding in patients receiving direct oral anticoagulants](https://www.uptodate.com/contents/search?search=management%20of%20bleeding%20in%20patients%20receiving%20direct%20oral%20anticoagulants) |
+| question | `w4-peds-001` | needs_review | ⚠️ | [infantile hypertrophic pyloric stenosis](https://www.uptodate.com/contents/search?search=infantile%20hypertrophic%20pyloric%20stenosis) |
+| question | `w4-peds-002` | needs_review | ⚠️ | [infantile hypertrophic pyloric stenosis](https://www.uptodate.com/contents/search?search=infantile%20hypertrophic%20pyloric%20stenosis) |
+| question | `w4-peds-003` | needs_review | ⚠️ | [intestinal malrotation in children](https://www.uptodate.com/contents/search?search=intestinal%20malrotation%20in%20children) |
+| question | `w4-peds-004` | needs_review | ⚠️ | [intestinal malrotation in children](https://www.uptodate.com/contents/search?search=intestinal%20malrotation%20in%20children) |
+| question | `w4-peds-005` | needs_review | ⚠️ | [intussusception in children](https://www.uptodate.com/contents/search?search=intussusception%20in%20children) |
+| question | `w4-peds-006` | needs_review | ⚠️ | [intussusception in children](https://www.uptodate.com/contents/search?search=intussusception%20in%20children) |
+| question | `w4-gu-001` | needs_review | ⚠️ | [acute scrotal pain in adolescents testicular torsion](https://www.uptodate.com/contents/search?search=acute%20scrotal%20pain%20in%20adolescents%20testicular%20torsion) |
+| question | `w4-gu-002` | needs_review | ⚠️ | [acute scrotal pain in children](https://www.uptodate.com/contents/search?search=acute%20scrotal%20pain%20in%20children) |
+| question | `w4-gu-003` | needs_review | ⚠️ | [undescended testes cryptorchidism](https://www.uptodate.com/contents/search?search=undescended%20testes%20cryptorchidism) |
+| question | `w4-gu-004` | needs_review | ⚠️ | [Fournier gangrene](https://www.uptodate.com/contents/search?search=Fournier%20gangrene) |
+| question | `w4-gu-005` | needs_review | ⚠️ | [hydrocele in children](https://www.uptodate.com/contents/search?search=hydrocele%20in%20children) |
+| question | `w4-gu-006` | needs_review | ⚠️ | [varicocele](https://www.uptodate.com/contents/search?search=varicocele) |
+| question | `w4-foregut-001` | needs_review | ⚠️ | [achalasia: diagnosis](https://www.uptodate.com/contents/search?search=achalasia%3A%20diagnosis) |
+| question | `w4-foregut-002` | needs_review | ⚠️ | [Zenker diverticulum](https://www.uptodate.com/contents/search?search=Zenker%20diverticulum) |
+| question | `w4-foregut-003` | needs_review | ⚠️ | [surgical management of gastroesophageal reflux in adults](https://www.uptodate.com/contents/search?search=surgical%20management%20of%20gastroesophageal%20reflux%20in%20adults) |
+| question | `w4-foregut-004` | needs_review | ⚠️ | [benign esophageal strictures](https://www.uptodate.com/contents/search?search=benign%20esophageal%20strictures) |
+| question | `w4-foregut-005` | needs_review | ⚠️ | [bariatric surgery: postoperative complications](https://www.uptodate.com/contents/search?search=bariatric%20surgery%3A%20postoperative%20complications) |
+| question | `w4-foregut-006` | needs_review | ⚠️ | [bariatric surgery for management of obesity: indications and preoperative preparation](https://www.uptodate.com/contents/search?search=bariatric%20surgery%20for%20management%20of%20obesity%3A%20indications%20and%20preoperative%20preparation) |
+| question | `w4-liver-001` | needs_review | ⚠️ | [spontaneous bacterial peritonitis in adults: treatment and prophylaxis](https://www.uptodate.com/contents/search?search=spontaneous%20bacterial%20peritonitis%20in%20adults%3A%20treatment%20and%20prophylaxis) |
+| question | `w4-liver-002` | needs_review | ⚠️ | [evaluation of adults with ascites](https://www.uptodate.com/contents/search?search=evaluation%20of%20adults%20with%20ascites) |
+| question | `w4-liver-003` | needs_review | ⚠️ | [management of acute variceal hemorrhage](https://www.uptodate.com/contents/search?search=management%20of%20acute%20variceal%20hemorrhage) |
+| question | `w4-liver-004` | needs_review | ⚠️ | [umbilical hernia in patients with cirrhosis](https://www.uptodate.com/contents/search?search=umbilical%20hernia%20in%20patients%20with%20cirrhosis) |
+| question | `w4-liver-005` | needs_review | ⚠️ | [hemostatic abnormalities in patients with liver disease](https://www.uptodate.com/contents/search?search=hemostatic%20abnormalities%20in%20patients%20with%20liver%20disease) |
+| question | `w4-liver-006` | needs_review | ⚠️ | [hepatic encephalopathy in adults: treatment](https://www.uptodate.com/contents/search?search=hepatic%20encephalopathy%20in%20adults%3A%20treatment) |
+| question | `w4-liver-007` | needs_review | ⚠️ | [primary prevention of bleeding from esophageal varices](https://www.uptodate.com/contents/search?search=primary%20prevention%20of%20bleeding%20from%20esophageal%20varices) |
 | oral | `oral-1-ruq-pain` | needs_review | ⚠️ | [acute cholangitis clinical manifestations diagnosis and management](https://www.uptodate.com/contents/search?search=acute%20cholangitis%20clinical%20manifestations%20diagnosis%20and%20management) |
 | oral | `oral-2-trauma-hypotension` | needs_review | ⚠️ | [initial management of trauma in adults](https://www.uptodate.com/contents/search?search=initial%20management%20of%20trauma%20in%20adults) |
 | oral | `warmup-rlq-pain` | needs_review | ⚠️ | [acute appendicitis in adults diagnosis](https://www.uptodate.com/contents/search?search=acute%20appendicitis%20in%20adults%20diagnosis) |
 | reference | `suture-guide` | needs_review | ⚠️ | [skin laceration repair suture selection](https://www.uptodate.com/contents/search?search=skin%20laceration%20repair%20suture%20selection) |
+| precase | `ex-lap-bowel-resection` | needs_review | ⚠️ | [small bowel resection exploratory laparotomy adhesive small bowel obstruction](https://www.uptodate.com/contents/search?search=small%20bowel%20resection%20exploratory%20laparotomy%20adhesive%20small%20bowel%20obstruction) |
+| precase | `inguinal-hernia-repair` | needs_review | ⚠️ | [open inguinal hernia repair Lichtenstein technique](https://www.uptodate.com/contents/search?search=open%20inguinal%20hernia%20repair%20Lichtenstein%20technique) |
+| precase | `lap-appendectomy` | needs_review | ⚠️ | [laparoscopic appendectomy technique](https://www.uptodate.com/contents/search?search=laparoscopic%20appendectomy%20technique) |
+| precase | `lumpectomy-slnb` | needs_review | ⚠️ | [breast conserving surgery sentinel lymph node biopsy](https://www.uptodate.com/contents/search?search=breast%20conserving%20surgery%20sentinel%20lymph%20node%20biopsy) |
+| nightcase | `night-appendicitis` | needs_review | ⚠️ | [acute appendicitis in adults management](https://www.uptodate.com/contents/search?search=acute%20appendicitis%20in%20adults%20management) |
+| nightcase | `night-cholangitis` | needs_review | ⚠️ | [acute cholangitis clinical manifestations diagnosis and management](https://www.uptodate.com/contents/search?search=acute%20cholangitis%20clinical%20manifestations%20diagnosis%20and%20management) |
+| nightcase | `night-cholecystitis` | needs_review | ⚠️ | [acute calculous cholecystitis treatment](https://www.uptodate.com/contents/search?search=acute%20calculous%20cholecystitis%20treatment) |
+| nightcase | `night-diverticulitis` | needs_review | ⚠️ | [acute colonic diverticulitis medical management](https://www.uptodate.com/contents/search?search=acute%20colonic%20diverticulitis%20medical%20management) |
+| nightcase | `night-incarcerated-hernia` | needs_review | ⚠️ | [groin hernia incarcerated strangulated management](https://www.uptodate.com/contents/search?search=groin%20hernia%20incarcerated%20strangulated%20management) |
+| nightcase | `night-mesenteric-ischemia` | needs_review | ⚠️ | [overview of intestinal ischemia in adults](https://www.uptodate.com/contents/search?search=overview%20of%20intestinal%20ischemia%20in%20adults) |
+| nightcase | `night-necrotizing-infection` | needs_review | ⚠️ | [necrotizing soft tissue infections](https://www.uptodate.com/contents/search?search=necrotizing%20soft%20tissue%20infections) |
+| nightcase | `night-pancreatitis` | needs_review | ⚠️ | [management of acute pancreatitis](https://www.uptodate.com/contents/search?search=management%20of%20acute%20pancreatitis) |
+| nightcase | `night-perforated-ulcer` | needs_review | ⚠️ | [peptic ulcer disease treatment and secondary prevention](https://www.uptodate.com/contents/search?search=peptic%20ulcer%20disease%20treatment%20and%20secondary%20prevention) |
+| nightcase | `night-sbo` | needs_review | ⚠️ | [small bowel obstruction management](https://www.uptodate.com/contents/search?search=small%20bowel%20obstruction%20management) |
 | topic | `abdominal-wall-hernias` | needs_review |  | [management of ventral hernias](https://www.uptodate.com/contents/search?search=management%20of%20ventral%20hernias) |
 | topic | `acute-abdomen` | needs_review |  | [evaluation of the adult with abdominal pain in the emergency department](https://www.uptodate.com/contents/search?search=evaluation%20of%20the%20adult%20with%20abdominal%20pain%20in%20the%20emergency%20department) |
 | topic | `appendicitis` | needs_review |  | [acute appendicitis in adults management](https://www.uptodate.com/contents/search?search=acute%20appendicitis%20in%20adults%20management) |
@@ -393,3 +466,5 @@ Status: needs_review 387 · total 387
 | instrument | `electrosurgical-pencil` | needs_review |  | [Electrosurgical pencil surgical instrument](https://www.uptodate.com/contents/search?search=Electrosurgical%20pencil%20surgical%20instrument) |
 | instrument | `towel-clamp` | needs_review |  | [Towel clamp surgical instrument](https://www.uptodate.com/contents/search?search=Towel%20clamp%20surgical%20instrument) |
 | instrument | `kittner-dissector` | needs_review |  | [Kittner dissector surgical instrument](https://www.uptodate.com/contents/search?search=Kittner%20dissector%20surgical%20instrument) |
+| precase | `lap-chole` | needs_review |  | [laparoscopic cholecystectomy critical view of safety](https://www.uptodate.com/contents/search?search=laparoscopic%20cholecystectomy%20critical%20view%20of%20safety) |
+| precase | `thyroidectomy` | needs_review |  | [thyroidectomy surgical technique recurrent laryngeal nerve](https://www.uptodate.com/contents/search?search=thyroidectomy%20surgical%20technique%20recurrent%20laryngeal%20nerve) |

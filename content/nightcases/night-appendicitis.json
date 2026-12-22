@@ -129,7 +129,9 @@
     }
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "acute appendicitis in adults management",
     "guidelineRefs": [
       "WSES Jerusalem guidelines, 2025 edition (JAMA Surgery 2026)",

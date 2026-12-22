@@ -62,7 +62,9 @@
     "Look in the groin of every patient with abdominal pain or obstruction."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "evaluation of the adult with abdominal pain in the emergency department",
     "guidelineRefs": ["ACR Appropriateness Criteria: acute nonlocalized abdominal pain", "WSES guidelines for acute mesenteric ischemia 2022"],
     "notes": "Check the imaging sequence by location and the statement that a normal lactate does not exclude early mesenteric ischemia."

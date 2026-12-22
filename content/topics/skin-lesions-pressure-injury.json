@@ -60,7 +60,9 @@
     "Pressure injuries can start in the operating room during long cases: pad the heels and sacrum."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "pilonidal disease",
     "guidelineRefs": ["ASCRS clinical practice guideline for pilonidal disease 2019", "Joint AAD-HS Foundation guidelines of care for hidradenitis suppurativa 2026", "NPIAP pressure injury staging definitions 2016"],
     "highRisk": true,

@@ -181,7 +181,9 @@
   ],
   "debrief": "This is acute cholangitis from a common duct stone. The three moves that matter are recognizing sepsis in a jaundiced, febrile patient, starting antibiotics and fluids before every result is back, and draining the duct. Cholecystectomy is the last step, not the first. Strong candidates say why ERCP comes before MRCP here, name a backup if ERCP fails, and think of perforation as well as pancreatitis when pain follows ERCP. They also finish the job: cholecystectomy before discharge and a second ERCP to clear the stones and remove the stent. If you took the delayed path, look back at what you were waiting for, because that is the usual way these patients get sicker.",
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
     "guidelineRefs": ["Tokyo Guidelines 2018", "ASGE guideline on cholangitis 2021", "Surviving Sepsis Campaign 2026", "ACG guideline on acute pancreatitis 2024"],
     "highRisk": true,

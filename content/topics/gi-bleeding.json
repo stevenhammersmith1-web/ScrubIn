@@ -62,7 +62,9 @@
     "Two good 18-gauge or larger peripheral lines deliver fluid faster than a standard triple-lumen central line."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults",
     "guidelineRefs": ["ACG guideline on upper gastrointestinal and ulcer bleeding 2021", "ACG guideline on lower gastrointestinal bleeding 2023", "International Consensus Group on nonvariceal upper GI bleeding 2019", "Baveno VII 2022", "AASLD practice guidance on portal hypertension and varices 2024"],
     "highRisk": true,

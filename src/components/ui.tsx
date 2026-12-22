@@ -54,8 +54,8 @@ export function Disclaimer() {
   return (
     <p class="disclaimer">
       <strong>Educational use only.</strong> This app is not clinical decision support. Follow your preceptor and your
-      institution's protocols. Never enter patient information. Content is being verified against UpToDate; items marked
-      "under review" have not been checked yet.
+      institution's protocols. Never enter patient information. Content is checked against UpToDate by your preceptor; anything
+      marked "under review" has not been checked yet.
     </p>
   );
 }

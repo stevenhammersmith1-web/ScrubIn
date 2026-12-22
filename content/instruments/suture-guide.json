@@ -379,7 +379,9 @@
     }
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "skin laceration repair suture selection",
     "highRisk": true,
     "notes": "Strength-retention and absorption times are approximate, vary by suture size and product, and need checking against the manufacturer's information or UpToDate. Suture removal times also vary by source. 2026-12-14: per OpenEvidence review, fascia size split into small-bites 2-0 vs large-bite 0/1, chromic no longer listed for perineal repair (ACOG PB 198, 2018), silk tissue reaction limited to nonabsorbables, polypropylene no longer listed for routine fascial closure (EHS/AHS 2022), trunk removal time widened to 7 to 14 days."

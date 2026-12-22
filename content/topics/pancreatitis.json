@@ -65,7 +65,9 @@
     "Painless jaundice plus a pancreatic head mass is cancer until proven otherwise."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "management of acute pancreatitis",
     "guidelineRefs": ["ACG guideline on acute pancreatitis 2024", "AGA guideline on initial management of acute pancreatitis 2018", "ACG guideline on chronic pancreatitis 2020"],
     "highRisk": true,

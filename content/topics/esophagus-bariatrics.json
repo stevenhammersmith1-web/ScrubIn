@@ -98,7 +98,9 @@
     "A normal CT does not rule out internal hernia after gastric bypass; if the pain persists, the surgeon may still look."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "achalasia diagnosis and management",
     "highRisk": true,
     "guidelineRefs": [

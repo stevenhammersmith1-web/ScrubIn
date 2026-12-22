@@ -45,7 +45,9 @@
       "cardiac-risk"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "preoperative cardiac risk assessment noncardiac surgery",
       "guidelineRefs": [
         "ACC/AHA 2024 guideline for perioperative cardiovascular management for noncardiac surgery"
@@ -99,7 +101,9 @@
       "anticoagulation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "perioperative management of patients receiving anticoagulants",
       "guidelineRefs": [
         "ACCP perioperative management of antithrombotic therapy 2022"
@@ -153,7 +157,9 @@
       "diabetes"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "perioperative management of blood glucose in adults with diabetes mellitus",
       "guidelineRefs": [
         "FDA drug safety communication on SGLT2 inhibitors 2020"
@@ -207,7 +213,9 @@
       "adrenal"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "treatment of adrenal insufficiency in adults perioperative stress dosing",
       "guidelineRefs": [
         "Endocrine Society primary adrenal insufficiency guideline 2016"
@@ -262,7 +270,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "preoperative fasting guidelines",
       "guidelineRefs": [
         "ASA practice guidelines for preoperative fasting 2023"
@@ -316,7 +326,9 @@
       "capacity"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "informed procedural consent surrogate decision making"
     }
   },
@@ -366,7 +378,9 @@
       "prophylaxis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "prevention of venous thromboembolism in adult nonorthopedic surgical patients",
       "guidelineRefs": [
         "ACCP antithrombotic therapy guidelines, 9th ed.",
@@ -423,7 +437,9 @@
       "ssi"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "antimicrobial prophylaxis for prevention of surgical site infection in adults",
       "guidelineRefs": [
         "ASHP/IDSA/SIS/SHEA clinical practice guidelines for antimicrobial prophylaxis in surgery 2013"
@@ -477,7 +493,9 @@
       "anticoagulation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of heparin-induced thrombocytopenia",
       "guidelineRefs": [
         "ASH guidelines for heparin-induced thrombocytopenia 2018"
@@ -531,7 +549,9 @@
       "fluids"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "intravenous fluid resuscitation hyperchloremic metabolic acidosis saline",
       "highRisk": true
     }
@@ -582,7 +602,9 @@
       "alkalosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "metabolic alkalosis treatment saline responsive",
       "highRisk": true
     }
@@ -633,7 +655,9 @@
       "hyponatremia"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "postoperative hyponatremia",
       "highRisk": true
     }
@@ -684,7 +708,9 @@
       "hyperkalemia"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "treatment and prevention of hyperkalemia in adults",
       "highRisk": true
     }
@@ -735,7 +761,9 @@
       "oliguria"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation of acute kidney injury among hospitalized adult patients",
       "highRisk": true
     }
@@ -785,7 +813,9 @@
       "postop-fever"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "fever in the surgical patient",
       "highRisk": true
     }
@@ -836,7 +866,9 @@
       "wound"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of the evaluation and management of surgical site infection",
       "guidelineRefs": [
         "IDSA skin and soft tissue infection guideline 2014"
@@ -891,7 +923,9 @@
       "emergency"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "necrotizing soft tissue infections",
       "guidelineRefs": [
         "IDSA skin and soft tissue infection guideline 2014"
@@ -944,7 +978,9 @@
       "patient-safety"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "principles of sterile technique in the operating room",
       "guidelineRefs": [
         "AORN Guidelines for Perioperative Practice"
@@ -998,7 +1034,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "preoperative fasting in children",
       "guidelineRefs": [
         "ASA practice guidelines for preoperative fasting 2023"
@@ -1052,7 +1090,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "maintenance intravenous fluid therapy in children",
       "guidelineRefs": [
         "AAP clinical practice guideline: maintenance intravenous fluids in children 2018"
@@ -1107,7 +1147,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "closure of minor skin wounds with sutures",
       "highRisk": true
     }
@@ -1158,7 +1200,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation of cardiac risk prior to noncardiac surgery",
       "guidelineRefs": [
         "ACC/AHA 2024 guideline for perioperative cardiovascular management for noncardiac surgery"
@@ -1212,7 +1256,9 @@
       "bleeding"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to the adult with a suspected bleeding disorder"
     }
   },
@@ -1262,7 +1308,9 @@
       "testing"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "preoperative medical evaluation of the healthy adult patient",
       "guidelineRefs": [
         "Choosing Wisely: American Society of Anesthesiologists"
@@ -1315,7 +1363,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation and diagnosis of the nonpregnant adult with suspected deep vein thrombosis of the lower extremity",
       "highRisk": true
     }

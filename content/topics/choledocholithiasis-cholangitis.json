@@ -59,7 +59,9 @@
     "Check coagulation tests before ERCP: cholestasis and sepsis both prolong the INR."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
     "guidelineRefs": ["Tokyo Guidelines 2018", "ASGE guideline on choledocholithiasis 2019", "ASGE guideline on cholangitis 2021"],
     "highRisk": true,

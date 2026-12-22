@@ -62,7 +62,9 @@
     "Men get breast cancer too: an eccentric, hard, painless mass in a man needs the same workup."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "clinical manifestations differential diagnosis and evaluation of a palpable breast mass",
     "guidelineRefs": ["ACR Appropriateness Criteria for palpable breast masses", "USPSTF breast cancer screening recommendation 2024", "Academy of Breastfeeding Medicine protocol on mastitis spectrum 2022", "NCCN guidelines for breast cancer", "ASBrS/SBI/CAP guidelines on infectious and inflammatory breast lesions 2025", "ASCO guideline on sentinel lymph node biopsy in early breast cancer 2025", "ASCO-SSO guideline on germline testing in breast cancer 2024"],
     "highRisk": true,

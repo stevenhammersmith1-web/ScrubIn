@@ -19,7 +19,9 @@
     "svg": "scalpel-handle-3.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "No. 3 scalpel handle surgical instrument"
     }
   },
@@ -42,7 +44,9 @@
     "svg": "blade-10.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "No. 10 blade surgical instrument"
     }
   },
@@ -67,7 +71,9 @@
     "svg": "blade-11.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "No. 11 blade surgical instrument"
     }
   },
@@ -91,7 +97,9 @@
     "svg": "blade-15.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "No. 15 blade surgical instrument"
     }
   },
@@ -115,7 +123,9 @@
     "svg": "mayo-scissors.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Mayo scissors surgical instrument"
     }
   },
@@ -140,7 +150,9 @@
     "svg": "metzenbaum-scissors.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Metzenbaum scissors surgical instrument"
     }
   },
@@ -163,7 +175,9 @@
     "svg": "iris-scissors.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Iris scissors surgical instrument"
     }
   },
@@ -186,7 +200,9 @@
     "svg": "potts-scissors.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Potts scissors surgical instrument"
     }
   },
@@ -209,7 +225,9 @@
     "svg": "adson-forceps.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Adson forceps surgical instrument"
     }
   },
@@ -232,7 +250,9 @@
     "svg": "adson-brown-forceps.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Adson-Brown forceps surgical instrument"
     }
   },
@@ -257,7 +277,9 @@
     "svg": "debakey-forceps.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "DeBakey forceps surgical instrument"
     }
   },
@@ -279,7 +301,9 @@
     "svg": "russian-forceps.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Russian forceps surgical instrument"
     }
   },
@@ -303,7 +327,9 @@
     "svg": "toothed-tissue-forceps.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Toothed tissue forceps surgical instrument"
     }
   },
@@ -327,7 +353,9 @@
     "svg": "allis-clamp.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Allis clamp surgical instrument"
     }
   },
@@ -351,7 +379,9 @@
     "svg": "babcock-clamp.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Babcock clamp surgical instrument"
     }
   },
@@ -376,7 +406,9 @@
     "svg": "sponge-forceps.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Sponge forceps surgical instrument"
     }
   },
@@ -401,7 +433,9 @@
     "svg": "mosquito-hemostat.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Mosquito hemostat surgical instrument"
     }
   },
@@ -427,7 +461,9 @@
     "svg": "kelly-clamp.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Kelly clamp surgical instrument"
     }
   },
@@ -451,7 +487,9 @@
     "svg": "kocher-clamp.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Kocher clamp surgical instrument"
     }
   },
@@ -475,7 +513,9 @@
     "svg": "right-angle-clamp.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Right-angle clamp surgical instrument"
     }
   },
@@ -498,7 +538,9 @@
     "svg": "satinsky-clamp.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Satinsky clamp surgical instrument"
     }
   },
@@ -522,7 +564,9 @@
     "svg": "doyen-clamp.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Doyen intestinal clamp surgical instrument"
     }
   },
@@ -546,7 +590,9 @@
     "svg": "army-navy-retractor.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Army-Navy retractor surgical instrument"
     }
   },
@@ -570,7 +616,9 @@
     "svg": "richardson-retractor.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Richardson retractor surgical instrument"
     }
   },
@@ -593,7 +641,9 @@
     "svg": "deaver-retractor.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Deaver retractor surgical instrument"
     }
   },
@@ -617,7 +667,9 @@
     "svg": "senn-retractor.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Senn retractor surgical instrument"
     }
   },
@@ -641,7 +693,9 @@
     "svg": "weitlaner-retractor.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Weitlaner retractor surgical instrument"
     }
   },
@@ -664,7 +718,9 @@
     "svg": "balfour-retractor.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Balfour retractor surgical instrument"
     }
   },
@@ -688,7 +744,9 @@
     "svg": "malleable-retractor.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Malleable retractor surgical instrument"
     }
   },
@@ -711,7 +769,9 @@
     "svg": "skin-hook.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Skin hook surgical instrument"
     }
   },
@@ -737,7 +797,9 @@
     "svg": "mayo-hegar-needle-driver.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Mayo-Hegar needle driver surgical instrument"
     }
   },
@@ -760,7 +822,9 @@
     "svg": "webster-needle-driver.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Webster needle driver surgical instrument"
     }
   },
@@ -784,7 +848,9 @@
     "svg": "yankauer-suction.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Yankauer suction surgical instrument"
     }
   },
@@ -806,7 +872,9 @@
     "svg": "poole-suction.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Poole suction surgical instrument"
     }
   },
@@ -829,7 +897,9 @@
     "svg": "frazier-suction.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Frazier suction surgical instrument"
     }
   },
@@ -852,7 +922,9 @@
     "svg": "skin-stapler.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Skin stapler surgical instrument"
     }
   },
@@ -877,7 +949,9 @@
     "svg": "linear-cutting-stapler.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Linear cutting stapler surgical instrument"
     }
   },
@@ -901,7 +975,9 @@
     "svg": "circular-stapler.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Circular stapler surgical instrument"
     }
   },
@@ -923,7 +999,9 @@
     "svg": "veress-needle.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "laparoscopic entry techniques Veress needle"
     }
   },
@@ -946,7 +1024,9 @@
     "svg": "trocar.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "laparoscopic port placement trocar"
     }
   },
@@ -970,7 +1050,9 @@
     "svg": "laparoscope.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Laparoscope surgical instrument"
     }
   },
@@ -994,7 +1076,9 @@
     "svg": "laparoscopic-grasper.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Laparoscopic grasper surgical instrument"
     }
   },
@@ -1017,7 +1101,9 @@
     "svg": "maryland-dissector.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Maryland dissector surgical instrument"
     }
   },
@@ -1041,7 +1127,9 @@
     "svg": "hook-cautery.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Laparoscopic hook surgical instrument"
     }
   },
@@ -1064,7 +1152,9 @@
     "svg": "clip-applier.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Clip applier surgical instrument"
     }
   },
@@ -1090,7 +1180,9 @@
     "svg": "electrosurgical-pencil.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Electrosurgical pencil surgical instrument"
     }
   },
@@ -1114,7 +1206,9 @@
     "svg": "towel-clamp.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Towel clamp surgical instrument",
       "guidelineRefs": [
         "AORN Guideline for Sterile Technique"
@@ -1142,7 +1236,9 @@
     "svg": "kittner-dissector.svg",
     "quizable": true,
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Kittner dissector surgical instrument"
     }
   }

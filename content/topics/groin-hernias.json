@@ -60,7 +60,9 @@
     "A scrotal swelling that you cannot get above is a hernia, not a hydrocele."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults",
     "guidelineRefs": ["HerniaSurge international guidelines for groin hernia management 2018", "HIP trial (JAMA 2024)", "AAP clinical report on inguinal hernias in children 2023"],
     "notes": "Check the watchful waiting advice and the recommended timing of repair in infants, especially those born preterm. 2026-12-14: per OpenEvidence review, summary sentence 2 no longer says indirect is most common in every age group; infant repair timing now separates term infants (prompt) from preterm NICU infants (usually after discharge, HIP trial)."

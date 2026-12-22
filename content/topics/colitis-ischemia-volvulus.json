@@ -97,7 +97,9 @@
     "A shrinking stool count in a patient with severe colitis can mean worsening, not improvement."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "overview of intestinal ischemia in adults",
     "guidelineRefs": [
       "ACG clinical guideline on colon ischemia 2015",

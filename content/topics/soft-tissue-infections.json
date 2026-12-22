@@ -60,7 +60,9 @@
     "Draw a line around cellulitis with the time and date; it turns 'looks worse' into data."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "necrotizing soft tissue infections",
     "guidelineRefs": ["Surgical Infection Society guideline on complicated skin and soft tissue infections 2020", "Trimethoprim-sulfamethoxazole versus placebo for uncomplicated skin abscess (NEJM 2016)", "Placebo-controlled trial of antibiotics for smaller skin abscesses (NEJM 2017)", "IDSA practice guidelines for skin and soft tissue infections 2014", "WSES/SIS-E guidelines for skin and soft-tissue infections 2018", "IDSA MRSA guideline 2011"],
     "highRisk": true,

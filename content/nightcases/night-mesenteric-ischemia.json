@@ -114,7 +114,9 @@
     }
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "overview of intestinal ischemia in adults",
     "guidelineRefs": [
       "ESVS clinical practice guidelines on the management of diseases of the mesenteric and renal arteries and veins 2025",

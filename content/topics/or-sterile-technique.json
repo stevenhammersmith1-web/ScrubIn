@@ -57,7 +57,9 @@
     "Ask before you touch anything on the back table or Mayo stand."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "surgical hand antisepsis and sterile technique",
     "guidelineRefs": ["Joint Commission Universal Protocol", "WHO Surgical Safety Checklist (2009)", "WHO Guidelines for Safe Surgery (2009)", "WHO SSI prevention recommendations (2016)", "CDC SSI prevention guideline (2017)", "AORN Guidelines for Perioperative Practice"],
     "highRisk": true,

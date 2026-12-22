@@ -46,7 +46,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "colovesical fistula",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020",
@@ -101,7 +103,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute colonic diverticulitis clinical manifestations and diagnosis",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020",
@@ -157,7 +161,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute colonic diverticulitis surgical management",
       "guidelineRefs": [
         "AGA clinical practice update on diverticulitis 2021",
@@ -214,7 +220,9 @@
       "follow-up"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "colonoscopy after acute diverticulitis",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for left-sided colonic diverticulitis 2020",
@@ -268,7 +276,9 @@
       "pathophysiology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "colonic diverticulosis and diverticular disease epidemiology risk factors and pathogenesis"
     }
   },
@@ -319,7 +329,9 @@
       "family-history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "screening for colorectal cancer in patients with a family history of colorectal cancer or advanced polyp",
       "guidelineRefs": [
         "US Multi-Society Task Force on colorectal cancer screening 2022",
@@ -375,7 +387,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "familial adenomatous polyposis screening and management of patients and families",
       "highRisk": true
     }
@@ -427,7 +441,9 @@
       "rectal-bleeding"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "juvenile polyps in children",
       "highRisk": true
     }
@@ -479,7 +495,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation diagnosis and staging of colorectal cancer",
       "guidelineRefs": [
         "US Multi-Society Task Force on colorectal cancer screening 2022",
@@ -534,7 +552,9 @@
       "staging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation diagnosis and staging of colorectal cancer",
       "guidelineRefs": [
         "NCCN guidelines for colon cancer"
@@ -588,7 +608,9 @@
       "chemotherapy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "adjuvant therapy for resected stage III colon cancer",
       "guidelineRefs": [
         "NCCN guidelines for colon cancer"
@@ -642,7 +664,9 @@
       "dysplasia"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "surgical management of ulcerative colitis",
       "guidelineRefs": [
         "ACG clinical guideline on ulcerative colitis in adults 2019"
@@ -696,7 +720,9 @@
       "stricture"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "surgical management of Crohn disease",
       "highRisk": true,
       "guidelineRefs": [
@@ -752,7 +778,9 @@
       "steroids"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of the hospitalized adult patient with severe ulcerative colitis",
       "guidelineRefs": [
         "ACG clinical guideline on ulcerative colitis in adults 2019"
@@ -806,7 +834,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute mesenteric arterial occlusion",
       "guidelineRefs": [
         "ACG clinical guideline on colon ischemia 2015",
@@ -862,7 +892,9 @@
       "pathophysiology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "colonic ischemia after abdominal aortic aneurysm repair",
       "guidelineRefs": [
         "ACG clinical guideline on colon ischemia 2015",
@@ -917,7 +949,9 @@
       "radiograph"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "sigmoid volvulus",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2016"
@@ -971,7 +1005,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "sigmoid volvulus",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2021"
@@ -1026,7 +1062,9 @@
       "neostigmine"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute colonic pseudo-obstruction Ogilvie syndrome",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for colonic volvulus and acute colonic pseudo-obstruction 2016"
@@ -1081,7 +1119,9 @@
       "radiograph"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "toxic megacolon",
       "highRisk": true
     }
@@ -1133,7 +1173,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "toxic megacolon",
       "highRisk": true
     }
@@ -1185,7 +1227,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Peutz-Jeghers syndrome clinical manifestations diagnosis and management",
       "highRisk": true
     }
@@ -1236,7 +1280,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of rectal prolapse"
     }
   },
@@ -1285,7 +1331,9 @@
       "confidentiality"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "confidentiality of health information and disclosure to family members",
       "guidelineRefs": [
         "HIPAA Privacy Rule, 45 CFR 164.510(b)"

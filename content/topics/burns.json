@@ -91,7 +91,9 @@
     "Hoarseness after a house fire means the airway needs to be secured before swelling makes it impossible."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "emergency care of moderate and severe thermal burns in adults",
     "guidelineRefs": [
       "American Burn Association guidelines for burn shock resuscitation 2023",

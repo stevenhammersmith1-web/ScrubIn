@@ -85,7 +85,9 @@
     "Give thiamine before glucose in anyone at risk of alcohol use disorder or malnutrition."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "postoperative delirium in older adults",
     "highRisk": true,
     "guidelineRefs": [

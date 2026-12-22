@@ -60,7 +60,9 @@
     "Hypertension in a young patient deserves a search for a secondary cause, including the adrenals."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "evaluation and management of the adrenal incidentaloma",
     "guidelineRefs": ["ESE/ENSAT guideline on adrenal incidentalomas 2023", "Endocrine Society guideline on primary aldosteronism 2025", "Endocrine Society guideline on pheochromocytoma and paraganglioma 2014", "Endocrine Society guideline on the diagnosis of Cushing syndrome 2008", "ATA guidelines for medullary thyroid carcinoma 2015"],
     "highRisk": true,

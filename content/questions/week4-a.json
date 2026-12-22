@@ -45,7 +45,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "anastomotic leak after colorectal surgery",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -97,7 +99,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "anastomotic leak after colorectal surgery",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -149,7 +153,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "wound dehiscence",
       "guidelineRefs": [
         "Updated guideline for closure of abdominal wall incisions from the European and American Hernia Societies (Br J Surg 2022)"
@@ -204,7 +210,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "wound dehiscence",
       "guidelineRefs": [
         "Updated guideline for closure of abdominal wall incisions from the European and American Hernia Societies (Br J Surg 2022)"
@@ -259,7 +267,9 @@
       "nutrition"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "enterocutaneous fistula management",
       "guidelineRefs": [
         "ASPEN-FELANPE clinical guidelines: nutrition support of adult patients with enterocutaneous fistula (JPEN 2017)"
@@ -314,7 +324,9 @@
       "timing of repair"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "enterocutaneous fistula management",
       "guidelineRefs": [
         "ASPEN-FELANPE clinical guidelines: nutrition support of adult patients with enterocutaneous fistula (JPEN 2017)"
@@ -368,7 +380,9 @@
       "urinary retention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "postoperative urinary retention",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -420,7 +434,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "postoperative delirium in older adults",
       "guidelineRefs": [
         "American Geriatrics Society clinical practice guideline for postoperative delirium in older adults 2015",
@@ -476,7 +492,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "postoperative delirium in older adults",
       "guidelineRefs": [
         "American Geriatrics Society clinical practice guideline for postoperative delirium in older adults 2015",
@@ -532,7 +550,9 @@
       "delirium tremens"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of moderate and severe alcohol withdrawal syndromes",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -583,7 +603,9 @@
       "myocardial injury after noncardiac surgery"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "perioperative myocardial infarction or injury after noncardiac surgery",
       "guidelineRefs": [
         "2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM guideline for perioperative cardiovascular management for noncardiac surgery (reaffirms the 2024 guideline)"
@@ -638,7 +660,9 @@
       "prevention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "strategies to reduce postoperative pulmonary complications in adults",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -690,7 +714,9 @@
       "definitions"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "sepsis syndromes in adults",
       "guidelineRefs": [
         "Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA 2016"
@@ -745,7 +771,9 @@
       "fluid resuscitation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
       "guidelineRefs": [
         "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)"
@@ -800,7 +828,9 @@
       "vasopressors"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
       "guidelineRefs": [
         "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)"
@@ -855,7 +885,9 @@
       "classification"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "definition, classification, etiology, and pathophysiology of shock in adults",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -907,7 +939,9 @@
       "source control"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
       "guidelineRefs": [
         "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)"
@@ -962,7 +996,9 @@
       "MAP target"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation and management of suspected sepsis and septic shock in adults",
       "guidelineRefs": [
         "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Crit Care Med 2026)"
@@ -1017,7 +1053,9 @@
       "severity"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute respiratory distress syndrome: clinical features, diagnosis, and complications in adults",
       "guidelineRefs": [
         "ARDS Definition Task Force, Berlin definition (JAMA 2012)",
@@ -1073,7 +1111,9 @@
       "ventilation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute respiratory distress syndrome: ventilatory management strategies for adults",
       "guidelineRefs": [
         "ATS clinical practice guideline update on management of ARDS 2024"
@@ -1128,7 +1168,9 @@
       "AKI"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation of acute kidney injury among hospitalized adult patients",
       "guidelineRefs": [
         "KDIGO clinical practice guideline for acute kidney injury 2012"
@@ -1183,7 +1225,9 @@
       "prerenal"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation of acute kidney injury among hospitalized adult patients",
       "guidelineRefs": [
         "KDIGO clinical practice guideline for acute kidney injury 2012"
@@ -1238,7 +1282,9 @@
       "anion gap"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to the adult with metabolic acidosis",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -1290,7 +1336,9 @@
       "TACO"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "transfusion-associated circulatory overload",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -1341,7 +1389,9 @@
       "refeeding syndrome"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "refeeding syndrome",
       "guidelineRefs": [
         "ASPEN consensus recommendations for refeeding syndrome 2020"
@@ -1396,7 +1446,9 @@
       "DOAC"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of bleeding in patients receiving direct oral anticoagulants",
       "guidelineRefs": [
         "Direct oral anticoagulants in primary and secondary prevention of thrombotic events: 2026 ACC scientific statement (JACC 2026)"
@@ -1451,7 +1503,9 @@
       "electrolytes"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "infantile hypertrophic pyloric stenosis",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -1503,7 +1557,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "infantile hypertrophic pyloric stenosis",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -1555,7 +1611,9 @@
       "bilious vomiting"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "intestinal malrotation in children",
       "guidelineRefs": [
         "ACR Appropriateness Criteria: vomiting in infants"
@@ -1610,7 +1668,9 @@
       "Ladd procedure"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "intestinal malrotation in children",
       "guidelineRefs": [
         "ACR Appropriateness Criteria: vomiting in infants"
@@ -1665,7 +1725,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "intussusception in children",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -1717,7 +1779,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "intussusception in children",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -1769,7 +1833,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute scrotal pain in adolescents testicular torsion",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -1820,7 +1886,9 @@
       "torsion of appendix testis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute scrotal pain in children",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -1871,7 +1939,9 @@
       "undescended testis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "undescended testes cryptorchidism",
       "guidelineRefs": [
         "AUA guideline: evaluation and treatment of cryptorchidism (2014; reviewed and validity confirmed 2025)"
@@ -1925,7 +1995,9 @@
       "Fournier gangrene"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Fournier gangrene",
       "guidelineRefs": [
         "IDSA practice guidelines for skin and soft tissue infections 2014",
@@ -1980,7 +2052,9 @@
       "hydrocele"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "hydrocele in children",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -2032,7 +2106,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "varicocele",
       "guidelineRefs": [
         "AUA/ASRM guideline: diagnosis and treatment of infertility in men (2020, amended 2024)"
@@ -2086,7 +2162,9 @@
       "achalasia"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "achalasia: diagnosis",
       "guidelineRefs": [
         "ACG clinical guidelines: diagnosis and management of achalasia 2020"
@@ -2140,7 +2218,9 @@
       "Zenker diverticulum"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Zenker diverticulum",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -2192,7 +2272,9 @@
       "preoperative workup"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "surgical management of gastroesophageal reflux in adults",
       "guidelineRefs": [
         "ACG clinical guideline for diagnosis and management of gastroesophageal reflux disease 2022",
@@ -2247,7 +2329,9 @@
       "peptic stricture"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "benign esophageal strictures",
       "guidelineRefs": [
         "ACG clinical guideline for diagnosis and management of gastroesophageal reflux disease 2022"
@@ -2302,7 +2386,9 @@
       "leak"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "bariatric surgery: postoperative complications",
       "highRisk": true,
       "notes": "Written 2026-12-15 for the Week 4 topic page. Reviewed by OpenEvidence 2026-12-15; all keyed answers confirmed."
@@ -2354,7 +2440,9 @@
       "indications"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "bariatric surgery for management of obesity: indications and preoperative preparation",
       "guidelineRefs": [
         "2022 ASMBS/IFSO indications for metabolic and bariatric surgery"
@@ -2408,7 +2496,9 @@
       "spontaneous bacterial peritonitis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "spontaneous bacterial peritonitis in adults: treatment and prophylaxis",
       "guidelineRefs": [
         "AASLD practice guidance on diagnosis, evaluation and management of ascites, SBP and hepatorenal syndrome 2021"
@@ -2463,7 +2553,9 @@
       "SAAG"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation of adults with ascites",
       "guidelineRefs": [
         "AASLD practice guidance on diagnosis, evaluation and management of ascites, SBP and hepatorenal syndrome 2021"
@@ -2517,7 +2609,9 @@
       "variceal bleeding"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute variceal hemorrhage",
       "guidelineRefs": [
         "AASLD practice guidance on risk stratification and management of portal hypertension and varices in cirrhosis 2024",
@@ -2573,7 +2667,9 @@
       "cirrhosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "umbilical hernia in patients with cirrhosis",
       "guidelineRefs": [
         "ACG clinical guideline: perioperative risk assessment and management in patients with cirrhosis (Am J Gastroenterol 2025)",
@@ -2629,7 +2725,9 @@
       "procedures"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "hemostatic abnormalities in patients with liver disease",
       "guidelineRefs": [
         "AASLD practice guidance on diagnosis, evaluation and management of ascites, SBP and hepatorenal syndrome 2021",
@@ -2684,7 +2782,9 @@
       "hepatic encephalopathy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "hepatic encephalopathy in adults: treatment",
       "guidelineRefs": [
         "ACG clinical guideline: hepatic encephalopathy (Am J Gastroenterol 2026)",
@@ -2740,7 +2840,9 @@
       "primary prophylaxis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "primary prevention of bleeding from esophageal varices",
       "guidelineRefs": [
         "AASLD practice guidance on risk stratification and management of portal hypertension and varices in cirrhosis 2024",

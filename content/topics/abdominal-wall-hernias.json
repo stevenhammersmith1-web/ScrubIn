@@ -56,7 +56,9 @@
     "Every incision is a future hernia site; careful fascial closure is prevention."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "management of ventral hernias",
     "guidelineRefs": ["EHS and AHS guidelines for umbilical and epigastric hernias 2020", "EHS guideline on closure of abdominal wall incisions", "Rosen et al., synthetic vs biologic mesh RCT (JAMA Surgery 2022)", "PRICE trial (Annals of Surgery 2021)"],
     "notes": "Check the age used for repair of pediatric umbilical hernias and the advice on mesh for very small defects. 2026-12-14: per OpenEvidence review, contaminated-field mesh advice updated (synthetic beats biologic in class II to III fields); cirrhosis key point adds deferring repair to a near transplant."

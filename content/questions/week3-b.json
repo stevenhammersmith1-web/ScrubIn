@@ -45,7 +45,9 @@
       "grading"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "hemorrhoids clinical manifestations and diagnosis",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for the management of hemorrhoids 2024"
@@ -101,7 +103,9 @@
       "procedure"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "thrombosed external hemorrhoids",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for the management of hemorrhoids 2024"
@@ -156,7 +160,9 @@
       "education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "home and office treatment of symptomatic hemorrhoids",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for the management of hemorrhoids 2024"
@@ -210,7 +216,9 @@
       "anatomy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "anatomy of the anal canal and hemorrhoids"
     }
   },
@@ -260,7 +268,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "anal fissure clinical manifestations diagnosis and prevention",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for anal fissures 2023"
@@ -314,7 +324,9 @@
       "nifedipine"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "anal fissure medical management",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for anal fissures 2023"
@@ -369,7 +381,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "perianal Crohn disease",
       "highRisk": true
     }
@@ -421,7 +435,9 @@
       "drainage"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "perianal abscess",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
@@ -477,7 +493,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "perianal abscess",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
@@ -531,7 +549,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "anorectal fistula clinical manifestations diagnosis and management",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
@@ -586,7 +606,9 @@
       "education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "perianal abscess",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for anorectal abscess, fistula-in-ano and rectovaginal fistula 2022"
@@ -641,7 +663,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "pilonidal disease",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for pilonidal disease 2019"
@@ -695,7 +719,9 @@
       "drainage"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "pilonidal disease",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for pilonidal disease 2019"
@@ -749,7 +775,9 @@
       "prevention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "pilonidal disease",
       "guidelineRefs": [
         "ASCRS clinical practice guideline for pilonidal disease 2019"
@@ -803,7 +831,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "hidradenitis suppurativa pathogenesis clinical features and diagnosis",
       "guidelineRefs": [
         "Joint AAD-HS Foundation guidelines of care for hidradenitis suppurativa 2026"
@@ -856,7 +886,9 @@
       "biologic"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "hidradenitis suppurativa management",
       "guidelineRefs": [
         "Joint AAD-HS Foundation guidelines of care for hidradenitis suppurativa 2026"
@@ -912,7 +944,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to the patient with a soft tissue mass",
       "highRisk": true,
       "guidelineRefs": [
@@ -968,7 +1002,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of benign lesions of the skin epidermoid cyst"
     }
   },
@@ -1018,7 +1054,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "necrotizing soft tissue infections",
       "guidelineRefs": [
         "IDSA practice guidelines for skin and soft tissue infections 2014",
@@ -1074,7 +1112,9 @@
       "management"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "necrotizing soft tissue infections",
       "guidelineRefs": [
         "IDSA practice guidelines for skin and soft tissue infections 2014",
@@ -1130,7 +1170,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "methicillin-resistant Staphylococcus aureus infections in children",
       "guidelineRefs": [
         "IDSA practice guidelines for skin and soft tissue infections 2014",
@@ -1186,7 +1228,9 @@
       "staging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical staging and general management of pressure-induced skin and soft tissue injury",
       "guidelineRefs": [
         "NPIAP pressure injury staging definitions 2016"
@@ -1240,7 +1284,9 @@
       "pathophysiology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "epidemiology pathogenesis and risk assessment of pressure-induced skin and soft tissue injury",
       "guidelineRefs": [
         "NPIAP pressure injury staging definitions 2016"
@@ -1293,7 +1339,9 @@
       "patient-safety"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "disclosure of adverse events to patients"
     }
   }

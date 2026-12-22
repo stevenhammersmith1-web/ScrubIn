@@ -63,7 +63,9 @@
     "Rectal bleeding blamed on hemorrhoids needs scope evaluation if the patient is older, has risk factors or the bleeding does not settle."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "screening for colorectal cancer strategies in patients at average risk",
     "guidelineRefs": ["USPSTF colorectal cancer screening recommendation 2021", "US Multi-Society Task Force on colorectal cancer screening 2022", "NCCN guidelines for colon and rectal cancer", "NCCN guideline on genetic/familial high-risk assessment: colorectal", "Dostarlimab for mismatch repair-deficient tumors (NEJM 2025)", "American Cancer Society colorectal cancer statistics 2023"],
     "highRisk": true,

@@ -46,7 +46,9 @@
       "acute-abdomen"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute appendicitis in adults management",
       "guidelineRefs": [
         "WSES Jerusalem guidelines 2020",
@@ -104,7 +106,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute appendicitis in children diagnostic imaging",
       "guidelineRefs": [
         "ACR Appropriateness Criteria: right lower quadrant pain"

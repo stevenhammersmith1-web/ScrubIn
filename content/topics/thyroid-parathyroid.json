@@ -62,7 +62,9 @@
     "Calcium must be corrected for albumin, or measured as ionized calcium, before calling it high or low."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "diagnostic approach to and treatment of thyroid nodules",
     "guidelineRefs": ["ATA guidelines for adult thyroid nodules 2015", "ATA management guidelines for adult differentiated thyroid cancer 2025", "ATA guidelines for hyperthyroidism 2016", "ACR TI-RADS 2017", "Bethesda System for Reporting Thyroid Cytopathology 2023", "Fifth International Workshop on asymptomatic primary hyperparathyroidism 2022"],
     "highRisk": true,

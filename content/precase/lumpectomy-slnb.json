@@ -37,7 +37,9 @@
     }
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "breast conserving surgery sentinel lymph node biopsy",
     "guidelineRefs": [
       "SSO-ASTRO margin guideline for invasive breast cancer 2014",

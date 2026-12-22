@@ -46,7 +46,9 @@
       "vitals"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "initial management of trauma in adults",
       "guidelineRefs": [
         "ATLS 11th edition 2025",
@@ -103,7 +105,9 @@
       "txa"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "tranexamic acid in trauma",
       "guidelineRefs": [
         "ATLS 11th edition 2025",
@@ -159,7 +163,9 @@
       "laparotomy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "initial evaluation and management of blunt abdominal trauma in adults",
       "guidelineRefs": [
         "ATLS 11th edition 2025"
@@ -214,7 +220,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "prevention of infection in patients with impaired splenic function",
       "guidelineRefs": [
         "WSES guidelines on splenic trauma 2017",
@@ -271,7 +279,9 @@
       "obstructive-shock"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "tension pneumothorax",
       "guidelineRefs": [
         "ATLS 11th edition 2025"
@@ -326,7 +336,9 @@
       "vasopressor"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute traumatic spinal cord injury",
       "guidelineRefs": [
         "ATLS 11th edition 2025"
@@ -381,7 +393,9 @@
       "beck-triad"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "cardiac tamponade",
       "guidelineRefs": [
         "ATLS 11th edition 2025"
@@ -435,7 +449,9 @@
       "fast"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "cardiac tamponade",
       "guidelineRefs": [
         "ATLS 11th edition 2025"
@@ -489,7 +505,9 @@
       "thoracotomy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "initial evaluation and management of penetrating thoracic trauma in adults",
       "guidelineRefs": [
         "ATLS 11th edition 2025",
@@ -545,7 +563,9 @@
       "pathophysiology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "tension pneumothorax",
       "guidelineRefs": [
         "ATLS 11th edition 2025"
@@ -599,7 +619,9 @@
       "radiograph"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "imaging of pneumothorax",
       "guidelineRefs": [
         "ATLS 11th edition 2025",
@@ -655,7 +677,9 @@
       "pneumonia-prevention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "initial evaluation and management of rib fractures",
       "guidelineRefs": [
         "EAST guideline on pain management in blunt thoracic trauma 2016"
@@ -709,7 +733,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "flail chest",
       "guidelineRefs": [
         "ATLS 11th edition 2025"
@@ -763,7 +789,9 @@
       "epidural-hematoma"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "intracranial epidural hematoma in adults",
       "guidelineRefs": [
         "Brain Trauma Foundation guidelines for severe traumatic brain injury, 4th edition 2016",
@@ -819,7 +847,9 @@
       "osmotherapy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute moderate and severe traumatic brain injury",
       "guidelineRefs": [
         "Brain Trauma Foundation guidelines for severe traumatic brain injury, 4th edition 2016",
@@ -875,7 +905,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "minor head trauma in infants and children evaluation",
       "guidelineRefs": [
         "PECARN pediatric head injury prediction rules 2009"
@@ -929,7 +961,9 @@
       "central-cord"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute traumatic spinal cord injury",
       "guidelineRefs": [
         "ATLS 11th edition 2025"
@@ -984,7 +1018,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation and acute management of cervical spinal column injuries in adults",
       "guidelineRefs": [
         "NEXUS low-risk criteria 2000",
@@ -1039,7 +1075,9 @@
       "fluids"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "emergency care of moderate and severe thermal burns in adults",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
@@ -1095,7 +1133,9 @@
       "airway"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "inhalation injury from heat smoke or chemical irritants",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
@@ -1152,7 +1192,9 @@
       "fluids"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "treatment of burns in children",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
@@ -1208,7 +1250,9 @@
       "smoke-inhalation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "smoke inhalation cyanide poisoning",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
@@ -1263,7 +1307,9 @@
       "electrical-injury"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "rhabdomyolysis prevention and treatment of acute kidney injury",
       "guidelineRefs": [
         "American Burn Association guidelines for burn shock resuscitation 2023",
@@ -1318,7 +1364,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "physical child abuse recognition"
     }
   }

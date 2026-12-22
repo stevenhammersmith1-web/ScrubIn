@@ -214,7 +214,9 @@
   ],
   "debrief": "This is hemorrhagic shock from a splenic injury, with a hemothorax and a femur fracture adding to the blood loss. Strong candidates run the primary survey in order, fixing each problem as they find it, and think of every place blood can hide. They start blood early, give tranexamic acid, and read a transient response as ongoing bleeding that belongs in the operating room, not the CT scanner. In the OR they recognize the lethal triad and argue for damage control. In the ICU they spot abdominal compartment syndrome, and on the ward they finish the job with a tertiary survey, splenectomy vaccines and a clear talk with the family. If you took the CT path, notice how fast a transient responder can crash once separated from the team.",
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "initial management of trauma in adults",
     "guidelineRefs": ["ATLS 11th edition 2025", "ATLS 10th edition hemorrhage table 2018", "European guideline on management of major bleeding and coagulopathy following trauma, 6th edition (Crit Care 2023)", "CRASH-2 trial (tranexamic acid)", "WSES guidelines on splenic trauma 2017", "World Society of the Abdominal Compartment Syndrome consensus definitions 2013"],
     "highRisk": true,

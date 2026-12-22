@@ -46,7 +46,9 @@
       "physical-exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults",
       "guidelineRefs": [
         "HerniaSurge international guidelines for groin hernia management 2018"
@@ -100,7 +102,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of abdominal wall hernias in adults incisional hernia risk factors"
     }
   },
@@ -151,7 +155,9 @@
       "physical-exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "rectus abdominis diastasis",
       "highRisk": true
     }
@@ -203,7 +209,9 @@
       "physical-exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "causes of painless scrotal swelling in children and adolescents hydrocele"
     }
   },
@@ -253,7 +261,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults imaging",
       "guidelineRefs": [
         "HerniaSurge international guidelines for groin hernia management 2018"
@@ -307,7 +317,9 @@
       "obesity"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features diagnosis of abdominal wall hernias in adults CT",
       "highRisk": true
     }
@@ -359,7 +371,9 @@
       "sbo"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "classification clinical features and diagnosis of inguinal and femoral hernias in adults",
       "guidelineRefs": [
         "HerniaSurge international guidelines for groin hernia management 2018"
@@ -413,7 +427,9 @@
       "strangulation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of abdominal wall and groin hernias Richter hernia",
       "highRisk": true
     }
@@ -465,7 +481,9 @@
       "sbo"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of abdominal wall and pelvic hernias obturator hernia",
       "highRisk": true
     }
@@ -516,7 +534,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "causes of painless scrotal swelling in children and adolescents varicocele",
       "guidelineRefs": [
         "AUA/ASRM guideline on diagnosis and treatment of infertility in men 2021"
@@ -571,7 +591,9 @@
       "incarceration"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "inguinal hernia in children",
       "highRisk": true
     }
@@ -624,7 +646,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "care of the umbilicus and management of umbilical disorders in children umbilical hernia"
     }
   },
@@ -675,7 +699,9 @@
       "prevention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of ventral hernias preoperative optimization smoking",
       "highRisk": true
     }
@@ -726,7 +752,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of treatment for inguinal and femoral hernia in adults watchful waiting",
       "guidelineRefs": [
         "HerniaSurge international guidelines for groin hernia management 2018"
@@ -781,7 +809,9 @@
       "surgery"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of treatment for inguinal and femoral hernia in adults",
       "guidelineRefs": [
         "HerniaSurge international guidelines for groin hernia management 2018"
@@ -835,7 +865,9 @@
       "surgery"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of treatment for inguinal and femoral hernia in adults strangulated",
       "guidelineRefs": [
         "HerniaSurge international guidelines for groin hernia management 2018"
@@ -890,7 +922,9 @@
       "incarceration"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "inguinal hernia in children incarcerated reduction",
       "highRisk": true
     }
@@ -942,7 +976,9 @@
       "surgery"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "laparoscopic inguinal and femoral hernia repair in adults indications",
       "guidelineRefs": [
         "HerniaSurge international guidelines for groin hernia management 2018"
@@ -996,7 +1032,9 @@
       "ascites"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "umbilical hernia in patients with cirrhosis and ascites management",
       "notes": "2026-12-14: per OpenEvidence review, added deferring repair to a near transplant and the incarceration risk after rapid large-volume paracentesis. Key stays A."
     }
@@ -1048,7 +1086,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "local anesthetic systemic toxicity treatment lipid emulsion",
       "guidelineRefs": [
         "ASRA checklist for local anesthetic systemic toxicity 2020"
@@ -1102,7 +1142,9 @@
       "anatomy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "post-herniorrhaphy groin pain nerve anatomy"
     }
   },
@@ -1152,7 +1194,9 @@
       "universal-protocol"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "operating room safety wrong-site surgery universal protocol",
       "guidelineRefs": [
         "Joint Commission Universal Protocol"

@@ -86,7 +86,9 @@
     "Small-bites fascial closure (bites about 5 to 8 mm from the fascial edge, placed about 5 mm apart, with a suture-to-wound length ratio of at least 4 to 1) lowers incisional hernia; it has not been shown to lower dehiscence."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "anastomotic leak after colorectal surgery",
     "highRisk": true,
     "guidelineRefs": [

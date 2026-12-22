@@ -45,7 +45,9 @@
       "postop"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "postoperative urinary retention",
       "highRisk": true
     }
@@ -96,7 +98,9 @@
       "postop"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "diagnosis of delirium and confusional states"
     }
   },
@@ -147,7 +151,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation of finger lacerations tendon and digital nerve injury",
       "highRisk": true
     }
@@ -199,7 +205,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "enhanced recovery after colorectal surgery",
       "guidelineRefs": [
         "ERAS Society guidelines for colorectal surgery 2018",
@@ -254,7 +262,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "safe opioid prescribing after surgery storage and disposal"
     }
   },
@@ -304,7 +314,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "postoperative nausea and vomiting treatment",
       "guidelineRefs": [
         "Fourth consensus guidelines for the management of postoperative nausea and vomiting 2020"
@@ -358,7 +370,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute opioid intoxication in adults naloxone",
       "highRisk": true
     }
@@ -409,7 +423,9 @@
       "fire-safety"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "preoperative skin antisepsis alcohol-based surgical fire",
       "guidelineRefs": [
         "AORN Guidelines for Perioperative Practice",
@@ -464,7 +480,9 @@
       "wound"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "wound dehiscence after laparotomy",
       "notes": "2026-12-14: per OpenEvidence review, explanation now states re-laparotomy with fascial re-closure as the treatment of choice."
     }
@@ -515,7 +533,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "vasovagal syncope prevention",
       "highRisk": true,
       "guidelineRefs": [

@@ -56,7 +56,9 @@
     "Cefazolin can be given to most patients with a penicillin allergy label, including a history of anaphylaxis, because its side chain differs from penicillin's; avoid it after a severe delayed reaction such as Stevens-Johnson syndrome. Non-beta-lactam alternatives carry a higher SSI risk."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "antimicrobial prophylaxis for prevention of surgical site infection in adults",
     "guidelineRefs": [
       "ASHP/IDSA/SIS/SHEA clinical practice guidelines for antimicrobial prophylaxis in surgery 2013",

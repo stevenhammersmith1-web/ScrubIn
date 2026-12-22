@@ -83,7 +83,9 @@
     "An older child with intussusception is more likely to have a lead point such as a Meckel diverticulum, polyp or lymphoma."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "intussusception in children",
     "highRisk": true,
     "guidelineRefs": [

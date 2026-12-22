@@ -45,7 +45,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "evaluation of cardiac risk prior to noncardiac surgery functional capacity",
       "guidelineRefs": [
         "ACC/AHA 2024 guideline for perioperative cardiovascular management for noncardiac surgery"
@@ -98,7 +100,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation and diagnosis of deep vein thrombosis of the lower extremity Wells",
       "highRisk": true
     }
@@ -149,7 +153,9 @@
       "hemorrhage"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "initial management of moderate to severe hemorrhage in the adult trauma patient",
       "guidelineRefs": [
         "ATLS 11th edition 2025",
@@ -206,7 +212,9 @@
       "hypokalemia"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical manifestations and treatment of hypokalemia in adults",
       "highRisk": true
     }
@@ -257,7 +265,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "anesthesia for the child with a recent upper respiratory infection",
       "highRisk": true
     }
@@ -308,7 +318,9 @@
       "pneumonia"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation and diagnostic evaluation of hospital-acquired pneumonia",
       "highRisk": true,
       "notes": "2026-12-15: rationale no longer implies atelectasis causes fever (OpenEvidence review of the postoperative page)."
@@ -360,7 +372,9 @@
       "uti"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "catheter-associated urinary tract infection in adults",
       "guidelineRefs": [
         "IDSA catheter-associated UTI guideline 2009"
@@ -414,7 +428,9 @@
       "c-diff"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Clostridioides difficile infection in adults clinical manifestations and diagnosis",
       "guidelineRefs": [
         "IDSA/SHEA C. difficile guideline 2021 update"
@@ -468,7 +484,9 @@
       "vte"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation, evaluation, and diagnosis of the nonpregnant adult with suspected acute pulmonary embolism",
       "highRisk": true
     }
@@ -520,7 +538,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute appendicitis in children postoperative abscess",
       "highRisk": true
     }
@@ -571,7 +591,9 @@
       "dka"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "euglycemic diabetic ketoacidosis SGLT2 inhibitors",
       "guidelineRefs": [
         "FDA drug safety communication on SGLT2 inhibitors 2020",
@@ -628,7 +650,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "anastomotic leak after colorectal surgery diagnosis",
       "highRisk": true
     }
@@ -679,7 +703,9 @@
       "testing"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Clostridioides difficile infection in adults diagnosis testing",
       "guidelineRefs": [
         "IDSA/SHEA C. difficile guideline 2021 update"
@@ -733,7 +759,9 @@
       "testing"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation and diagnosis of heparin-induced thrombocytopenia",
       "guidelineRefs": [
         "ASH guidelines for heparin-induced thrombocytopenia 2018"
@@ -787,7 +815,9 @@
       "science"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "basic principles of wound healing",
       "highRisk": true
     }
@@ -838,7 +868,9 @@
       "fluids"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "physiologic response to surgery antidiuretic hormone aldosterone",
       "highRisk": true
     }
@@ -889,7 +921,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "heparin and LMW heparin dosing and adverse effects mechanism"
     }
   },
@@ -940,7 +974,9 @@
       "prevention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "smoking cessation before surgery"
     }
   },
@@ -991,7 +1027,9 @@
       "prevention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "tetanus prophylaxis wound management",
       "guidelineRefs": [
         "CDC tetanus prophylaxis in wound management",
@@ -1046,7 +1084,9 @@
       "shock"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "postoperative hemorrhage after laparoscopic cholecystectomy",
       "highRisk": true
     }
@@ -1097,7 +1137,9 @@
       "wound"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "closure of skin wounds with sutures contaminated wound delayed primary closure",
       "highRisk": true
     }
@@ -1148,7 +1190,9 @@
       "ssi"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "preoperative hair removal surgical site infection prevention",
       "guidelineRefs": [
         "CDC guideline for prevention of surgical site infection 2017",
@@ -1202,7 +1246,9 @@
       "nsaids"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "nonselective NSAIDs overview of adverse effects ketorolac",
       "highRisk": true
     }
@@ -1253,7 +1299,9 @@
       "magnesium"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "hypomagnesemia causes and treatment refractory hypokalemia",
       "highRisk": true
     }
@@ -1303,7 +1351,9 @@
       "time-out"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "patient safety in the operating room universal protocol wrong-site surgery",
       "guidelineRefs": [
         "Joint Commission Universal Protocol",

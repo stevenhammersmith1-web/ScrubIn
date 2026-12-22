@@ -45,7 +45,9 @@
       "physical-exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute appendicitis in adults clinical manifestations",
       "highRisk": true
     }
@@ -97,7 +99,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute appendicitis in children clinical manifestations and diagnosis",
       "highRisk": true
     }
@@ -148,7 +152,9 @@
       "acute-abdomen"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "ovarian and fallopian tube torsion",
       "highRisk": true
     }
@@ -199,7 +205,9 @@
       "acute-abdomen"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute mesenteric arterial occlusion",
       "guidelineRefs": [
         "WSES guidelines for acute mesenteric ischemia 2022",
@@ -256,7 +264,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute appendicitis in pregnancy",
       "guidelineRefs": [
         "ACR Appropriateness Criteria: right lower quadrant pain"
@@ -310,7 +320,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "ectopic pregnancy clinical manifestations and diagnosis",
       "guidelineRefs": [
         "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
@@ -365,7 +377,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute mesenteric arterial occlusion diagnosis",
       "guidelineRefs": [
         "WSES guidelines for acute mesenteric ischemia 2022"
@@ -419,7 +433,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "ovarian and fallopian tube torsion",
       "highRisk": true
     }
@@ -470,7 +486,9 @@
       "shock"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "ectopic pregnancy clinical manifestations and diagnosis",
       "guidelineRefs": [
         "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
@@ -524,7 +542,9 @@
       "abscess"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute appendicitis in adults appendiceal abscess",
       "guidelineRefs": [
         "WSES Jerusalem guidelines 2020"
@@ -579,7 +599,9 @@
       "acute-abdomen"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features and diagnosis of abdominal aortic aneurysm rupture",
       "highRisk": true
     }
@@ -630,7 +652,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "causes of acute abdominal pain in children mesenteric adenitis",
       "highRisk": true
     }
@@ -681,7 +705,9 @@
       "shared-decision-making"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute appendicitis in adults nonoperative antibiotics",
       "guidelineRefs": [
         "WSES Jerusalem guidelines 2020"
@@ -736,7 +762,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "ectopic pregnancy methotrexate therapy",
       "guidelineRefs": [
         "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
@@ -791,7 +819,9 @@
       "drainage"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute appendicitis in adults appendiceal abscess",
       "guidelineRefs": [
         "WSES Jerusalem guidelines, 2025 edition (JAMA Surgery 2026)",
@@ -847,7 +877,9 @@
       "fertility"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "ovarian and fallopian tube torsion treatment",
       "highRisk": true
     }
@@ -898,7 +930,9 @@
       "shock"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "ectopic pregnancy surgical treatment",
       "guidelineRefs": [
         "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
@@ -952,7 +986,9 @@
       "surgery"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute mesenteric arterial occlusion treatment",
       "guidelineRefs": [
         "WSES guidelines for acute mesenteric ischemia 2022"
@@ -1006,7 +1042,9 @@
       "antibiotics"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute appendicitis in adults preoperative antibiotics",
       "guidelineRefs": [
         "WSES Jerusalem guidelines 2020"
@@ -1060,7 +1098,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "ectopic pregnancy methotrexate therapy",
       "guidelineRefs": [
         "ACOG Practice Bulletin 193: tubal ectopic pregnancy"
@@ -1114,7 +1154,9 @@
       "anatomy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute appendicitis in adults clinical manifestations pathogenesis",
       "highRisk": true
     }
@@ -1166,7 +1208,9 @@
       "pathophysiology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute appendicitis in children pathogenesis"
     }
   },
@@ -1216,7 +1260,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "informed procedural consent emergency exception minors",
       "highRisk": true
     }
@@ -1267,7 +1313,9 @@
       "interpreter"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "informed procedural consent limited English proficiency interpreter"
     }
   }

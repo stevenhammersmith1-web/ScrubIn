@@ -60,7 +60,9 @@
     "Check that the nasogastric tube works: a tube that is clogged or too high does not decompress anything."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "management of small bowel obstruction in adults",
     "guidelineRefs": ["WSES Bologna guidelines for adhesive small bowel obstruction 2017", "EAST guideline on small bowel obstruction 2012", "WSES position paper on small bowel obstruction in the virgin abdomen 2021"],
     "highRisk": true,

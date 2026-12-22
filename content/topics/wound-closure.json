@@ -56,7 +56,9 @@
     "Cut suture tails at the length the surgeon asks for; when in doubt, ask."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "closure of skin wounds with sutures",
     "guidelineRefs": ["European Hernia Society guidelines on closure of abdominal wall incisions 2015", "EHS/AHS updated guideline for closure of abdominal wall incisions 2022", "STITCH trial 2015"],
     "highRisk": true,

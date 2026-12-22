@@ -92,7 +92,9 @@
     "A ruptured umbilical hernia in a patient with ascites is an emergency."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "assessing surgical risk in patients with cirrhosis",
     "highRisk": true,
     "guidelineRefs": [

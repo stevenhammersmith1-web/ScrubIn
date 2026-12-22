@@ -92,7 +92,9 @@
     "Never assume a head injury explains hypotension in an adult; look for bleeding elsewhere."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "initial management of trauma in adults",
     "guidelineRefs": [
       "ATLS 11th edition 2025",

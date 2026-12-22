@@ -62,7 +62,9 @@
     "A diabetic with a normal ABI can still have severe PAD because calcified arteries do not compress."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "clinical features and diagnosis of acute lower extremity ischemia",
     "guidelineRefs": ["ACC/AHA multisociety guideline for lower extremity peripheral artery disease 2024", "ESVS guidelines on acute limb ischaemia 2020", "Global vascular guidelines on chronic limb-threatening ischemia 2019"],
     "highRisk": true,

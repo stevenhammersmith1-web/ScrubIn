@@ -56,7 +56,9 @@
     "Always write the bowel regimen with the opioid order."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "management of acute perioperative pain in adults",
     "guidelineRefs": ["CDC clinical practice guideline for prescribing opioids for pain 2022", "ERAS Society guidelines", "APS/ASA guidelines on management of postoperative pain 2016", "ASCRS/SAGES enhanced recovery guideline for colon and rectal surgery 2023"],
     "notes": "No doses are given on purpose. The reviewer may want to add a specific acetaminophen maximum and local opioid prescribing limits. 2026-12-14: per OpenEvidence review, \"limited fluids\" replaced with balanced fluid management, and incentive spirometry no longer presented as proven prevention on its own."

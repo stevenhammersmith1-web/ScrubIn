@@ -62,7 +62,9 @@
     "The common mnemonic 'wind, water, wound, walking, wonder drugs' is a reminder list, not a timetable."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "fever in the surgical patient",
     "guidelineRefs": ["CDC/NHSN surgical site infection criteria", "CDC guideline for prevention of surgical site infection 2017", "IDSA skin and soft tissue infection guideline 2014"],
     "highRisk": true,

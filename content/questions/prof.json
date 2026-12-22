@@ -44,7 +44,9 @@
       "consent"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "informed consent for surgery",
       "notes": "Phase 0 sample."
     }

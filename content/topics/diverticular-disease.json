@@ -63,7 +63,9 @@
     "In an immunosuppressed patient, signs can be muted; a low threshold for CT and admission saves lives."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "acute colonic diverticulitis medical management",
     "guidelineRefs": ["ASCRS clinical practice guideline for left-sided colonic diverticulitis 2026", "AGA clinical practice update on diverticulitis 2021", "WSES guidelines for left colon acute diverticulitis 2020"],
     "highRisk": true,

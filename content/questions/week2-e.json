@@ -46,7 +46,9 @@
       "aortoenteric-fistula"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "aortoenteric fistula recognition and management",
       "highRisk": true
     }
@@ -97,7 +99,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "peptic ulcer disease clinical manifestations and diagnosis",
       "highRisk": true
     }
@@ -148,7 +152,9 @@
       "physical-exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of the management of patients with variceal bleeding",
       "guidelineRefs": [
         "Baveno VII 2022"
@@ -202,7 +208,9 @@
       "endoscopy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults",
       "guidelineRefs": [
         "ACG guideline on upper gastrointestinal and ulcer bleeding 2021"
@@ -256,7 +264,9 @@
       "h-pylori"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "indications and diagnostic tests for Helicobacter pylori infection in adults",
       "guidelineRefs": [
         "ACG guideline on Helicobacter pylori 2024"
@@ -310,7 +320,9 @@
       "preop"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "causes and diagnosis of iron deficiency anemia in adults gastrointestinal evaluation",
       "guidelineRefs": [
         "AGA guideline on gastrointestinal evaluation of iron deficiency anemia 2020"
@@ -364,7 +376,9 @@
       "diverticular"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "colonic diverticular bleeding",
       "guidelineRefs": [
         "ACG guideline on lower gastrointestinal bleeding 2023"
@@ -418,7 +432,9 @@
       "perforation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of complications of peptic ulcer disease perforation",
       "guidelineRefs": [
         "WSES guidelines for perforated and bleeding peptic ulcer 2020"
@@ -472,7 +488,9 @@
       "mallory-weiss"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Mallory-Weiss syndrome",
       "highRisk": true
     }
@@ -524,7 +542,9 @@
       "meckel"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "Meckel diverticulum",
       "highRisk": true
     }
@@ -576,7 +596,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "treatment of Helicobacter pylori infection in adults confirm eradication",
       "guidelineRefs": [
         "ACG guideline on Helicobacter pylori 2024"
@@ -631,7 +653,9 @@
       "prevention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "NSAIDs secondary prevention of gastroduodenal toxicity",
       "highRisk": true
     }
@@ -683,7 +707,9 @@
       "surgery"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "surgical management of peptic ulcer disease perforation omental patch",
       "guidelineRefs": [
         "WSES guidelines for perforated and bleeding peptic ulcer 2020"
@@ -738,7 +764,9 @@
       "resuscitation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults initial resuscitation",
       "guidelineRefs": [
         "ACG guideline on upper gastrointestinal and ulcer bleeding 2021"
@@ -792,7 +820,9 @@
       "embolization"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of the treatment of bleeding peptic ulcers rebleeding embolization",
       "guidelineRefs": [
         "ACG guideline on upper gastrointestinal and ulcer bleeding 2021",
@@ -848,7 +878,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of the management of patients with variceal bleeding octreotide antibiotics",
       "guidelineRefs": [
         "Baveno VII 2022"
@@ -903,7 +935,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "primary prevention of bleeding from esophageal varices in patients with cirrhosis",
       "guidelineRefs": [
         "Baveno VII 2022",
@@ -960,7 +994,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "treatment of Helicobacter pylori infection in adults initial regimen",
       "guidelineRefs": [
         "ACG guideline on Helicobacter pylori 2024"
@@ -1015,7 +1051,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of warfarin-associated bleeding or supratherapeutic INR",
       "guidelineRefs": [
         "ACG-CAG guideline on anticoagulants and antiplatelets in GI bleeding 2022",
@@ -1072,7 +1110,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of the treatment of bleeding peptic ulcers proton pump inhibitor",
       "guidelineRefs": [
         "ACG guideline on upper gastrointestinal and ulcer bleeding 2021"
@@ -1127,7 +1167,9 @@
       "nsaids"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "peptic ulcer disease in children management"
     }
   },
@@ -1177,7 +1219,9 @@
       "physiology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to acute upper gastrointestinal bleeding in adults BUN creatinine ratio",
       "guidelineRefs": [
         "ACG guideline on upper gastrointestinal and ulcer bleeding 2021"
@@ -1231,7 +1275,9 @@
       "anatomy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of the treatment of bleeding peptic ulcers gastroduodenal artery anatomy",
       "guidelineRefs": [
         "WSES guidelines for perforated and bleeding peptic ulcer 2020"
@@ -1284,7 +1330,9 @@
       "transfusion"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to the patient who declines blood transfusion",
       "highRisk": true
     }

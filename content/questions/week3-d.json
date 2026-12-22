@@ -45,7 +45,9 @@
       "screening"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "screening for abdominal aortic aneurysm",
       "guidelineRefs": [
         "SVS practice guidelines on the care of patients with an abdominal aortic aneurysm 2018",
@@ -100,7 +102,9 @@
       "repair-threshold"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of asymptomatic abdominal aortic aneurysm",
       "guidelineRefs": [
         "SVS practice guidelines on the care of patients with an abdominal aortic aneurysm 2018",
@@ -158,7 +162,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features and diagnosis of abdominal aortic aneurysm",
       "guidelineRefs": [
         "SVS practice guidelines on the care of patients with an abdominal aortic aneurysm 2018",
@@ -213,7 +219,9 @@
       "beta-blocker"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute type B aortic dissection",
       "guidelineRefs": [
         "ACC/AHA guideline for the diagnosis and management of aortic disease 2022"
@@ -267,7 +275,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features and diagnosis of acute aortic dissection",
       "guidelineRefs": [
         "ACC/AHA guideline for the diagnosis and management of aortic disease 2022"
@@ -321,7 +331,9 @@
       "abi"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features and diagnosis of lower extremity peripheral artery disease",
       "guidelineRefs": [
         "ACC/AHA multisociety guideline for lower extremity peripheral artery disease 2024"
@@ -375,7 +387,9 @@
       "cilostazol"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of claudication",
       "guidelineRefs": [
         "ACC/AHA multisociety guideline for lower extremity peripheral artery disease 2024"
@@ -429,7 +443,9 @@
       "smoking-cessation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of lower extremity peripheral artery disease",
       "guidelineRefs": [
         "ACC/AHA multisociety guideline for lower extremity peripheral artery disease 2024"
@@ -483,7 +499,9 @@
       "embolism"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features and diagnosis of acute lower extremity ischemia",
       "guidelineRefs": [
         "ESVS guidelines on acute limb ischaemia 2020"
@@ -537,7 +555,9 @@
       "heparin"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "initial management of acute lower extremity ischemia",
       "guidelineRefs": [
         "ESVS guidelines on acute limb ischaemia 2020"
@@ -592,7 +612,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features and diagnosis of acute lower extremity ischemia",
       "guidelineRefs": [
         "ESVS guidelines on acute limb ischaemia 2020"
@@ -646,7 +668,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation and diagnosis of the nonpregnant adult with suspected deep vein thrombosis of the lower extremity",
       "guidelineRefs": [
         "CHEST guideline on antithrombotic therapy for VTE disease 2021",
@@ -702,7 +726,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "direct oral anticoagulants dosing and adverse effects",
       "guidelineRefs": [
         "CHEST guideline on antithrombotic therapy for VTE disease 2021",
@@ -759,7 +785,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical presentation evaluation and diagnosis of the nonpregnant adult with suspected acute pulmonary embolism",
       "guidelineRefs": [
         "ESC guidelines on acute pulmonary embolism 2019",
@@ -814,7 +842,9 @@
       "thrombolysis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to thrombolytic fibrinolytic therapy in acute pulmonary embolism",
       "guidelineRefs": [
         "ESC guidelines on acute pulmonary embolism 2019",
@@ -871,7 +901,9 @@
       "compression"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "overview of lower extremity chronic venous disease",
       "guidelineRefs": [
         "SVS/AVF/AVLS guidelines on varicose veins 2022 (Part I) and 2023 (Part II)"
@@ -926,7 +958,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical manifestations of lower extremity chronic venous disease",
       "guidelineRefs": [
         "SVS/AVF guideline on varicose veins 2023"
@@ -979,7 +1013,9 @@
       "diagnosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical manifestations of lower extremity chronic venous disease",
       "guidelineRefs": [
         "SVS/AVF guideline on varicose veins 2023"
@@ -1032,7 +1068,9 @@
       "pathophysiology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "pathophysiology of chronic venous disease",
       "guidelineRefs": [
         "SVS/AVF guideline on varicose veins 2023"
@@ -1085,7 +1123,9 @@
       "iv-site"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "superficial vein thrombosis and superficial thrombophlebitis of the extremities",
       "guidelineRefs": [
         "CHEST guideline on antithrombotic therapy for VTE disease 2021",
@@ -1140,7 +1180,9 @@
       "anticoagulation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "superficial vein thrombosis and superficial thrombophlebitis of the extremities",
       "guidelineRefs": [
         "CHEST guideline on antithrombotic therapy for VTE disease 2021",
@@ -1196,7 +1238,9 @@
       "supracondylar"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute compartment syndrome of the extremities in children",
       "highRisk": true
     }
@@ -1248,7 +1292,9 @@
       "exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute compartment syndrome of the extremities",
       "highRisk": true
     }
@@ -1298,7 +1344,9 @@
       "informed-consent"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "informed procedural consent"
     }
   }

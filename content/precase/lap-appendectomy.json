@@ -37,7 +37,9 @@
     }
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "laparoscopic appendectomy technique",
     "guidelineRefs": [
       "WSES Jerusalem guidelines for acute appendicitis 2020",

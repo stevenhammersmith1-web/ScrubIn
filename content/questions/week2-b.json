@@ -45,7 +45,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features of gallstone disease biliary colic",
       "highRisk": true
     }
@@ -96,7 +98,9 @@
       "physical-exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute calculous cholecystitis clinical features and diagnosis",
       "guidelineRefs": [
         "Tokyo Guidelines 2018"
@@ -150,7 +154,9 @@
       "sepsis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
       "guidelineRefs": [
         "Tokyo Guidelines 2018"
@@ -204,7 +210,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features of gallstone disease chronic cholecystitis"
     }
   },
@@ -254,7 +262,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute calculous cholecystitis diagnosis cholescintigraphy",
       "guidelineRefs": [
         "ACR Appropriateness Criteria: right upper quadrant pain"
@@ -308,7 +318,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "choledocholithiasis clinical manifestations diagnosis and management",
       "guidelineRefs": [
         "ASGE guideline on choledocholithiasis 2019"
@@ -364,7 +376,9 @@
       "sickle-cell"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "gallstones in children sickle cell disease",
       "highRisk": true
     }
@@ -415,7 +429,9 @@
       "critical-care"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acalculous cholecystitis clinical manifestations diagnosis and management",
       "highRisk": true
     }
@@ -465,7 +481,9 @@
       "cholangitis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute cholangitis clinical manifestations diagnosis and management",
       "guidelineRefs": [
         "Tokyo Guidelines 2018"
@@ -519,7 +537,9 @@
       "diabetes"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute calculous cholecystitis complications emphysematous",
       "guidelineRefs": [
         "WSES guidelines for acute calculous cholecystitis 2020"
@@ -572,7 +592,9 @@
       "chronic-cholecystitis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical features of gallstone disease chronic cholecystitis",
       "highRisk": true
     }
@@ -623,7 +645,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to the management of gallstones asymptomatic",
       "highRisk": true
     }
@@ -674,7 +698,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to the management of gallstones symptomatic",
       "highRisk": true
     }
@@ -726,7 +752,9 @@
       "postop"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "laparoscopic cholecystectomy postoperative care and complications",
       "highRisk": true
     }
@@ -777,7 +805,9 @@
       "surgery"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute calculous cholecystitis management timing of cholecystectomy",
       "guidelineRefs": [
         "Tokyo Guidelines 2018",
@@ -833,7 +863,9 @@
       "drainage"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "treatment of acute calculous cholecystitis gallbladder drainage",
       "guidelineRefs": [
         "Tokyo Guidelines 2018"
@@ -888,7 +920,9 @@
       "sepsis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute cholangitis management biliary drainage",
       "guidelineRefs": [
         "Tokyo Guidelines 2018",
@@ -944,7 +978,9 @@
       "bariatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute cholangitis management percutaneous transhepatic drainage",
       "guidelineRefs": [
         "Tokyo Guidelines 2018"
@@ -998,7 +1034,9 @@
       "analgesia"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to the management of gallstones biliary colic analgesia",
       "highRisk": true
     }
@@ -1049,7 +1087,9 @@
       "antibiotics"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute cholangitis management antibiotics",
       "guidelineRefs": [
         "Tokyo Guidelines 2018"
@@ -1104,7 +1144,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "bariatric surgery postoperative management gallstone prophylaxis ursodiol",
       "highRisk": true
     }
@@ -1156,7 +1198,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "laparoscopic cholecystectomy postcholecystectomy diarrhea bile acid",
       "highRisk": true
     }
@@ -1208,7 +1252,9 @@
       "hemolysis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "gallstones epidemiology risk factors pigment stones hemolysis"
     }
   },
@@ -1258,7 +1304,9 @@
       "cholecystectomy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "laparoscopic cholecystectomy anatomy critical view of safety"
     }
   },
@@ -1307,7 +1355,9 @@
       "patient-safety"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "physician assistant scope of practice privileging"
     }
   }

@@ -94,7 +94,9 @@
     "Ask about anal receptive intercourse, HIV and HPV when the history or exam is unusual."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "hemorrhoids clinical manifestations and diagnosis",
     "guidelineRefs": [
       "ASCRS clinical practice guideline for the management of hemorrhoids 2024",

@@ -95,7 +95,9 @@
     "A big saline resuscitation makes a normal anion gap acidosis; it is not a sign of ongoing hypoperfusion."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "acute respiratory distress syndrome ventilator management",
     "highRisk": true,
     "guidelineRefs": [

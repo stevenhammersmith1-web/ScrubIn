@@ -112,7 +112,9 @@
     }
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "necrotizing soft tissue infections",
     "guidelineRefs": [
       "Surgical Infection Society 2020 updated guidelines on complicated skin and soft tissue infections (published 2021)",

@@ -64,7 +64,9 @@
     "A superficial clot close to the groin is managed like a deep one."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "overview of the treatment of lower extremity deep vein thrombosis",
     "guidelineRefs": ["CHEST guideline on antithrombotic therapy for VTE disease 2021", "ASH guidelines for management of venous thromboembolism 2020", "ESC guidelines on acute pulmonary embolism 2019", "AHA/ACC multisociety guideline for acute pulmonary embolism 2026", "SVS/AVF/AVLS guidelines on varicose veins 2022 (Part I) and 2023 (Part II)"],
     "highRisk": true,

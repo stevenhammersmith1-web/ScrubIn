@@ -37,7 +37,9 @@
     }
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "thyroidectomy surgical technique recurrent laryngeal nerve",
     "guidelineRefs": [
       "AAES guidelines for definitive surgical management of thyroid disease in adults 2020"

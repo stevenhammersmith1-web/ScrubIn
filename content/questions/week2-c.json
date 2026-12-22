@@ -45,7 +45,9 @@
       "physical-exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical manifestations and diagnosis of acute pancreatitis",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024"
@@ -99,7 +101,9 @@
       "history"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "chronic pancreatitis clinical manifestations and diagnosis in adults",
       "guidelineRefs": [
         "ACG guideline on chronic pancreatitis 2020"
@@ -153,7 +157,9 @@
       "strangulation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical manifestations and diagnosis of mechanical small bowel obstruction in adults",
       "guidelineRefs": [
         "WSES Bologna guidelines for adhesive small bowel obstruction 2017"
@@ -208,7 +214,9 @@
       "physical-exam"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "etiologies clinical manifestations and diagnosis of mechanical small bowel obstruction in adults",
       "guidelineRefs": [
         "WSES position paper on small bowel obstruction in the virgin abdomen 2021"
@@ -263,7 +271,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "etiology of acute pancreatitis gallstones ultrasound",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024"
@@ -317,7 +327,9 @@
       "imaging"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "diagnosis of mechanical small bowel obstruction in adults CT",
       "guidelineRefs": [
         "ACR Appropriateness Criteria: suspected small-bowel obstruction"
@@ -370,7 +382,9 @@
       "pancreatitis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "clinical manifestations and diagnosis of acute pancreatitis",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024"
@@ -424,7 +438,9 @@
       "pseudocyst"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "approach to walled-off pancreatic fluid collections in adults",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024"
@@ -478,7 +494,9 @@
       "gallstone-ileus"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "gallstone ileus",
       "highRisk": true
     }
@@ -530,7 +548,9 @@
       "malrotation"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "intestinal malrotation in children",
       "highRisk": true
     }
@@ -582,7 +602,9 @@
       "prevention"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute pancreatitis prevention of recurrence alcohol",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024"
@@ -635,7 +657,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "chronic pancreatitis management exocrine insufficiency enzyme replacement",
       "guidelineRefs": [
         "ACG guideline on chronic pancreatitis 2020"
@@ -689,7 +713,9 @@
       "patient-education"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of small bowel obstruction in adults recurrence",
       "guidelineRefs": [
         "WSES Bologna guidelines for adhesive small bowel obstruction 2017"
@@ -743,7 +769,9 @@
       "cholecystectomy"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute pancreatitis gallstone cholecystectomy timing",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024"
@@ -796,7 +824,9 @@
       "necrosis"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute pancreatitis infected necrosis step-up approach",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024",
@@ -854,7 +884,9 @@
       "surgery"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of small bowel obstruction in adults indications for surgery",
       "guidelineRefs": [
         "WSES Bologna guidelines for adhesive small bowel obstruction 2017"
@@ -908,7 +940,9 @@
       "pediatric"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "small bowel obstruction in children adhesive management",
       "highRisk": true
     }
@@ -959,7 +993,9 @@
       "fluids"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "management of acute pancreatitis fluid replacement",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024",
@@ -1016,7 +1052,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "hypertriglyceridemia-induced acute pancreatitis management insulin",
       "guidelineRefs": [
         "ACG guideline on acute pancreatitis 2024"
@@ -1070,7 +1108,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "exocrine pancreatic insufficiency treatment",
       "guidelineRefs": [
         "ACG guideline on chronic pancreatitis 2020"
@@ -1125,7 +1165,9 @@
       "pharmacology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "acute colonic pseudo-obstruction Ogilvie syndrome neostigmine",
       "highRisk": true
     }
@@ -1177,7 +1219,9 @@
       "adverse-effect"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "causes of acute pancreatitis in children drug-induced valproic acid",
       "highRisk": true
     }
@@ -1228,7 +1272,9 @@
       "acid-base"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "causes of metabolic alkalosis vomiting",
       "highRisk": true
     }
@@ -1280,7 +1326,9 @@
       "pathophysiology"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "pancreatogenic diabetes type 3c chronic pancreatitis",
       "guidelineRefs": [
         "ACG guideline on chronic pancreatitis 2020"
@@ -1332,7 +1380,9 @@
       "serious-news"
     ],
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
+      "reviewer": "Steven",
+      "reviewedOn": "2026-12-22",
       "uptodateQuery": "discussing serious news"
     }
   }

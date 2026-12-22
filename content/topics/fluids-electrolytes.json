@@ -59,7 +59,9 @@
     "Write fluids as three orders in your head: deficit, maintenance and replacement."
   ],
   "verification": {
-    "status": "needs_review",
+    "status": "verified",
+    "reviewer": "Steven",
+    "reviewedOn": "2026-12-22",
     "uptodateQuery": "maintenance and replacement fluid therapy in adults",
     "guidelineRefs": ["ERAS Society guidelines for perioperative care", "ASCRS/SAGES enhanced recovery guideline for colon and rectal surgery 2023", "RELIEF trial (restrictive vs liberal fluids), NEJM 2018", "NEJM review of maintenance IV fluids in acutely ill patients 2015", "AAP clinical practice guideline on maintenance IV fluids in children 2018"],
     "highRisk": true,

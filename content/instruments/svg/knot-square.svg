@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 318" role="img" aria-label="Square knot, with two throws in opposite directions, beside a granny knot, with two throws in the same direction" class="ill" font-family="system-ui, sans-serif">
+<text class="t" x="85" y="24" font-size="15" text-anchor="middle" font-weight="700" fill="#14191c">Square knot</text>
+<text class="m" x="85" y="42" font-size="12" text-anchor="middle" fill="#4c5a61">Opposite directions</text>
+<text class="t" x="255" y="24" font-size="15" text-anchor="middle" font-weight="700" fill="#14191c">Granny knot</text>
+<text class="m" x="255" y="42" font-size="12" text-anchor="middle" fill="#4c5a61">Same direction twice</text>
+<rect class="derm" x="15" y="242" width="140" height="24" fill="#f1b6a6"/>
+<rect class="epi" x="15" y="236" width="140" height="6" fill="#e8c4a0"/>
+<path class="wd" d="M85,236 L85,266" fill="none" stroke="#9b2c20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M51,236 C51,256 73,256 85,256" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M85,256 C97,256 119,256 119,236" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M51,236 C51,222 73,220 73,206" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M119,236 C119,222 97,220 97,206" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M97,206 C97,197 73,197 73,188" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M73,206 C73,197 97,197 97,188" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M73,206 C73,197 97,197 97,188" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M97,188 C97,179 73,179 73,170" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M73,188 C73,179 97,179 97,170" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sb" d="M73,188 C73,179 97,179 97,170" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M97,170 C97,161 73,161 73,152" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M73,170 C73,161 97,161 97,152" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M73,170 C73,161 97,161 97,152" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="mk" d="M109,154 L113,154 L113,204 L109,204" fill="none" stroke="#4c5a61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="m" x="119" y="183" font-size="11.5" text-anchor="start" fill="#4c5a61">Throw 1</text>
+<path class="sb" d="M73,152 L73,138" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M97,152 L97,138" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M73,138 C73,129 97,129 97,120" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M97,138 C97,129 73,129 73,120" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M97,138 C97,129 73,129 73,120" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M73,120 C73,111 97,111 97,102" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M97,120 C97,111 73,111 73,102" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sb" d="M97,120 C97,111 73,111 73,102" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M73,102 C73,93 97,93 97,84" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M97,102 C97,93 73,93 73,84" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M97,102 C97,93 73,93 73,84" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="mk" d="M109,86 L113,86 L113,136 L109,136" fill="none" stroke="#4c5a61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="m" x="119" y="115" font-size="11.5" text-anchor="start" fill="#4c5a61">Throw 2</text>
+<path class="sa" d="M73,84 C73,74 59,72 55,62" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M97,84 C97,74 111,72 115,62" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="derm" x="185" y="242" width="140" height="24" fill="#f1b6a6"/>
+<rect class="epi" x="185" y="236" width="140" height="6" fill="#e8c4a0"/>
+<path class="wd" d="M255,236 L255,266" fill="none" stroke="#9b2c20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M221,236 C221,256 243,256 255,256" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M255,256 C267,256 289,256 289,236" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M221,236 C221,222 243,220 243,206" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M289,236 C289,222 267,220 267,206" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M267,206 C267,197 243,197 243,188" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M243,206 C243,197 267,197 267,188" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M243,206 C243,197 267,197 267,188" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M267,188 C267,179 243,179 243,170" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M243,188 C243,179 267,179 267,170" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sb" d="M243,188 C243,179 267,179 267,170" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M267,170 C267,161 243,161 243,152" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M243,170 C243,161 267,161 267,152" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M243,170 C243,161 267,161 267,152" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="mk" d="M279,154 L283,154 L283,204 L279,204" fill="none" stroke="#4c5a61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="m" x="289" y="183" font-size="11.5" text-anchor="start" fill="#4c5a61">Throw 1</text>
+<path class="sb" d="M243,152 L243,138" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M267,152 L267,138" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M267,138 C267,129 243,129 243,120" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M243,138 C243,129 267,129 267,120" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sb" d="M243,138 C243,129 267,129 267,120" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M267,120 C267,111 243,111 243,102" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M243,120 C243,111 267,111 267,102" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M243,120 C243,111 267,111 267,102" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M267,102 C267,93 243,93 243,84" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M243,102 C243,93 267,93 267,84" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sb" d="M243,102 C243,93 267,93 267,84" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="mk" d="M279,86 L283,86 L283,136 L279,136" fill="none" stroke="#4c5a61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="m" x="289" y="115" font-size="11.5" text-anchor="start" fill="#4c5a61">Throw 2</text>
+<path class="sa" d="M243,84 C243,74 229,72 225,62" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M267,84 C267,74 281,72 285,62" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="gd" x="85" y="288" font-size="12.5" text-anchor="middle" font-weight="700" fill="#1d6b33">✓ Lies flat and holds</text>
+<text class="bd" x="255" y="288" font-size="12.5" text-anchor="middle" font-weight="700" fill="#a3261b">✗ Can slip</text>
+<text class="m" x="170" y="310" font-size="11" text-anchor="middle" fill="#4c5a61">Throws pulled apart to show their direction</text>
+</svg>

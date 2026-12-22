@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 182" role="img" aria-label="Simple running suture from above: one continuous strand, knotted only at the start and the end" class="ill" font-family="system-ui, sans-serif">
+<rect class="epi" x="12" y="30" width="316" height="90" rx="10" fill="#e8c4a0"/><path class="wd" d="M30,75 L310,75" fill="none" stroke="#9b2c20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M50,98 L50,52" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path class="sa" d="M50,52 L90,98" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="fink" cx="50" cy="52" r="2" fill="#14191c"/>
+<circle class="fink" cx="50" cy="98" r="2" fill="#14191c"/>
+<path class="sa" d="M90,98 L90,52" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path class="sa" d="M90,52 L130,98" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="fink" cx="90" cy="52" r="2" fill="#14191c"/>
+<circle class="fink" cx="90" cy="98" r="2" fill="#14191c"/>
+<path class="sa" d="M130,98 L130,52" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path class="sa" d="M130,52 L170,98" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="fink" cx="130" cy="52" r="2" fill="#14191c"/>
+<circle class="fink" cx="130" cy="98" r="2" fill="#14191c"/>
+<path class="sa" d="M170,98 L170,52" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path class="sa" d="M170,52 L210,98" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="fink" cx="170" cy="52" r="2" fill="#14191c"/>
+<circle class="fink" cx="170" cy="98" r="2" fill="#14191c"/>
+<path class="sa" d="M210,98 L210,52" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path class="sa" d="M210,52 L250,98" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="fink" cx="210" cy="52" r="2" fill="#14191c"/>
+<circle class="fink" cx="210" cy="98" r="2" fill="#14191c"/>
+<path class="sa" d="M250,98 L250,52" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path class="sa" d="M250,52 L290,98" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="fink" cx="250" cy="52" r="2" fill="#14191c"/>
+<circle class="fink" cx="250" cy="98" r="2" fill="#14191c"/>
+<path class="sa" d="M290,98 L290,52" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle class="fink" cx="290" cy="52" r="2" fill="#14191c"/>
+<circle class="fink" cx="290" cy="98" r="2" fill="#14191c"/>
+<path class="sa" d="M50,102 l-8,8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path class="sa" d="M50,102 l8,8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle class="fa" cx="50" cy="102" r="4.5" fill="#1d3f9e"/>
+<path class="sa" d="M290,48 l-8,-8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path class="sa" d="M290,48 l8,-8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle class="fa" cx="290" cy="48" r="4.5" fill="#1d3f9e"/>
+<text class="m" x="50" y="22" font-size="11.5" text-anchor="middle" fill="#4c5a61">knot</text>
+<path class="ink" d="M50,26 L50,32" fill="none" stroke="#14191c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="fink" d="M50,36 L46.5,28.8 L53.5,28.8 Z" fill="#14191c"/>
+<text class="m" x="290" y="22" font-size="11.5" text-anchor="middle" fill="#4c5a61">knot</text>
+<path class="ink" d="M290,26 L290,32" fill="none" stroke="#14191c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="fink" d="M290,36 L286.5,28.8 L293.5,28.8 Z" fill="#14191c"/>
+<path class="sa" d="M14,140 l24,0" fill="none" stroke="#1d3f9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text class="m" x="44" y="144" font-size="11.5" text-anchor="start" fill="#4c5a61">on top of the skin</text><path class="sa" d="M170,140 l24,0" fill="none" stroke="#1d3f9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><text class="m" x="200" y="144" font-size="11.5" text-anchor="start" fill="#4c5a61">under the skin</text>
+<text class="t" x="12" y="172" font-size="12" text-anchor="start" fill="#14191c">One strand, tied only at the first and last stitch.</text>
+</svg>

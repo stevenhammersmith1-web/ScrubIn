@@ -226,6 +226,7 @@
         {
           "id": "square-knot",
           "name": "Square knot",
+          "svg": "knot-square.svg",
           "facts": [
             "Two throws in opposite directions, so the knot lies flat.",
             "If both throws go the same way, it becomes a granny knot, which can slip.",
@@ -235,6 +236,7 @@
         {
           "id": "surgeons-knot",
           "name": "Surgeon's knot",
+          "svg": "knot-surgeons.svg",
           "facts": [
             "The first throw wraps twice (a double throw), then a single throw in the opposite direction.",
             "The extra friction of the double throw holds tissue under tension while the next throw is laid."
@@ -243,6 +245,7 @@
         {
           "id": "instrument-tie",
           "name": "Instrument tie",
+          "svg": "knot-instrument-tie.svg",
           "facts": [
             "Hold the long end of the suture in your nondominant hand and the needle driver in your dominant hand.",
             "Lay the driver on top of the long end and wrap the suture around it (twice for a surgeon's knot).",
@@ -254,6 +257,7 @@
         {
           "id": "two-hand-tie",
           "name": "Two-handed tie",
+          "svg": "knot-two-hand-tie.svg",
           "facts": [
             "Both hands make each throw around the index fingers and thumbs, then the ends are pulled flat in opposite directions.",
             "The most secure hand tie and the best one for learning: it keeps tension on the suture throughout.",
@@ -263,6 +267,7 @@
         {
           "id": "one-hand-tie",
           "name": "One-handed tie",
+          "svg": "knot-one-hand-tie.svg",
           "facts": [
             "One hand makes the throws while the other holds the other end under tension.",
             "Fast, especially deep in a wound, but easier to tie as a granny knot.",
@@ -272,6 +277,7 @@
         {
           "id": "knot-tips",
           "name": "Tips for every knot",
+          "svg": "knot-tension.svg",
           "facts": [
             "Pull the ends in opposite directions and parallel to the tissue so the knot lies flat.",
             "Tighten each throw down to the tissue, not above it.",
@@ -288,6 +294,7 @@
         {
           "id": "simple-interrupted",
           "name": "Simple interrupted",
+          "svg": "closure-simple-interrupted.svg",
           "facts": [
             "Separate stitches, each tied on its own.",
             "If one fails, the rest hold. Easy to adjust edge alignment. Slower than running stitches."
@@ -296,6 +303,7 @@
         {
           "id": "simple-running",
           "name": "Simple running",
+          "svg": "closure-simple-running.svg",
           "facts": [
             "One continuous suture tied only at each end.",
             "Fast and spreads tension evenly, but one break can loosen the whole line."
@@ -304,6 +312,7 @@
         {
           "id": "vertical-mattress",
           "name": "Vertical mattress",
+          "svg": "closure-vertical-mattress.svg",
           "facts": [
             "A far-far, near-near stitch in a vertical plane.",
             "Everts the edges well; used where skin tends to roll inward, such as loose skin."
@@ -312,6 +321,7 @@
         {
           "id": "horizontal-mattress",
           "name": "Horizontal mattress",
+          "svg": "closure-horizontal-mattress.svg",
           "facts": [
             "Two bites side by side along the wound, tied on one side.",
             "Spreads tension and helps control oozing; used for wounds under tension."
@@ -320,6 +330,7 @@
         {
           "id": "subcuticular",
           "name": "Running subcuticular",
+          "svg": "closure-subcuticular.svg",
           "facts": [
             "A continuous stitch running just under the skin surface, usually with an absorbable monofilament.",
             "No stitch marks and nothing to remove; common for surgical incisions."
@@ -328,6 +339,7 @@
         {
           "id": "deep-dermal",
           "name": "Buried deep dermal",
+          "svg": "closure-deep-dermal.svg",
           "facts": [
             "Absorbable stitches with the knot buried deep, placed before the skin layer.",
             "Take tension off the skin closure and close dead space."
@@ -336,6 +348,7 @@
         {
           "id": "staples",
           "name": "Skin staples",
+          "svg": "closure-staples.svg",
           "facts": [
             "Fast closure for long incisions and the scalp.",
             "The assistant everts the edges with forceps while the surgeon fires."
@@ -344,6 +357,7 @@
         {
           "id": "adhesive",
           "name": "Tissue adhesive and adhesive strips",
+          "svg": "closure-adhesive.svg",
           "facts": [
             "For small, clean, low-tension wounds.",
             "No removal needed; strips also support the skin after sutures are removed."

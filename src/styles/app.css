@@ -17,6 +17,7 @@
   --radius: 14px;
   --tabbar-h: 64px;
   --base: 17px;
+  --ill-epi: #e8c4a0; --ill-derm: #f1b6a6; --ill-fat: #f6e09a; --ill-a: #1d3f9e; --ill-b: #a8470f; --ill-wound: #9b2c20; --ill-glove: #d9e6df;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -25,6 +26,7 @@
     --accent: #5cc8c8; --accent-text: #08201f; --accent-soft: #153235;
     --good: #7fd69a; --good-soft: #15301e; --bad: #ff9c90; --bad-soft: #3a1714;
     --warn-bg: #3a3000; --warn-text: #ffe07a;
+    --ill-epi: #6e5340; --ill-derm: #6a3d39; --ill-fat: #5b522f; --ill-a: #a9c1ff; --ill-b: #f3a76b; --ill-wound: #ff9c90; --ill-glove: #3c5058;
     color-scheme: dark;
   }
 }
@@ -33,6 +35,7 @@
   --accent: #5cc8c8; --accent-text: #08201f; --accent-soft: #153235;
   --good: #7fd69a; --good-soft: #15301e; --bad: #ff9c90; --bad-soft: #3a1714;
   --warn-bg: #3a3000; --warn-text: #ffe07a;
+  --ill-epi: #6e5340; --ill-derm: #6a3d39; --ill-fat: #5b522f; --ill-a: #a9c1ff; --ill-b: #f3a76b; --ill-wound: #ff9c90; --ill-glove: #3c5058;
   color-scheme: dark;
 }
 :root[data-text='large'] { --base: 19px; }
@@ -174,6 +177,32 @@ p { margin: 0.4rem 0; }
 .tool-btn { margin-bottom: 0.5rem; }
 .guide-entry { border-top: 1px solid var(--border); padding: 0.4rem 0; }
 .guide-entry summary { min-height: 44px; display: flex; align-items: center; flex-wrap: wrap; gap: 0.25rem; font-weight: 600; cursor: pointer; }
+.guide-figure { max-width: 460px; margin: 0.25rem auto 0.5rem; }
+.guide-figure svg { display: block; width: 100%; height: auto; }
+/* Knot and closure illustrations (scripts/make-guide-svgs.mjs): classes map to theme colors. */
+.ill text { font-family: inherit; }
+.ill .t, .ill .fink { fill: var(--text); }
+.ill .m { fill: var(--muted); }
+.ill .gd { fill: var(--good); }
+.ill .bd { fill: var(--bad); }
+.ill .ink { stroke: var(--text); }
+.ill .mk { stroke: var(--muted); }
+.ill .frame { stroke: var(--border); }
+.ill .bg, .ill .strip { fill: var(--surface); }
+.ill .strip { stroke: var(--muted); }
+.ill .halo { stroke: var(--surface); }
+.ill .epi { fill: var(--ill-epi); }
+.ill .derm { fill: var(--ill-derm); }
+.ill .fat { fill: var(--ill-fat); }
+.ill .wd { stroke: var(--ill-wound); }
+.ill .sa { stroke: var(--ill-a); }
+.ill .sb { stroke: var(--ill-b); }
+.ill .fa { fill: var(--ill-a); }
+.ill .fb { fill: var(--ill-b); }
+.ill .glove { fill: var(--ill-glove); }
+.ill .gs { stroke: var(--ill-glove); }
+.ill .glue { fill: var(--ill-a); stroke: var(--ill-a); }
+.ill .pale { fill: var(--surface); }
 
 /* Exams */
 .option.selected { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }

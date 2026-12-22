@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 186" role="img" aria-label="How tight to tie: too loose leaves a gap, just right brings the edges together, too tight pinches and blanches the edges" class="ill" font-family="system-ui, sans-serif">
+<rect class="fat" x="8" y="102" width="100" height="30" fill="#f6e09a"/>
+<rect class="derm" x="8" y="70" width="100" height="32" fill="#f1b6a6"/>
+<rect class="epi" x="8" y="64" width="100" height="6" fill="#e8c4a0"/>
+<path class="bg" d="M49,63.5 L58,94 L67,63.5 Z" fill="#ffffff"/>
+<path class="sa" d="M38,64 C32,86 46,94 58,94 C70,94 84,86 78,64" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M38,64 C38,30 78,30 78,64" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M58,39 l-7,-8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path class="sa" d="M58,39 l7,-8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle class="fa" cx="58" cy="39" r="4.5" fill="#1d3f9e"/>
+<text class="bd" x="58" y="26" font-size="13.5" text-anchor="middle" font-weight="700" fill="#a3261b">Too loose</text>
+<text class="m" x="58" y="152" font-size="11.5" text-anchor="middle" fill="#4c5a61">Gap between</text>
+<text class="m" x="58" y="167" font-size="11.5" text-anchor="middle" fill="#4c5a61">the edges</text>
+<rect class="fat" x="120" y="102" width="100" height="30" fill="#f6e09a"/>
+<rect class="derm" x="120" y="70" width="100" height="32" fill="#f1b6a6"/>
+<path class="epi" d="M120,64 L154,64 Q170,55 186,64 L220,64 L220,70 L120,70 Z" fill="#e8c4a0"/>
+<path class="wd" d="M170,58 L170,108" fill="none" stroke="#9b2c20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M152,64 C146,86 158,94 170,94 C182,94 194,86 188,64" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M152,64 Q170,46 188,64" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M180,57 l-7,-8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path class="sa" d="M180,57 l7,-8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle class="fa" cx="180" cy="57" r="4.5" fill="#1d3f9e"/>
+<text class="gd" x="170" y="26" font-size="13.5" text-anchor="middle" font-weight="700" fill="#1d6b33">Just right</text>
+<text class="m" x="170" y="152" font-size="11.5" text-anchor="middle" fill="#4c5a61">Edges just</text>
+<text class="m" x="170" y="167" font-size="11.5" text-anchor="middle" fill="#4c5a61">touch</text>
+<rect class="fat" x="232" y="102" width="100" height="30" fill="#f6e09a"/>
+<rect class="derm" x="232" y="70" width="100" height="32" fill="#f1b6a6"/>
+<rect class="epi" x="232" y="64" width="100" height="6" fill="#e8c4a0"/>
+<path class="wd" d="M282,64 L282,108" fill="none" stroke="#9b2c20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse class="pale" cx="282" cy="76" rx="22" ry="12" fill="#ffffff" fill-opacity="0.6"/>
+<path class="bg" d="M258,63.5 L265,70 L270,63.5 Z" fill="#ffffff"/>
+<path class="bg" d="M306,63.5 L299,70 L294,63.5 Z" fill="#ffffff"/>
+<path class="sa" d="M265,70 C264,86 274,90 282,90 C290,90 300,86 299,70" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M265,70 L299,70" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M290,66 l-7,-8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path class="sa" d="M290,66 l7,-8" fill="none" stroke="#1d3f9e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle class="fa" cx="290" cy="66" r="4.5" fill="#1d3f9e"/>
+<text class="bd" x="282" y="26" font-size="13.5" text-anchor="middle" font-weight="700" fill="#a3261b">Too tight</text>
+<text class="m" x="282" y="152" font-size="11.5" text-anchor="middle" fill="#4c5a61">Edges pinched</text>
+<text class="m" x="282" y="167" font-size="11.5" text-anchor="middle" fill="#4c5a61">and pale</text>
+</svg>

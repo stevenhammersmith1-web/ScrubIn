@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 330" role="img" aria-label="Surgeon's knot: a double throw followed by a single throw in the opposite direction" class="ill" font-family="system-ui, sans-serif">
+<text class="t" x="170" y="24" font-size="15" text-anchor="middle" font-weight="700" fill="#14191c">Surgeon's knot</text>
+<rect class="derm" x="40" y="274" width="140" height="24" fill="#f1b6a6"/>
+<rect class="epi" x="40" y="268" width="140" height="6" fill="#e8c4a0"/>
+<path class="wd" d="M110,268 L110,298" fill="none" stroke="#9b2c20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M76,268 C76,288 98,288 110,288" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M110,288 C122,288 144,288 144,268" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M76,268 C76,254 98,252 98,238" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M144,268 C144,254 122,252 122,238" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M122,238 C122,229 98,229 98,220" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M98,238 C98,229 122,229 122,220" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M98,238 C98,229 122,229 122,220" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M122,220 C122,211 98,211 98,202" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M98,220 C98,211 122,211 122,202" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sb" d="M98,220 C98,211 122,211 122,202" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M122,202 C122,193 98,193 98,184" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M98,202 C98,193 122,193 122,184" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M98,202 C98,193 122,193 122,184" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M122,184 C122,175 98,175 98,166" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M98,184 C98,175 122,175 122,166" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sb" d="M98,184 C98,175 122,175 122,166" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M122,166 C122,157 98,157 98,148" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M98,166 C98,157 122,157 122,148" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M98,166 C98,157 122,157 122,148" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="mk" d="M134,150 L138,150 L138,236 L134,236" fill="none" stroke="#4c5a61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="m" x="144" y="190" font-size="11.5" text-anchor="start" fill="#4c5a61">Double throw:</text>
+<text class="m" x="144" y="204" font-size="11.5" text-anchor="start" fill="#4c5a61">wraps twice</text>
+<path class="sb" d="M98,148 L98,134" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M122,148 L122,134" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M98,134 C98,125 122,125 122,116" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M122,134 C122,125 98,125 98,116" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M122,134 C122,125 98,125 98,116" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M98,116 C98,107 122,107 122,98" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M122,116 C122,107 98,107 98,98" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sb" d="M122,116 C122,107 98,107 98,98" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M98,98 C98,89 122,89 122,80" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="halo" d="M122,98 C122,89 98,89 98,80" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="butt"/><path class="sa" d="M122,98 C122,89 98,89 98,80" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="mk" d="M134,82 L138,82 L138,132 L134,132" fill="none" stroke="#4c5a61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="m" x="144" y="104" font-size="11.5" text-anchor="start" fill="#4c5a61">Single throw,</text>
+<text class="m" x="144" y="118" font-size="11.5" text-anchor="start" fill="#4c5a61">opposite way</text>
+<path class="sa" d="M98,80 C98,70 84,68 80,58" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M122,80 C122,70 136,68 140,58" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="m" x="236" y="214" font-size="11.5" text-anchor="start" fill="#4c5a61">The extra wrap adds</text>
+<text class="m" x="236" y="228" font-size="11.5" text-anchor="start" fill="#4c5a61">friction, so the first</text>
+<text class="m" x="236" y="242" font-size="11.5" text-anchor="start" fill="#4c5a61">throw holds while</text>
+<text class="m" x="236" y="256" font-size="11.5" text-anchor="start" fill="#4c5a61">you lay the next</text>
+<text class="m" x="170" y="318" font-size="11" text-anchor="middle" fill="#4c5a61">Throws pulled apart to show their direction</text>
+</svg>

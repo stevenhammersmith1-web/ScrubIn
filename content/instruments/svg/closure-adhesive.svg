@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 192" role="img" aria-label="Adhesive strips placed across the wound with gaps between them, and tissue adhesive spread over the closed wound edges" class="ill" font-family="system-ui, sans-serif">
+<rect class="epi" x="12" y="30" width="152" height="110" rx="10" fill="#e8c4a0"/><path class="wd" d="M26,85 L150,85" fill="none" stroke="#9b2c20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="strip" x="30" y="46" width="12" height="78" rx="2" fill="#ffffff" fill-opacity="0.92" stroke="#4c5a61" stroke-width="1.2"/><rect class="strip" x="54" y="46" width="12" height="78" rx="2" fill="#ffffff" fill-opacity="0.92" stroke="#4c5a61" stroke-width="1.2"/><rect class="strip" x="78" y="46" width="12" height="78" rx="2" fill="#ffffff" fill-opacity="0.92" stroke="#4c5a61" stroke-width="1.2"/><rect class="strip" x="102" y="46" width="12" height="78" rx="2" fill="#ffffff" fill-opacity="0.92" stroke="#4c5a61" stroke-width="1.2"/><rect class="strip" x="126" y="46" width="12" height="78" rx="2" fill="#ffffff" fill-opacity="0.92" stroke="#4c5a61" stroke-width="1.2"/>
+<rect class="epi" x="176" y="30" width="152" height="110" rx="10" fill="#e8c4a0"/><path class="wd" d="M192,85 L312,85" fill="none" stroke="#9b2c20" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="glue" x="186" y="73" width="132" height="24" rx="12" fill="#1d3f9e" fill-opacity="0.22" stroke="#1d3f9e" stroke-width="1.2"/>
+<text class="t" x="88" y="162" font-size="12.5" text-anchor="middle" font-weight="700" fill="#14191c">Adhesive strips</text>
+<text class="m" x="88" y="178" font-size="11.5" text-anchor="middle" fill="#4c5a61">across, with gaps</text>
+<text class="t" x="252" y="162" font-size="12.5" text-anchor="middle" font-weight="700" fill="#14191c">Tissue adhesive</text>
+<text class="m" x="252" y="178" font-size="11.5" text-anchor="middle" fill="#4c5a61">over the closed edges</text>
+</svg>

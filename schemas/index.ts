@@ -211,7 +211,13 @@ export const InstrumentFile = z.array(Instrument);
 
 // ---------- Suture and knot reference (Phase 2; content/instruments/suture-guide.json) ----------
 const GuideEntry = z
-  .object({ id, name: nonEmpty, aliases: z.array(z.string()).optional(), facts: z.array(nonEmpty).min(1) })
+  .object({
+    id,
+    name: nonEmpty,
+    aliases: z.array(z.string()).optional(),
+    svg: z.string().regex(/^[a-z0-9-]+\.svg$/).optional(), // original illustration in content/instruments/svg/
+    facts: z.array(nonEmpty).min(1),
+  })
   .strict();
 export const SutureGuide = z
   .object({

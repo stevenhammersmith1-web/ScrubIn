@@ -131,6 +131,9 @@ export function checkContent(
     if (i.photo && !fs.mediaExists(i.photo)) errors.push(`instrument ${i.id}: missing photo ${i.photo}`);
     if (!i.svg && !i.photo && i.quizable) warnings.push(`instrument ${i.id}: quizable but has no picture`);
   }
+  for (const s of b.sutureGuide?.sections ?? [])
+    for (const e of s.entries)
+      if (e.svg && !fs.svgExists(e.svg)) errors.push(`suture guide ${s.id}/${e.id}: missing svg file ${e.svg}`);
 
   // --- curriculum ---
   const seenDays = new Set<number>();

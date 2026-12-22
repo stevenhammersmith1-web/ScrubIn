@@ -182,6 +182,12 @@ export function Flashcards() {
   );
 }
 
+function GuideFigure({ file }: { file?: string }) {
+  const svg = file ? instrumentSvg(file) : undefined;
+  if (!svg) return null;
+  return <div class="guide-figure" dangerouslySetInnerHTML={{ __html: svg }} />;
+}
+
 export function Sutures() {
   if (!sutureGuide) return <Page title="Sutures and knots" back={href('instruments')}><Card>Not available yet.</Card></Page>;
   const g = sutureGuide;
@@ -199,6 +205,7 @@ export function Sutures() {
                 {e.name}
                 {e.aliases && <span class="muted small"> · {e.aliases.join(', ')}</span>}
               </summary>
+              <GuideFigure file={e.svg} />
               <List items={e.facts} />
             </details>
           ))}

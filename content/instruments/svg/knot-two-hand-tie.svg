@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 236" role="img" aria-label="Two-handed tie: an index fingertip pushes each throw down to the tissue while the hands pull the ends apart, level with the skin" class="ill" font-family="system-ui, sans-serif">
+<rect class="derm" x="10" y="156" width="320" height="22" fill="#f1b6a6"/>
+<rect class="epi" x="10" y="150" width="320" height="6" fill="#e8c4a0"/>
+<path class="wd" d="M170,150 L170,178" fill="none" stroke="#9b2c20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M152,150 C152,166 168,168 170,168" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M170,168 C172,168 188,166 188,150" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M152,150 C156,146 164,146 170,146" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M188,150 C184,146 176,146 170,146" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sb" d="M170,146 L64,141" fill="none" stroke="#a8470f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="sa" d="M170,146 L276,141" fill="none" stroke="#1d3f9e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="fa" cx="170" cy="146" r="4.5" fill="#1d3f9e"/>
+<rect class="ink" x="12.5" y="112.5" width="29" height="45" rx="12" fill="#14191c"/><rect class="glove" x="14" y="114" width="26" height="42" rx="11" fill="#d9e6df"/><path class="ink" d="M34,123 L62,136" stroke="#14191c" stroke-width="16" stroke-linecap="round"/><path class="gs" d="M34,123 L62,136" stroke="#d9e6df" stroke-width="13" stroke-linecap="round"/><path class="ink" d="M34,151 L62,146" stroke="#14191c" stroke-width="16" stroke-linecap="round"/><path class="gs" d="M34,151 L62,146" stroke="#d9e6df" stroke-width="13" stroke-linecap="round"/>
+<rect class="ink" x="298.5" y="112.5" width="29" height="45" rx="12" fill="#14191c"/><rect class="glove" x="300" y="114" width="26" height="42" rx="11" fill="#d9e6df"/><path class="ink" d="M306,123 L278,136" stroke="#14191c" stroke-width="16" stroke-linecap="round"/><path class="gs" d="M306,123 L278,136" stroke="#d9e6df" stroke-width="13" stroke-linecap="round"/><path class="ink" d="M306,151 L278,146" stroke="#14191c" stroke-width="16" stroke-linecap="round"/><path class="gs" d="M306,151 L278,146" stroke="#d9e6df" stroke-width="13" stroke-linecap="round"/>
+<path class="ink" d="M201,132 L246,78" stroke="#14191c" stroke-width="17" stroke-linecap="round"/><path class="gs" d="M201,132 L246,78" stroke="#d9e6df" stroke-width="14" stroke-linecap="round"/>
+<path class="ink" d="M188,96 L188,124" fill="none" stroke="#14191c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="fink" d="M188,128 L184.5,120.8 L191.5,120.8 Z" fill="#14191c"/>
+<path class="ink" d="M128,124 L96,124" fill="none" stroke="#14191c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="fink" d="M92,124 L99.2,120.5 L99.2,127.5 Z" fill="#14191c"/>
+<path class="ink" d="M222,124 L254,124" fill="none" stroke="#14191c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="fink" d="M258,124 L250.8,127.5 L250.8,120.5 Z" fill="#14191c"/>
+<text class="m" x="254" y="74" font-size="11.5" text-anchor="start" fill="#4c5a61">index</text>
+<text class="m" x="254" y="88" font-size="11.5" text-anchor="start" fill="#4c5a61">fingertip</text>
+<text class="t" x="170" y="206" font-size="12" text-anchor="middle" fill="#14191c">Push each throw down to the tissue with a fingertip.</text>
+<text class="t" x="170" y="224" font-size="12" text-anchor="middle" fill="#14191c">Pull in opposite directions, level with the skin.</text>
+</svg>

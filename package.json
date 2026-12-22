@@ -13,6 +13,7 @@
     "coverage": "tsx scripts/coverage-report.ts",
     "verification": "tsx scripts/verification-report.ts",
     "icons": "node scripts/make-icons.mjs",
+    "guide-svgs": "node scripts/make-guide-svgs.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },
